@@ -1,0 +1,36 @@
+# Writing & video rules (from Mo — always follow)
+
+## Narration
+- Second person, present tense, short punchy sentences, lots of one-word lines ("Nothing." "Empty.").
+- English, **perfect spelling** (the TTS reads it literally). Write numbers the way they should be spoken ("six forty-seven", "Day seventy-two").
+- No visual/SFX notes inside the narration text. Mark 1 keyword per sentence with `*word*` for the yellow caption highlight (optional).
+- Episode = **6–7 minutes** = 4 parts of ~95–115 seconds (~260–300 words each: Andrew speaks ~2.7 words/s incl. pauses).
+- **Every part starts with a hook in the first ~2 seconds** (a gripping line + strong image). Part 1 starts with a short teaser/recap of where we are ("Two days ago…").
+- Every part ends on a cliffhanger. Parts 1–3 end card: "FOLLOW FOR PART N" (added automatically). Part 4 narration ends with a line like "Episode 7 is coming." — refer to the next **episode**, never "part" inside the narration, so viewers aren't confused.
+- Stay true to the story bible. Add details, never contradict. Escalate slowly; keep mysteries alive.
+- Keep the day counter (labels "DAY 72") and clock times ("11:40 AM") consistent.
+
+## Video
+- 1080x1920, 30 fps. Header "THE SILENT CITY / EPISODE N · PART M", 16:9 scene panel, captions below, blurred background. Watermark "WhatDoYouDoNow" always visible (built into the panel).
+- High detail: varied houses/rooms/props, never the same background twice in a row, no copy-paste look. Change the scene every 1–3 sentences. Use camera zoom/pan, moving characters, flicker, fire, smoke.
+- Critical, perfectionist: check frames before publishing (engine/qc.py contact sheet).
+
+## Posting (Metricool, brand 8832947, Europe/Brussels)
+- TikTok @whatdoyoudonoww: 3 per day at 12:00, 17:00, 20:30.
+- Instagram @whatdoyoudonowshorts (Reels): 2 per day at 17:00, 20:30.
+- Each network posts the parts in order, continuing from the last part scheduled on that network.
+- Instagram caption format:
+  ```
+  <hook line> <emoji>
+
+  <2–3 sentence teaser> <emoji>
+
+  <question to viewers>? 👇
+
+  Part N+1 is on my page. Follow so you don't miss it.      (part 4: "Episode X is coming. Follow so you don't miss it.")
+
+  🎬 The Silent City – Ep X · Part N
+
+  #zombie #survival #animation #storytime #thesilentcity
+  ```
+- TikTok text: `<hook line> <emoji> Ep X · Part N 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity`, title `The Silent City – Ep X · Part N`, privacy PUBLIC_TO_EVERYONE.

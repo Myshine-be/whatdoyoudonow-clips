@@ -1,0 +1,72 @@
+# Nightly run — WhatDoYouDoNow engine
+
+This file is the runbook for the scheduled nightly task. Follow it top to bottom. No one is watching: decide, don't ask.
+Mo wants zero involvement. He gets ONE overview per day (the 20:47 report reads `logs/<date>.md`).
+Only send a push notification from the night run if something failed that needs him (account disconnected, build broke twice).
+
+## 0. Setup (fresh container every night)
+```bash
+cd /home/claude/whatdoyoudonow-clips && git pull --ff-only
+pip install --break-system-packages -q edge-tts
+```
+Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`. TTS needs `/root/.ccr/ca-bundle.crt` (handled in build_episode.py).
+
+## 1. Check the queue (Metricool, brand 8832947, timezone Europe/Brussels)
+- `getScheduledPosts` from now until +4 days. For each network (tiktok, instagram) find the **last scheduled post** (date/time + which "Ep X · Part N" from the text / TikTok title).
+- Also look at the last 24h: any provider status ERROR/FAILED → note it for the log (and push-notify Mo if an account needs re-connecting: https://app.metricool.com/brands/connections?blogId=8832947).
+- Read `state.json` (which parts are built and scheduled per network).
+
+## 2. Decide what to do
+- Parts that are **built but not yet scheduled** on a network → schedule them (step 5), no new episode needed for that network.
+- **Build a new episode only if** TikTok (the fastest network, 3/day) has fewer than **4 future posts** after scheduling everything already built. Otherwise: just schedule + log + stop. This saves credits.
+- Never build more than one episode per night.
+
+## 3. Write the next episode
+1. Read `bible/story.md` (world, rules, timeline, open threads), `bible/style.md` (rules from Mo), and the previous episode's `episodes/epNN/make.py` (scene style and helpers) and `engine/SCENES.md`.
+2. Write `episodes/ep<NN>/make.py` (copy the previous one's helpers). 4 parts, ~260–300 words each (~95–115 s; Andrew ≈ 2.7 words/s incl. pauses), 20–25 beats per part, scene change every 1–3 sentences, varied places, hook in the first 2 seconds of every part, cliffhanger at every part end, part 4 ends with "Episode <N+1> is coming. Follow so you don't miss it."
+   Continue the story from where the last episode ended; move the open threads forward slowly; stay true to the bible.
+3. Spell-check the narration carefully (TTS reads it literally). Numbers as words.
+4. `python3 episodes/ep<NN>/make.py` → word counts per part; adjust if a part is < 250 or > 310 words.
+5. QC: `python3 engine/qc.py episodes/ep<NN>/episode.json /tmp/qc` and LOOK at every sheet (Read the PNGs). Fix: empty/black edges, characters floating or overlapping text, unreadable dark scenes, wrong props for the sentence, repeated backgrounds. Re-run until clean.
+
+## 4. Build
+```bash
+python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~25 min for 4 parts
+```
+Check each clip: duration 80–130 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
+If something is wrong: fix and rebuild only that part (`--parts 2`). If the build fails twice: log it, push-notify Mo, stop.
+
+Commit + push (media must be public for Metricool):
+```bash
+git add clips/The_Silent_City_Ep<NN>_Part*.mp4 episodes/ep<NN> bible state.json logs engine
+git commit -m "Add Episode <NN> clips"   # plus the attribution lines from the session
+git push origin main
+```
+Media URL: `https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/The_Silent_City_Ep<NN>_Part<M>.mp4`
+Verify one URL answers (curl -sI → 200) before scheduling.
+
+## 5. Schedule (createScheduledPost, never edit/delete existing posts)
+- Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
+- Parts in order per network, continuing after the last scheduled part on that network.
+- TikTok post info: `{"autoPublish": true, "draft": false, "providers": [{"network":"tiktok"}], "text": posts.tiktok[i].text, "media": [URL], "publicationDate": {"dateTime": "YYYY-MM-DDTHH:MM:00", "timezone": "Europe/Brussels"}, "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": posts.tiktok[i].title, "disableComment": false, "disableDuet": false, "disableStitch": false, "isAigc": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`
+- Instagram: same but `"providers": [{"network":"instagram"}]`, `"text": posts.instagram[i]`, `"instagramData": {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": false}`.
+- One post per network per part (not combined), like the existing posts.
+- After scheduling, call getScheduledPosts again and confirm every new post exists with the right time.
+
+## 6. Bookkeeping
+- Update `bible/story.md`: episode log row + timeline paragraph + open threads.
+- Update `state.json`.
+- Write `logs/<YYYY-MM-DD>.md` (date = the day the night run started in Europe/Brussels, e.g. run at 02:37 on the 15th → `2026-12-15.md`), in Dutch, short:
+  ```
+  # Nachtrun <datum>
+  - Nieuwe episode: Ep 7 "Titel" (4 parts, 7:05) — korte samenvatting in 1 zin   | of: geen nieuwe episode nodig (wachtrij genoeg)
+  - Ingepland: TikTok Ep 7 P1–P4 (16/12 12:00 → 17/12 12:00), Instagram Ep 6 P3–P4 (…)
+  - Wachtrij na deze nacht: TikTok tot <datum tijd>, Instagram tot <datum tijd>
+  - Problemen: geen | <wat en wat ik deed>
+  ```
+- Commit + push again (logs, state, bible).
+
+## Guardrails
+- Never delete or edit posts in Metricool. Never delete clips that are still scheduled.
+- If the repo grows over ~1.5 GB: delete clips of episodes whose posts are all PUBLISHED on both networks (git rm), and log it.
+- Keep credits low: no re-renders "to be safe"; QC by contact sheets first.

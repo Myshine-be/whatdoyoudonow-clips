@@ -1,0 +1,3926 @@
+{
+ "episode": 6,
+ "title": "Day Walker",
+ "days": "70-72",
+ "summary": "The newborn walks in the sun; its footprints lead east to the river where it scratched a drawing of your building into the mud. It used your rope ladder: open water barrel, handprint outside the 10th-floor window. At midnight it stands on the garage roof in your light, the horde gathers around it, it copies your movements. At dawn it climbs away. The radio voice: 'You burned one nest. There are others.' Rule 5: the sun doesn't protect you anymore. Direction-finding points east; at sunset three blinking lights: three nests, one beyond the river. It was going home.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "For seventy days, the *sun* was the one thing that kept you alive.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 180,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 240,
+        "w": 220,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "seed": 9,
+        "color": "#9aa4b2",
+        "type": "skyline"
+       },
+       {
+        "color": "#6d6a66",
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 260,
+        "r": 80,
+        "type": "sun"
+       },
+       {
+        "x": 700,
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "DAY 70"
+     }
+    },
+    {
+     "text": "Now something *walks* in it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "color": "#b4bcc6",
+        "type": "skyline"
+       },
+       {
+        "color": "#7a7670",
+        "ash": true,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1250,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.1,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "You watch the dark *tower* burn until the sun goes down.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "color": "#3a3650",
+        "maxH": 420,
+        "base": 820,
+        "type": "skyline"
+       },
+       {
+        "solar": true,
+        "type": "rooftop"
+       },
+       {
+        "x": 1400,
+        "y": 820,
+        "scale": 0.55,
+        "type": "tower"
+       },
+       {
+        "x": 1400,
+        "y": 400,
+        "size": 0.6,
+        "type": "fire"
+       },
+       {
+        "x": 1400,
+        "y": 380,
+        "scale": 1.2,
+        "type": "smoke"
+       },
+       {
+        "x": 1000,
+        "y": 860,
+        "pose": "stand",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "DAY 70"
+     }
+    },
+    {
+     "text": "Black smoke rises over the city like a *flag*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "seed": 18,
+        "color": "#3b3550",
+        "windows": "dark",
+        "type": "skyline"
+       },
+       {
+        "x": 960,
+        "y": 620,
+        "scale": 2.2,
+        "type": "smoke"
+       },
+       {
+        "x": 1100,
+        "y": 640,
+        "scale": 1.6,
+        "type": "smoke"
+       },
+       {
+        "color": "#2c2b33",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, you don't sleep. You sit by the *steel door* with your flashlight in your lap, and you listen.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": true,
+        "items": [
+         "shelf",
+         "rug",
+         "picture"
+        ],
+        "type": "room",
+        "windowSky": "#0e1424"
+       },
+       {
+        "x": 640,
+        "y": 990,
+        "pose": "sit",
+        "item": "flashlight",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "DAY 70"
+     }
+    },
+    {
+     "text": "Nothing comes. No groans. No footsteps. Just the *wind*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "x": 1550,
+        "y": 180,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "seed": 11,
+        "style": "cottage",
+        "dark": true,
+        "type": "house"
+       },
+       {
+        "x": 960,
+        "seed": 12,
+        "style": "siding",
+        "dark": true,
+        "type": "house"
+       },
+       {
+        "x": 1590,
+        "seed": 13,
+        "style": "gable",
+        "dark": true,
+        "type": "house"
+       },
+       {
+        "color": "#1f2128",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "You think about your wrist. The arm through the broken glass. The *nails* in your skin.",
+     "scene": {
+      "elements": [
+       {
+        "sky": [
+         "#141a2c",
+         "#232c44"
+        ],
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "wound": true,
+        "healed": true,
+        "type": "arm_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        880,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "But you keep seeing it. That small gray body. Standing in the *sunlight*. Not burning.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 170,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "color": "#8a857c",
+        "ash": true,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "scale": 1.9,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.18
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every rule you wrote in your notebook was built on one *truth*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2b2420",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 0.95,
+        "lines": [
+         "RULES",
+         "1. They can't see.",
+         "2. They hear everything.",
+         "3. They can smell you.",
+         "4. Always be inside",
+         "   before the sun goes down."
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "When the sun is up, you are *safe*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 180,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 240,
+        "w": 220,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "seed": 14,
+        "color": "#9aa4b2",
+        "type": "skyline"
+       },
+       {
+        "color": "#76736d",
+        "type": "ground"
+       },
+       {
+        "x": 420,
+        "y": 200,
+        "type": "sun"
+       },
+       {
+        "x": 1100,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 1150,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "overlay": "SAFE."
+     }
+    },
+    {
+     "text": "That isn't true *anymore*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "color": "#2a0f12",
+        "type": "skyline"
+       },
+       {
+        "color": "#1d0d0f",
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "color": "#7b7f86",
+        "scale": 1.4,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 2
+      },
+      "overlay": "NOT ANYMORE."
+     }
+    },
+    {
+     "text": "Day seventy-one. You wait until the sun is high, and you drive east, toward the *edge of town*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 180,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 240,
+        "w": 220,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "seed": 22,
+        "color": "#a4acb8",
+        "type": "skyline"
+       },
+       {
+        "color": "#55565e",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      },
+      "label": "DAY 71"
+     }
+    },
+    {
+     "text": "The way it *ran*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "seed": 44,
+        "color": "#aab2bd",
+        "maxH": 300,
+        "type": "skyline"
+       },
+       {
+        "color": "#5a5a60",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "color": "#2e2a26",
+        "count": 12,
+        "scale": 1.3,
+        "type": "footprints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "The houses get smaller. The gardens get bigger. Then the streets turn into *fields*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 600,
+        "y": 200,
+        "type": "cloud"
+       },
+       {
+        "x": 250,
+        "seed": 3,
+        "type": "tree"
+       },
+       {
+        "x": 1700,
+        "seed": 6,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 905,
+        "w": 900,
+        "type": "fence"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 0.7,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 400,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "11:20 AM"
+     }
+    },
+    {
+     "text": "No cars. No sound. Just tall grass, bending in the *wind*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1300,
+        "y": 160,
+        "w": 340,
+        "type": "cloud"
+       },
+       {
+        "color": "#93925a",
+        "seed": 7,
+        "type": "field"
+       },
+       {
+        "x": 1500,
+        "y": 905,
+        "seed": 14,
+        "size": 0.8,
+        "type": "tree"
+       },
+       {
+        "x": 600,
+        "y": 905,
+        "w": 700,
+        "type": "fence"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -90,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "At the end of the last road, there's a *river*. Brown and slow.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 930,
+        "seed": 8,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1650,
+        "y": 930,
+        "seed": 9,
+        "type": "tree"
+       },
+       {
+        "y": 930,
+        "color": "#6a6a4a",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "y0": 990,
+        "type": "river"
+       },
+       {
+        "x": 700,
+        "y": 985,
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "And in the mud along the bank, you find them.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "y": 700,
+        "color": "#5a4632",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "x": 420,
+        "y": 900,
+        "pose": "crouch",
+        "scale": 1.15,
+        "type": "hero"
+       },
+       {
+        "x": 760,
+        "y": 960,
+        "color": "#3a2a1c",
+        "type": "footprints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        800,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "*Footprints*. Small. Bare. Barely bigger than a child's.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#5a4632",
+        "type": "rect"
+       },
+       {
+        "x": 360,
+        "y": 600,
+        "color": "#2e2216",
+        "count": 9,
+        "scale": 2.2,
+        "type": "footprints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.2
+       ]
+      }
+     }
+    },
+    {
+     "text": "They walk straight to the water's edge, and *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "y": 760,
+        "color": "#5a4632",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "y0": 900,
+        "type": "river"
+       },
+       {
+        "x": 500,
+        "y": 860,
+        "color": "#2e2216",
+        "count": 6,
+        "scale": 1.4,
+        "type": "footprints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "overlay": "THEY STOP.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "As if it just *walked* into the river. And never came out.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "y": 900,
+        "color": "#5a4632",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "y0": 960,
+        "type": "river"
+       },
+       {
+        "x": 1650,
+        "y": 905,
+        "seed": 21,
+        "dead": true,
+        "type": "tree"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You crouch down. Next to the last footprint, something is *scratched* into the mud.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "y": 760,
+        "color": "#5a4632",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "y0": 960,
+        "type": "river"
+       },
+       {
+        "x": 760,
+        "y": 950,
+        "pose": "crouch",
+        "scale": 1.15,
+        "type": "hero"
+       },
+       {
+        "x": 900,
+        "y": 940,
+        "color": "#2e2216",
+        "count": 3,
+        "type": "footprints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        900,
+        860
+       ]
+      }
+     }
+    },
+    {
+     "text": "Lines. *Careful* lines.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "floors": 10,
+        "type": "mud_drawing"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.6,
+        1.35
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "A tall building. Ten floors. And a small *figure*, standing on the roof.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "floors": 10,
+        "type": "mud_drawing"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        300
+       ]
+      }
+     }
+    },
+    {
+     "text": "*Your* building.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#283044",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 820,
+        "y": 168,
+        "scale": 0.35,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "YOUR BUILDING."
+     }
+    },
+    {
+     "text": "It knows where you *live*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "floors": 10,
+        "type": "mud_drawing"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "shake": 1.5
+      },
+      "tint": [
+       "#000000",
+       0.35
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "It drew your *home* in the mud. Ten floors. And you, standing on the roof.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "floors": 10,
+        "type": "mud_drawing"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.25,
+        1.0
+       ],
+       "focus": [
+        960,
+        400
+       ]
+      },
+      "label": "DAY 71"
+     }
+    },
+    {
+     "text": "You drive back faster than you have ever *driven*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 180,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 240,
+        "w": 220,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "seed": 27,
+        "color": "#9aa2ae",
+        "type": "skyline"
+       },
+       {
+        "color": "#505159",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "moving": true,
+        "loop": {
+         "shake": 2
+        },
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         200,
+         0
+        ],
+        [
+         -200,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "No more silence. No more careful turns. Just the road, and the *sun*, sinking lower.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 640,
+        "r": 90,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 560,
+          "to": 700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "sun"
+       },
+       {
+        "seed": 8,
+        "color": "#3b2b4a",
+        "type": "skyline"
+       },
+       {
+        "color": "#2e2a33",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 700,
+        "y": 960,
+        "scale": 0.8,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Five fifty-two P M. Your building is still *standing*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#4a4660",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 420,
+        "y": 965,
+        "scale": 0.6,
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ]
+      },
+      "label": "5:52 PM"
+     }
+    },
+    {
+     "text": "The lobby *barricade* hasn't moved. The glass is still broken, but nothing got through.",
+     "scene": {
+      "elements": [
+       {
+        "items": [
+         "picture"
+        ],
+        "wall": "#6b6e75",
+        "floor": "#4a4b50",
+        "windowSky": "#c27a52",
+        "type": "room"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "w": 700,
+        "seed": 4,
+        "type": "barricade"
+       },
+       {
+        "kind": "blood_drops",
+        "x": 1380,
+        "y": 1000,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "LOBBY"
+     }
+    },
+    {
+     "text": "You climb. Second floor. The oil *bucket*, untouched.",
+     "scene": {
+      "elements": [
+       {
+        "floorNumber": "2",
+        "dark": false,
+        "type": "stairwell"
+       },
+       {
+        "kind": "oil_bottle",
+        "x": 900,
+        "y": 720,
+        "scale": 0.8,
+        "type": "item"
+       },
+       {
+        "x": 420,
+        "y": 900,
+        "pose": "walk",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Fourth. Sixth. The work *lamps*, still aimed down the stairs.",
+     "scene": {
+      "elements": [
+       {
+        "floorNumber": "6",
+        "dark": true,
+        "type": "stairwell"
+       },
+       {
+        "kind": "work_lamp",
+        "x": 1200,
+        "y": 500,
+        "on": false,
+        "type": "item"
+       },
+       {
+        "kind": "work_lamp",
+        "x": 1420,
+        "y": 420,
+        "on": false,
+        "type": "item"
+       },
+       {
+        "x": 600,
+        "y": 820,
+        "pose": "walk",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Eighth. You squeeze through the *gap* in the furniture wall.",
+     "scene": {
+      "elements": [
+       {
+        "items": [
+         "shelf"
+        ],
+        "wall": "#3e414a",
+        "floor": "#3a3530",
+        "type": "room"
+       },
+       {
+        "x": 760,
+        "y": 980,
+        "w": 520,
+        "seed": 8,
+        "type": "barricade"
+       },
+       {
+        "x": 1300,
+        "y": 980,
+        "w": 480,
+        "seed": 9,
+        "type": "barricade"
+       },
+       {
+        "x": 1030,
+        "y": 990,
+        "pose": "walk",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "FLOOR 8"
+     }
+    },
+    {
+     "text": "Tenth. The steel door is still *locked*. You let out a breath you didn't know you were holding.",
+     "scene": {
+      "elements": [
+       {
+        "floorNumber": "10",
+        "dark": true,
+        "type": "stairwell"
+       },
+       {
+        "x0": 1180,
+        "y0": 420,
+        "w": 260,
+        "h": 480,
+        "color": "#5b6068",
+        "type": "rect"
+       },
+       {
+        "x0": 1390,
+        "y0": 640,
+        "w": 20,
+        "h": 60,
+        "color": "#c9ccd2",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 900,
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Inside, everything is exactly how you left it.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": false,
+        "items": [
+         "sofa",
+         "lamp",
+         "shelf",
+         "rug",
+         "picture",
+         "table"
+        ],
+        "type": "room",
+        "windowSky": "#d0704a"
+       },
+       {
+        "x": 1700,
+        "y": 960,
+        "type": "barrel"
+       },
+       {
+        "x": 1560,
+        "y": 960,
+        "color": "#2f6fd0",
+        "type": "barrel"
+       },
+       {
+        "kind": "solar_panel",
+        "x": 300,
+        "y": 1040,
+        "scale": 0.6,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The water. The radio. The *notebook* on the table.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": false,
+        "items": [
+         "table",
+         "rug",
+         "picture",
+         "lamp"
+        ],
+        "type": "room",
+        "windowSky": "#d0704a"
+       },
+       {
+        "x": 1260,
+        "y": 780,
+        "scale": 0.5,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1250,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "*Almost* everything.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": true,
+        "items": [
+         "sofa",
+         "lamp",
+         "shelf",
+         "rug",
+         "picture",
+         "table"
+        ],
+        "type": "room",
+        "windowSky": "#3b2b4a"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "ALMOST."
+     }
+    },
+    {
+     "text": "By the back window, one of the water barrels is *open*. The lid lies on the floor.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": false,
+        "items": [
+         "rug",
+         "shelf"
+        ],
+        "type": "room",
+        "windowSky": "#c27a52"
+       },
+       {
+        "x": 1450,
+        "y": 960,
+        "open": true,
+        "type": "barrel"
+       },
+       {
+        "x": 1250,
+        "y": 1020,
+        "type": "lid"
+       },
+       {
+        "x": 1400,
+        "y": 1010,
+        "w": 140,
+        "color": "#5f8fbf",
+        "type": "puddle"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        1420,
+        880
+       ]
+      }
+     }
+    },
+    {
+     "text": "And on the glass, there's a *handprint*. Small. Gray. Smudged.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "hand": true,
+        "sky": "#c27a52",
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1180,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the *outside* of the glass.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "hand": true,
+        "sky": "#a8603e",
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.3
+       ],
+       "focus": [
+        1180,
+        480
+       ]
+      },
+      "overlay": "ON THE OUTSIDE."
+     }
+    },
+    {
+     "text": "You're on the *tenth* floor.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#4a4660",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.3
+       ],
+       "focus": [
+        820,
+        220
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look down. Your rope ladder hangs from the window, all the way to the roof of the *parking garage*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#4a4660",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.4,
+        1.4
+       ],
+       "pan": [
+        [
+         0,
+         -260
+        ],
+        [
+         0,
+         140
+        ]
+       ],
+       "focus": [
+        1050,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your escape *route*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#4a4660",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.25
+       ],
+       "focus": [
+        1080,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "It didn't need to break in. It used the way out you built for *yourself*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#4a4660",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 1080,
+        "y": 560,
+        "scale": 0.5,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 820,
+          "to": 520,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.2,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.25
+       ],
+       "focus": [
+        1080,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "The sun goes down. You don't turn on the light. You sit in the dark, facing the window, flashlight in your hand.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": true,
+        "items": [
+         "rug",
+         "shelf",
+         "lamp"
+        ],
+        "type": "room",
+        "windowSky": "#0b1020"
+       },
+       {
+        "x": 700,
+        "y": 990,
+        "pose": "sit",
+        "item": "flashlight",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "11:58 PM"
+     }
+    },
+    {
+     "text": "At midnight, it starts. *Tap*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#05070c",
+        "wall": "#15171c",
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 3
+      },
+      "label": "12:00 AM"
+     }
+    },
+    {
+     "text": "Tap. *Tap*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#05070c",
+        "wall": "#15171c",
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.14
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "You point the flashlight at the glass, and switch it *on*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#05070c",
+        "wall": "#15171c",
+        "beam": true,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0.4,
+          "to": 1,
+          "t0": 0.6,
+          "t1": 0.75,
+          "ease": "inout"
+         }
+        ],
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.14,
+        1.3
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Tap. Tap. Tap. Something is *knocking* on your window. Ten floors up.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#05070c",
+        "wall": "#15171c",
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 3
+      },
+      "label": "12:00 AM"
+     }
+    },
+    {
+     "text": "The beam hits the glass.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#05070c",
+        "wall": "#15171c",
+        "beam": true,
+        "type": "window_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nothing there. Just your own *reflection*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#0b0e16",
+        "wall": "#15171c",
+        "type": "window_closeup"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "opacity": 0.25,
+        "scale": 1.6,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then you see it. Not at the window. *Below*. On the roof of the parking garage.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#283044",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": true,
+        "litTop": true,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 1250,
+        "y": 630,
+        "scale": 0.55,
+        "type": "daywalker"
+       },
+       {
+        "type": "stars"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.35
+       ],
+       "focus": [
+        1200,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "Standing at the edge. Small. Gray. *Perfectly* still.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "x": 960,
+        "y": 1200,
+        "w": 1600,
+        "h": 420,
+        "type": "garage"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 1.6,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your light is right on it. And it doesn't *flinch*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1200,
+        "w": 1600,
+        "h": 420,
+        "type": "garage"
+       },
+       {
+        "kind": "work_lamp",
+        "x": 0,
+        "y": 0,
+        "on": false,
+        "opacity": 0,
+        "type": "item"
+       },
+       {
+        "x0": 700,
+        "y0": 200,
+        "w": 520,
+        "h": 700,
+        "color": "#fff6c8",
+        "opacity": 0.18,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 1.6,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      },
+      "overlay": "IT DOESN'T FLINCH."
+     }
+    },
+    {
+     "text": "The old ones would *scream*. The new ones would cover their eyes.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "color": "#1f2128",
+        "type": "ground"
+       },
+       {
+        "x": 600,
+        "pose": "scream",
+        "scale": 1.2,
+        "type": "creature"
+       },
+       {
+        "x": 1300,
+        "pose": "stand",
+        "color": "#1f2228",
+        "scale": 1.3,
+        "type": "creature"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "This one has no eyes to *cover*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0b0d12",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 4.2,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Down in the street, the *horde* is back.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "seed": 19,
+        "color": "#151a26",
+        "windows": "dark",
+        "type": "skyline"
+       },
+       {
+        "color": "#202228",
+        "type": "ground"
+       },
+       {
+        "count": 34,
+        "seed": 8,
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         80,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "Dozens of them. Shuffling. Sniffing. But they don't come for the *building*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "color": "#202228",
+        "type": "ground"
+       },
+       {
+        "count": 22,
+        "seed": 12,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 880,
+        "y1": 1040,
+        "size": 0.75,
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "They stand around the parking garage. Facing it. Like they are *waiting* for an order.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "x": 960,
+        "y": 920,
+        "w": 900,
+        "h": 320,
+        "type": "garage"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 0.6,
+        "type": "daywalker"
+       },
+       {
+        "color": "#1b1d22",
+        "y": 920,
+        "type": "ground"
+       },
+       {
+        "count": 26,
+        "seed": 14,
+        "x0": 150,
+        "x1": 1770,
+        "y0": 940,
+        "y1": 1060,
+        "pose": "stand",
+        "facing": "right",
+        "size": 0.6,
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then it lifts one arm. Slowly. The way you are holding up your *flashlight*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1200,
+        "w": 1600,
+        "h": 420,
+        "type": "garage"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 1.6,
+        "pose": "raise",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You lower your arm. It lowers its *arm*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1018",
+        "type": "rect"
+       },
+       {
+        "x": 560,
+        "y": 960,
+        "pose": "stand",
+        "scale": 1.15,
+        "type": "hero"
+       },
+       {
+        "x": 1360,
+        "y": 960,
+        "scale": 1.3,
+        "facing": "left",
+        "type": "daywalker"
+       },
+       {
+        "x0": 955,
+        "y0": 0,
+        "w": 10,
+        "h": 1088,
+        "color": "#2a2d36",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You take a step back. It takes a step *back*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1018",
+        "type": "rect"
+       },
+       {
+        "x": 560,
+        "y": 960,
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 480,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       },
+       {
+        "x": 1360,
+        "y": 960,
+        "scale": 1.3,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1320,
+          "to": 1440,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x0": 955,
+        "y0": 0,
+        "w": 10,
+        "h": 1088,
+        "color": "#2a2d36",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's *copying* you.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1018",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 2.2,
+        "pose": "raise",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 1
+      },
+      "overlay": "IT'S COPYING YOU."
+     }
+    },
+    {
+     "text": "Your blood is in its body. And now, it's *learning* from you.",
+     "scene": {
+      "elements": [
+       {
+        "sky": [
+         "#1c2440",
+         "#2c3a5c"
+        ],
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "wound": true,
+        "healed": true,
+        "type": "arm_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You don't move until the sky turns *gray*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#283044",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": false,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 1250,
+        "y": 630,
+        "scale": 0.55,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "6:41 AM"
+     }
+    },
+    {
+     "text": "When the sun comes up, the horde *runs* for the shadows.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 700,
+        "r": 80,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 820,
+          "to": 640,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "sun"
+       },
+       {
+        "seed": 19,
+        "color": "#4a5068",
+        "type": "skyline"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "count": 20,
+        "seed": 5,
+        "pose": "run",
+        "facing": "right",
+        "x0": 100,
+        "x1": 1500,
+        "y0": 900,
+        "y1": 1030,
+        "size": 0.6,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 0,
+          "to": 500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "It doesn't. It stands in the first light, turns, and climbs down the side of the garage like a *spider*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 1600,
+        "y": 520,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "x": 960,
+        "y": 1150,
+        "w": 1200,
+        "h": 500,
+        "type": "garage"
+       },
+       {
+        "x": 1585,
+        "y": 700,
+        "scale": 1.0,
+        "pose": "raise",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 640,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "*Gone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1150,
+        "w": 1200,
+        "h": 500,
+        "type": "garage"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "GONE."
+     }
+    },
+    {
+     "text": "You sit down at the table. Your hands are still *shaking*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": false,
+        "items": [
+         "table",
+         "rug",
+         "shelf"
+        ],
+        "type": "room",
+        "windowSky": "#e9c9a2"
+       },
+       {
+        "x": 1000,
+        "y": 990,
+        "pose": "sit",
+        "loop": {
+         "shake": 1.5
+        },
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "DAY 72"
+     }
+    },
+    {
+     "text": "And then, for the first time in four days, your radio *crackles*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 1.5
+      }
+     }
+    },
+    {
+     "text": "Static. Breathing. And then that calm, slow *voice*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.3
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"You burned one *nest*.\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.36
+       ]
+      },
+      "overlay": "\"YOU BURNED ONE NEST.\""
+     }
+    },
+    {
+     "text": "A pause. \"There are *others*.\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "seed": 33,
+        "color": "#2a0f12",
+        "type": "skyline"
+       },
+       {
+        "x": 600,
+        "y": 380,
+        "type": "beacon"
+       },
+       {
+        "x": 1300,
+        "y": 420,
+        "phase": 2,
+        "type": "beacon"
+       },
+       {
+        "color": "#1d0d0f",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "\"THERE ARE OTHERS.\"",
+      "overlayAt": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "\"You burned one nest. There are *others*.\" Then the radio goes *dead*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ]
+      },
+      "label": "DAY 72"
+     }
+    },
+    {
+     "text": "You grab the notebook. Under rule number four, you write a *new* one.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2b2420",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "RULES",
+         "1. They can't see.",
+         "2. They hear everything.",
+         "3. They can smell you.",
+         "4. Always be inside",
+         "   before the sun goes down."
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Rule number five. The sun doesn't *protect* you anymore.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2b2420",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "RULES",
+         "1. They can't see.",
+         "2. They hear everything.",
+         "3. They can smell you.",
+         "4. Always be inside",
+         "   before the sun goes down.",
+         {
+          "t": "5. The sun doesn't",
+          "red": true
+         },
+         {
+          "t": "   protect you anymore.",
+          "red": true
+         }
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.35
+       ],
+       "focus": [
+        1220,
+        330
+       ]
+      },
+      "overlay": "RULE NUMBER FIVE."
+     }
+    },
+    {
+     "text": "Then you start *thinking*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": false,
+        "items": [
+         "table",
+         "lamp",
+         "shelf"
+        ],
+        "type": "room",
+        "windowSky": "#a9c6d8"
+       },
+       {
+        "x": 1000,
+        "y": 990,
+        "pose": "sit",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The voice waited until you were home. Until you were sitting right at that *table*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": false,
+        "items": [
+         "table",
+         "rug",
+         "picture"
+        ],
+        "type": "room",
+        "windowSky": "#a9c6d8"
+       },
+       {
+        "x": 1260,
+        "y": 780,
+        "scale": 0.5,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.3
+       ],
+       "focus": [
+        1250,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "That voice has to come from a *radio*. And a radio has to be somewhere.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You take the small hand radio up to the *roof*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "color": "#3a3650",
+        "maxH": 420,
+        "base": 820,
+        "type": "skyline"
+       },
+       {
+        "solar": true,
+        "type": "rooftop"
+       },
+       {
+        "x": 900,
+        "y": 860,
+        "pose": "hold",
+        "item": "radio",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "DAY 72"
+     }
+    },
+    {
+     "text": "You turn it slowly. North. *Nothing*. West. Nothing.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "color": "#3a3650",
+        "maxH": 420,
+        "base": 820,
+        "type": "skyline"
+       },
+       {
+        "solar": true,
+        "type": "rooftop"
+       },
+       {
+        "x": 900,
+        "y": 860,
+        "pose": "hold",
+        "item": "radio",
+        "scale": 1.15,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": -6,
+          "to": 6,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "East. The static gets *louder*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "color": "#3a3650",
+        "maxH": 420,
+        "base": 820,
+        "type": "skyline"
+       },
+       {
+        "solar": true,
+        "type": "rooftop"
+       },
+       {
+        "x": 900,
+        "y": 860,
+        "pose": "point",
+        "scale": 1.15,
+        "type": "hero"
+       },
+       {
+        "x": 1300,
+        "y": 760,
+        "scale": 0.6,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      },
+      "overlay": "EAST."
+     }
+    },
+    {
+     "text": "You turn back. *Quieter*. East again. Louder. There is no doubt.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "color": "#3a3650",
+        "maxH": 420,
+        "base": 820,
+        "type": "skyline"
+       },
+       {
+        "solar": true,
+        "type": "rooftop"
+       },
+       {
+        "x": 900,
+        "y": 860,
+        "pose": "hold",
+        "item": "radio",
+        "scale": 1.15,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": 6,
+          "to": -6,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.2
+       ],
+       "focus": [
+        900,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "East. Where the daywalker ran. Where the city ends, and the *fields* begin.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 210,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "seed": 12,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "color": "#8f8f58",
+        "type": "field"
+       },
+       {
+        "y0": 1000,
+        "type": "river"
+       },
+       {
+        "x": 500,
+        "y": 960,
+        "color": "#3a2a1c",
+        "type": "footprints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -120,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "That evening, you stay on the roof longer than you *should*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "color": "#3a3650",
+        "maxH": 420,
+        "base": 820,
+        "type": "skyline"
+       },
+       {
+        "solar": true,
+        "type": "rooftop"
+       },
+       {
+        "x": 900,
+        "y": 860,
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "6:30 PM"
+     }
+    },
+    {
+     "text": "You count the minutes. You know exactly how long the light will *last*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1416",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "hour": 6,
+        "minute": 40,
+        "scale": 1.6,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Six forty-seven. The sun touches the *rooftops*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "r": 100,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 560,
+          "to": 690,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "sun"
+       },
+       {
+        "seed": 12,
+        "color": "#2b2038",
+        "type": "skyline"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "6:47 PM"
+     }
+    },
+    {
+     "text": "And across the city, a light starts to *blink*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "seed": 40,
+        "color": "#141a28",
+        "windows": "dark",
+        "base": 1000,
+        "type": "skyline"
+       },
+       {
+        "x": 520,
+        "y": 520,
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        520,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Just like on day *sixty*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "seed": 40,
+        "color": "#141a28",
+        "windows": "dark",
+        "base": 1000,
+        "type": "skyline"
+       },
+       {
+        "x": 520,
+        "y": 520,
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then a second one. Further *south*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "seed": 40,
+        "color": "#141a28",
+        "windows": "dark",
+        "base": 1000,
+        "type": "skyline"
+       },
+       {
+        "x": 520,
+        "y": 520,
+        "type": "beacon"
+       },
+       {
+        "x": 1180,
+        "y": 640,
+        "phase": 1.5,
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then a third. Far beyond the river, out in the *fields*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "seed": 40,
+        "color": "#141a28",
+        "windows": "dark",
+        "base": 1000,
+        "type": "skyline"
+       },
+       {
+        "x": 520,
+        "y": 520,
+        "type": "beacon"
+       },
+       {
+        "x": 1180,
+        "y": 640,
+        "phase": 1.5,
+        "type": "beacon"
+       },
+       {
+        "x": 1760,
+        "y": 880,
+        "phase": 3,
+        "color": "#ff9a7a",
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -160,
+         -40
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "Three lights. Three *nests*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "seed": 40,
+        "color": "#2a0f12",
+        "base": 1000,
+        "type": "skyline"
+       },
+       {
+        "x": 520,
+        "y": 520,
+        "type": "beacon"
+       },
+       {
+        "x": 1180,
+        "y": 640,
+        "phase": 1.5,
+        "type": "beacon"
+       },
+       {
+        "x": 1760,
+        "y": 880,
+        "phase": 3,
+        "color": "#ff9a7a",
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "shake": 1
+      },
+      "overlay": "THREE NESTS."
+     }
+    },
+    {
+     "text": "Three places where something is growing in the dark. Waiting for blood. Waiting for *yours*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "interior",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "count": 9,
+        "seed": 44,
+        "type": "nest"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "tint": [
+       "#3a0000",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "And suddenly, you understand what that little gray thing was doing out there.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "color": "#6f6a48",
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "scale": 0.7,
+        "pose": "walk",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "It wasn't running *away*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "color": "#5f5a40",
+        "type": "field"
+       },
+       {
+        "x": 1300,
+        "y": 960,
+        "scale": 0.5,
+        "pose": "run",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    },
+    {
+     "text": "It was going *home*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "color": "#2a2a22",
+        "type": "field"
+       },
+       {
+        "x": 1500,
+        "y": 760,
+        "color": "#ff9a7a",
+        "type": "beacon"
+       },
+       {
+        "x": 1300,
+        "y": 930,
+        "scale": 0.4,
+        "pose": "walk",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1450,
+        800
+       ]
+      },
+      "overlay": "IT WAS GOING HOME."
+     }
+    },
+    {
+     "text": "And it knows the way to *yours*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#283044",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": true,
+        "ladderTo": 270,
+        "dark": true,
+        "litTop": true,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "type": "stars"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        820,
+        300
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "Tonight, you don't sleep by the door. You sit by the *window*, and you watch the ladder.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": true,
+        "items": [
+         "rug",
+         "shelf"
+        ],
+        "type": "room",
+        "windowSky": "#0b1020"
+       },
+       {
+        "x": 1250,
+        "y": 990,
+        "pose": "sit",
+        "item": "flashlight",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "DAY 72"
+     }
+    },
+    {
+     "text": "Episode seven is coming. Follow so you don't miss it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "seed": 21,
+        "style": "siding",
+        "dark": true,
+        "type": "house"
+       },
+       {
+        "x": 960,
+        "seed": 22,
+        "style": "cottage",
+        "dark": true,
+        "type": "house"
+       },
+       {
+        "x": 1590,
+        "seed": 23,
+        "style": "brick",
+        "dark": true,
+        "type": "house"
+       },
+       {
+        "color": "#1b1d22",
+        "type": "ground"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     },
+     "pause": 0.3
+    }
+   ]
+  }
+ ],
+ "posts": {
+  "instagram": [
+   "It walks in the sun now ☀️\n\nThe nest is gone. But the small gray thing that walked out of it doesn't burn. You follow its footprints to the river… and find something scratched into the mud. 🏚️\n\nWould you have followed it? 👇\n\nPart 2 is on my page. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 6 · Part 1\n\n#zombie #survival #animation #storytime #thesilentcity",
+   "A handprint. On the outside of the glass 😨\n\nTen floors up. Your escape route is now its way in. You sit in the dark, flashlight in your hand… and at midnight, something starts tapping. 🔦\n\nWould you open the curtain? 👇\n\nPart 3 is on my page. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 6 · Part 2\n\n#zombie #survival #animation #storytime #thesilentcity",
+   "It's copying you 🩸\n\nIt stands in your light and doesn't flinch. You lift your arm, it lifts its arm. Then the radio wakes up… and that calm voice is back. 📻\n\nWhat would you do now? 👇\n\nPart 4 is on my page. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 6 · Part 3\n\n#zombie #survival #animation #storytime #thesilentcity",
+   "Three lights. Three nests 🔴\n\nRule number five: the sun doesn't protect you anymore. You follow the signal east… and when the sun goes down, the city starts to blink. 🌃\n\nWhere would you go first? 👇\n\nEpisode 7 is coming. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 6 · Part 4\n\n#zombie #survival #animation #storytime #thesilentcity"
+  ],
+  "tiktok": [
+   {
+    "text": "It walks in the sun now ☀️ Ep 6 · Part 1 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 6 · Part 1"
+   },
+   {
+    "text": "A handprint on the outside of the glass 😨 Ep 6 · Part 2 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 6 · Part 2"
+   },
+   {
+    "text": "It's copying you 🩸 Ep 6 · Part 3 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 6 · Part 3"
+   },
+   {
+    "text": "Three lights. Three nests 🔴 Ep 6 · Part 4 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 6 · Part 4"
+   }
+  ]
+ }
+}
