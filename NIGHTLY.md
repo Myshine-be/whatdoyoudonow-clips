@@ -31,7 +31,8 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 
 ## 4. Build
 ```bash
-python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~25 min for 4 parts
+python3 engine/pretts.py episodes/ep<NN>/episode.json            # voice for all beats in parallel (~5 min; re-run if a line FAILs)
+python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~20 min for 4 parts (reuses voice + unchanged panels)
 ```
 Check each clip: duration 80–130 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
 If something is wrong: fix and rebuild only that part (`--parts 2`). If the build fails twice: log it, push-notify Mo, stop.

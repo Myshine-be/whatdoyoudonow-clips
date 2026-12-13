@@ -1,9 +1,20 @@
 {
   "last_episode_built": 6,
-  "built": {"6": {"title": "Day Walker", "parts": 4}},
+  "built": {
+    "6": {
+      "title": "Day Walker",
+      "parts": 4
+    }
+  },
   "scheduled": {
-    "tiktok": {"through": "Ep 5 · Part 4", "last_slot": "2026-12-15 20:30"},
-    "instagram": {"through": "Ep 5 · Part 4", "last_slot": "2026-12-15 17:00"}
+    "tiktok": {
+      "through": "Ep 6 · Part 4",
+      "last_slot": "2026-12-17 12:00"
+    },
+    "instagram": {
+      "through": "Ep 6 · Part 4",
+      "last_slot": "2026-12-17 17:00"
+    }
   },
   "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool."
 }
