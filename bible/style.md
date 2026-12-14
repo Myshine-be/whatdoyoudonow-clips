@@ -16,8 +16,8 @@
 - Critical, perfectionist: check frames before publishing (engine/qc.py contact sheet).
 
 ## Posting (Metricool, brand 8832947, Europe/Brussels)
-- TikTok @whatdoyoudonoww: 3 per day at 12:00, 17:00, 20:30.
-- Instagram @whatdoyoudonowshorts (Reels): 2 per day at 17:00, 20:30.
+- TikTok @whatdoyoudonoww: 3 per day at 07:00, 15:00, 20:30 (07:00 = people scrolling in bed before work/school).
+- Instagram @whatdoyoudonowshorts (Reels): 3 per day at 07:00, 15:00, 20:30.
 - Each network posts the parts in order, continuing from the last part scheduled on that network.
 - Instagram caption format:
   ```

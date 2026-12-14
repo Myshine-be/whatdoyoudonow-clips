@@ -1,7 +1,7 @@
 # Nightly run — WhatDoYouDoNow engine
 
 This file is the runbook for the scheduled nightly task. Follow it top to bottom. No one is watching: decide, don't ask.
-Mo wants zero involvement. He gets ONE overview per day (the 20:47 report reads `logs/<date>.md`).
+Mo wants zero involvement. He gets ONE overview per day (the 20:40 report reads `logs/<date>.md`).
 Only send a push notification from the night run if something failed that needs him (account disconnected, build broke twice).
 
 ## 0. Setup (fresh container every night)
@@ -61,7 +61,7 @@ Verify one URL answers (curl -sI → 200) before scheduling.
   ```
   # Nachtrun <datum>
   - Nieuwe episode: Ep 7 "Titel" (4 parts, 7:05) — korte samenvatting in 1 zin   | of: geen nieuwe episode nodig (wachtrij genoeg)
-  - Ingepland: TikTok Ep 7 P1–P4 (16/12 12:00 → 17/12 12:00), Instagram Ep 6 P3–P4 (…)
+  - Ingepland: TikTok Ep 7 P1–P4 (18/12 07:00 → 19/12 07:00), Instagram Ep 6 P3–P4 (…)
   - Wachtrij na deze nacht: TikTok tot <datum tijd>, Instagram tot <datum tijd>
   - Problemen: geen | <wat en wat ik deed>
   ```
