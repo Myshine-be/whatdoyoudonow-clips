@@ -24,17 +24,18 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 ## 3. Write the next episode
 1. Read `bible/story.md` (world, rules, timeline, open threads), `bible/style.md` (rules from Mo), and the previous episode's `episodes/epNN/make.py` (scene style and helpers) and `engine/SCENES.md`.
 2. Write `episodes/ep<NN>/make.py` (copy the previous one's helpers). 4 parts, ~260–300 words each (~95–115 s; Andrew ≈ 2.7 words/s incl. pauses), 20–25 beats per part, scene change every 1–3 sentences, varied places, hook in the first 2 seconds of every part, cliffhanger at every part end, part 4 ends with "Episode <N+1> is coming. Follow so you don't miss it."
+   **TikTok cut (from Ep 7 on):** TikTok viewers left after 4–12 s on ~100 s clips (Dec 2026 analytics), so every part also gets a short TikTok version of **60–75 s**. Mark ~35–40 % of the beats per part with `tt=False` (detail/atmosphere beats) so the remaining beats still tell the part coherently — keep the hook beat, every plot beat, the setup of the cliffhanger and the last beat. Give every part a `"tt_hook"`: 2–5 words of shock text in capitals that teases this part's biggest moment (e.g. "IT KNOWS WHERE YOU LIVE."); it is shown huge in the panel during the first beat, so make that first beat a short punchy line (≤ 2 s).
    Continue the story from where the last episode ended; move the open threads forward slowly; stay true to the bible.
 3. Spell-check the narration carefully (TTS reads it literally). Numbers as words.
-4. `python3 episodes/ep<NN>/make.py` → word counts per part; adjust if a part is < 250 or > 310 words.
+4. `python3 episodes/ep<NN>/make.py` → word counts per part; adjust if a part is < 250 or > 310 words, or if the TikTok cut (beats without tt=False) is < 160 or > 200 words.
 5. QC: `python3 engine/qc.py episodes/ep<NN>/episode.json /tmp/qc` and LOOK at every sheet (Read the PNGs). Fix: empty/black edges, characters floating or overlapping text, unreadable dark scenes, wrong props for the sentence, repeated backgrounds. Re-run until clean.
 
 ## 4. Build
 ```bash
 python3 engine/pretts.py episodes/ep<NN>/episode.json            # voice for all beats in parallel (~5 min; re-run if a line FAILs)
-python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~20 min for 4 parts (reuses voice + unchanged panels)
+python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~30 min: Instagram parts + TikTok cuts (*_TT.mp4); reuses voice + unchanged panels
 ```
-Check each clip: duration 80–130 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
+Check each clip: Instagram parts 80–130 s, TikTok cuts (*_TT.mp4) 55–80 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
 If something is wrong: fix and rebuild only that part (`--parts 2`). If the build fails twice: log it, push-notify Mo, stop.
 
 Commit + push (media must be public for Metricool):
@@ -43,13 +44,13 @@ git add clips/The_Silent_City_Ep<NN>_Part*.mp4 episodes/ep<NN> bible state.json 
 git commit -m "Add Episode <NN> clips"   # plus the attribution lines from the session
 git push origin main
 ```
-Media URL: `https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/The_Silent_City_Ep<NN>_Part<M>.mp4`
+Media URLs: Instagram `https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/The_Silent_City_Ep<NN>_Part<M>.mp4`, TikTok `.../clips/The_Silent_City_Ep<NN>_Part<M>_TT.mp4` (episodes without a _TT file, like Ep 6, use the normal file on TikTok).
 Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)
 - Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
 - Parts in order per network, continuing after the last scheduled part on that network.
-- TikTok post info: `{"autoPublish": true, "draft": false, "providers": [{"network":"tiktok"}], "text": posts.tiktok[i].text, "media": [URL], "publicationDate": {"dateTime": "YYYY-MM-DDTHH:MM:00", "timezone": "Europe/Brussels"}, "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": posts.tiktok[i].title, "disableComment": false, "disableDuet": false, "disableStitch": false, "isAigc": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`
+- TikTok post info: `{"autoPublish": true, "draft": false, "providers": [{"network":"tiktok"}], "text": posts.tiktok[i].text, "media": [TikTok _TT URL], "publicationDate": {"dateTime": "YYYY-MM-DDTHH:MM:00", "timezone": "Europe/Brussels"}, "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": posts.tiktok[i].title, "disableComment": false, "disableDuet": false, "disableStitch": false, "isAigc": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`
 - Instagram: same but `"providers": [{"network":"instagram"}]`, `"text": posts.instagram[i]`, `"instagramData": {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": false}`.
 - One post per network per part (not combined), like the existing posts.
 - After scheduling, call getScheduledPosts again and confirm every new post exists with the right time.

@@ -4,6 +4,7 @@ Canvas 1920x1088 (shown as the 16:9 panel). Ground line y=900. Elements are draw
 A scene: `{"elements": [...], "label": "DAY 72", "overlay": "BIG TEXT.", "overlayAt": 0.15, "camera": {"zoom": [1, 1.06], "pan": [[0,0],[-80,0]], "focus": [x,y], "shake": 2}, "tint": ["#000", .35], "vignette": .35}`
 Element: `{"type": ..., "x": .., "y": .., "scale": 1, "rot": 0, "opacity": 1, "anim": [{"prop":"x","from":600,"to":1100,"t0":0,"t1":1,"ease":"inout"}], "loop": {"bob":4,"shake":2,"flicker":true,"pulse":.05}, ...props}`
 `t0/t1` are fractions of the beat (0..1). For characters, `y` is the feet position (default ground 900).
+TikTok cut: a beat with `"tt": false` (helper: `B(text, scene, tt=False)`) is left out of the TikTok version; a part with `"tt_hook": "TEXT."` (`{"beats": P1, "tt_hook": "..."}`) shows that text huge on the first TikTok beat (scene flag `hookBig`).
 Easiest: copy `episodes/ep06/make.py` and use its helpers (`S`, `E`, `mv`, `B`, `fortress_ext`, `apt`, `stair`, `roof`, `suburb`, `city_day`, `radio_scene`).
 
 ## Backgrounds (full frame, x/y default 0)

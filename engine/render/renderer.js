@@ -381,7 +381,13 @@
     // HUD
     const lab = document.getElementById('label'); lab.textContent = sc.label || ''; lab.style.display = sc.label ? 'block' : 'none';
     const ov = document.getElementById('overlay'); const ot = sc.overlay;
-    if (ot && t >= (sc.overlayAt || 0.15)) { ov.textContent = ot; ov.style.display = 'block'; const k = clamp((t - (sc.overlayAt || 0.15)) * 8, 0, 1); ov.style.transform = `translateX(-50%) scale(${0.85 + 0.15 * ease.out(k)})`; ov.style.opacity = k; } else ov.style.display = 'none';
+    ov.classList.toggle('hook', !!sc.hookBig);
+    const oat = sc.overlayAt ?? 0.15;
+    if (ot && t >= oat) { ov.textContent = ot; ov.style.display = 'block';
+      if (sc.hookBig) { const k = clamp(S * 5, 0, 1); const j = S < 0.6 ? Math.sin(S * 90) * 6 * (1 - S / 0.6) : 0;
+        ov.style.transform = `translate(-50%, -50%) translateX(${j.toFixed(1)}px) scale(${(1.35 - 0.35 * ease.out(k)).toFixed(3)})`; ov.style.opacity = 1; }
+      else { const k = clamp((t - oat) * 8, 0, 1); ov.style.transform = `translateX(-50%) scale(${0.85 + 0.15 * ease.out(k)})`; ov.style.opacity = k; } }
+    else ov.style.display = 'none';
     return true;
   };
   window.ASSET_NAMES = Object.keys(ASSETS);

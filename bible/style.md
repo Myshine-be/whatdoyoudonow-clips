@@ -5,6 +5,7 @@
 - English, **perfect spelling** (the TTS reads it literally). Write numbers the way they should be spoken ("six forty-seven", "Day seventy-two").
 - No visual/SFX notes inside the narration text. Mark 1 keyword per sentence with `*word*` for the yellow caption highlight (optional).
 - Episode = **6–7 minutes** = 4 parts of ~95–115 seconds (~260–300 words each: Andrew speaks ~2.7 words/s incl. pauses).
+- **TikTok gets a shorter cut of every part (60–75 s)** — Mo's decision after the Dec 2026 analytics (TikTok avg watch 4–12 s vs Instagram 22–59 s). Same story and part count; detail beats marked `tt: false` are left out, and a big yellow shock text (`tt_hook`, 2–5 words) fills the panel in the first beat. Instagram keeps the full ~100 s parts.
 - **Every part starts with a hook in the first ~2 seconds** (a gripping line + strong image). Part 1 starts with a short teaser/recap of where we are ("Two days ago…").
 - Every part ends on a cliffhanger. Parts 1–3 end card: "FOLLOW FOR PART N" (added automatically). Part 4 narration ends with a line like "Episode 7 is coming." — refer to the next **episode**, never "part" inside the narration, so viewers aren't confused.
 - Stay true to the story bible. Add details, never contradict. Escalate slowly; keep mysteries alive.

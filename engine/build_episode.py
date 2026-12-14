@@ -12,7 +12,7 @@ episode.json:
   ],
   "posts": { "instagram": ["caption part1", ...], "tiktok": [{"text": "...", "title": "..."}, ...] }
 }
-Output: clips/The_Silent_City_Ep{N}_Part{M}.mp4  (+ work files in /tmp)
+Output: clips/The_Silent_City_Ep{N}_Part{M}.mp4 (Instagram, full) and ..._Part{M}_TT.mp4 (TikTok cut)  (+ work files in /tmp)
 """
 import asyncio, json, os, re, subprocess, sys, tempfile, argparse
 
@@ -147,13 +147,24 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 # ---------------- part build ----------------
-def build_part(epdata, pi, work, out_mp4, fast=False, log=print):
+def build_part(epdata, pi, work, out_mp4, fast=False, log=print, variant="ig"):
+    """variant "ig": full part. variant "tt": TikTok cut — skips beats marked "tt": false and opens with
+    the part's "tt_hook" as big shock text on the first beat."""
     ep = epdata["episode"]; part = pi + 1; n_parts = len(epdata["parts"])
     beats = epdata["parts"][pi]["beats"]
+    hook = epdata["parts"][pi].get("tt_hook")
+    sfx = "_tt" if variant == "tt" else ""
+    first = True
     os.makedirs(work, exist_ok=True)
     audio_list, render_beats, caps = [], [], []
     t = 0.0
     for bi, b in enumerate(beats):
+        if variant == "tt" and b.get("tt") is False:
+            continue
+        scene = b["scene"]
+        if variant == "tt" and first and hook:
+            scene = json.loads(json.dumps(scene)); scene.update({"overlay": hook, "overlayAt": 0, "hookBig": True})
+        first = False
         raw = b["text"].strip()
         marked_words = [m.lower() for m in re.findall(r"\*([^*]+)\*", raw)]
         clean = raw.replace("*", "")
@@ -184,20 +195,20 @@ def build_part(epdata, pi, work, out_mp4, fast=False, log=print):
             caps.append({"s": s, "e": e, "text": " ".join(parts_txt)})
         # make each caption last until the next one (no flicker), within the beat
         audio_list.append((mp3, dur))
-        render_beats.append({"scene": b["scene"], "dur": dur})
+        render_beats.append({"scene": scene, "dur": dur})
         t += dur
     for i in range(len(caps) - 1):
         gap = caps[i + 1]["s"] - caps[i]["e"]
         if gap < 0.5:  # close small gaps and never overlap two captions
             caps[i]["e"] = caps[i + 1]["s"]
     # end card holds the last scene
-    last = dict(beats[-1]["scene"]); last = json.loads(json.dumps(last)); last["overlay"] = None
+    last = json.loads(json.dumps(render_beats[-1]["scene"])); last["overlay"] = None; last.pop("hookBig", None)
     render_beats.append({"scene": last, "dur": END_CARD})
     total = t + END_CARD
     end_text = f"FOLLOW FOR\\NPART {part + 1}" if part < n_parts else f"FOLLOW FOR\\NEPISODE {ep + 1}"
 
     # audio track
-    wav = os.path.join(work, f"p{part}.wav")
+    wav = os.path.join(work, f"p{part}{sfx}.wav")
     inputs, filt = [], []
     for k, (mp3, dur) in enumerate(audio_list):
         inputs += ["-i", mp3]
@@ -206,8 +217,8 @@ def build_part(epdata, pi, work, out_mp4, fast=False, log=print):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filt), "-map", "[out]", "-ac", "2", wav], check=True)
 
     # panel video
-    panel = os.path.join(work, f"p{part}_panel.mp4")
-    log(f"Part {part}: {len(beats)} beats, {total:.1f}s")
+    panel = os.path.join(work, f"p{part}{sfx}_panel.mp4")
+    log(f"Part {part}{sfx}: {len(render_beats) - 1} beats, {total:.1f}s")
     sig = json.dumps(render_beats, sort_keys=True)
     sigf = panel + ".sig"
     if os.path.exists(panel) and os.path.exists(sigf) and open(sigf).read() == sig:
@@ -217,7 +228,7 @@ def build_part(epdata, pi, work, out_mp4, fast=False, log=print):
         open(sigf, "w").write(sig)
 
     # compose 9:16
-    ass = os.path.join(work, f"p{part}.ass")
+    ass = os.path.join(work, f"p{part}{sfx}.ass")
     build_ass(ass, ep, part, n_parts, caps, total, end_text)
     fonts = os.path.join(HERE, "fonts")
     end0 = total - END_CARD
@@ -232,7 +243,7 @@ def build_part(epdata, pi, work, out_mp4, fast=False, log=print):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", panel, "-i", wav, "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
                     "-c:v", "libx264", "-preset", "veryfast" if fast else "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", out_mp4], check=True)
-    return {"part": part, "seconds": round(total, 1), "file": out_mp4}
+    return {"part": part, "variant": variant, "seconds": round(total, 1), "file": out_mp4}
 
 
 def main():
@@ -240,6 +251,7 @@ def main():
     ap.add_argument("episode_json")
     ap.add_argument("--parts", default="")
     ap.add_argument("--fast", action="store_true")
+    ap.add_argument("--variant", default="both", choices=["both", "ig", "tt"], help="ig = full parts (Instagram), tt = short TikTok cut (*_TT.mp4)")
     ap.add_argument("--out", default=os.path.join(ROOT, "clips"))
     a = ap.parse_args()
     ep = json.load(open(a.episode_json))
@@ -247,10 +259,12 @@ def main():
     sel = [int(x) for x in a.parts.split(",")] if a.parts else list(range(1, len(ep["parts"]) + 1))
     os.makedirs(a.out, exist_ok=True)
     res = []
+    variants = ["ig", "tt"] if a.variant == "both" else [a.variant]
     for p in sel:
-        out = os.path.join(a.out, f"The_Silent_City_Ep{ep['episode']}_Part{p}.mp4")
-        res.append(build_part(ep, p - 1, work, out, fast=a.fast))
-        print(json.dumps(res[-1]), flush=True)
+        for v in variants:
+            name = f"The_Silent_City_Ep{ep['episode']}_Part{p}{'_TT' if v == 'tt' else ''}.mp4"
+            res.append(build_part(ep, p - 1, work, os.path.join(a.out, name), fast=a.fast, variant=v))
+            print(json.dumps(res[-1]), flush=True)
     print(json.dumps(res))
 
 
