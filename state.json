@@ -3,7 +3,8 @@
   "built": {
     "6": {
       "title": "Day Walker",
-      "parts": 4
+      "parts": 4,
+      "youtube": true
     }
   },
   "scheduled": {
@@ -14,6 +15,10 @@
     "instagram": {
       "through": "Ep 6 · Part 4",
       "last_slot": "2026-12-17 17:00"
+    },
+    "youtube": {
+      "through": "Ep 6 (long)",
+      "last_slot": "2026-12-17 21:00"
     }
   },
   "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool."

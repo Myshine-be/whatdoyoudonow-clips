@@ -94,7 +94,7 @@ P1 = [
 
 P2 = [
     B("It drew your *home* in the mud. Ten floors. And you, standing on the roof.",
-      S(E("mud_drawing", x=960, y=544, floors=10), zoom=(1.25, 1.0), focus=[960, 400], label="DAY 71")),
+      S(E("mud_drawing", x=960, y=544, floors=10), zoom=(1.25, 1.0), focus=[960, 400], label="DAY 71"), yt=False),
     B("You drive back faster than you have ever *driven*.",
       S(*city_day(27, "#9aa2ae"), E("ground", color="#505159", markings=True), E("car", x=960, y=960, moving=True, loop={"shake": 2}), pan=[[200, 0], [-200, 0]])),
     B("No more silence. No more careful turns. Just the road, and the *sun*, sinking lower.",
@@ -138,7 +138,7 @@ P2 = [
 
 P3 = [
     B("Tap. Tap. Tap. Something is *knocking* on your window. Ten floors up.",
-      S(E("window_closeup", x=960, y=544, sky="#05070c", wall="#15171c"), label="12:00 AM", zoom=(1.0, 1.15), shake=3)),
+      S(E("window_closeup", x=960, y=544, sky="#05070c", wall="#15171c"), label="12:00 AM", zoom=(1.0, 1.15), shake=3), yt=False),
     B("The beam hits the glass.", S(E("window_closeup", x=960, y=544, sky="#05070c", wall="#15171c", beam=True), zoom=(1.1, 1.0))),
     B("Nothing there. Just your own *reflection*.",
       S(E("window_closeup", x=960, y=544, sky="#0b0e16", wall="#15171c"), E("hero", x=960, y=780, opacity=.25, scale=1.6), zoom=(1.0, 1.08))),
@@ -187,7 +187,7 @@ P3 = [
 ]
 
 P4 = [
-    B("\"You burned one nest. There are *others*.\" Then the radio goes *dead*.", S(*radio_scene(), label="DAY 72", zoom=(1.2, 1.0))),
+    B("\"You burned one nest. There are *others*.\" Then the radio goes *dead*.", S(*radio_scene(), label="DAY 72", zoom=(1.2, 1.0)), yt=False),
     B("You grab the notebook. Under rule number four, you write a *new* one.",
       S(E("rect", color="#2b2420"), E("notebook", x=960, y=560, lines=["RULES", "1. They can't see.", "2. They hear everything.", "3. They can smell you.", "4. Always be inside", "   before the sun goes down."]), zoom=(1.0, 1.1), focus=[960, 700])),
     B("Rule number five. The sun doesn't *protect* you anymore.",
@@ -253,7 +253,14 @@ posts = {
     ],
 }
 
-ep = {"episode": 6, "title": "Day Walker", "days": "70-72",
+youtube = {
+    "title": "The Silent City – Episode 6: Day Walker | Zombie Survival Animated Story",
+    "description": "The nest is burned. But the small gray thing that crawled out of it walks in the sunlight… and it doesn't burn.\n\nYou follow its footprints to the edge of town, and find something scratched into the mud: your own building. That night, something taps on your window. Ten floors up.\n\nWhat would you do now? Tell me in the comments 👇\n\nThe Silent City is an animated survival story told in the second person: one morning everyone on Earth is gone, and something comes out at night. New episodes every few days. Subscribe so you don't miss Episode 7.\n\n#zombie #survival #animation",
+    "tags": ["the silent city", "zombie survival", "animated story", "zombie apocalypse", "survival story", "what would you do", "animation", "horror story", "last man on earth", "whatdoyoudonow"],
+    "thumb": {"part": 1, "beat": 7, "t": 0.7, "text": "IT DOESN'T BURN"},
+}
+
+ep = {"episode": 6, "title": "Day Walker", "days": "70-72", "youtube": youtube,
       "summary": "The newborn walks in the sun; its footprints lead east to the river where it scratched a drawing of your building into the mud. It used your rope ladder: open water barrel, handprint outside the 10th-floor window. At midnight it stands on the garage roof in your light, the horde gathers around it, it copies your movements. At dawn it climbs away. The radio voice: 'You burned one nest. There are others.' Rule 5: the sun doesn't protect you anymore. Direction-finding points east; at sunset three blinking lights: three nests, one beyond the river. It was going home.",
       "parts": [{"beats": P1}, {"beats": P2}, {"beats": P3}, {"beats": P4}], "posts": posts}
 json.dump(ep, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "episode.json"), "w"), indent=1, ensure_ascii=False)

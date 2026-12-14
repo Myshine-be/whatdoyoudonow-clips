@@ -11,23 +11,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PANEL = "file://" + os.path.join(HERE, "render", "panel.html")
 
 
-def _page(p):
+def _page(p, scale=1):
     b = p.chromium.launch(args=["--disable-gpu", "--font-render-hinting=none"])
-    pg = b.new_page(viewport={"width": 1080, "height": 612}, device_scale_factor=1)
+    pg = b.new_page(viewport={"width": 1080, "height": 612}, device_scale_factor=scale)
     pg.goto(PANEL)
     pg.wait_for_function("window.draw !== undefined")
     pg.evaluate("document.fonts.ready")
     return b, pg
 
 
-def render_beats(beats, out_mp4, fps=30, quality=88, log=print):
+def render_beats(beats, out_mp4, fps=30, quality=88, log=print, landscape=False):
+    """landscape=True renders crisp 1920x1080 (YouTube) instead of the 1080x612 panel."""
     total = sum(int(round(b["dur"] * fps)) for b in beats)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out_mp4], stdin=subprocess.PIPE)
+                           *(["-vf", "scale=1920:1080"] if landscape else []), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out_mp4], stdin=subprocess.PIPE)
     t0 = time.time(); done = 0; S = 0.0
     with sync_playwright() as p:
-        b, pg = _page(p)
-        clip = {"x": 0, "y": 0, "width": 1080, "height": 612}
+        b, pg = _page(p, 16 / 9 if landscape else 1)
+        clip = {"x": 0, "y": 0, "width": 1080, "height": 607.5 if landscape else 612}
         for i, beat in enumerate(beats):
             pg.evaluate("s => setScene(s)", beat["scene"])
             n = int(round(beat["dur"] * fps))

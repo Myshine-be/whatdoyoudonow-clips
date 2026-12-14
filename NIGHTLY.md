@@ -27,6 +27,7 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
    **TikTok cut (from Ep 7 on):** TikTok viewers left after 4–12 s on ~100 s clips (Dec 2026 analytics), so every part also gets a short TikTok version of **60–75 s**. Mark ~35–40 % of the beats per part with `tt=False` (detail/atmosphere beats) so the remaining beats still tell the part coherently — keep the hook beat, every plot beat, the setup of the cliffhanger and the last beat. Give every part a `"tt_hook"`: 2–5 words of shock text in capitals that teases this part's biggest moment (e.g. "IT KNOWS WHERE YOU LIVE."); it is shown huge in the panel during the first beat, so make that first beat a short punchy line (≤ 2 s).
    Continue the story from where the last episode ended; move the open threads forward slowly; stay true to the bible.
 3. Spell-check the narration carefully (TTS reads it literally). Numbers as words.
+3b. **YouTube long video (from Ep 6 on):** add a `youtube` block to the episode: `title` (≤ 100 chars, "The Silent City – Episode <N>: <Title> | Zombie Survival Animated Story"), `description` (hook paragraph, a question for comments, series line, "Subscribe so you don't miss Episode <N+1>.", end with `#zombie #survival #animation`), `tags` (~10), `thumb` = {part, beat, t, text}: the most striking scene of the episode and 2–4 words of shock text. Mark beats that only repeat the previous part's cliffhanger (usually the first beat of parts 2–4) with `yt=False` so the long version flows without repeats.
 4. `python3 episodes/ep<NN>/make.py` → word counts per part; adjust if a part is < 250 or > 310 words, or if the TikTok cut (beats without tt=False) is < 160 or > 200 words.
 5. QC: `python3 engine/qc.py episodes/ep<NN>/episode.json /tmp/qc` and LOOK at every sheet (Read the PNGs). Fix: empty/black edges, characters floating or overlapping text, unreadable dark scenes, wrong props for the sentence, repeated backgrounds. Re-run until clean.
 
@@ -35,12 +36,16 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 python3 engine/pretts.py episodes/ep<NN>/episode.json            # voice for all beats in parallel (~5 min; re-run if a line FAILs)
 python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~30 min: Instagram parts + TikTok cuts (*_TT.mp4); reuses voice + unchanged panels
 ```
+```bash
+python3 engine/build_youtube.py episodes/ep<NN>/episode.json   # ~20 min: clips/youtube/The_Silent_City_Ep<NN>_Full.mp4 (16:9, < 95 MB) + _Thumb.jpg
+```
+Check the long video: 5.5–8 min, size < 95 MB, frames at 5 s (title card), 25 %, 50 %, 75 %, end ("EPISODE N+1 IS COMING"); and look at the thumbnail.
 Check each clip: Instagram parts 80–130 s, TikTok cuts (*_TT.mp4) 55–80 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
 If something is wrong: fix and rebuild only that part (`--parts 2`). If the build fails twice: log it, push-notify Mo, stop.
 
 Commit + push (media must be public for Metricool):
 ```bash
-git add clips/The_Silent_City_Ep<NN>_Part*.mp4 episodes/ep<NN> bible state.json logs engine
+git add clips/The_Silent_City_Ep<NN>_Part*.mp4 clips/youtube/The_Silent_City_Ep<NN>_* episodes/ep<NN> bible state.json logs engine
 git commit -m "Add Episode <NN> clips"   # plus the attribution lines from the session
 git push origin main
 ```
@@ -53,6 +58,8 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 - TikTok post info: `{"autoPublish": true, "draft": false, "providers": [{"network":"tiktok"}], "text": posts.tiktok[i].text, "media": [TikTok _TT URL], "publicationDate": {"dateTime": "YYYY-MM-DDTHH:MM:00", "timezone": "Europe/Brussels"}, "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": posts.tiktok[i].title, "disableComment": false, "disableDuet": false, "disableStitch": false, "isAigc": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`
 - Instagram: same but `"providers": [{"network":"instagram"}]`, `"text": posts.instagram[i]`, `"instagramData": {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": false}`.
 - One post per network per part (not combined), like the existing posts.
+- **YouTube (long video, once per episode):** publish at **21:00** on the day the last part of that episode goes out (the later of TikTok/Instagram part 4). info: `{"autoPublish": true, "draft": false, "providers": [{"network":"youtube"}], "text": youtube.description, "media": [".../clips/youtube/The_Silent_City_Ep<NN>_Full.mp4"], "videoThumbnailUrl": ".../clips/youtube/The_Silent_City_Ep<NN>_Thumb.jpg", "publicationDate": {...21:00...}, "youtubeData": {"title": youtube.title, "type": "video", "privacy": "public", "madeForKids": false, "category": "FILM_ANIMATION", "tags": youtube.tags, "isAiGeneratedContent": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`. If the thumbnail is rejected, schedule without `videoThumbnailUrl` and note in the log that Mo should verify the channel (youtube.com/verify).
+- Compilations (25–30 min, every 4 episodes) are planned but **not possible yet**: files > 100 MB can't be hosted on GitHub from here. Don't attempt them.
 - After scheduling, call getScheduledPosts again and confirm every new post exists with the right time.
 
 ## 6. Bookkeeping

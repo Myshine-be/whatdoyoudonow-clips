@@ -16,9 +16,12 @@
 - High detail: varied houses/rooms/props, never the same background twice in a row, no copy-paste look. Change the scene every 1–3 sentences. Use camera zoom/pan, moving characters, flicker, fire, smoke.
 - Critical, perfectionist: check frames before publishing (engine/qc.py contact sheet).
 
+- **YouTube long-form** (Mo's goal: monetisation needs 1,000 subs + 4,000 watch hours from long videos): every episode also becomes one 16:9 1920x1080 video, full episode in one piece, title card + end card "EPISODE N+1 IS COMING / SUBSCRIBE", own thumbnail. Same quality as the Shorts (rendered natively in HD, not upscaled).
+
 ## Posting (Metricool, brand 8832947, Europe/Brussels)
 - TikTok @whatdoyoudonoww: 3 per day at 07:00, 15:00, 20:30 (07:00 = people scrolling in bed before work/school).
 - Instagram @whatdoyoudonowshorts (Reels): 3 per day at 07:00, 15:00, 20:30.
+- YouTube (channel UCpvcOeWqT2blDvbyWajV3vg): the long episode video at 21:00 on the day the episode's last part goes out.
 - Each network posts the parts in order, continuing from the last part scheduled on that network.
 - Instagram caption format:
   ```
