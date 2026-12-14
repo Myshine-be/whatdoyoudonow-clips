@@ -19,7 +19,7 @@
 - **YouTube long-form** (Mo's goal: monetisation needs 1,000 subs + 4,000 watch hours from long videos): every episode also becomes one 16:9 1920x1080 video, full episode in one piece, title card + end card "EPISODE N+1 IS COMING / SUBSCRIBE", own thumbnail. Same quality as the Shorts (rendered natively in HD, not upscaled).
 
 ## Posting (Metricool, brand 8832947, Europe/Brussels)
-- TikTok @whatdoyoudonoww: 3 per day at 07:00, 15:00, 20:30 (07:00 = people scrolling in bed before work/school).
+- TikTok @whatdoyoudonoww: 3 per day at 07:00, 20:30, 23:30 (07:00 = people scrolling in bed before work/school; 23:30 = 17:30 US East Coast — test from 17/12/2026 to reach the US, compare per slot after ~2 weeks).
 - Instagram @whatdoyoudonowshorts (Reels): 3 per day at 07:00, 15:00, 20:30.
 - YouTube (channel UCpvcOeWqT2blDvbyWajV3vg): the long episode video at 21:00 on the day the episode's last part goes out.
 - Each network posts the parts in order, continuing from the last part scheduled on that network.

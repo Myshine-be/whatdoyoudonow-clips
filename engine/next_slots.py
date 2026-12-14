@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("Europe/Brussels")
-SLOTS = {"tiktok": ["07:00", "15:00", "20:30"], "instagram": ["07:00", "15:00", "20:30"]}  # from 17/12/2026 (Mo: 07:00 for people scrolling in bed before work/school)
+SLOTS = {"tiktok": ["07:00", "20:30", "23:30"], "instagram": ["07:00", "15:00", "20:30"]}  # from 17/12/2026. 07:00 = BE/NL scrolling in bed; TikTok 23:30 = 17:30 US East (test for US reach, replaces 15:00)
 
 
 def next_slots(network, after, count, not_before=None):
