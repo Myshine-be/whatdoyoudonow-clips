@@ -31,7 +31,15 @@ Easiest: copy `episodes/ep06/make.py` and use its helpers (`S`, `E`, `mv`, `B`, 
 - `creature` (old ones) pose = stand|walk|run|scream|sleep|dead|crawl; color; phase; mouth (crawl)
 - `horde` (count, seed, x0, x1, y0, y1, pose, facing, **size** for creature size — do not use `scale` on a horde)
 - `daywalker` (the newborn; small smooth grey, no face) pose = stand|walk|run|raise|raise_left; color
-- Speaking creature: use `creature` with color "#1f2228" (darker) until a dedicated asset exists.
+- `daywalker` also: pose hold|point|cut, `item` (e.g. knife) in hand, `tilt` (head, degrees)
+- `talker` = the speaking creature (almost black, glowing veins, huge eyes, pointed ears). Feet at y; close-up: scale 2.7, y 1560.
+
+## Ep 7 assets
+- `rope_ladder` (h, w, sw; top at x/y) · `rope_closeup` (cut 0|1|2, knife, tight, gray hand, bg, wall; centre 960,544) · `knife` / item kind knife
+- `photo` (centre; smudge) · `photo_row` (n) · `handprints` (count, dx, s, color) · `coal_map` (step 1-4; centre)
+- `bed` (sleeper, awake) · `nightstand` (open) · `curtains` (over a room window: x=windowX, y=260) · `house_stairs` (n, mark) · `doorway`
+- `silo` (ladder) · `barn` · `bridge` (w) · `silo_top` (hatch, hatchX) · `silo_inside` (awake, beam, beamOp) · `sac_closeup`
+- Ep 7 make.py helpers: `bedroom`, `hall`, `stairs_scene`, `living`, `farm`, `top`. Your old house = `house` seed 5 gable #ece3b4 roof #6b3f32, red door.
 
 ## Adding assets
 Add a function in renderer.js, register it in `ASSETS`, keep the flat style: `#1d1f24` outlines (3–4px), flat fills, no gradients except glows.

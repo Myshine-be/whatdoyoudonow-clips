@@ -145,11 +145,11 @@
     let la = 0, ra = 0, bob = 0, ll = 0, rl = 0, lean = 0;
     if (pose === 'walk' || pose === 'run') { const a = Math.sin(S * sp) * (pose === 'run' ? 34 : 22); ll = a; rl = -a; la = -a * .9; ra = a * .9; bob = Math.abs(Math.sin(S * sp)) * (pose === 'run' ? -10 : -5); lean = pose === 'run' ? 10 : 2; }
     if (pose === 'scared') { la = -150; ra = 150; bob = Math.sin(S * 30) * 1.5; }
-    if (pose === 'point') ra = -90;
-    if (pose === 'hold') ra = -60;
+    if (pose === 'point') ra = 90;
+    if (pose === 'hold') ra = 60;
     if (pose === 'crouch') { bob = 40; }
-    if (pose === 'sit') { bob = 46; la = 20; ra = -40; }
-    if (pose === 'raise') { ra = -140; }
+    if (pose === 'sit') { bob = 46; la = 20; ra = 40; }
+    if (pose === 'raise') { ra = 140; }
     const leg = (a, x) => `<line x1="${x}" y1="0" x2="${x + Math.sin(a * Math.PI / 180) * 92}" y2="${Math.cos(a * Math.PI / 180) * 92}" stroke="${C.ink}" stroke-width="7" stroke-linecap="round"/>`;
     const arm = a => `<line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 70}" y2="${Math.cos(a * Math.PI / 180) * 70}" stroke="${C.ink}" stroke-width="7" stroke-linecap="round"/>`;
     let held = '';
@@ -160,9 +160,9 @@
       ${beam}
       <g transform="translate(0 ${bob}) rotate(${lean})">
         ${pose === 'sit' ? `<g><rect x="-50" y="4" width="110" height="14" fill="#6b4f39" stroke="${C.ink}" stroke-width="3"/><rect x="-46" y="18" width="10" height="28" fill="#5b4433"/><rect x="44" y="18" width="10" height="28" fill="#5b4433"/><rect x="-58" y="-110" width="12" height="128" fill="#6b4f39" stroke="${C.ink}" stroke-width="2"/></g>` : ''}
-        ${pose === 'crouch' ? leg(40, -8) + leg(-40, 8) : pose === 'sit' ? leg(80, -8) + leg(70, 8) : leg(ll, -8) + leg(rl, 8)}
+        ${pose === 'crouch' ? leg(54, 8) + leg(-54, -8) : pose === 'sit' ? leg(80, -8) + leg(70, 8) : leg(ll, -8) + leg(rl, 8)}
         <rect x="-44" y="-150" width="30" height="78" rx="8" fill="${C.pack}" stroke="${C.ink}" stroke-width="4"/>
-        <rect x="-26" y="-160" width="52" height="${pose === 'crouch' ? 120 : 162}" rx="12" fill="${C.hero_hoodie}" stroke="${C.ink}" stroke-width="4" transform="translate(0 ${pose === 'crouch' ? 0 : 0})"/>
+        <rect x="-26" y="-160" width="52" height="162" rx="12" fill="${C.hero_hoodie}" stroke="${C.ink}" stroke-width="4" transform="translate(0 ${pose === 'crouch' ? 0 : 0})"/>
         <g transform="translate(0 -140)">${arm(la)}</g>
         <g transform="translate(6 -140)">${arm(ra)}${''}</g>
         <g transform="translate(0 -140)">${held}</g>
@@ -240,6 +240,7 @@
       case 'rope': return `<ellipse rx="60" ry="22" cy="-22" fill="none" stroke="#c9a36a" stroke-width="10"/><ellipse rx="44" ry="16" cy="-22" fill="none" stroke="#b08a52" stroke-width="8"/>`;
       case 'solar_panel': return `<g transform="skewX(-15)"><rect x="-100" y="-90" width="200" height="90" fill="#1f3a66" stroke="#c9ccd2" stroke-width="4"/><line x1="0" y1="-90" x2="0" y2="0" stroke="#c9ccd2" stroke-width="2"/><line x1="-100" y1="-45" x2="100" y2="-45" stroke="#c9ccd2" stroke-width="2"/></g>`;
       case 'speaker': return `<rect x="-50" y="-110" width="100" height="110" rx="10" fill="#2b2b2b" stroke="${C.ink}" stroke-width="3"/><circle cx="0" cy="-70" r="18" fill="#555"/><circle cx="0" cy="-30" r="12" fill="#555"/>`;
+      case 'knife': return `<g transform="scale(1.15)">${knife({ kr: -20 })}</g>`;
       case 'blood_drops': return [[-30, -10, 10], [10, -4, 14], [40, -16, 8], [-5, -30, 6]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r * 1.4}" ry="${r}" fill="${C.blood}"/>`).join('');
       default: return `<rect x="-40" y="-80" width="80" height="80" fill="#888"/>`;
     }
@@ -267,23 +268,27 @@
   function bigtext(p) { return `<text x="0" y="0" font-family="${p.font || 'Anton'}" font-size="${p.size || 150}" fill="${p.color || '#ffffff'}" text-anchor="middle" stroke="#000" stroke-width="${p.stroke ?? 8}" paint-order="stroke" letter-spacing="2">${esc(p.text || '')}</text>`; }
   function clockface(p) { const h = (p.hour || 3) % 12, m = p.minute || 0; const ha = (h + m / 60) * 30, ma = m * 6; return `<circle r="150" fill="#f2f2f0" stroke="${C.ink}" stroke-width="10"/>${Array.from({ length: 12 }, (_, i) => `<line x1="0" y1="-128" x2="0" y2="-110" stroke="${C.ink}" stroke-width="6" transform="rotate(${i * 30})"/>`).join('')}<line x1="0" y1="0" x2="0" y2="-80" stroke="${C.ink}" stroke-width="12" stroke-linecap="round" transform="rotate(${ha})"/><line x1="0" y1="0" x2="0" y2="-120" stroke="${C.ink}" stroke-width="7" stroke-linecap="round" transform="rotate(${ma})"/><circle r="10" fill="${C.ink}"/>`; }
   function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
-  function rect(p) { return `<rect x="${p.x0 || 0}" y="${p.y0 || 0}" width="${p.w || W}" height="${p.h || H}" fill="${p.color || '#000'}" opacity="${p.opacity ?? 1}"/>`; }
+  function rect(p) { return `<rect x="${p.x0 || 0}" y="${p.y0 || 0}" width="${p.w || W}" height="${p.h || H}" rx="${p.rx || 0}" fill="${p.color || '#000'}" opacity="${p.opacity ?? 1}"/>`; }
 
   // ---------- Ep6+ assets ----------
   function daywalker(p, S) {
     // the newborn: small, smooth grey, no eyes/nose/mouth. poses: stand, walk, run, raise, climb
     const pose = p.pose || 'stand', f = p.facing === 'left' ? -1 : 1, sp = p.speed || 6, col = p.color || '#a3a7ae', dk = shade(col, -0.25);
-    let ll = 0, rl = 0, la = 14, ra = -14, bob = 0, lean = 0;
+    let ll = 0, rl = 0, la = -12, ra = 12, bob = 0, lean = 0;
     if (pose === 'walk' || pose === 'run') { const a = Math.sin(S * sp) * (pose === 'run' ? 34 : 20); ll = a; rl = -a; la = -a; ra = a; bob = -Math.abs(Math.sin(S * sp)) * 5; lean = pose === 'run' ? 12 : 3; }
     if (pose === 'raise') ra = 135 - Math.sin(S * 1.2) * 4;
     if (pose === 'raise_left') la = -170;
+    if (pose === 'point') ra = 92;
+    if (pose === 'hold') ra = 62;
+    if (pose === 'cut') ra = 86 + Math.sin(S * 8) * 22;
+    const held = p.item ? g(`translate(${14 + Math.sin(ra * Math.PI / 180) * 74} ${-140 + Math.cos(ra * Math.PI / 180) * 74}) scale(.5)`, item({ kind: p.item }, S)) : '';
     const lim = (a, len, w) => `<line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * len}" y2="${Math.cos(a * Math.PI / 180) * len}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
     const lim2 = (a, len, w) => `<line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * len}" y2="${Math.cos(a * Math.PI / 180) * len}" stroke="${C.ink}" stroke-width="${w + 5}" stroke-linecap="round"/>` + lim(a, len, w);
     return `<g transform="scale(${f} 1)"><g transform="translate(0 ${bob}) rotate(${lean} 0 -70)">
       <g transform="translate(-7 -70)">${lim2(ll, 70, 11)}</g><g transform="translate(7 -70)">${lim2(rl, 70, 11)}</g>
       <path d="M-22 -70 Q-26 -150 0 -158 Q26 -150 22 -70 Z" fill="${col}" stroke="${C.ink}" stroke-width="3"/>
       <g transform="translate(-14 -140)">${lim2(la, 74, 9)}</g><g transform="translate(14 -140)">${lim2(ra, 74, 9)}</g>
-      <g transform="translate(0 -196)"><ellipse rx="34" ry="40" fill="${col}" stroke="${C.ink}" stroke-width="3"/><ellipse cx="-10" cy="-14" rx="9" ry="12" fill="#fff" opacity=".18"/><path d="M-14 22 Q0 26 14 22" stroke="${dk}" stroke-width="2" fill="none" opacity=".5"/></g>
+      ${held}<g transform="translate(0 -196) rotate(${p.tilt || 0})"><ellipse rx="34" ry="40" fill="${col}" stroke="${C.ink}" stroke-width="3"/><ellipse cx="-10" cy="-14" rx="9" ry="12" fill="#fff" opacity=".18"/><path d="M-14 22 Q0 26 14 22" stroke="${dk}" stroke-width="2" fill="none" opacity=".5"/></g>
     </g></g>`;
   }
   function block(p) {
@@ -335,8 +340,76 @@
   function beacon(p, S) { const on = Math.sin(S * (p.speed || 5) + (p.phase || 0)) > 0.2; return on ? `<circle r="70" fill="${p.color || '#fff3b0'}" opacity=".18"/><circle r="22" fill="${p.color || '#fff3b0'}" opacity=".45"/><circle r="9" fill="#fff"/>` : `<circle r="5" fill="#666"/>`; }
   function radio_glow(p, S) { return `<circle r="${170 + Math.sin(S * 14) * 10}" fill="#9fd0a0" opacity="${0.08 + 0.06 * Math.abs(Math.sin(S * 9))}"/>` + item({ kind: 'radio' }, S); }
 
-  const ASSETS = { daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect };
-  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field']);
+  // ---------- Ep7+ assets ----------
+  function rope_ladder(p) { // hanging rope ladder, top at (0,0), length h
+    const h = p.h || 500, w = p.w || 46, n = Math.max(2, Math.round(h / Math.max(44, w * .75))); let o = `<g stroke="#b08a52" stroke-width="${p.sw || 6}" stroke-linecap="round"><line x1="${-w / 2}" y1="0" x2="${-w / 2}" y2="${h}"/><line x1="${w / 2}" y1="0" x2="${w / 2}" y2="${h}"/>`;
+    for (let i = 1; i <= n; i++) o += `<line x1="${-w / 2}" y1="${i * h / (n + .5)}" x2="${w / 2}" y2="${i * h / (n + .5)}" stroke="#c9a36a"/>`; return o + '</g>'; }
+  function silo(p) { // tall windowless concrete farm silo
+    const w = p.w || 250, h = p.h || 640, col = p.color || '#a3a49f'; let o = `<path d="M${-w / 2} ${-h} Q${-w / 2} ${-h - 110} 0 ${-h - 120} Q${w / 2} ${-h - 110} ${w / 2} ${-h} Z" fill="${shade(col, -0.22)}" stroke="${C.ink}" stroke-width="4"/><rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" fill="${col}" stroke="${C.ink}" stroke-width="4"/><rect x="${w * .2}" y="${-h + 2}" width="${w * .3 - 2}" height="${h - 4}" fill="#000" opacity=".14"/>`;
+    for (let y = -h + 50; y < -10; y += 58) o += `<rect x="${-w / 2 - 4}" y="${y}" width="${w + 8}" height="8" fill="${shade(col, -0.3)}"/>`;
+    const r = rng(p.seed || 3); for (let i = 0; i < 9; i++) { const x = (r() - .5) * w * .85, y = -r() * h; o += `<path d="M${x} ${y} l${8 - r() * 16} ${40 + r() * 50}" stroke="#6d5a48" stroke-width="5" opacity=".35"/>`; }
+    o += `<rect x="-26" y="${-h - 128}" width="52" height="16" fill="#3d4450" stroke="${C.ink}" stroke-width="3"/>`;
+    if (p.ladder) o += `<g transform="translate(${-w * .22} ${-h - 70})">${rope_ladder({ h: h + 50, w: 34, sw: 5 })}</g>`;
+    return o; }
+  function barn(p) { const w = p.w || 520, h = p.h || 250, col = p.color || '#8f3b30'; let o = `<polygon points="${-w / 2},0 ${-w / 2},${-h} ${-w * .3},${-h - 120} 0,${-h - 170} ${w * .3},${-h - 120} ${w / 2},${-h} ${w / 2},0" fill="${col}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let x = -w / 2 + 26; x < w / 2; x += 26) o += `<line x1="${x}" y1="-4" x2="${x}" y2="${-h}" stroke="${shade(col, -0.2)}" stroke-width="3"/>`;
+    o += `<path d="M${-w / 2 - 18} ${-h + 8} L${-w * .3} ${-h - 124} L0 ${-h - 176} L${w * .3} ${-h - 124} L${w / 2 + 18} ${-h + 8}" fill="none" stroke="#4b4f5c" stroke-width="16" stroke-linejoin="round"/><rect x="-85" y="-185" width="170" height="185" fill="#2a1a18" stroke="#e9dcc0" stroke-width="8"/><path d="M-85 0 L0 -185" stroke="#e9dcc0" stroke-width="7"/><rect x="-32" y="${-h - 100}" width="64" height="60" fill="#1c1f26" stroke="#e9dcc0" stroke-width="6"/>`; return o; }
+  function bridge(p) { const w = p.w || 1500; let o = ''; for (const x of [-w * .33, 0, w * .33]) o += `<rect x="${x - 24}" y="0" width="48" height="260" fill="#6d6a66" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<g stroke="#7a4a34" stroke-width="14" fill="none"><path d="M${-w / 2} -190 L${w / 2} -190"/>`; const n = 8, d = w / n; for (let i = 0; i <= n; i++) o += `<path d="M${-w / 2 + i * d} 0 L${-w / 2 + i * d} -190"/>`; for (let i = 0; i < n; i++) o += `<path d="M${-w / 2 + i * d} ${i % 2 ? -190 : 0} L${-w / 2 + (i + 1) * d} ${i % 2 ? 0 : -190}" stroke-width="8"/>`; o += '</g>';
+    for (let x = -w / 2, i = 0; x < w / 2; x += 46, i++) if (![6, 7, 15, 22].includes(i)) o += `<rect x="${x}" y="-12" width="42" height="20" fill="${i % 3 ? '#8b6c4a' : '#6f5a44'}" stroke="${C.ink}" stroke-width="2"/>`; return o; }
+  function silo_top(p) { // standing on the dome: dome fills the lower part, farmland far below
+    let o = `<ellipse cx="960" cy="1560" rx="1250" ry="700" fill="${p.color || '#7f807c'}" stroke="${C.ink}" stroke-width="6"/>`;
+    for (let i = -5; i <= 5; i++) o += `<path d="M960 860 Q${960 + i * 130} 900 ${960 + i * 260} 1400" stroke="#62635f" stroke-width="5" fill="none"/>`;
+    if (p.hatch !== false) o += `<g transform="translate(${p.hatchX || 960} 905)"><ellipse rx="150" ry="34" fill="#0b0b0e" stroke="#3d4450" stroke-width="12"/><path d="M-150 -6 Q-190 -120 -120 -165 L60 -175 Q110 -130 100 -26" fill="#5b636e" stroke="${C.ink}" stroke-width="4" opacity=".95"/></g>`; return o; }
+  function silo_inside(p, S) { // hundreds of sacs on a round wall, light beam from the hatch
+    let o = `<rect width="${W}" height="${H}" fill="#17151a"/>`; for (let i = 0; i < 10; i++) o += `<path d="M0 ${i * 120 - 20} Q960 ${i * 120 + 70} 1920 ${i * 120 - 20}" stroke="#2a272f" stroke-width="10" fill="none"/>`;
+    const r = rng(p.seed || 17);
+    for (let row = 0; row < 7; row++) for (let i = 0; i < 15; i++) { const x = 20 + i * 135 + (row % 2) * 60 + (r() - .5) * 20, y = 70 + row * 165 + Math.sin(Math.PI * x / W) * 60, ph = r() * 6, pu = 1 + .035 * Math.sin(S * (p.awake ? 9 : 2.4) + ph), glow = .35 + .35 * Math.sin(S * (p.awake ? 6 : 2.4) + ph), a = p.awake ? Math.sin(S * 11 + ph) * 5 : 0;
+      o += `<g transform="translate(${x} ${y}) rotate(${a}) scale(${pu})"><path d="M0 -66 L0 -90" stroke="#5a4449" stroke-width="7"/><path d="M0 -70 Q54 -20 36 46 Q0 78 -36 46 Q-54 -20 0 -70 Z" fill="#84666b" stroke="#2a1a1e" stroke-width="3"/><ellipse cx="0" cy="-16" rx="15" ry="18" fill="#a3a7ae"/><path d="M-15 8 Q0 -2 15 8 L12 44 Q0 54 -12 44 Z" fill="#a3a7ae"/><circle cx="0" cy="20" r="8" fill="#ff4a3a" opacity="${glow.toFixed(2)}"/></g>`; }
+    if (p.beam !== false) o += `<polygon points="820,-60 1100,-60 1420,1100 500,1100" fill="#fff3c4" opacity="${p.beamOp || .24}"/>`; return o; }
+  function sac_closeup(p, S) { const pu = 1 + .02 * Math.sin(S * 3); return `<g transform="scale(${pu})"><path d="M0 -430 L0 -600" stroke="#5a4449" stroke-width="34"/><path d="M0 -440 Q330 -160 230 280 Q0 460 -230 280 Q-330 -160 0 -440 Z" fill="#93757a" stroke="#2a1a1e" stroke-width="8"/><ellipse cx="0" cy="-110" rx="96" ry="114" fill="#a9adb4" stroke="#5b5f66" stroke-width="4"/><path d="M-90 30 Q0 -20 90 30 L76 250 Q0 310 -76 250 Z" fill="#a9adb4" stroke="#5b5f66" stroke-width="4"/><path d="M-84 60 Q-120 180 -30 190 M84 60 Q120 180 30 190" stroke="#a9adb4" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="0" cy="110" r="${34 + 6 * Math.sin(S * 5)}" fill="#ff4a3a" opacity=".55"/><path d="M-150 -180 Q-200 0 -150 180" stroke="#fff" stroke-width="14" opacity=".14" fill="none"/><path d="M60 -330 Q130 -200 190 -60 M-60 -330 Q-110 -250 -140 -190" stroke="#6b4a50" stroke-width="7" fill="none"/></g>`; }
+  function talker(p, S) { // the speaking creature: almost black, glowing veins, huge eyes with pupils, pointed ears
+    const f = p.facing === 'left' ? -1 : 1, col = p.color || '#1f2228', b = Math.sin(S * 1.6) * 3, v = (.5 + .3 * Math.sin(S * 2.2)).toFixed(2);
+    const L = (x1, y1, x2, y2, w) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#4a4f5c" stroke-width="${w + 4}" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+    let o = L(-12, -150, -18, 0, 15) + L(12, -150, 18, 0, 15) + `<g transform="translate(0 ${b})">` + L(-26, -300, -62, -120, 11) + L(26, -300, 62, -120, 11);
+    for (const s of [-1, 1]) for (const k of [-10, 0, 10]) o += `<line x1="${s * 62}" y1="-120" x2="${s * 64 + k}" y2="-66" stroke="${col}" stroke-width="5" stroke-linecap="round"/>`;
+    o += `<path d="M-26 -140 Q-40 -310 0 -330 Q40 -310 26 -140 Z" fill="${col}" stroke="#4a4f5c" stroke-width="3"/><path d="M-12 -170 L-4 -220 L-14 -270 M10 -160 L4 -230 L16 -290" stroke="#ff5a3a" stroke-width="3" fill="none" opacity="${v}"/>
+      <path d="M-44 -404 L-112 -428 L-46 -372 Z M44 -404 L112 -428 L46 -372 Z" fill="${col}" stroke="#4a4f5c" stroke-width="3"/><path d="M-50 -410 Q-52 -486 0 -488 Q52 -486 50 -410 Q46 -336 0 -326 Q-46 -336 -50 -410 Z" fill="${col}" stroke="#4a4f5c" stroke-width="3"/>
+      <path d="M-8 -484 L-14 -456 L-4 -436 M18 -482 L26 -452 L16 -440 M-44 -372 L-30 -358 M44 -376 L32 -356" stroke="#ff5a3a" stroke-width="3" fill="none" opacity="${v}"/>
+      <circle cx="-22" cy="-404" r="21" fill="#f4f1dc"/><circle cx="23" cy="-404" r="21" fill="#f4f1dc"/><circle cx="-20" cy="-402" r="6" fill="#000"/><circle cx="25" cy="-402" r="6" fill="#000"/><path d="M-3 -372 L-5 -366 M5 -372 L7 -366" stroke="#000" stroke-width="3"/><path d="M-22 -348 L-8 -351 L8 -347 L24 -351" stroke="#59606e" stroke-width="4" fill="none"/></g>`;
+    return `<g transform="scale(${f} 1)">${o}</g>`; }
+  function knife(p) { return `<g transform="rotate(${p.kr || 0})"><path d="M0 -8 L104 -8 Q134 -4 146 12 L0 12 Z" fill="#dfe3e8" stroke="${C.ink}" stroke-width="3"/><rect x="-74" y="-12" width="76" height="27" rx="8" fill="#5b3a28" stroke="${C.ink}" stroke-width="3"/><circle cx="-54" cy="1" r="4" fill="#c9a14a"/><circle cx="-26" cy="1" r="4" fill="#c9a14a"/></g>`; }
+  function rope_closeup(p, S) { // window sill with the two ladder ropes; cut: 0,1,2; knife:true = sawing
+    const cut = p.cut || 0, k = p.knife ? Math.sin(S * 14) * 50 : 0, sh = p.tight ? Math.sin(S * 22) * 7 : 0; let o = `<rect x="-960" y="-544" width="1920" height="1088" fill="${p.bg || '#0b101c'}"/><rect x="-960" y="-544" width="1920" height="300" fill="${p.wall || '#3a3d46'}"/><rect x="-960" y="-260" width="1920" height="44" fill="#6b6e75" stroke="${C.ink}" stroke-width="4"/>`;
+    const rope = (x, isCut) => { const end = isCut ? -20 : 560; let q = `<line x1="${x}" y1="-300" x2="${x + (isCut ? 0 : sh)}" y2="${end}" stroke="#8d6c3e" stroke-width="40" stroke-linecap="${isCut ? 'butt' : 'round'}"/>`; for (let y = -290; y < end - 10; y += 30) q += `<line x1="${x - 18}" y1="${y + 16}" x2="${x + 18}" y2="${y}" stroke="#c9a36a" stroke-width="9"/>`; if (isCut) for (let i = -2; i <= 2; i++) q += `<line x1="${x + i * 8}" y1="${end - 4}" x2="${x + i * 15}" y2="${end + 34}" stroke="#c9a36a" stroke-width="5"/>`; return q + `<circle cx="${x}" cy="-300" r="40" fill="#b08a52" stroke="${C.ink}" stroke-width="4"/>`; };
+    o += rope(-260, cut >= 1) + rope(260, cut >= 2); if (cut === 0) for (const y of [120, 360]) o += `<rect x="${-280 + sh}" y="${y}" width="560" height="30" rx="10" fill="#a5835d" stroke="${C.ink}" stroke-width="4"/>`;
+    if (cut === 1) o += `<g transform="rotate(38 260 60)"><rect x="-240" y="120" width="520" height="30" rx="10" fill="#a5835d" stroke="${C.ink}" stroke-width="4"/></g>`;
+    if (p.knife) { const x = cut >= 1 ? 260 : -260; o += `<g transform="translate(${x - 110 + k} 10) scale(2.1)">${knife({})}</g>`; o += `<g transform="translate(${x - 330 + k} 14)"><rect x="-420" y="-46" width="360" height="100" rx="30" fill="${C.hero_hoodie}" stroke="${C.ink}" stroke-width="5"/><rect x="-80" y="-56" width="180" height="116" rx="46" fill="${p.gray ? '#a3a7ae' : '#f2d5bd'}" stroke="${C.ink}" stroke-width="5"/></g>`; } return o; }
+  function photo(p, S) { // old printed photo: you in front of your old house
+    return `<g><rect x="-520" y="-370" width="1040" height="760" fill="#f6f2e6" stroke="${C.ink}" stroke-width="4"/><svg x="-480" y="-330" width="960" height="610" viewBox="0 0 960 610"><rect width="960" height="610" fill="#bcd6df"/><circle cx="840" cy="90" r="48" fill="#f5c842"/><g transform="translate(150 190)">${cloud({ w: 220 })}</g><rect y="470" width="960" height="140" fill="#7f9a62"/><g transform="translate(560 480) scale(1.25)">${house({ seed: 5, style: 'gable', color: '#ece3b4', roof: '#6b3f32' })}</g><g transform="translate(240 580) scale(1.25)">${hero({ pose: p.pose || 'stand' }, 0)}</g></svg>${p.crease !== false ? `<path d="M-520 -90 L520 -40" stroke="#b9ad93" stroke-width="4" opacity=".7"/><path d="M400 -370 L520 -250 L520 -370 Z" fill="#d9d0b8"/>` : ''}${p.smudge ? `<g transform="translate(-400 260) scale(.62) rotate(-20)" fill="#6b6f76" opacity=".6"><ellipse rx="50" ry="62"/>${[-40, -14, 12, 38].map(x => `<rect x="${x - 9}" y="-140" width="18" height="90" rx="9"/>`).join('')}</g>` : ''}</g>`; }
+  function photo_row(p) { // framed photos lying on the floor in a straight line
+    const cols = ['#a9c6d8', '#d8c1a6', '#c4d2b4', '#d9c27a', '#c7cfd8', '#e0b7a4']; let o = ''; const n = p.n || 6; for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * 270, big = .3 + i * .052; o += `<g transform="translate(${x} 0)"><rect x="-112" y="-145" width="224" height="290" fill="#5b4433" stroke="${C.ink}" stroke-width="5"/><rect x="-92" y="-125" width="184" height="250" fill="${cols[i % 6]}"/><rect x="-92" y="70" width="184" height="55" fill="#7f9a62"/><g transform="translate(${i > 3 ? -34 : 0} 112) scale(${big})">${hero({}, 0)}</g>${i > 3 ? `<g transform="translate(46 112) scale(${big * .95})"><line x1="-10" y1="-90" x2="-10" y2="0" stroke="${C.ink}" stroke-width="7"/><line x1="10" y1="-90" x2="10" y2="0" stroke="${C.ink}" stroke-width="7"/><rect x="-28" y="-250" width="56" height="165" rx="12" fill="${i === 4 ? '#b5553f' : '#4b5d3a'}" stroke="${C.ink}" stroke-width="4"/><circle cy="-295" r="46" fill="${C.skin}" stroke="${C.ink}" stroke-width="4"/></g>` : ''}<path d="M-92 -125 L-20 -125 L-92 -30 Z" fill="#fff" opacity=".2"/></g>`; } return o; }
+  function handprints(p) { const r = rng(p.seed || 4), n = p.count || 6, dx = p.dx || 170; let o = ''; for (let i = 0; i < n; i++) o += `<g transform="translate(${i * dx} ${(r() - .5) * 130}) rotate(${(r() - .5) * 50}) scale(${p.s || .5})" fill="${p.color || '#33363c'}" opacity="${(.8 - i * .05).toFixed(2)}"><ellipse rx="52" ry="62"/>${[-40, -14, 12, 38].map((x, k) => `<rect x="${x - 9}" y="${-135 - (k === 1 || k === 2 ? 18 : 0)}" width="18" height="90" rx="9"/>`).join('')}<rect x="48" y="-36" width="16" height="62" rx="8" transform="rotate(40 54 0)"/></g>`; return o; }
+  function coal_map(p) { // charcoal map on the living-room wall. step: 1 building, 2 +river, 3 +circles, 4 +line
+    const st = p.step || 4, s = `stroke="#1b1a1c" stroke-linecap="round" fill="none"`; let o = `<rect x="-1400" y="-900" width="2800" height="1800" fill="${p.wall || '#cfc3a6'}"/>`; for (let x = -1380; x < 1400; x += 90) o += `<line x1="${x}" y1="-900" x2="${x}" y2="900" stroke="#c2b594" stroke-width="10"/>`;
+    o += `<path d="M-640 180 L-646 -230 L-470 -236 L-474 184 Z" ${s} stroke-width="14"/>`; for (let i = 1; i < 10; i++) o += `<path d="M-640 ${180 - i * 41} L-474 ${178 - i * 41}" ${s} stroke-width="6"/>`; o += `<circle cx="-556" cy="-290" r="20" ${s} stroke-width="10"/><path d="M-556 -270 L-556 -238" ${s} stroke-width="10"/>`;
+    if (st >= 2) o += `<path d="M60 -440 Q170 -250 80 -60 T120 420" ${s} stroke-width="16"/><path d="M130 -440 Q240 -250 150 -60 T190 420" ${s} stroke-width="16"/>`;
+    if (st >= 3) o += `<circle cx="-240" cy="-280" r="66" ${s} stroke-width="14"/><circle cx="-170" cy="290" r="66" ${s} stroke-width="14"/><circle cx="560" cy="60" r="92" fill="#1b1a1c"/><circle cx="560" cy="60" r="112" ${s} stroke-width="10"/>`;
+    if (st >= 4) o += `<path d="M-440 60 L60 10 M170 6 L440 46" stroke="#8d1f1b" stroke-width="18" stroke-dasharray="46 26" stroke-linecap="round" fill="none"/><path d="M92 -50 L138 70 M120 -62 L166 58" ${s} stroke-width="9"/>`;
+    return o; }
+  function bed(p, S) { const b = Math.sin(S * 2) * 5; let o = `<rect x="-360" y="-300" width="40" height="300" fill="#5b4433" stroke="${C.ink}" stroke-width="4"/><rect x="330" y="-190" width="34" height="190" fill="#5b4433" stroke="${C.ink}" stroke-width="4"/><rect x="-340" y="-130" width="690" height="80" fill="#e6e0d2" stroke="${C.ink}" stroke-width="4"/><rect x="-316" y="-178" width="180" height="60" rx="24" fill="#f7f4ea" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.sleeper) o += `<g transform="translate(-200 -186)"><ellipse rx="64" ry="46" fill="${C.creature}" stroke="${C.ink}" stroke-width="4"/>${p.awake ? `<ellipse cx="-8" cy="-10" rx="13" ry="11" fill="#fff"/><ellipse cx="28" cy="-10" rx="13" ry="11" fill="#fff"/>` : `<path d="M-20 -8 q12 8 24 0 M16 -8 q12 8 24 0" stroke="#2b2f37" stroke-width="5" fill="none"/>`}${p.awake ? `<ellipse cx="12" cy="20" rx="15" ry="11" fill="#1a0a0a"/>` : `<path d="M-8 20 Q10 14 30 21" stroke="#2b2f37" stroke-width="5" fill="none"/>`}</g>`;
+    o += `<path d="M-150 -60 L-150 ${p.sleeper ? -170 - b : -140} Q80 ${p.sleeper ? -270 - b : -155} 340 -140 L350 -40 L-150 -40 Z" fill="#4f6577" stroke="${C.ink}" stroke-width="4"/>`; if (p.sleeper) { o += `<line x1="-130" y1="-176" x2="-250" y2="-136" stroke="${C.creature}" stroke-width="16" stroke-linecap="round"/>`; for (let i = 0; i < 4; i++) o += `<line x1="-250" y1="-136" x2="${-312 + i * 9}" y2="${-146 + i * 17}" stroke="${C.creature}" stroke-width="7" stroke-linecap="round"/>`; } return o; }
+  function nightstand(p) { return `<rect x="-80" y="-150" width="160" height="150" fill="#7a5a40" stroke="${C.ink}" stroke-width="4"/><rect x="${-66 - (p.open ? 10 : 0)}" y="${-132}" width="${132 + (p.open ? 20 : 0)}" height="50" fill="${p.open ? '#2a1d14' : '#8b6c4a'}" stroke="${C.ink}" stroke-width="4"/>${p.open ? `<rect x="-80" y="-98" width="160" height="44" fill="#8b6c4a" stroke="${C.ink}" stroke-width="4"/>` : ''}<circle cx="0" cy="${p.open ? -76 : -107}" r="7" fill="#d9c27a"/><rect x="-66" y="-46" width="132" height="34" fill="#8b6c4a" stroke="${C.ink}" stroke-width="3"/>`; }
+  function curtains(p) { const c = p.color || '#7b4b4b'; let o = `<rect x="-220" y="-26" width="440" height="372" fill="${c}"/>`; for (let x = -200; x < 220; x += 34) o += `<line x1="${x}" y1="-20" x2="${x + 4}" y2="344" stroke="${shade(c, -0.22)}" stroke-width="7"/>`; return o + `<rect x="-236" y="-38" width="472" height="14" rx="7" fill="#3a2e22"/>`; }
+  function house_stairs(p) { // wooden stairs going up to the right, n steps; mark = highlighted step
+    const n = p.n || 13, sw = 92, sh = 56; let o = ''; for (let i = 0; i < n; i++) o += `<rect x="${i * sw}" y="${-(i + 1) * sh}" width="${(n - i) * sw + 500}" height="${sh + 2}" fill="${shade('#7a5a40', -i * .012)}" stroke="${C.ink}" stroke-width="3"/><rect x="${i * sw - 8}" y="${-(i + 1) * sh - 4}" width="${sw + 10}" height="12" fill="${p.mark === i + 1 ? '#d65a5a' : '#a5835d'}" stroke="${C.ink}" stroke-width="2"/>`;
+    o += `<path d="M30 ${-sh - 190} L${n * sw} ${-n * sh - 190}" stroke="#5b4433" stroke-width="16" stroke-linecap="round"/>`; for (let i = 0; i < n; i++) o += `<line x1="${i * sw + 46}" y1="${-(i + 1) * sh}" x2="${i * sw + 46}" y2="${-(i + 1) * sh - 186}" stroke="#8b6c4a" stroke-width="8"/>`; return o; }
+  function doorway(p) { // open front door seen from inside the hallway: bright daylight outside
+    const gid = uid('dw'); return `<defs><radialGradient id="${gid}"><stop offset="0" stop-color="#fff6d0" stop-opacity=".5"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></radialGradient></defs><rect x="-170" y="-560" width="340" height="560" fill="${p.out || '#dfeaf0'}" stroke="#3a2e22" stroke-width="18"/><rect x="-160" y="-120" width="320" height="120" fill="#8fa873"/><rect x="-60" y="-120" width="120" height="120" fill="#c9c2b0"/><polygon points="170,-566 300,-610 300,40 170,0" fill="${p.door || '#7a3b2e'}" stroke="${C.ink}" stroke-width="4"/><circle cx="282" cy="-270" r="9" fill="#d9c27a"/><circle r="620" cy="-280" fill="url(#${gid})"/><polygon points="-170,0 170,0 420,190 -420,190" fill="#fff3c4" opacity=".28"/>`; }
+
+  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect };
+  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside']);
 
   // ---------- animation ----------
   // element: {type, x, y, scale, rot, opacity, ...props, anim:[{prop,from,to,t0,t1,ease}], loop:{bob,shake,flicker,pulse}}
