@@ -281,7 +281,7 @@ youtube = {
     "title": "The Silent City – Episode 7: The Ladder | Zombie Survival Animated Story",
     "description": "It's the middle of the night, and the rope ladder outside your window is moving. Something is climbing up.\n\nYou cut the ropes. But the daywalker is watching, and it learns from everything you do. In the morning it has left you a photo, from a house you haven't seen in weeks. And it wants you to follow.\n\nWould you have climbed that silo? Tell me in the comments 👇\n\nThe Silent City is an animated survival story told in the second person: one morning everyone on Earth is gone, and something comes out at night. New episodes every few days. Subscribe so you don't miss Episode 8.\n\n#zombie #survival #animation",
     "tags": ["the silent city", "zombie survival", "animated story", "zombie apocalypse", "survival story", "what would you do", "animation", "horror story", "last man on earth", "whatdoyoudonow"],
-    "thumb": {"part": 1, "beat": 16, "t": 0.2, "text": "IT HAS MY KNIFE"},
+    "thumb": {"part": 4, "beat": 15, "t": 0.0, "text": "IT WAS A TRAP"},
 }
 
 ep = {"episode": 7, "title": "The Ladder", "days": "73", "youtube": youtube,
