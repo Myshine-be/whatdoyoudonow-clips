@@ -1,27 +1,33 @@
 {
-  "last_episode_built": 6,
+  "last_episode_built": 7,
   "built": {
     "6": {
       "title": "Day Walker",
       "parts": 4,
       "youtube": true
+    },
+    "7": {
+      "title": "The Ladder",
+      "parts": 4,
+      "tt_cuts": true,
+      "youtube": true
     }
   },
   "scheduled": {
     "tiktok": {
-      "through": "Ep 6 \u00b7 Part 4",
-      "last_slot": "2026-12-17 12:00"
+      "through": "Ep 7 · Part 4",
+      "last_slot": "2026-12-18 15:00"
     },
     "instagram": {
-      "through": "Ep 6 \u00b7 Part 4",
+      "through": "Ep 6 · Part 4",
       "last_slot": "2026-12-17 17:00"
     },
     "youtube": {
-      "through": "Ep 6 (long)",
-      "last_slot": "2026-12-17 21:00"
+      "through": "Ep 7 (long)",
+      "last_slot": "2026-12-18 21:00"
     },
     "facebook": {
-      "through": "Ep 6 \u00b7 Part 4",
+      "through": "Ep 6 · Part 4",
       "last_slot": "2026-12-17 17:00",
       "rule": "mirror instagram times"
     }
@@ -29,15 +35,24 @@
   "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool.",
   "missed": {
     "parts": [
-      "Ep 5 \u00b7 Part 3",
-      "Ep 5 \u00b7 Part 4",
-      "Ep 6 \u00b7 Part 1"
+      "Ep 5 · Part 3",
+      "Ep 5 · Part 4",
+      "Ep 6 · Part 1",
+      "Ep 6 · Part 2",
+      "Ep 6 · Part 3"
     ],
     "networks": [
       "instagram",
       "facebook"
     ],
-    "reason": "Instagram/Facebook disconnected in Metricool since 2026-12-15 (posts status ERROR, not online as of 2026-12-16 02:40)",
-    "todo": "Once both are connected again (getBrandSettings networksData) and the parts are not online yet (check analytics and post statuses): schedule them as new posts. Remove this block when done."
+    "reason": "Instagram/Facebook disconnected in Metricool since 2026-12-15 (posts status ERROR; still disconnected 2026-12-17 03:20)",
+    "todo": "Once both are connected again (getBrandSettings networksData) and the parts are not online yet (check analytics and post statuses): schedule the missed parts first, then Ep 7 P1-P4, in order, as new posts on both networks. Remove this block when done.",
+    "check_also": "Ep 6 · Part 4 (17/12 17:00) fails too if not reconnected by then",
+    "not_yet_scheduled": [
+      "Ep 7 · Part 1",
+      "Ep 7 · Part 2",
+      "Ep 7 · Part 3",
+      "Ep 7 · Part 4"
+    ]
   }
 }
