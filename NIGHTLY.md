@@ -24,7 +24,10 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 ## 3. Write the next episode
 1. Read `bible/story.md` (world, rules, timeline, open threads), `bible/style.md` (rules from Mo), and the previous episode's `episodes/epNN/make.py` (scene style and helpers) and `engine/SCENES.md`.
 2. Write `episodes/ep<NN>/make.py` (copy the previous one's helpers). 4 parts, ~260–300 words each (~95–115 s; Andrew ≈ 2.7 words/s incl. pauses), 20–25 beats per part, scene change every 1–3 sentences, varied places, hook in the first 2 seconds of every part, cliffhanger at every part end, part 4 ends with "Episode <N+1> is coming. Follow so you don't miss it."
-   **TikTok cut (from Ep 7 on):** TikTok viewers left after 4–12 s on ~100 s clips (Dec 2026 analytics), so every part also gets a short TikTok version of **60–75 s**. Mark ~35–40 % of the beats per part with `tt=False` (detail/atmosphere beats) so the remaining beats still tell the part coherently — keep the hook beat, every plot beat, the setup of the cliffhanger and the last beat. Give every part a `"tt_hook"`: 2–5 words of shock text in capitals that teases this part's biggest moment (e.g. "IT KNOWS WHERE YOU LIVE."); it is shown huge in the panel during the first beat, so make that first beat a short punchy line (≤ 2 s).
+   **NEW VERTICAL STYLE (Mo, 18/12/2026 — all networks):** clips are built with `engine/build_vertical.py`: big 4:5 visual, hook text on top, NO "Episode/Part" header, big captions, WhatDoYouDoNow watermark. Every part needs:
+   - `"tt_hook"`: 2–5 words of shock text in capitals for this part's biggest moment (e.g. "IT GRABBED YOUR WRIST."). It is shown on top during the first beat of the full (Instagram/Facebook) version.
+   - `"tt2"`: the short TikTok cut (30–40 s, standalone for a viewer who saw nothing before): `{"hook": "<shock text>", "beats": [{"from": <beat idx>, "text": "<COLD OPEN: the most dramatic moment of this part, 1–2 short sentences>"}, {"from": <beat idx>, "text": "You're the last person alive… <one line of context>"}, <6–8 beat indexes that tell the part, ending on its cliffhanger>]}`. Pick `from` scenes where the hero stands still (no sliding) and is near the scene centre. See episodes/ep08/episode.json for 4 examples.
+   - Still mark `tt=False` on detail beats (used by the YouTube long version as before).
    Continue the story from where the last episode ended; move the open threads forward slowly; stay true to the bible.
 3. Spell-check the narration carefully (TTS reads it literally). Numbers as words.
 3b. **YouTube long video (from Ep 6 on):** add a `youtube` block to the episode: `title` (≤ 100 chars, "The Silent City – Episode <N>: <Title> | Zombie Survival Animated Story"), `description` (hook paragraph, a question for comments, series line, "Subscribe so you don't miss Episode <N+1>.", end with `#zombie #survival #animation`), `tags` (~10), `thumb` = {part, beat, t, text}: the most striking scene of the episode and 2–4 words of shock text. Mark beats that only repeat the previous part's cliffhanger (usually the first beat of parts 2–4) with `yt=False` so the long version flows without repeats.
@@ -34,13 +37,15 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 ## 4. Build
 ```bash
 python3 engine/pretts.py episodes/ep<NN>/episode.json            # voice for all beats in parallel (~5 min; re-run if a line FAILs)
-python3 engine/build_episode.py episodes/ep<NN>/episode.json      # ~30 min: Instagram parts + TikTok cuts (*_TT.mp4); reuses voice + unchanged panels
+for M in 1 2 3 4; do python3 engine/build_vertical.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_V.mp4 full; done    # Instagram/Facebook, ~6 min each (run 2 in parallel)
+for M in 1 2 3 4; do python3 engine/build_vertical.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_TTV.mp4 short; done  # TikTok, ~3 min each
+# (engine/build_episode.py = old letterbox style, no longer used for social clips)
 ```
 ```bash
 python3 engine/build_youtube.py episodes/ep<NN>/episode.json   # ~20 min: clips/youtube/The_Silent_City_Ep<NN>_Full.mp4 (16:9, < 95 MB) + _Thumb.jpg
 ```
 Check the long video: 5.5–8 min, size < 95 MB, frames at 5 s (title card), 25 %, 50 %, 75 %, end ("EPISODE N+1 IS COMING"); and look at the thumbnail.
-Check each clip: Instagram parts 80–130 s, TikTok cuts (*_TT.mp4) 55–80 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
+Check each clip: Instagram/Facebook parts (*_V.mp4) 80–130 s, TikTok cuts (*_TTV.mp4) 30–45 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
 If something is wrong: fix and rebuild only that part (`--parts 2`). If the build fails twice: log it, push-notify Mo, stop.
 
 Commit + push (media must be public for Metricool):
@@ -49,7 +54,7 @@ git add clips/The_Silent_City_Ep<NN>_Part*.mp4 clips/youtube/The_Silent_City_Ep<
 git commit -m "Add Episode <NN> clips"   # plus the attribution lines from the session
 git push origin main
 ```
-Media URLs: Instagram `https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/The_Silent_City_Ep<NN>_Part<M>.mp4`, TikTok `.../clips/The_Silent_City_Ep<NN>_Part<M>_TT.mp4` (episodes without a _TT file, like Ep 6, use the normal file on TikTok).
+Media URLs (from Ep 8): Instagram + Facebook `https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/The_Silent_City_Ep<NN>_Part<M>_V.mp4`, TikTok `.../clips/The_Silent_City_Ep<NN>_Part<M>_TTV.mp4`. Commit the _V and _TTV files (not the old-style ones).
 Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)

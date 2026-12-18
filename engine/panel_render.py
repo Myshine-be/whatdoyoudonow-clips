@@ -20,7 +20,7 @@ def _page(p, scale=1):
     return b, pg
 
 
-def render_beats(beats, out_mp4, fps=30, quality=88, log=print, landscape=False):
+def render_beats(beats, out_mp4, fps=30, quality=88, log=print, landscape=False, hide_wm=False):
     """landscape=True renders crisp 1920x1080 (YouTube) instead of the 1080x612 panel."""
     total = sum(int(round(b["dur"] * fps)) for b in beats)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
@@ -29,6 +29,8 @@ def render_beats(beats, out_mp4, fps=30, quality=88, log=print, landscape=False)
     with sync_playwright() as p:
         b, pg = _page(p, 16 / 9 if landscape else 1)
         clip = {"x": 0, "y": 0, "width": 1080, "height": 607.5 if landscape else 612}
+        if hide_wm:
+            pg.evaluate("document.getElementById('wm').style.display='none'")
         for i, beat in enumerate(beats):
             pg.evaluate("s => setScene(s)", beat["scene"])
             n = int(round(beat["dur"] * fps))

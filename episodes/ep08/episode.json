@@ -1220,7 +1220,27 @@
      }
     }
    ],
-   "tt_hook": "NO WAY DOWN."
+   "tt_hook": "NO WAY DOWN.",
+   "tt2": {
+    "hook": "THE BOLT JUST SNAPPED.",
+    "tag": "YOU ARE THE LAST ONE ALIVE",
+    "beats": [
+     {
+      "from": 15,
+      "text": "Sixty feet up. Hanging from a rusty pipe. And the first bolt just *snapped*."
+     },
+     {
+      "from": 1,
+      "text": "You're the last person alive on Earth. And you're stuck on top of a silo, fifty-two minutes before *sunset*."
+     },
+     3,
+     8,
+     10,
+     17,
+     18,
+     20
+    ]
+   }
   },
   {
    "beats": [
@@ -4207,7 +4227,26 @@
      }
     }
    ],
-   "tt_hook": "A BARN FULL OF THEM."
+   "tt_hook": "A BARN FULL OF THEM.",
+   "tt2": {
+    "hook": "A BARN FULL OF THEM.",
+    "beats": [
+     {
+      "from": 8,
+      "text": "You fell into a pitch-dark barn. And one of the things sleeping in here is already sitting *up*."
+     },
+     {
+      "from": 2,
+      "text": "You're the last person alive on Earth. And you just crashed through the roof of the wrong *barn*."
+     },
+     10,
+     11,
+     15,
+     18,
+     20,
+     22
+    ]
+   }
   },
   {
    "beats": [
@@ -5688,7 +5727,27 @@
      }
     }
    ],
-   "tt_hook": "IT GRABBED YOUR WRIST."
+   "tt_hook": "IT GRABBED YOUR WRIST.",
+   "tt2": {
+    "hook": "IT GRABBED YOUR WRIST.",
+    "beats": [
+     {
+      "from": 13,
+      "text": "You're hanging from a broken bridge, over a brown river. And your fingers are *slipping*."
+     },
+     {
+      "from": 3,
+      "text": "You're the last person alive. And dozens of gray things that walk in the sun are *following* you."
+     },
+     7,
+     9,
+     15,
+     16,
+     18,
+     19,
+     22
+    ]
+   }
   },
   {
    "beats": [
@@ -6995,7 +7054,27 @@
      "pause": 0.3
     }
    ],
-   "tt_hook": "THEY FOLLOWED YOU HOME."
+   "tt_hook": "THEY FOLLOWED YOU HOME.",
+   "tt2": {
+    "hook": "THEY FOLLOWED YOU HOME.",
+    "beats": [
+     {
+      "from": 22,
+      "text": "Twelve small gray figures. On the roof across the street. And all of them are looking up at *you*."
+     },
+     {
+      "from": 1,
+      "text": "You're the last person alive. And tonight, for the first time, you're outside after *dark*."
+     },
+     3,
+     4,
+     7,
+     9,
+     15,
+     16,
+     20
+    ]
+   }
   }
  ],
  "posts": {

@@ -31,10 +31,12 @@ def focus_x(scene):
     return int(min(1920 - CW, max(0, x - CW / 2)))
 
 
-def build(epjson, part, out):
+def build(epjson, part, out, mode="short"):
+    """mode short: TikTok cut from the part's tt2 block. mode full: every beat (Instagram/Facebook), hook = tt_hook."""
     ep = json.load(open(epjson))
     pdata = ep["parts"][part - 1]
-    spec = pdata["tt2"]
+    spec = pdata["tt2"] if mode == "short" else {"hook": pdata.get("tt_hook") or "THE SILENT CITY", "beats": list(range(len(pdata["beats"])))}
+    if mode == "full" and "tag" in pdata.get("tt2", {}): spec["tag"] = pdata["tt2"]["tag"]
     work = os.path.join(tempfile.gettempdir(), f"wdydn_v2_ep{ep['episode']}")
     os.makedirs(work, exist_ok=True)
     beats = []
@@ -48,7 +50,7 @@ def build(epjson, part, out):
     for bi, b in enumerate(beats):
         raw = b["text"].strip(); clean = raw.replace("*", "")
         marked = [m.lower() for m in __import__("re").findall(r"\*([^*]+)\*", raw)]
-        mp3 = os.path.join(work, f"p{part}_v{bi:02d}.mp3"); wj = mp3 + ".json"
+        mp3 = os.path.join(work, f"p{part}_{mode}{bi:02d}.mp3"); wj = mp3 + ".json"
         if os.path.exists(wj) and json.load(open(wj)).get("text") == clean:
             words = json.load(open(wj))["words"]
         else:
@@ -66,16 +68,16 @@ def build(epjson, part, out):
     END = 1.8
     rb.append({"scene": rb[-1]["scene"], "dur": END, "t0": t}); total = t + END
 
-    wav = os.path.join(work, f"p{part}_v2.wav"); ins, fl = [], []
+    wav = os.path.join(work, f"p{part}_{mode}.wav"); ins, fl = [], []
     for k, (m, d) in enumerate(audio):
         ins += ["-i", m]; fl.append(f"[{k}:a]aresample=48000,apad,atrim=0:{d:.3f}[a{k}]")
     fl.append("".join(f"[a{k}]" for k in range(len(audio))) + f"concat=n={len(audio)}:v=0:a=1,apad,atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=9[o]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[o]", "-ac", "2", wav], check=True)
 
-    land = os.path.join(work, f"p{part}_land.mp4")
+    land = os.path.join(work, f"p{part}_{mode}_land.mp4")
     sig = json.dumps([{"scene": b["scene"], "dur": b["dur"]} for b in rb], sort_keys=True)
     if not (os.path.exists(land) and os.path.exists(land + ".sig") and open(land + ".sig").read() == sig):
-        panel_render.render_beats([{"scene": b["scene"], "dur": b["dur"]} for b in rb], land, fps=FPS, quality=90, landscape=True)
+        panel_render.render_beats([{"scene": b["scene"], "dur": b["dur"]} for b in rb], land, fps=FPS, quality=90, landscape=True, hide_wm=True)
         open(land + ".sig", "w").write(sig)
 
     xs = [(b["t0"], focus_x(b["scene"])) for b in rb]
@@ -86,7 +88,7 @@ def build(epjson, part, out):
     Y = "&H0042C8F5"
     end_text = f"FOLLOW FOR\\NPART {part + 1}" if part < len(ep["parts"]) else f"FOLLOW FOR\\NEPISODE {ep['episode'] + 1}"
     hook_end = rb[1]["t0"] if len(rb) > 1 else 3
-    ass = os.path.join(work, f"p{part}_v2.ass")
+    ass = os.path.join(work, f"p{part}_{mode}.ass")
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -99,7 +101,7 @@ Style: Hook,Anton,124,{Y},&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1
 Style: Tag,Anton,62,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,4,4,5,0,0,0,1
 Style: Cap,Poppins ExtraBold,88,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,6,4,5,50,50,0,1
 Style: End,Anton,110,{Y},&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,6,5,5,0,0,0,1
-Style: Tip,Poppins ExtraBold,46,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,4,3,5,0,0,0,1
+Style: Tip,Poppins ExtraBold,40,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,4,3,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -109,7 +111,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for c in caps:
         ev.append(f"Dialogue: 3,{be.ass_time(c['s'])},{be.ass_time(c['e'])},Cap,,0,0,0,,{{\\pos(540,1745)\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}}{c['text']}")
     ev.append(f"Dialogue: 5,{be.ass_time(total - END)},{be.ass_time(total)},End,,0,0,0,,{{\\pos(540,930)\\fad(120,0)}}{end_text}")
-    ev.append(f"Dialogue: 6,{be.ass_time(0)},{be.ass_time(total)},Tip,,0,0,0,,{{\\pos(540,1880)\\alpha&H40&}}@whatdoyoudonoww")
+    ev.append(f"Dialogue: 6,{be.ass_time(0)},{be.ass_time(total)},Tip,,0,0,0,,{{\\pos(540,1878)\\alpha&H30&}}WhatDoYouDoNow")
     open(ass, "w").write(head + "\n".join(ev) + "\n")
 
     fonts = os.path.join(HERE, "fonts")
@@ -124,4 +126,4 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 if __name__ == "__main__":
-    build(sys.argv[1], int(sys.argv[2]), sys.argv[3])
+    build(sys.argv[1], int(sys.argv[2]), sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "short")
