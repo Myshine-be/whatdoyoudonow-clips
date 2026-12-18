@@ -22,47 +22,21 @@
   "scheduled": {
     "tiktok": {
       "through": "Ep 8 · Part 4",
-      "last_slot": "2026-12-19 19:00"
+      "last_slot": "2026-12-22 15:00"
     },
     "instagram": {
-      "through": "Ep 6 · Part 4",
-      "last_slot": "2026-12-17 17:00 (failed)"
+      "through": "Ep 8 · Part 4",
+      "last_slot": "2026-12-22 15:00"
+    },
+    "facebook": {
+      "through": "Ep 8 · Part 4",
+      "last_slot": "2026-12-22 15:00"
     },
     "youtube": {
       "through": "Ep 8 (long)",
-      "last_slot": "2026-12-19 21:00"
-    },
-    "facebook": {
-      "through": "Ep 6 · Part 4",
-      "last_slot": "2026-12-17 17:00 (failed)",
-      "rule": "mirror instagram times"
+      "last_slot": "2026-12-22 21:00"
     }
   },
   "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool.",
-  "missed": {
-    "parts": [
-      "Ep 5 · Part 3",
-      "Ep 5 · Part 4",
-      "Ep 6 · Part 1",
-      "Ep 6 · Part 2",
-      "Ep 6 · Part 3",
-      "Ep 6 · Part 4"
-    ],
-    "networks": [
-      "instagram",
-      "facebook"
-    ],
-    "reason": "Instagram/Facebook disconnected in Metricool since 2026-12-15 (posts status ERROR; Ep 6 P4 17/12 17:00 also failed; still disconnected 2026-12-18 03:35)",
-    "todo": "Once both are connected again (getBrandSettings networksData) and the parts are not online yet (check analytics and post statuses): schedule the missed parts first, then Ep 7 P1-P4 and Ep 8 P1-P4, in order, as new posts on both networks (Facebook mirrors Instagram times). Remove this block when done.",
-    "not_yet_scheduled": [
-      "Ep 7 · Part 1",
-      "Ep 7 · Part 2",
-      "Ep 7 · Part 3",
-      "Ep 7 · Part 4",
-      "Ep 8 · Part 1",
-      "Ep 8 · Part 2",
-      "Ep 8 · Part 3",
-      "Ep 8 · Part 4"
-    ]
-  }
+  "sync_rule": "18/12: Mo wants all networks equal. TikTok, Instagram and Facebook post the SAME part at the SAME time (slots 02:00, 15:00, 19:00 Brussels), max 3 Silent City parts per day. YouTube long video 21:00 on the day of part 4."
 }

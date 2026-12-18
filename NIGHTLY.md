@@ -53,6 +53,7 @@ Media URLs: Instagram `https://raw.githubusercontent.com/Myshine-be/whatdoyoudon
 Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)
+- **SYNC RULE (Mo, 18/12/2026) — overrides the slot rules below:** TikTok, Instagram and Facebook always get the SAME part at the SAME time. Slots per day: 02:00, 15:00, 19:00 Europe/Brussels — **max 3 Silent City parts per day per network**. Continue after the latest scheduled part across these three networks (see state.json `scheduled`). TikTok uses the _TT file, Instagram/Facebook the normal file. YouTube long video at 21:00 on the day part 4 goes out. Build threshold stays "TikTok has fewer than 4 future posts".
 - Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
 - Parts in order per network, continuing after the last scheduled part on that network.
 - TikTok post info: `{"autoPublish": true, "draft": false, "providers": [{"network":"tiktok"}], "text": posts.tiktok[i].text, "media": [TikTok _TT URL], "publicationDate": {"dateTime": "YYYY-MM-DDTHH:MM:00", "timezone": "Europe/Brussels"}, "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": posts.tiktok[i].title, "disableComment": false, "disableDuet": false, "disableStitch": false, "isAigc": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`
