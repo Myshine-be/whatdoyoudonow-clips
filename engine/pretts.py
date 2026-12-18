@@ -16,7 +16,7 @@ async def one(sem, text, mp3):
 
 async def main():
     be._patch_certs()
-    ep = json.load(open(sys.argv[1])); work = os.path.join(tempfile.gettempdir(), f"wdydn_{ep['series']['file']}" if ep.get("series") else f"wdydn_ep{ep['episode']}")  # same cache as build_youtube.py; os.makedirs(work, exist_ok=True)
+    ep = json.load(open(sys.argv[1])); work = os.path.join(tempfile.gettempdir(), f"wdydn_{ep['series']['file']}" if ep.get("series") else f"wdydn_ep{ep['episode']}"); os.makedirs(work, exist_ok=True)
     parts = [int(x) for x in sys.argv[2].split(",")] if len(sys.argv) > 2 else range(1, len(ep["parts"]) + 1)
     sem = asyncio.Semaphore(3); jobs = []
     for p in parts:
