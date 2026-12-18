@@ -1,0 +1,7027 @@
+{
+ "episode": 8,
+ "title": "Fifty-Two Minutes",
+ "days": "73",
+ "youtube": {
+  "title": "The Silent City – Episode 8: Fifty-Two Minutes | Zombie Survival Animated Story",
+  "description": "You're stuck on top of a silo, fifty-two minutes before sunset, and below you hundreds of sacs are waking up.\n\nYou slide down a rusty pipe, crash into a barn full of sleeping creatures, and race the sun back to the bridge. Then a plank breaks, and something grabs your wrist. Something that needs you alive.\n\nWhat would you have done on top of that silo? Tell me in the comments 👇\n\nThe Silent City is an animated survival story told in the second person: one morning everyone on Earth is gone, and something comes out at night. New episodes every few days. Subscribe so you don't miss Episode 9.\n\n#zombie #survival #animation",
+  "tags": [
+   "the silent city",
+   "zombie survival",
+   "animated story",
+   "zombie apocalypse",
+   "survival story",
+   "what would you do",
+   "animation",
+   "horror story",
+   "last man on earth",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 4,
+   "beat": 23,
+   "t": 0.6,
+   "text": "THEY FOLLOWED YOU"
+  }
+ },
+ "summary": "5:55 PM on top of the silo, 52 minutes to sunset, the sacs hatching. You slide down a rusty grain pipe on your belt; it tears loose and you crash through the barn roof into the hay. The barn is full of sleeping old ones; one wakes, all wake. You stand in the beam of sunlight from the hole while it moves up the wall, then throw your bottle (rule 2) and run out. Dozens of new daywalkers climb out of the silo and follow you in a line, walking, in the sun. At the bridge a plank breaks; the daywalker grabs your scratched wrist and pulls you up, then stays behind. Sunset 6:47, the barn screams. Your first knife lies on the driver's seat. You drive home in the dark (first time since Day 68), 7:31 PM. The radio: 'It will not let you fall. You are too important. We need you strong. When they are ready, we will come for you.' Rule 6: they need me alive. Twelve small gray figures stand on the garage roof, looking up at your window.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Fifty-two minutes until *sunset*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1712",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "hour": 5,
+        "minute": 55,
+        "scale": 2.0,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 1
+      },
+      "label": "5:55 PM"
+     }
+    },
+    {
+     "text": "You're standing on top of a silo, in the middle of nowhere, with the sun turning orange. And your *ladder* is gone.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 640,
+        "h": 460,
+        "color": "#6a5638",
+        "type": "rect"
+       },
+       {
+        "y0": 690,
+        "h": 16,
+        "color": "#6b5a3e",
+        "type": "rect"
+       },
+       {
+        "seed": 52,
+        "color": "#4a3648",
+        "base": 642,
+        "minH": 20,
+        "maxH": 90,
+        "type": "skyline"
+       },
+       {
+        "hatch": true,
+        "hatchX": 960,
+        "type": "silo_top"
+       },
+       {
+        "x": 1560,
+        "y": 520,
+        "r": 80,
+        "type": "sun"
+       },
+       {
+        "x": 640,
+        "y": 890,
+        "pose": "scared",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        760,
+        700
+       ]
+      },
+      "label": "DAY 73"
+     }
+    },
+    {
+     "text": "An hour ago, you followed the daywalker across the river. It led you *here*. And then it cut you off.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 1450,
+        "y": 192,
+        "scale": 0.32,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1300,
+        400
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "Below you, behind the open hatch, hundreds of sacs are *moving*. Stretching. Pushing. Waking up.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 17,
+        "awake": true,
+        "beamOp": 0.12,
+        "type": "silo_inside"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 2
+      },
+      "tint": [
+       "#5a0a00",
+       0.15
+      ]
+     }
+    },
+    {
+     "text": "Small gray hands push against the skin, from the *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1c191f",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "scale": 1.6,
+        "loop": {
+         "shake": 3
+        },
+        "type": "sac_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "You kick the hatch *shut*. And you sit on it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 640,
+        "h": 460,
+        "color": "#6a5638",
+        "type": "rect"
+       },
+       {
+        "y0": 690,
+        "h": 16,
+        "color": "#6b5a3e",
+        "type": "rect"
+       },
+       {
+        "seed": 52,
+        "color": "#4a3648",
+        "base": 642,
+        "minH": 20,
+        "maxH": 90,
+        "type": "skyline"
+       },
+       {
+        "hatch": true,
+        "hatchX": 960,
+        "type": "silo_top"
+       },
+       {
+        "x": 960,
+        "y": 885,
+        "pose": "crouch",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.2
+       ],
+       "focus": [
+        940,
+        760
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "You empty your backpack. A knife. A flashlight. One road flare. A lighter. Half a bottle of *water*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#7f807c",
+        "type": "rect"
+       },
+       {
+        "y0": 180,
+        "h": 6,
+        "color": "#62635f",
+        "type": "rect"
+       },
+       {
+        "y0": 420,
+        "h": 6,
+        "color": "#62635f",
+        "type": "rect"
+       },
+       {
+        "y0": 700,
+        "h": 6,
+        "color": "#62635f",
+        "type": "rect"
+       },
+       {
+        "y0": 960,
+        "h": 6,
+        "color": "#62635f",
+        "type": "rect"
+       },
+       {
+        "kind": "backpack",
+        "x": 330,
+        "y": 640,
+        "scale": 1.8,
+        "type": "item"
+       },
+       {
+        "kind": "knife",
+        "x": 700,
+        "y": 560,
+        "scale": 1.6,
+        "type": "item"
+       },
+       {
+        "kind": "flashlight",
+        "x": 980,
+        "y": 600,
+        "scale": 1.6,
+        "type": "item"
+       },
+       {
+        "kind": "flare",
+        "x": 1230,
+        "y": 560,
+        "scale": 1.6,
+        "type": "item"
+       },
+       {
+        "kind": "lighter",
+        "x": 1430,
+        "y": 620,
+        "scale": 1.6,
+        "type": "item"
+       },
+       {
+        "kind": "water",
+        "x": 1660,
+        "y": 640,
+        "scale": 1.6,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.1
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "No rope. Nothing to climb *down* with. And nobody is coming to help you.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 640,
+        "h": 460,
+        "color": "#6a5638",
+        "type": "rect"
+       },
+       {
+        "y0": 690,
+        "h": 16,
+        "color": "#6b5a3e",
+        "type": "rect"
+       },
+       {
+        "seed": 52,
+        "color": "#4a3648",
+        "base": 642,
+        "minH": 20,
+        "maxH": 90,
+        "type": "skyline"
+       },
+       {
+        "hatch": true,
+        "hatchX": 960,
+        "type": "silo_top"
+       },
+       {
+        "x": 300,
+        "y": 560,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "x": 1100,
+        "y": 890,
+        "pose": "crouch",
+        "facing": "left",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look over the edge. Sixty feet of smooth concrete. If you jump, you *break*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 820,
+        "h": 300,
+        "color": "#7d6a3c",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "color": "#8d8880",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 60,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 330,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 600,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        400
+       ]
+      },
+      "overlay": "SIXTY FEET.",
+      "overlayAt": 0.45
+     }
+    },
+    {
+     "text": "And if you break a leg, you're still lying here, in the grass, when the sun goes *down*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "r": 110,
+        "type": "sun"
+       },
+       {
+        "color": "#6b5a38",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "type": "silo"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#3a0a00",
+       0.15
+      ]
+     },
+     "tt": false
+    },
+    {
+     "text": "Then you see it. A long metal *pipe*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 874,
+        "y": 702,
+        "x0": 0,
+        "y0": -11,
+        "w": 590,
+        "h": 22,
+        "color": "#7d5a43",
+        "rot": -39.4,
+        "type": "rect"
+       },
+       {
+        "x": 1450,
+        "y": 192,
+        "scale": 0.32,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1100,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "It runs from the top of the silo, all the way down to the roof of the red *barn*. An old grain pipe.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 874,
+        "y": 702,
+        "x0": 0,
+        "y0": -11,
+        "w": 590,
+        "h": 22,
+        "color": "#7d5a43",
+        "rot": -39.4,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.1
+       ],
+       "focus": [
+        1050,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Old. Rusty. Brown with age. Held to the wall with a few loose *bolts*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#8d8880",
+        "type": "rect"
+       },
+       {
+        "y0": 160,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "y0": 520,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x": -100,
+        "y": 640,
+        "x0": 0,
+        "y0": -60,
+        "w": 2300,
+        "h": 120,
+        "color": "#7d5a43",
+        "rot": -12,
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 460.96000000000004,
+        "w": 60,
+        "h": 60,
+        "rx": 8,
+        "color": "#4a3a30",
+        "type": "rect"
+       },
+       {
+        "x0": 1180,
+        "y0": 299.84000000000003,
+        "w": 60,
+        "h": 60,
+        "rx": 8,
+        "color": "#4a3a30",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "It's not a way down. But it's the only one you've *got*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 640,
+        "h": 460,
+        "color": "#6a5638",
+        "type": "rect"
+       },
+       {
+        "y0": 690,
+        "h": 16,
+        "color": "#6b5a3e",
+        "type": "rect"
+       },
+       {
+        "seed": 52,
+        "color": "#4a3648",
+        "base": 642,
+        "minH": 20,
+        "maxH": 90,
+        "type": "skyline"
+       },
+       {
+        "hatch": true,
+        "hatchX": 960,
+        "type": "silo_top"
+       },
+       {
+        "x": 1250,
+        "y": 850,
+        "x0": 0,
+        "y0": -22,
+        "w": 900,
+        "h": 44,
+        "color": "#7d5a43",
+        "rot": 16,
+        "type": "rect"
+       },
+       {
+        "x": 1080,
+        "y": 880,
+        "pose": "stand",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1300,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "You pull off your belt, and you loop it over the *pipe*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": -100,
+        "y": 330,
+        "x0": 0,
+        "y0": -40,
+        "w": 2300,
+        "h": 80,
+        "color": "#7d5a43",
+        "rot": 8,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1180,
+        "scale": 2.4,
+        "pose": "raise",
+        "type": "hero"
+       },
+       {
+        "x0": 890,
+        "y0": 330,
+        "w": 140,
+        "h": 34,
+        "rx": 10,
+        "color": "#3b2a20",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "Both hands. Tight. Your feet hang over *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 900,
+        "h": 300,
+        "color": "#7d6a3c",
+        "type": "rect"
+       },
+       {
+        "x": 420,
+        "y": 1240,
+        "scale": 1.2,
+        "type": "barn"
+       },
+       {
+        "x": -100,
+        "y": 240,
+        "x0": 0,
+        "y0": -25,
+        "w": 2300,
+        "h": 50,
+        "color": "#7d5a43",
+        "rot": 10,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 1.4,
+        "pose": "raise",
+        "loop": {
+         "bob": 6
+        },
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Below you, the hatch *bangs*. Once. Twice.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 640,
+        "h": 460,
+        "color": "#6a5638",
+        "type": "rect"
+       },
+       {
+        "y0": 690,
+        "h": 16,
+        "color": "#6b5a3e",
+        "type": "rect"
+       },
+       {
+        "seed": 52,
+        "color": "#4a3648",
+        "base": 642,
+        "minH": 20,
+        "maxH": 90,
+        "type": "skyline"
+       },
+       {
+        "hatch": true,
+        "hatchX": 960,
+        "type": "silo_top"
+       },
+       {
+        "x": 1500,
+        "y": 880,
+        "pose": "scared",
+        "facing": "left",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        860
+       ],
+       "shake": 5
+      },
+      "overlay": "BANG.",
+      "overlayAt": 0.25
+     },
+     "tt": false
+    },
+    {
+     "text": "You hold your breath. And you let *go*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": -100,
+        "y": 240,
+        "x0": 0,
+        "y0": -25,
+        "w": 2300,
+        "h": 50,
+        "color": "#7d5a43",
+        "rot": 10,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 1.4,
+        "pose": "raise",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1500,
+          "to": 500,
+          "t0": 0.3,
+          "t1": 1,
+          "ease": "in"
+         },
+         {
+          "prop": "y",
+          "from": 1030,
+          "to": 850,
+          "t0": 0.3,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      },
+      "label": "6:02 PM"
+     }
+    },
+    {
+     "text": "You slide. Fast. Faster than you *planned*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 874,
+        "y": 702,
+        "x0": 0,
+        "y0": -11,
+        "w": 590,
+        "h": 22,
+        "color": "#7d5a43",
+        "rot": -39.4,
+        "type": "rect"
+       },
+       {
+        "x": 1250,
+        "y": 545,
+        "scale": 0.45,
+        "pose": "raise",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1260,
+          "to": 980,
+          "t0": 0,
+          "t1": 1,
+          "ease": "in"
+         },
+         {
+          "prop": "y",
+          "from": 532,
+          "to": 762,
+          "t0": 0,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.35
+       ],
+       "focus": [
+        1080,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "The barn roof comes up at you. Twenty feet. *Ten*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1700,
+        "scale": 2.6,
+        "type": "barn"
+       },
+       {
+        "color": "#fff3c4",
+        "opacity": 0.06,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.35
+       ],
+       "focus": [
+        960,
+        600
+       ],
+       "shake": 3
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "And then, right above your head, the first bolt *snaps*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#8d8880",
+        "type": "rect"
+       },
+       {
+        "y0": 160,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "y0": 520,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x": -100,
+        "y": 640,
+        "x0": 0,
+        "y0": -60,
+        "w": 2300,
+        "h": 120,
+        "color": "#7d5a43",
+        "rot": -12,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": -12,
+          "to": -4,
+          "t0": 0.4,
+          "t1": 0.7,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 400,
+        "w": 60,
+        "h": 60,
+        "rx": 8,
+        "color": "#4a3a30",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 0,
+          "to": 600,
+          "t0": 0.45,
+          "t1": 1,
+          "ease": "in"
+         },
+         {
+          "prop": "x",
+          "from": 0,
+          "to": 300,
+          "t0": 0.45,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 5
+      },
+      "overlay": "SNAP.",
+      "overlayAt": 0.5
+     }
+    }
+   ],
+   "tt_hook": "NO WAY DOWN."
+  },
+  {
+   "beats": [
+    {
+     "text": "The pipe tears *loose*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 874,
+        "y": 702,
+        "x0": 0,
+        "y0": -11,
+        "w": 590,
+        "h": 22,
+        "color": "#7d5a43",
+        "rot": -39.4,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": -39.4,
+          "to": -10,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "in"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x": 980,
+        "y": 760,
+        "scale": 0.45,
+        "pose": "scared",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 740,
+          "to": 820,
+          "t0": 0.3,
+          "t1": 0.9,
+          "ease": "in"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.3
+       ],
+       "focus": [
+        900,
+        640
+       ],
+       "shake": 4
+      },
+      "label": "6:03 PM"
+     }
+    },
+    {
+     "text": "You hit the barn roof, and the old wood breaks like *paper*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1700,
+        "scale": 2.6,
+        "type": "barn"
+       },
+       {
+        "x": 960,
+        "y": 420,
+        "scale": 1.3,
+        "type": "smoke"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "scale": 1.3,
+        "pose": "scared",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 300,
+          "to": 700,
+          "t0": 0,
+          "t1": 0.7,
+          "ease": "in"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      },
+      "overlay": "CRASH.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You fall through the dark, and land in a pile of old *hay*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.22,
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 830,
+        "w": 520,
+        "h": 120,
+        "rx": 40,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "pose": "crouch",
+        "scale": 1.15,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 300,
+          "to": 930,
+          "t0": 0,
+          "t1": 0.5,
+          "ease": "in"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Dust everywhere. Your shoulder *burns*. Your hands are bleeding. But nothing is broken.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.2,
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 830,
+        "w": 520,
+        "h": 120,
+        "rx": 40,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 1.4,
+        "opacity": 0.6,
+        "type": "smoke"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "pose": "crouch",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.35
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "You lie still. You *listen*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.5,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.2,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "pose": "crouch",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.45
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "The barn is dark, because the barn has no *windows*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.45,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.18,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.1
+       ],
+       "pan": [
+        [
+         80,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      },
+      "label": "6:05 PM"
+     }
+    },
+    {
+     "text": "And in the dark, the things that hate the sun go to *sleep*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "count": 16,
+        "seed": 44,
+        "x0": 380,
+        "x1": 1560,
+        "y0": 905,
+        "y1": 1060,
+        "pose": "sleep",
+        "size": 0.55,
+        "type": "horde"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.4,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your eyes slowly get used to it. Rows of gray shapes. On the floor. Between the old *machines*. Twenty. Maybe thirty.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "count": 24,
+        "seed": 44,
+        "x0": 380,
+        "x1": 1560,
+        "y0": 905,
+        "y1": 1060,
+        "pose": "sleep",
+        "size": 0.55,
+        "type": "horde"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.35,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.2
+       ],
+       "pan": [
+        [
+         120,
+         0
+        ],
+        [
+         -120,
+         0
+        ]
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "And one of them is already sitting *up*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "count": 10,
+        "seed": 44,
+        "x0": 380,
+        "x1": 1560,
+        "y0": 905,
+        "y1": 1060,
+        "pose": "sleep",
+        "size": 0.55,
+        "type": "horde"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.4,
+        "type": "rect"
+       },
+       {
+        "x": 1300,
+        "y": 980,
+        "pose": "stand",
+        "scale": 1.3,
+        "facing": "left",
+        "type": "creature"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.3
+       ],
+       "focus": [
+        1300,
+        700
+       ]
+      },
+      "overlay": "AWAKE.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "White eyes. No pupils. Its head turns slowly toward the sound of your *breathing*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1310",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 3.4,
+        "pose": "stand",
+        "facing": "left",
+        "type": "creature"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "It screams. And all of them *wake*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       },
+       {
+        "count": 18,
+        "seed": 46,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 880,
+        "y1": 1040,
+        "pose": "scream",
+        "size": 0.6,
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "You jump back into the *light*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.35,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.32,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pose": "raise",
+        "scale": 1.15,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 960,
+          "t0": 0,
+          "t1": 0.5,
+          "ease": "out"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The hole you made in the roof lets in one long beam of *sunlight*. You stand right in the middle of it.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.4,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.34,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pose": "stand",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      },
+      "overlay": "SUNLIGHT.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "They stop at the edge. They scream. They can't come *in*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.35,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.34,
+        "type": "rect"
+       },
+       {
+        "count": 8,
+        "seed": 48,
+        "x0": 300,
+        "x1": 730,
+        "y0": 900,
+        "y1": 1020,
+        "pose": "scream",
+        "size": 0.75,
+        "facing": "right",
+        "type": "horde"
+       },
+       {
+        "count": 8,
+        "seed": 49,
+        "x0": 1190,
+        "x1": 1650,
+        "y0": 900,
+        "y1": 1020,
+        "pose": "scream",
+        "size": 0.75,
+        "facing": "left",
+        "type": "horde"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pose": "scared",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Long gray fingers reach into the light, and start to *smoke*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "w": 520,
+        "color": "#fff3c4",
+        "opacity": 0.35,
+        "type": "rect"
+       },
+       {
+        "x": 520,
+        "y": 1500,
+        "scale": 3.2,
+        "pose": "walk",
+        "facing": "right",
+        "speed": 1.5,
+        "type": "creature"
+       },
+       {
+        "x": 760,
+        "y": 420,
+        "scale": 1.2,
+        "type": "smoke"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "But the sun is going down. And the light is moving up the *wall*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.4,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.32,
+        "type": "rect",
+        "y0": 0,
+        "h": 1088,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 0,
+          "to": -500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ]
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pose": "scared",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "IT'S MOVING.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "Every minute, your little square of light gets *smaller*. Soon, there won't be any left.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 870,
+        "w": 520,
+        "h": 70,
+        "color": "#fff3c4",
+        "opacity": 0.6,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 0,
+          "to": 200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "w",
+          "from": 520,
+          "to": 160,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "w"
+        ],
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "pose": "crouch",
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "Rule number two. They hear *everything*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#8a6a4c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "RULES",
+         "1. They can't see.",
+         {
+          "t": "2. They hear",
+          "red": true
+         },
+         {
+          "t": "   everything.",
+          "red": true
+         },
+         "3. They can smell you.",
+         "4. Inside before dark."
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        700,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "You throw your water bottle at the far wall, as hard as you *can*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.35,
+        "type": "rect"
+       },
+       {
+        "x0": 780.0,
+        "y0": 0,
+        "w": 360,
+        "h": 60,
+        "color": "#f2b46a",
+        "type": "rect"
+       },
+       {
+        "x0": 800.0,
+        "w": 320,
+        "color": "#fff3c4",
+        "opacity": 0.3,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pose": "point",
+        "facing": "left",
+        "scale": 1.15,
+        "type": "hero"
+       },
+       {
+        "kind": "water",
+        "x": 800,
+        "y": 600,
+        "scale": 1.2,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 860,
+          "to": 120,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 640,
+          "to": 520,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "inout"
+         },
+         {
+          "prop": "rot",
+          "from": 0,
+          "to": -540,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "linear"
+         }
+        ],
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Clang. They turn. They run toward the *sound*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2f2018",
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 220,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 370,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 670,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 820,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 970,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1270,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1420,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1570,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1720,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "x0": 1870,
+        "w": 10,
+        "color": "#1d130e",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 70,
+        "color": "#22170f",
+        "type": "rect"
+       },
+       {
+        "y0": 880,
+        "h": 300,
+        "color": "#43331f",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 780,
+        "w": 250,
+        "h": 110,
+        "rx": 16,
+        "color": "#a88d45",
+        "type": "rect"
+       },
+       {
+        "x0": 110,
+        "y0": 690,
+        "w": 200,
+        "h": 95,
+        "rx": 16,
+        "color": "#b59a50",
+        "type": "rect"
+       },
+       {
+        "x0": 1620,
+        "y0": 790,
+        "w": 260,
+        "h": 100,
+        "rx": 16,
+        "color": "#9c8340",
+        "type": "rect"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.35,
+        "type": "rect"
+       },
+       {
+        "count": 20,
+        "seed": 51,
+        "x0": 500,
+        "x1": 1800,
+        "y0": 880,
+        "y1": 1040,
+        "pose": "run",
+        "size": 0.6,
+        "facing": "left",
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         160,
+         0
+        ]
+       ],
+       "shake": 3
+      },
+      "overlay": "CLANG.",
+      "overlayAt": 0.05
+     }
+    },
+    {
+     "text": "And you run the other way. Through the big doors. Out into the *field*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 640,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "6:14 PM"
+     }
+    },
+    {
+     "text": "Then you look up. The silo hatch is *open*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 640,
+        "h": 460,
+        "color": "#6a5638",
+        "type": "rect"
+       },
+       {
+        "y0": 690,
+        "h": 16,
+        "color": "#6b5a3e",
+        "type": "rect"
+       },
+       {
+        "seed": 52,
+        "color": "#4a3648",
+        "base": 642,
+        "minH": 20,
+        "maxH": 90,
+        "type": "skyline"
+       },
+       {
+        "hatch": true,
+        "hatchX": 960,
+        "type": "silo_top"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "scale": 0.8,
+        "pose": "raise",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 980,
+          "to": 860,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        960,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "And down the wall, head first, like spiders, they come *crawling*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 820,
+        "h": 300,
+        "color": "#7d6a3c",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "color": "#8d8880",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 60,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 330,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 600,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x": 760,
+        "y": -40,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": -80,
+          "to": 380,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 890,
+        "y": 80,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 30,
+          "to": 500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 1020,
+        "y": 200,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 140,
+          "to": 620,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 1150,
+        "y": -40,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": -80,
+          "to": 380,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 1280,
+        "y": 80,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 30,
+          "to": 500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 1.5
+      },
+      "overlay": "THEY'RE OUT.",
+      "overlayAt": 0.5
+     }
+    }
+   ],
+   "tt_hook": "A BARN FULL OF THEM."
+  },
+  {
+   "beats": [
+    {
+     "text": "They're climbing *out*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 820,
+        "h": 300,
+        "color": "#7d6a3c",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "color": "#8d8880",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 60,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 330,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 800,
+        "y0": 600,
+        "h": 18,
+        "color": "#67635b",
+        "type": "rect"
+       },
+       {
+        "x": 760,
+        "y": 200,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 100,
+          "to": 500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 890,
+        "y": 320,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 210,
+          "to": 620,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 1020,
+        "y": 440,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 320,
+          "to": 740,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 1150,
+        "y": 200,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 100,
+          "to": 500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       },
+       {
+        "x": 1280,
+        "y": 320,
+        "rot": 180,
+        "scale": 0.75,
+        "pose": "raise",
+        "color": "#868a92",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 210,
+          "to": 620,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "6:15 PM"
+     },
+     "yt": false
+    },
+    {
+     "text": "Dozens of small gray bodies. They drop into the tall grass, one after another, and they stand up. In the *sun*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 190,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "color": "#7d6a3c",
+        "seed": 9,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1020,
+        "y": 925,
+        "seed": 5,
+        "dead": true,
+        "size": 1.1,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 1.0,
+        "ladder": false,
+        "type": "silo"
+       },
+       {
+        "x": 1250.0,
+        "y": 960,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1303.75,
+        "y": 984,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1357.5,
+        "y": 1008,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1411.25,
+        "y": 972,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1465.0,
+        "y": 996,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1518.75,
+        "y": 960,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1572.5,
+        "y": 984,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1626.25,
+        "y": 1008,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1680.0,
+        "y": 972,
+        "scale": 0.42,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.3
+       ],
+       "focus": [
+        1450,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "No eyes. No noses. No mouths. All of them exactly *the same*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 480,
+        "r": 90,
+        "type": "sun"
+       },
+       {
+        "color": "#6b5a38",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "x": 360.0,
+        "y": 1020,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 660.0,
+        "y": 1044,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 960.0,
+        "y": 1068,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1260.0,
+        "y": 1032,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1560.0,
+        "y": 1056,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "And all of them turn their heads toward you. At the same *time*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "color": "#6b5a38",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "x": 360.0,
+        "y": 1020,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": 18,
+        "type": "daywalker"
+       },
+       {
+        "x": 660.0,
+        "y": 1044,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": 18,
+        "type": "daywalker"
+       },
+       {
+        "x": 960.0,
+        "y": 1068,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": 18,
+        "type": "daywalker"
+       },
+       {
+        "x": 1260.0,
+        "y": 1032,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": 18,
+        "type": "daywalker"
+       },
+       {
+        "x": 1560.0,
+        "y": 1056,
+        "scale": 1.15,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": 18,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.25
+       ],
+       "shake": 1
+      },
+      "overlay": "THEY SEE YOU.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "*Run*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1600,
+        "y": 560,
+        "r": 80,
+        "type": "sun"
+       },
+       {
+        "color": "#a08a4a",
+        "seed": 19,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1400,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "It took you forty minutes to walk here from the bridge. You have *thirty*. Maybe less.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1712",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "hour": 6,
+        "minute": 17,
+        "scale": 2.0,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "30 MINUTES.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Through the yellow fields. Over a broken *fence*. Your lungs are on fire. Your legs are shaking.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 220,
+        "w": 300,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "color": "#b5a455",
+        "seed": 21,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 920,
+        "w": 1600,
+        "type": "fence"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "You look back. They follow you. They don't run. They *walk*. Calm. In one long line.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 600,
+        "r": 80,
+        "type": "sun"
+       },
+       {
+        "color": "#8a7a44",
+        "seed": 23,
+        "type": "field"
+       },
+       {
+        "x": 200.0,
+        "y": 900,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 337.5,
+        "y": 924,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 475.0,
+        "y": 948,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 612.5,
+        "y": 912,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 750.0,
+        "y": 936,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 887.5,
+        "y": 900,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1025.0,
+        "y": 924,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1162.5,
+        "y": 948,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1300.0,
+        "y": 912,
+        "scale": 0.4,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1650,
+        "y": 1000,
+        "pose": "run",
+        "facing": "right",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Like they know exactly where you're *going*. Like they've always known.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "color": "#8a7a44",
+        "seed": 23,
+        "type": "field"
+       },
+       {
+        "x": 420.0,
+        "y": 1040,
+        "scale": 1.0,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 780.0,
+        "y": 1064,
+        "scale": 1.0,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1140.0,
+        "y": 1088,
+        "scale": 1.0,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1500.0,
+        "y": 1052,
+        "scale": 1.0,
+        "pose": "walk",
+        "color": "#868a92",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "tint": [
+       "#3a0a00",
+       0.12
+      ]
+     },
+     "tt": false
+    },
+    {
+     "text": "Six forty-one. The *bridge*. Six minutes until sunset.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1650,
+        "y": 640,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "x": 90,
+        "y": 800,
+        "seed": 8,
+        "type": "tree"
+       },
+       {
+        "x": 1840,
+        "y": 800,
+        "seed": 9,
+        "type": "tree"
+       },
+       {
+        "y0": 900,
+        "type": "river"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "w": 1560,
+        "type": "bridge"
+       },
+       {
+        "x": 300,
+        "y": 790,
+        "scale": 0.6,
+        "pose": "run",
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "6:41 PM"
+     }
+    },
+    {
+     "text": "Behind you, the sun touches the *fields*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "r": 130,
+        "type": "sun"
+       },
+       {
+        "color": "#5a4a2e",
+        "seed": 8,
+        "type": "field"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#3a0a00",
+       0.15
+      ]
+     },
+     "tt": false
+    },
+    {
+     "text": "Half the planks are gone. You step from one to the next. One wrong step, and the river takes *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 780,
+        "type": "river"
+       },
+       {
+        "x0": 40,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 200,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 680,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1160,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1480,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x": 600,
+        "y": 710,
+        "scale": 1.4,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 240,
+          "to": 720,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Halfway across, a plank *cracks*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "y0": 780,
+        "type": "river"
+       },
+       {
+        "x0": 40,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 200,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1160,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1480,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 860,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "anim": [
+         {
+          "prop": "rot",
+          "from": 0,
+          "to": 40,
+          "t0": 0.4,
+          "t1": 0.9,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 0,
+          "to": 300,
+          "t0": 0.5,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x": 920,
+        "y": 710,
+        "scale": 1.4,
+        "pose": "scared",
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "shake": 4
+      },
+      "overlay": "CRACK.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "You fall. At the last second, your hands catch the edge of the *iron*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "y0": 700,
+        "type": "river"
+       },
+       {
+        "y0": 230,
+        "h": 60,
+        "color": "#7a4a34",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1060,
+        "scale": 2.0,
+        "pose": "raise",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 820,
+          "to": 1060,
+          "t0": 0,
+          "t1": 0.4,
+          "ease": "in"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Your legs hang over the brown water. Your fingers *slip*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "y0": 500,
+        "type": "river"
+       },
+       {
+        "y0": -20,
+        "h": 80,
+        "color": "#7a4a34",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 840,
+        "scale": 2.2,
+        "pose": "raise",
+        "loop": {
+         "bob": 5
+        },
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        300
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "One hand lets *go*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "y0": 300,
+        "h": 120,
+        "color": "#7a4a34",
+        "type": "rect"
+       },
+       {
+        "x": 1100,
+        "y": 560,
+        "rot": -70,
+        "scale": 1.1,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 560,
+          "to": 700,
+          "t0": 0.3,
+          "t1": 0.8,
+          "ease": "in"
+         }
+        ],
+        "type": "arm_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      },
+      "overlay": "SLIPPING.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "And a small gray hand grabs your *wrist*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 600,
+        "wound": true,
+        "healed": true,
+        "type": "arm_closeup"
+       },
+       {
+        "x0": 1060,
+        "y0": 440,
+        "w": 120,
+        "h": 320,
+        "rx": 50,
+        "color": "#9ea2a9",
+        "type": "rect"
+       },
+       {
+        "x0": 1060,
+        "y0": 300,
+        "w": 120,
+        "h": 200,
+        "color": "#9ea2a9",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1100,
+        560
+       ]
+      },
+      "overlay": "GRABBED.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "The same wrist that something grabbed on Day sixty-eight. The one with the *scratch*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1f1c",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 544,
+        "wound": true,
+        "healed": true,
+        "scale": 1.3,
+        "type": "arm_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.4
+       ],
+       "focus": [
+        900,
+        544
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "It's small, but it's *strong*. Much stronger than you. It pulls you back up, onto the planks.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "y0": 780,
+        "type": "river"
+       },
+       {
+        "x0": 40,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 200,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 520,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 680,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1160,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1480,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 700,
+        "w": 120,
+        "h": 46,
+        "color": "#8b6c4a",
+        "type": "rect"
+       },
+       {
+        "x": 760,
+        "y": 710,
+        "scale": 1.3,
+        "pose": "raise",
+        "type": "daywalker"
+       },
+       {
+        "x": 1020,
+        "y": 710,
+        "scale": 1.4,
+        "pose": "crouch",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 950,
+          "to": 710,
+          "t0": 0,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The daywalker. It *saved* you.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2b2026",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 4.0,
+        "tilt": 12,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        460
+       ]
+      },
+      "overlay": "IT SAVED YOU.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "Then it lets go, steps back, and just *stands* there. It doesn't follow. It just watches you go.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 90,
+        "y": 800,
+        "seed": 8,
+        "type": "tree"
+       },
+       {
+        "y0": 900,
+        "type": "river"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "w": 1560,
+        "type": "bridge"
+       },
+       {
+        "x": 900,
+        "y": 790,
+        "scale": 0.5,
+        "type": "daywalker"
+       },
+       {
+        "x": 1350,
+        "y": 790,
+        "scale": 0.6,
+        "pose": "walk",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "Behind it, across the fields, the sun is *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "color": "#3a3026",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "x": 640,
+        "y": 930,
+        "scale": 0.9,
+        "type": "barn"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "type": "silo"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "6:47 PM",
+      "tint": [
+       "#0a0b18",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "And from the red barn, you hear the *screaming*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "color": "#2a2620",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "x": 760,
+        "y": 930,
+        "scale": 1.1,
+        "type": "barn"
+       },
+       {
+        "count": 14,
+        "seed": 57,
+        "x0": 500,
+        "x1": 1500,
+        "y0": 900,
+        "y1": 1040,
+        "pose": "run",
+        "size": 0.5,
+        "facing": "right",
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 4
+      },
+      "overlay": "THEY'RE AWAKE.",
+      "overlayAt": 0.4
+     }
+    }
+   ],
+   "tt_hook": "IT GRABBED YOUR WRIST."
+  },
+  {
+   "beats": [
+    {
+     "text": "The sun is gone. And they are *coming*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "color": "#2a2620",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "count": 18,
+        "seed": 58,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 880,
+        "y1": 1040,
+        "pose": "run",
+        "size": 0.55,
+        "facing": "right",
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ],
+       "shake": 3
+      },
+      "label": "6:47 PM"
+     },
+     "yt": false
+    },
+    {
+     "text": "You run the last part of the bridge, jumping over the holes, and you don't look *back*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "y0": 900,
+        "color": "#1f2a33",
+        "type": "river"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "w": 1560,
+        "type": "bridge"
+       },
+       {
+        "x": 1300,
+        "y": 790,
+        "scale": 0.6,
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1000,
+          "to": 1700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "tint": [
+       "#05060c",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "Your car is still where you left it. The doors are not *locked*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 81,
+        "color": "#151b28",
+        "windows": "dark",
+        "type": "skyline"
+       },
+       {
+        "color": "#24262c",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 1000,
+        "y": 965,
+        "type": "car"
+       },
+       {
+        "x": 560,
+        "y": 990,
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 640,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "tint": [
+       "#05060c",
+       0.2
+      ]
+     },
+     "tt": false
+    },
+    {
+     "text": "You open the door. And you *freeze*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14161c",
+        "type": "rect"
+       },
+       {
+        "x": 1060,
+        "y": 1500,
+        "scale": 3.0,
+        "type": "car"
+       },
+       {
+        "x": 420,
+        "y": 1100,
+        "scale": 1.6,
+        "pose": "scared",
+        "facing": "right",
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the driver's seat lies your first *knife*. The one it took from you last night.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1c1e24",
+        "type": "rect"
+       },
+       {
+        "x0": 300,
+        "y0": 160,
+        "w": 1320,
+        "h": 900,
+        "rx": 90,
+        "color": "#4a4f5a",
+        "type": "rect"
+       },
+       {
+        "x0": 380,
+        "y0": 520,
+        "w": 1160,
+        "h": 40,
+        "color": "#3c4049",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 3.4,
+        "rot": -12,
+        "type": "knife"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      },
+      "overlay": "YOUR KNIFE.",
+      "overlayAt": 0.45
+     }
+    },
+    {
+     "text": "It was here. Before you. It *knew* you would make it back.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14161c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 3.6,
+        "tilt": -14,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "tint": [
+       "#05060c",
+       0.3
+      ]
+     },
+     "tt": false
+    },
+    {
+     "text": "Behind you, on the bridge, the first *shapes*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "y0": 900,
+        "color": "#1f2a33",
+        "type": "river"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "w": 1560,
+        "type": "bridge"
+       },
+       {
+        "count": 10,
+        "seed": 60,
+        "x0": 300,
+        "x1": 1000,
+        "y0": 770,
+        "y1": 800,
+        "size": 0.4,
+        "pose": "run",
+        "facing": "right",
+        "type": "horde"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "tint": [
+       "#05060c",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "You start the car. It makes no *sound*. Headlights off. You drive.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 82,
+        "color": "#121722",
+        "windows": "dark",
+        "type": "skyline"
+       },
+       {
+        "color": "#1c1d22",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 965,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1500,
+          "t0": 0.2,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "tint": [
+       "#05060c",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "For the first time since Day sixty-eight, you are outside after *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 7,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "type": "moon"
+       },
+       {
+        "seed": 84,
+        "color": "#121722",
+        "windows": "dark",
+        "type": "skyline"
+       },
+       {
+        "color": "#1c1d22",
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 965,
+        "scale": 0.7,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 400,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "label": "7:02 PM"
+     },
+     "tt": false
+    },
+    {
+     "text": "Shapes on every corner. You drive slowly, and you don't *breathe*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 86,
+        "color": "#121722",
+        "windows": "dark",
+        "type": "skyline"
+       },
+       {
+        "color": "#1c1d22",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "count": 10,
+        "seed": 61,
+        "x0": 100,
+        "x1": 700,
+        "y0": 880,
+        "y1": 960,
+        "size": 0.5,
+        "pose": "walk",
+        "type": "horde"
+       },
+       {
+        "count": 8,
+        "seed": 62,
+        "x0": 1300,
+        "x1": 1850,
+        "y0": 880,
+        "y1": 960,
+        "size": 0.5,
+        "pose": "walk",
+        "type": "horde"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 0.8,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 860,
+          "to": 1060,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "tint": [
+       "#05060c",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "Rule number four. Always be inside before the sun goes down. You *broke* it.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#8a6a4c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "RULES",
+         "1. They can't see.",
+         "2. They hear everything.",
+         "3. They can smell you.",
+         {
+          "t": "4. Always be inside",
+          "red": true
+         },
+         {
+          "t": "before the sun goes down.",
+          "red": true
+         }
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        700,
+        640
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "Seven thirty-one. Your *building*. Dark and quiet, the way you left it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#283044",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": false,
+        "ladderTo": 270,
+        "dark": true,
+        "litTop": false,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 420,
+        "y": 975,
+        "scale": 0.6,
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "7:31 PM"
+     }
+    },
+    {
+     "text": "Through the lobby. Through the gap in the furniture wall. Past every *trap*.",
+     "scene": {
+      "elements": [
+       {
+        "floorNumber": "8",
+        "dark": true,
+        "type": "stairwell"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "w": 900,
+        "type": "barricade"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pose": "walk",
+        "flashlight": true,
+        "item": "flashlight",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "Ten floors. Steel door. *Locked*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 160,
+        "w": 520,
+        "h": 800,
+        "color": "#5a606b",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 160,
+        "w": 520,
+        "h": 800,
+        "color": "#000",
+        "opacity": 0.0,
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "y0": 360,
+        "w": 70,
+        "h": 34,
+        "rx": 6,
+        "color": "#c9ccd2",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "y0": 560,
+        "w": 70,
+        "h": 34,
+        "rx": 6,
+        "color": "#c9ccd2",
+        "type": "rect"
+       },
+       {
+        "x0": 1120,
+        "y0": 760,
+        "w": 70,
+        "h": 34,
+        "rx": 6,
+        "color": "#c9ccd2",
+        "type": "rect"
+       },
+       {
+        "y0": 960,
+        "h": 200,
+        "color": "#3a3d44",
+        "type": "rect"
+       },
+       {
+        "x": 520,
+        "y": 990,
+        "pose": "hold",
+        "facing": "right",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "FLOOR 10",
+      "overlay": "LOCKED.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "You sit on the floor, and for a long time, you only *breathe*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": true,
+        "items": [
+         "rug",
+         "shelf",
+         "lamp"
+        ],
+        "type": "room",
+        "windowSky": "#0b1020"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "pose": "sit",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "Then the radio comes *alive*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 1
+      },
+      "overlay": "KSSHHH.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "\"You see now. It will not let you *fall*.\"",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0b0a0e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1560,
+        "scale": 2.7,
+        "type": "talker"
+       },
+       {
+        "x": 260,
+        "y": 900,
+        "scale": 1.2,
+        "type": "radio_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "\"YOU SEE NOW.\""
+     }
+    },
+    {
+     "text": "\"You are too important. Eat. Drink. Sleep. We need you *strong*.\"",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0b0a0e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 2060,
+        "scale": 4.0,
+        "type": "talker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"When they are ready, we will come for *you*.\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "black",
+        "type": "sky"
+       },
+       {
+        "color": "#14161b",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 2.4,
+        "type": "radio_glow"
+       },
+       {
+        "color": "#5a0a00",
+        "opacity": 0.15,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "You open your notebook, and you write rule number *six*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 6,
+        "dark": true,
+        "items": [
+         "table",
+         "lamp"
+        ],
+        "type": "room",
+        "windowSky": "#0b1020"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "pose": "sit",
+        "item": "flashlight",
+        "scale": 1.15,
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.25
+       ],
+       "focus": [
+        900,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "They need me *alive*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#8a6a4c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "RULES",
+         "1. They can't see.",
+         "2. They hear everything.",
+         "3. They can smell you.",
+         "4. Inside before dark.",
+         "5. The sun doesn't",
+         "   protect you anymore.",
+         {
+          "t": "6. They need me",
+          "red": true
+         },
+         {
+          "t": "   alive.",
+          "red": true
+         }
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        1250,
+        520
+       ]
+      },
+      "overlay": "RULE SIX.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Then you go to the back window, and you switch on the *flashlight*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "sky": "#05070c",
+        "wall": "#1c1e25",
+        "beam": true,
+        "type": "window_closeup"
+       },
+       {
+        "x": 620,
+        "y": 1080,
+        "scale": 1.7,
+        "facing": "right",
+        "type": "hero"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     },
+     "tt": false
+    },
+    {
+     "text": "On the roof of the parking garage, small gray figures stand in the moonlight. Not one. *Twelve*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "type": "stars"
+       },
+       {
+        "x": 1600,
+        "y": 170,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 1200,
+        "w": 1700,
+        "h": 420,
+        "type": "garage"
+       },
+       {
+        "x0": 380,
+        "y0": 100,
+        "w": 1160,
+        "h": 664,
+        "color": "#fff6c8",
+        "opacity": 0.1,
+        "type": "rect"
+       },
+       {
+        "x": 330.0,
+        "y": 760,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 444.54545454545456,
+        "y": 784,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 559.0909090909091,
+        "y": 808,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 673.6363636363636,
+        "y": 772,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 788.1818181818182,
+        "y": 796,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 902.7272727272727,
+        "y": 760,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1017.2727272727273,
+        "y": 784,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1131.818181818182,
+        "y": 808,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1246.3636363636365,
+        "y": 772,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1360.909090909091,
+        "y": 796,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1475.4545454545455,
+        "y": 760,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1590.0,
+        "y": 784,
+        "scale": 0.62,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "TWELVE.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "And all of them are looking up at *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "w": 2100,
+        "h": 460,
+        "type": "garage"
+       },
+       {
+        "x": 420.0,
+        "y": 860,
+        "scale": 1.1,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": -24,
+        "type": "daywalker"
+       },
+       {
+        "x": 690.0,
+        "y": 884,
+        "scale": 1.1,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": -24,
+        "type": "daywalker"
+       },
+       {
+        "x": 960.0,
+        "y": 908,
+        "scale": 1.1,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": -24,
+        "type": "daywalker"
+       },
+       {
+        "x": 1230.0,
+        "y": 872,
+        "scale": 1.1,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": -24,
+        "type": "daywalker"
+       },
+       {
+        "x": 1500.0,
+        "y": 896,
+        "scale": 1.1,
+        "pose": "stand",
+        "color": "#868a92",
+        "tilt": -24,
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        600
+       ],
+       "shake": 1
+      },
+      "tint": [
+       "#05060c",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "Episode nine is coming. Follow so you don't miss it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "color": "#283044",
+        "maxH": 360,
+        "type": "skyline"
+       },
+       {
+        "x": 820,
+        "ladder": false,
+        "ladderTo": 270,
+        "dark": true,
+        "litTop": true,
+        "type": "block"
+       },
+       {
+        "x": 1330,
+        "h": 270,
+        "type": "garage"
+       },
+       {
+        "color": "#3f4048",
+        "type": "ground"
+       },
+       {
+        "x": 1180.0,
+        "y": 635,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1207.2727272727273,
+        "y": 659,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1234.5454545454545,
+        "y": 683,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1261.8181818181818,
+        "y": 647,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1289.090909090909,
+        "y": 671,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1316.3636363636365,
+        "y": 635,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1343.6363636363635,
+        "y": 659,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1370.909090909091,
+        "y": 683,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1398.1818181818182,
+        "y": 647,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1425.4545454545455,
+        "y": 671,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1452.7272727272727,
+        "y": 635,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       },
+       {
+        "x": 1480.0,
+        "y": 659,
+        "scale": 0.14,
+        "pose": "stand",
+        "color": "#868a92",
+        "type": "daywalker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     },
+     "pause": 0.3
+    }
+   ],
+   "tt_hook": "THEY FOLLOWED YOU HOME."
+  }
+ ],
+ "posts": {
+  "instagram": [
+   "Fifty-two minutes until sunset ⏳\n\nYou're stuck on top of a silo, and below you hundreds of sacs are waking up. The only way down is an old rusty pipe… held to the wall by a few loose bolts. 🔩\n\nWould you have slid down that pipe? 👇\n\nPart 2 is on my page. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 8 · Part 1\n\n#zombie #survival #animation #storytime #thesilentcity",
+   "You fell into the wrong barn 🌾\n\nNo windows. No light. Rows of gray shapes sleeping on the floor. And one of them is already sitting up. ☀️\n\nHow would you get out? 👇\n\nPart 3 is on my page. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 8 · Part 2\n\n#zombie #survival #animation #storytime #thesilentcity",
+   "They walk in the sun 👣\n\nDozens of small gray bodies climb out of the silo and follow you to the bridge. Then a plank breaks… and something grabs your wrist. 🌉\n\nWhy would it save you? 👇\n\nPart 4 is on my page. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 8 · Part 3\n\n#zombie #survival #animation #storytime #thesilentcity",
+   "Rule number six 📓\n\nYou made it home after dark for the first time. The radio tells you why they let you live. And on the garage roof, they are waiting. 🌙\n\nWhat does rule six mean for you? 👇\n\nEpisode 9 is coming. Follow so you don't miss it.\n\n🎬 The Silent City – Ep 8 · Part 4\n\n#zombie #survival #animation #storytime #thesilentcity"
+  ],
+  "tiktok": [
+   {
+    "text": "Fifty-two minutes until sunset ⏳ Ep 8 · Part 1 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 8 · Part 1"
+   },
+   {
+    "text": "You fell into a barn full of them 🌾 Ep 8 · Part 2 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 8 · Part 2"
+   },
+   {
+    "text": "Something grabbed your wrist 🌉 Ep 8 · Part 3 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 8 · Part 3"
+   },
+   {
+    "text": "They followed you home 🌙 Ep 8 · Part 4 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity",
+    "title": "The Silent City – Ep 8 · Part 4"
+   }
+  ]
+ }
+}
