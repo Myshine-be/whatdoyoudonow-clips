@@ -24,7 +24,8 @@ END_CARD = 7.0
 MAX_MB = 95
 
 
-def build_ass(path, ep, title, caps, total, has_next=True):
+def build_ass(path, ep, title, caps, total, has_next=True, series=None):
+    sr = series or {}
     Y = "&H0042C8F5"
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -46,20 +47,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     T = be.ass_time
     ev = [
-        f"Dialogue: 2,{T(0.2)},{T(4.2)},Series,,0,0,0,,{{\\pos(960,330)\\fad(250,400)}}THE SILENT CITY",
-        f"Dialogue: 2,{T(0.2)},{T(4.2)},Ep,,0,0,0,,{{\\pos(960,450)\\fad(250,400)}}EPISODE {ep}",
+        f"Dialogue: 2,{T(0.2)},{T(4.2)},Series,,0,0,0,,{{\\pos(960,330)\\fad(250,400)}}{sr.get('name', 'THE SILENT CITY')}",
+        f"Dialogue: 2,{T(0.2)},{T(4.2)},Ep,,0,0,0,,{{\\pos(960,450)\\fad(250,400)}}{sr.get('label', f'EPISODE {ep}')}",
         f"Dialogue: 2,{T(0.2)},{T(4.2)},Sub,,0,0,0,,{{\\pos(960,575)\\fad(250,400)}}{title.upper()}",
     ]
     for c in caps:
         ev.append(f"Dialogue: 3,{T(c['s'])},{T(c['e'])},Cap,,0,0,0,,{{\\pos(960,985)\\fad(40,0)}}{c['text']}")
     e0 = total - END_CARD
-    nxt = f"EPISODE {ep + 1} IS COMING" if has_next else "THE END"
+    nxt = sr.get("end") or (f"EPISODE {ep + 1} IS COMING" if has_next else "THE END")
     ev.append(f"Dialogue: 4,{T(e0 + .2)},{T(total)},End,,0,0,0,,{{\\pos(960,470)\\fad(300,0)}}{nxt}")
-    ev.append(f"Dialogue: 4,{T(e0 + .6)},{T(total)},End2,,0,0,0,,{{\\pos(960,610)\\fad(300,0)}}SUBSCRIBE SO YOU DON'T MISS IT")
+    ev.append(f"Dialogue: 4,{T(e0 + .6)},{T(total)},End2,,0,0,0,,{{\\pos(960,610)\\fad(300,0)}}{sr.get('end2', "SUBSCRIBE SO YOU DON'T MISS IT")}")
     open(path, "w").write(head + "\n".join(ev) + "\n")
 
 
-def make_thumb(ep, scene, text, out_jpg, t=0.6):
+def make_thumb(ep, scene, text, out_jpg, t=0.6, badge=None):
     tmp = tempfile.mkdtemp()
     png = os.path.join(tmp, "s.png")
     from playwright.sync_api import sync_playwright
@@ -86,7 +87,7 @@ Style: B,Anton,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,2,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    ev = [f"Dialogue: 1,0:00:00.00,0:00:01.00,B,,0,0,0,,{{\\pos(70,60)\\3c&H1A1AC8&}}EPISODE {ep}"]
+    ev = [f"Dialogue: 1,0:00:00.00,0:00:01.00,B,,0,0,0,,{{\\pos(70,60)\\3c&H1A1AC8&}}{badge or f'EPISODE {ep}'}"]
     y = 1020 - (len(lines) - 1) * 235
     for i, l in enumerate(lines):
         ev.append(f"Dialogue: 1,0:00:00.00,0:00:01.00,{'T' if i == len(lines) - 1 else 'W'},,0,0,0,,{{\\pos(70,{y + i * 235})}}{l}")
@@ -104,11 +105,13 @@ def main():
     ap.add_argument("--thumb-only", action="store_true")
     a = ap.parse_args()
     epd = json.load(open(a.episode_json)); ep = epd["episode"]; yt = epd["youtube"]
-    work = os.path.join(tempfile.gettempdir(), f"wdydn_ep{ep}"); os.makedirs(work, exist_ok=True); os.makedirs(a.out, exist_ok=True)
-    out_mp4 = os.path.join(a.out, f"The_Silent_City_Ep{ep}_Full.mp4")
-    out_jpg = os.path.join(a.out, f"The_Silent_City_Ep{ep}_Thumb.jpg")
+    work = os.path.join(tempfile.gettempdir(), f"wdydn_{epd['series']['file']}" if epd.get("series") else f"wdydn_ep{ep}"); os.makedirs(work, exist_ok=True); os.makedirs(a.out, exist_ok=True)
+    sr = epd.get("series")  # optional: other series (stories/), see stories/STORIES.md
+    pre = sr["file"] if sr else f"The_Silent_City_Ep{ep}"
+    out_mp4 = os.path.join(a.out, f"{pre}_Full.mp4")
+    out_jpg = os.path.join(a.out, f"{pre}_Thumb.jpg")
     th = yt["thumb"]
-    make_thumb(ep, epd["parts"][th["part"] - 1]["beats"][th["beat"]]["scene"], th["text"], out_jpg, th.get("t", 0.6))
+    make_thumb(ep, epd["parts"][th["part"] - 1]["beats"][th["beat"]]["scene"], th["text"], out_jpg, th.get("t", 0.6), (sr or {}).get("badge"))
     print(json.dumps({"thumb": out_jpg}), flush=True)
     if a.thumb_only:
         return
@@ -156,7 +159,7 @@ def main():
         panel_render.render_beats(rbeats, panel, fps=be.FPS, quality=85 if a.fast else 92, landscape=True)
         open(sigf, "w").write(sig)
     ass = os.path.join(work, "yt.ass")
-    build_ass(ass, ep, epd.get("title", ""), caps, total)
+    build_ass(ass, ep, epd.get("title", ""), caps, total, series=sr)
     # bitrate budget so the file stays under MAX_MB (GitHub 100 MB limit)
     vbr = int(min(6000, (MAX_MB * 8 * 1024 / total) - 160))
     vf = f"ass={ass}:fontsdir={os.path.join(HERE, 'fonts')}"
