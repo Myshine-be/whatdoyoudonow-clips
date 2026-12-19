@@ -67,6 +67,12 @@ def build(epjson, part, out, mode="short"):
         if caps[i + 1]["s"] - caps[i]["e"] < .5: caps[i]["e"] = caps[i + 1]["s"]
     END = 1.8
     rb.append({"scene": rb[-1]["scene"], "dur": END, "t0": t}); total = t + END
+    # in-panel overlay/label text that the 4:5 crop would cut in half is dropped (lesson 19/12: "HING." / "PM" visible)
+    for b in rb:
+        cx = focus_x(b["scene"]); sc = dict(b["scene"])
+        if sc.get("label") and cx > 40: sc["label"] = None
+        if sc.get("overlay") and not (396 <= cx <= 660): sc["overlay"] = None
+        b["scene"] = sc
 
     wav = os.path.join(work, f"p{part}_{mode}.wav"); ins, fl = [], []
     for k, (m, d) in enumerate(audio):

@@ -3919,7 +3919,30 @@
      },
      "pause": 0.3
     }
-   ]
+   ],
+   "tt_hook": "THREE LIGHTS. THREE NESTS.",
+   "tt2": {
+    "hook": "THREE LIGHTS. THREE NESTS.",
+    "tag": "YOU ARE THE LAST ONE ALIVE",
+    "beats": [
+     {
+      "from": 18,
+      "text": "The sun goes down. And across the city, three lights start to *blink*."
+     },
+     {
+      "from": 6,
+      "text": "You're the last person alive on Earth. And the sun doesn't *protect* you anymore."
+     },
+     8,
+     10,
+     14,
+     17,
+     20,
+     21,
+     22,
+     23
+    ]
+   }
   }
  ],
  "posts": {
