@@ -1,7 +1,23 @@
 {
-  "rotation": ["reborn-as-nobody", "could-you-survive", "the-neighbor", "100-days-on-mars"],
-  "next_series": "reborn-as-nobody",
-  "next_n": 1,
+  "rotation": [
+    "reborn-as-nobody",
+    "could-you-survive",
+    "the-neighbor",
+    "100-days-on-mars"
+  ],
+  "next_series": "could-you-survive",
+  "next_n": 2,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
-  "done": []
+  "done": [
+    {
+      "n": 1,
+      "series": "reborn-as-nobody",
+      "slug": "001-the-plague-year",
+      "title": "The Plague Year",
+      "premise": "Die today, wake up in 1347 as Will, a stable boy in an English village near the Dorset coast; save the lord's son, quarantine against the Black Death, mob calls you a witch; twist: an old monk from the future let the plague happen on purpose.",
+      "file": "Story_001_The_Plague_Year",
+      "scheduled": "2026-12-20 01:00 Europe/Brussels",
+      "post_id": 475476368
+    }
+  ]
 }
