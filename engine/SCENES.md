@@ -44,3 +44,15 @@ Easiest: copy `episodes/ep06/make.py` and use its helpers (`S`, `E`, `mv`, `B`, 
 ## Adding assets
 Add a function in renderer.js, register it in `ASSETS`, keep the flat style: `#1d1f24` outlines (3–4px), flat fills, no gradients except glows.
 Always run `python3 engine/qc.py episodes/epNN/episode.json /tmp/qc` and look at every sheet before building.
+
+## Stories assets (stories/ — added for the nightly STORIES run; Silent City assets unchanged)
+- `person` — villager of any era (feet at x/y like `hero`). Props: `tunic`, `legs`, `hair`, `skin`, `hat` none|hood|coif|crown|monk|helmet|cap|straw (`hoodColor`, `capColor`), `dress`, `beard` (`beardColor`), `longHair`, `cape` (colour), `belt`, `sick` (pale + spots), `bound` (rope), `shock`, `angry`, `shout`, `smile`, `eyesClosed`, `facing`, `item` (handheld: torch|pole|sword|staff|bowl|cloth|candle|rat|cloak|soap|scroll|bucket|phone).
+  Poses: stand|walk|run|scared|point|hold|raise|cheer|cough|crouch|kneel|sit|lie. Close-up: scale 2.7–2.9, y≈1480.
+- `crowd` (full frame) — many random villagers: count, seed, x0, x1, y0, y1, size, pose, facing, item + itemShare, angry, shout, smile.
+- `cottage` (thatched medieval house: seed, w, h, wall, thatch, door open|boarded, lit, dark, smoke, mark) · `church` (stone church + bell tower; bell:true swings) · `manor` (lord's stone hall + tower + banner; lit)
+- `well` · `cauldron` (fire:false, steam:false, liquid) · `rat` / `rats` (count, x0, x1, size) · `fleas` (w, h, count) · `cart` (handcart; cloak, load, moving)
+- `ship` (medieval cog; sail, cross, flag) · `sea` (full frame; **top** = waterline) · `hills` (full frame; **top** = horizon, color) · `palisade` (w, open 0..1 — animate with animProps:["open"])
+- `hut_in` (full frame peasant hut interior: wall, hearth/hearthX, fire, bed, window/windowX/windowSky, items table|herbs, dark) · `hall_in` (great hall: color, banners [x…], banner, throne/throneX, table)
+- `wound_closeup` (infected | bandage) · `hands_wash` (soap) · `hill_barn` (burning) · `crosses` (graves: count, dx) · `parchment` (lines [str | {t, red}], size, lh, tilt)
+- NOTE: full-frame assets are translated by x/y — never pass `y` to `field`, `hills`, `sea`, `crowd`; use their own props (`top`, `y0`).
+- Example: `stories/001-the-plague-year/make.py` (helpers `village`, `square`, `stable`, `manor_ext`, `hall`, `chamber`, `kitchen`, `coast`, `hill`, `church_in`, `night_village`, cast presets).

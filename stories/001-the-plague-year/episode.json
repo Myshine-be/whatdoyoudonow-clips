@@ -1,0 +1,6949 @@
+{
+ "episode": 1,
+ "title": "The Plague Year",
+ "series": {
+  "name": "REBORN AS NOBODY",
+  "label": "YEAR 1347",
+  "file": "Story_001_The_Plague_Year",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "REBORN AS NOBODY"
+ },
+ "youtube": {
+  "title": "I Woke Up in 1347 and I Knew the Black Death Was Coming | Reborn as Nobody",
+  "description": "You die in the present day, and wake up in 1347 as a stable boy in a small English village. Nobody listens to you. But you know what's coming next summer: the Black Death. With boiled water, clean hands and forty days of quarantine, you try to save a village that calls you a witch.\n\nWhat's the first thing YOU would do if you woke up in 1347? Tell me in the comments 👇\n\nReborn as Nobody: you die today and wake up as a nobody in another era, with everything you know now. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "reborn as nobody",
+   "black death",
+   "1347",
+   "animated story",
+   "what would you do",
+   "time travel story",
+   "medieval",
+   "plague",
+   "storytime",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 3,
+   "beat": 26,
+   "t": 0.6,
+   "text": "I KNEW THE FUTURE"
+  }
+ },
+ "summary": "You die in a car accident and wake up in 1347 as Will, a stable boy in an English village a day's walk from the sea. You know the Black Death arrives next summer. Nobody listens until you save the lord's son Edmund from an infected wound (boiled water, clean linen, honey). The lord lets you organise rat control and a forty-day quarantine in the hill barn. Summer 1348: a coughing merchant with a red cloak is quarantined, dies, the barn is burned. Neighbouring villages die; yours doesn't. Father Osric accuses you of sending the plague; when little Maud gets a fever, a mob tries to hang you. You reveal she took the merchant's red cloak; fleas in the wool. Edmund cuts you down. Years later you are Edmund's steward. Twist: an old monk from the future says he let the plague happen on purpose, because changing who survives may erase you both; your hands flicker.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "You just woke up in the year thirteen forty-seven. And you know the *plague* is coming.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 380,
+        "color": "#d8dde0",
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "type": "sea"
+       },
+       {
+        "x": 1180,
+        "y": 800,
+        "scale": 0.75,
+        "type": "ship"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.45,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1180,
+        640
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "One second ago, you were crossing a street, staring at your *phone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 5,
+        "color": "#2a3040",
+        "windows": "lit",
+        "type": "skyline"
+       },
+       {
+        "color": "#3a3b45",
+        "markings": true,
+        "type": "ground"
+       },
+       {
+        "x": 900,
+        "pose": "walk",
+        "scale": 1.15,
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 760,
+          "to": 960,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "hero"
+       },
+       {
+        "x": 1700,
+        "y": 960,
+        "headlights": true,
+        "facing": "left",
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1900,
+          "to": 1350,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "car"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "A horn. Two headlights. And then… *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#fffbe8",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 1,
+          "to": 0,
+          "t0": 0.25,
+          "t1": 0.9,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "color": "#000000",
+        "opacity": 0,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.0
+       ],
+       "shake": 6
+      },
+      "overlay": "NOTHING.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "Now you're lying in wet *straw*. It smells like horses.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 8,
+        "wall": "#7a6448",
+        "hearth": false,
+        "windowX": 1500,
+        "windowSky": "#cfe2ea",
+        "dark": false,
+        "type": "hut_in"
+       },
+       {
+        "x0": 60,
+        "y0": 760,
+        "w": 300,
+        "h": 130,
+        "rx": 18,
+        "color": "#c2a35e",
+        "type": "rect"
+       },
+       {
+        "x0": 120,
+        "y0": 680,
+        "w": 220,
+        "h": 90,
+        "rx": 18,
+        "color": "#cdb06a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 780,
+        "w": 260,
+        "h": 110,
+        "rx": 18,
+        "color": "#b99a52",
+        "type": "rect"
+       },
+       {
+        "x": 1100,
+        "y": 905,
+        "scale": 1.1,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        800
+       ]
+      },
+      "label": "YEAR 1347"
+     }
+    },
+    {
+     "text": "Your hands are smaller. Rougher. Covered in *dirt*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 8,
+        "wall": "#7a6448",
+        "hearth": false,
+        "windowX": 1500,
+        "windowSky": "#cfe2ea",
+        "dark": false,
+        "type": "hut_in"
+       },
+       {
+        "x0": 60,
+        "y0": 760,
+        "w": 300,
+        "h": 130,
+        "rx": 18,
+        "color": "#c2a35e",
+        "type": "rect"
+       },
+       {
+        "x0": 120,
+        "y0": 680,
+        "w": 220,
+        "h": 90,
+        "rx": 18,
+        "color": "#cdb06a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 780,
+        "w": 260,
+        "h": 110,
+        "rx": 18,
+        "color": "#b99a52",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1420,
+        "scale": 2.7,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "hold",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "A woman in a gray headscarf kicks your foot. Get up, Will. The horses won't feed *themselves*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 8,
+        "wall": "#7a6448",
+        "hearth": false,
+        "windowX": 1500,
+        "windowSky": "#cfe2ea",
+        "dark": false,
+        "type": "hut_in"
+       },
+       {
+        "x0": 60,
+        "y0": 760,
+        "w": 300,
+        "h": 130,
+        "rx": 18,
+        "color": "#c2a35e",
+        "type": "rect"
+       },
+       {
+        "x0": 120,
+        "y0": 680,
+        "w": 220,
+        "h": 90,
+        "rx": 18,
+        "color": "#cdb06a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 780,
+        "w": 260,
+        "h": 110,
+        "rx": 18,
+        "color": "#b99a52",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 905,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 905,
+        "scale": 1.2,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6f6a60",
+        "facing": "left",
+        "pose": "point",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Will. That's you now. A stable boy. No family. No money. *Nobody*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "x": 1250,
+        "y": 960,
+        "scale": 1.3,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "stand",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "overlay": "NOBODY.",
+      "overlayAt": 0.7
+     }
+    },
+    {
+     "text": "You walk outside, and the whole world is *wrong*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 1,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 1,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 560,
+        "y": 960,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 480,
+          "to": 640,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mud roads. Straw roofs. A stone church. No wires. No engines. No *sound*, except chickens.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 3,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 9,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 1500,
+        "y": 905,
+        "seed": 2,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "count": 5,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 300,
+        "x1": 1700,
+        "seed": 3,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.12
+       ],
+       "pan": [
+        [
+         120,
+         0
+        ],
+        [
+         -120,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "Outside the church, the priest reads the date out loud. The year of our Lord, thirteen forty-*seven*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "type": "field"
+       },
+       {
+        "x": 1150,
+        "y": 925,
+        "scale": 1.05,
+        "type": "church"
+       },
+       {
+        "x": 620,
+        "y": 940,
+        "scale": 1.15,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "item": "scroll",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "count": 6,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 500,
+        "seed": 8,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        700,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your stomach drops. Because you *know* this year.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#5d6e44",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 5,
+        "type": "field"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 5,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 2,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 1500,
+        "y": 905,
+        "seed": 8,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 3.0,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "tint": [
+       "#1a1a2a",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "You remember a history class. A map of Europe, slowly turning *black*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "THE BLACK DEATH",
+         {
+          "t": "1347 – 1351",
+          "red": true
+         }
+        ],
+        "size": 110,
+        "lh": 170,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "tint": [
+       "#000",
+       0.15
+      ]
+     }
+    },
+    {
+     "text": "Next summer, a ship will bring the Black Death to the south coast of *England*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 380,
+        "color": "#d8dde0",
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "type": "sea"
+       },
+       {
+        "x": 1180,
+        "y": 800,
+        "scale": 0.75,
+        "type": "ship"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1180,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "And this little village is a day's walk from the *sea*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "color": "#4f7a96",
+        "type": "sea"
+       },
+       {
+        "top": 800,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 500,
+        "y": 980,
+        "seed": 2,
+        "scale": 0.6,
+        "type": "cottage"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "seed": 6,
+        "scale": 0.55,
+        "type": "cottage"
+       },
+       {
+        "x": 1250,
+        "y": 985,
+        "scale": 0.5,
+        "type": "church"
+       },
+       {
+        "x": 1500,
+        "y": 650,
+        "scale": 0.25,
+        "type": "ship"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "It will kill about one in three people in Europe. Maybe *more*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 800,
+        "color": "#4f5c38",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "count": 14,
+        "dx": 110,
+        "seed": 4,
+        "type": "crosses"
+       },
+       {
+        "x": 900,
+        "y": 1040,
+        "count": 12,
+        "dx": 140,
+        "seed": 9,
+        "scale": 1.3,
+        "type": "crosses"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "tint": [
+       "#2a0a0a",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "But you know something nobody here knows. The sickness rides on *fleas*. And the fleas ride on *rats*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c20",
+        "type": "rect"
+       },
+       {
+        "y0": 820,
+        "h": 300,
+        "color": "#2a2018",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "count": 7,
+        "x0": -700,
+        "x1": 700,
+        "size": 0.9,
+        "seed": 3,
+        "type": "rats"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "w": 700,
+        "h": 240,
+        "count": 40,
+        "type": "fleas"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you try to warn them.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "count": 8,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 250,
+        "x1": 750,
+        "seed": 21,
+        "facing": "right",
+        "type": "crowd"
+       },
+       {
+        "count": 4,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 1450,
+        "x1": 1750,
+        "seed": 22,
+        "facing": "left",
+        "type": "crowd"
+       },
+       {
+        "x": 1200,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "raise",
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Kill the rats. Cover the grain. Wash your hands. Boil your *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "count": 8,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 250,
+        "x1": 750,
+        "seed": 21,
+        "facing": "right",
+        "type": "crowd"
+       },
+       {
+        "count": 4,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 1450,
+        "x1": 1750,
+        "seed": 22,
+        "facing": "left",
+        "type": "crowd"
+       },
+       {
+        "x": 1200,
+        "y": 930,
+        "scale": 1.3,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "point",
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.25
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "They *laugh*. The reeve, the man who runs the village for the lord, slaps you across the face.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 8,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 8,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 3,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "count": 6,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 1100,
+        "x1": 1750,
+        "seed": 5,
+        "smile": true,
+        "type": "crowd"
+       },
+       {
+        "x": 620,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 820,
+        "y": 930,
+        "scale": 1.25,
+        "tunic": "#7a4a3a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "angry": true,
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Fleas don't kill men, boy. God *does*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 1300,
+        "y": 1100,
+        "scale": 1.4,
+        "type": "church"
+       },
+       {
+        "x": 860,
+        "y": 1500,
+        "scale": 2.8,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        860,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Days pass. And nobody listens to a stable *boy*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 8,
+        "wall": "#7a6448",
+        "hearth": false,
+        "windowX": 1500,
+        "windowSky": "#cfe2ea",
+        "dark": false,
+        "type": "hut_in"
+       },
+       {
+        "x0": 60,
+        "y0": 760,
+        "w": 300,
+        "h": 130,
+        "rx": 18,
+        "color": "#c2a35e",
+        "type": "rect"
+       },
+       {
+        "x0": 120,
+        "y0": 680,
+        "w": 220,
+        "h": 90,
+        "rx": 18,
+        "color": "#cdb06a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 780,
+        "w": 260,
+        "h": 110,
+        "rx": 18,
+        "color": "#b99a52",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 905,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "color": "#3a1a0a",
+        "opacity": 0.15,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "YEAR 1347",
+      "tint": [
+       "#2a1a0a",
+       0.18
+      ]
+     }
+    },
+    {
+     "text": "You scratch the months into the stable wall. Nine left. Eight. *Seven*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#7a6448",
+        "type": "rect"
+       },
+       {
+        "x0": 300,
+        "y0": 0,
+        "w": 40,
+        "h": 1088,
+        "color": "#4a3826",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 770,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 840,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 910,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 980,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 660,
+        "y0": 480,
+        "w": 380,
+        "h": 14,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 1100,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 1170,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       },
+       {
+        "x0": 1240,
+        "y0": 380,
+        "w": 14,
+        "h": 240,
+        "rx": 6,
+        "color": "#3a2a1c",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, one night, someone pounds on the stable *door*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 8,
+        "wall": "#7a6448",
+        "hearth": false,
+        "windowX": 1500,
+        "windowSky": "#2a3048",
+        "dark": true,
+        "type": "hut_in"
+       },
+       {
+        "x0": 60,
+        "y0": 760,
+        "w": 300,
+        "h": 130,
+        "rx": 18,
+        "color": "#c2a35e",
+        "type": "rect"
+       },
+       {
+        "x0": 120,
+        "y0": 680,
+        "w": 220,
+        "h": 90,
+        "rx": 18,
+        "color": "#cdb06a",
+        "type": "rect"
+       },
+       {
+        "x0": 1640,
+        "y0": 780,
+        "w": 260,
+        "h": 110,
+        "rx": 18,
+        "color": "#b99a52",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 905,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "crouch",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 4
+      },
+      "overlay": "BANG. BANG.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "It's one of the lord's guards. You. The boy who talks about sickness. *Come*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1650,
+        "y": 160,
+        "r": 48,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.9,
+        "lit": true,
+        "type": "cottage"
+       },
+       {
+        "x": 1450,
+        "y": 905,
+        "seed": 9,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 900,
+        "y": 930,
+        "scale": 1.3,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "item": "torch",
+        "pose": "hold",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "The lord's only son, Edmund, is burning with *fever*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 725,
+        "scale": 0.8,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.38,
+        "type": "rect"
+       },
+       {
+        "x": 560,
+        "y": 880,
+        "scale": 1.1,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6b7a4a",
+        "pose": "stand",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x0": 1500,
+        "y0": 760,
+        "w": 40,
+        "h": 100,
+        "color": "#5b4433",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1100,
+        720
+       ]
+      }
+     }
+    },
+    {
+     "text": "Three days ago, he cut his leg on a rusty *nail*. Now the cut is red, hot, and full of pus.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "infected": true,
+        "type": "wound_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "The priest has given up. He's already praying for the boy's *soul*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 725,
+        "scale": 0.8,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.38,
+        "type": "rect"
+       },
+       {
+        "x": 620,
+        "y": 880,
+        "scale": 1.15,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "pose": "kneel",
+        "item": "candle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "focus": [
+        800,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "And then you hear yourself say it. I can *save* him.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#8f897d",
+        "banners": [
+         300
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "The lord turns around. He looks at you for a very long *time*.",
+     "scene": {
+      "elements": [
+       {
+        "banners": [
+         1600
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x": 900,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then save him. And if my son dies… you *hang* beside him.",
+     "scene": {
+      "elements": [
+       {
+        "throne": true,
+        "table": false,
+        "type": "hall_in"
+       },
+       {
+        "x": 1300,
+        "y": 920,
+        "scale": 1.2,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "pose": "point",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "x": 600,
+        "y": 920,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 260,
+        "y": 920,
+        "scale": 1.15,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "item": "sword",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 2
+      },
+      "overlay": "SAVE HIM… OR HANG.",
+      "overlayAt": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "You have three days to save a boy, with no medicine, in thirteen forty-*seven*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "type": "stars"
+       },
+       {
+        "x": 1600,
+        "y": 170,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#3a4430",
+        "type": "hills"
+       },
+       {
+        "color": "#2f2c24",
+        "type": "field"
+       },
+       {
+        "x": 820,
+        "y": 925,
+        "scale": 0.9,
+        "lit": true,
+        "type": "manor"
+       },
+       {
+        "x": 180,
+        "y": 925,
+        "seed": 3,
+        "size": 1.3,
+        "type": "tree"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        820,
+        600
+       ]
+      },
+      "label": "NIGHT ONE"
+     }
+    },
+    {
+     "text": "No antibiotics. No hospital. Just what you *remember*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 725,
+        "scale": 0.8,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.38,
+        "type": "rect"
+       },
+       {
+        "x": 600,
+        "y": 880,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "stand",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "First, you ask for the biggest pot in the kitchen. You fill it with water, and you *boil* it.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 21,
+        "wall": "#8a7458",
+        "hearthX": 960,
+        "fire": false,
+        "windowX": 1560,
+        "items": [
+         "herbs"
+        ],
+        "type": "hut_in"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.95,
+        "type": "cauldron"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "hold",
+        "item": "bucket",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The cook stares at you. Why boil clean water? Because it isn't *clean*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#6b5a44",
+        "type": "rect"
+       },
+       {
+        "x": 1500,
+        "y": 1150,
+        "scale": 1.4,
+        "type": "cauldron"
+       },
+       {
+        "x": 800,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6b7a4a",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        540
+       ]
+      }
+     }
+    },
+    {
+     "text": "You boil strips of linen. You scrub your hands until they turn *red*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#5a4434",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "soap": true,
+        "type": "hands_wash"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The priest watches from the doorway. Witchcraft, he *whispers*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#6a655c",
+        "banners": [],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 300,
+        "w": 400,
+        "h": 600,
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.2,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "angry": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "You clean the wound with boiled water and salt. Edmund screams. The guards reach for their *swords*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 725,
+        "scale": 0.8,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 880,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "kneel",
+        "item": "cloth",
+        "type": "person"
+       },
+       {
+        "x": 1550,
+        "y": 880,
+        "scale": 1.15,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "item": "sword",
+        "pose": "hold",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "You keep going. You wash it, again and again, until the yellow is *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "infected": false,
+        "type": "wound_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then honey. Healers here already use it on wounds. One of the few things they get *right*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "fire": false,
+        "steam": false,
+        "liquid": "#e3a83a",
+        "scale": 1.4,
+        "type": "cauldron"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Clean linen. Every few hours, you boil new strips and *change* them.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "bandage": true,
+        "type": "wound_closeup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You don't sleep. You sit by the bed, and you *wait*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 725,
+        "scale": 0.8,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.38,
+        "type": "rect"
+       },
+       {
+        "x": 580,
+        "y": 880,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "sit",
+        "item": "candle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Night two. The fever gets *worse*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x": 1400,
+        "y": 600,
+        "scale": 3.2,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#300000",
+        "opacity": 0.25,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 1
+      },
+      "label": "NIGHT TWO"
+     }
+    },
+    {
+     "text": "Edmund stops talking. The lord stands in the doorway, holding his *sword*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#7a7468",
+        "banners": [
+         300
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 700,
+        "y0": 300,
+        "w": 520,
+        "h": 600,
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "item": "sword",
+        "pose": "hold",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.3,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Night three. You fall asleep against the *wall*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 725,
+        "scale": 0.8,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#05060c",
+        "opacity": 0.38,
+        "type": "rect"
+       },
+       {
+        "x": 560,
+        "y": 880,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "sit",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "NIGHT THREE",
+      "tint": [
+       "#05060c",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "And you wake up to a hand on your *shoulder*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#4a453e",
+        "type": "rect"
+       },
+       {
+        "x": 860,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "color": "#fff3c4",
+        "opacity": 0.1,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        540
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's Edmund. He's standing. His forehead is *cool*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#9a9284",
+        "banners": [
+         1640
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 760,
+        "y0": 760,
+        "w": 620,
+        "h": 110,
+        "rx": 18,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 730,
+        "w": 580,
+        "h": 50,
+        "rx": 18,
+        "color": "#efe9dc",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 140,
+        "h": 50,
+        "rx": 20,
+        "color": "#f7f4ea",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1450,
+        "scale": 2.6,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "I'm hungry, he says. The whole room *breathes* again.",
+     "scene": {
+      "elements": [
+       {
+        "throne": true,
+        "table": true,
+        "type": "hall_in"
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "scale": 0.9,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "scale": 1.2,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6b7a4a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "MORNING"
+     }
+    },
+    {
+     "text": "The lord doesn't say thank you. Lords don't. But that night, you sleep in the manor, not the *stable*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#3a4430",
+        "type": "hills"
+       },
+       {
+        "color": "#2f2c24",
+        "type": "field"
+       },
+       {
+        "x": 820,
+        "y": 925,
+        "scale": 0.9,
+        "lit": true,
+        "type": "manor"
+       },
+       {
+        "x": 180,
+        "y": 925,
+        "seed": 3,
+        "size": 1.3,
+        "type": "tree"
+       },
+       {
+        "x": 1560,
+        "y": 620,
+        "r": 70,
+        "type": "sun"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And the next morning, he finally *listens*.",
+     "scene": {
+      "elements": [
+       {
+        "throne": true,
+        "table": false,
+        "type": "hall_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 900,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "left",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You tell him what is coming. Not how you know. Just *what*.",
+     "scene": {
+      "elements": [
+       {
+        "banners": [
+         300
+        ],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x": 1000,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "A sickness from the sea. Next summer. Black swellings. Fever. Death in a few *days*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 380,
+        "color": "#d8dde0",
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "type": "sea"
+       },
+       {
+        "x": 1180,
+        "y": 800,
+        "scale": 0.75,
+        "type": "ship"
+       },
+       {
+        "color": "#200000",
+        "opacity": 0.25,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1180,
+        600
+       ]
+      },
+      "overlay": "NEXT SUMMER.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "The lord gives you men. And you get to *work*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 6,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 6,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 11,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 500,
+        "y": 940,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 780,
+        "y": 940,
+        "scale": 1.15,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 940,
+        "scale": 1.15,
+        "tunic": "#7a4a3a",
+        "beard": true,
+        "pose": "walk",
+        "item": "bucket",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 950,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "pose": "walk",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Traps in every barn. Grain in sealed barrels. Rat holes filled with *stone*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "y0": 860,
+        "h": 300,
+        "color": "#3a2c20",
+        "type": "rect"
+       },
+       {
+        "x": 360,
+        "y": 880,
+        "scale": 1.3,
+        "color": "#7a5a3a",
+        "type": "barrel"
+       },
+       {
+        "x": 760,
+        "y": 880,
+        "scale": 1.3,
+        "color": "#7a5a3a",
+        "type": "barrel"
+       },
+       {
+        "x": 1160,
+        "y": 880,
+        "scale": 1.3,
+        "color": "#7a5a3a",
+        "type": "barrel"
+       },
+       {
+        "x": 1560,
+        "y": 880,
+        "scale": 1.3,
+        "color": "#7a5a3a",
+        "type": "barrel"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "count": 3,
+        "x0": -800,
+        "x1": 800,
+        "size": 0.6,
+        "seed": 7,
+        "type": "rats"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "For months, the whole village thinks you have lost your *mind*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "count": 8,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 1150,
+        "x1": 1780,
+        "seed": 33,
+        "smile": true,
+        "facing": "left",
+        "type": "crowd"
+       },
+       {
+        "x": 500,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "hold",
+        "item": "rat",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Old straw floors are swept out and *burned*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#5d6e44",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 10,
+        "type": "field"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 10,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 13,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 1500,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 640,
+        "y": 950,
+        "scale": 1.15,
+        "tunic": "#7a4a3a",
+        "pose": "hold",
+        "item": "staff",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 960,
+        "scale": 1.15,
+        "tunic": "#6b7a4a",
+        "dress": true,
+        "hat": "coif",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And one new rule. Anyone coming from the coast waits forty days in the old barn on the hill, before entering the *village*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "w": 280,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 800,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "burning": false,
+        "type": "hill_barn"
+       },
+       {
+        "x": 400,
+        "y": 980,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "point",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        700
+       ]
+      },
+      "overlay": "FORTY DAYS.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "Forty days. One day, the whole world will call it *quarantine*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "FORTY DAYS",
+         {
+          "t": "QUARANTINE",
+          "red": true
+         }
+        ],
+        "size": 120,
+        "lh": 170,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The priest calls it the devil's rule. Villagers start making the sign of the cross when you walk *past*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "count": 7,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 1000,
+        "x1": 1750,
+        "seed": 31,
+        "facing": "left",
+        "pose": "scared",
+        "type": "crowd"
+       },
+       {
+        "x": 500,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "walk",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, in the summer of thirteen forty-eight, a cart comes up the road from the *sea*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1600,
+        "y": 180,
+        "r": 60,
+        "type": "sun"
+       },
+       {
+        "top": 780,
+        "color": "#9ab35a",
+        "type": "hills"
+       },
+       {
+        "color": "#9a8a5a",
+        "type": "field"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "cloak": true,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1500,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "cart"
+       },
+       {
+        "x": 1220,
+        "y": 990,
+        "scale": 1.15,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1820,
+          "to": 1220,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "SUMMER 1348"
+     }
+    },
+    {
+     "text": "The driver has a red cloak, a heavy purse, and a *cough*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 780,
+        "color": "#9ab35a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "cough",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "The merchant coughs into his sleeve. And his sleeve comes away *red*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "w": 2200,
+        "scale": 1.2,
+        "type": "palisade"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.5,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "cough",
+        "type": "person"
+       },
+       {
+        "kind": "blood_drops",
+        "x": 1050,
+        "y": 1010,
+        "scale": 1.4,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        640
+       ],
+       "shake": 2
+      },
+      "label": "SUMMER 1348"
+     }
+    },
+    {
+     "text": "Close the *gate*!",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "w": 2200,
+        "scale": 1.2,
+        "open": 1,
+        "anim": [
+         {
+          "prop": "open",
+          "from": 1,
+          "to": 0,
+          "t0": 0.1,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "open"
+        ],
+        "type": "palisade"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "raise",
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 3
+      },
+      "overlay": "CLOSE THE GATE!",
+      "overlayAt": 0.1
+     }
+    },
+    {
+     "text": "The guards hesitate. The merchant is shouting. He has silk. Salt. Silver. He'll *pay*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "color": "#8a7a52",
+        "type": "field"
+       },
+       {
+        "x": 1500,
+        "y": 990,
+        "cloak": false,
+        "type": "cart"
+       },
+       {
+        "x": 1100,
+        "y": 990,
+        "scale": 1.15,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "raise",
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 500,
+        "y": 990,
+        "scale": 1.15,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 990,
+        "scale": 1.15,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "item": "staff",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You tell them the truth. If he comes in, we all *die*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#5d6e44",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 14,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 14,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 3,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then Edmund, the lord's son, steps forward. Do what he *says*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "w": 2200,
+        "type": "palisade"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.0,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "point",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 990,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1400,
+        "y": 990,
+        "scale": 1.15,
+        "hat": "helmet",
+        "tunic": "#7a7f88",
+        "legs": "#3a3a42",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So the merchant goes to the barn on the *hill*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "w": 280,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 800,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "burning": false,
+        "type": "hill_barn"
+       },
+       {
+        "x": 1250,
+        "y": 940,
+        "scale": 0.6,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1500,
+          "to": 1060,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You leave him bread and water on the end of a long *pole*. You never touch him.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "x0": 1350,
+        "y0": 380,
+        "w": 700,
+        "h": 560,
+        "color": "#7a5a3a",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 560,
+        "w": 220,
+        "h": 380,
+        "color": "#2a2018",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 960,
+        "scale": 1.25,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "point",
+        "item": "pole",
+        "type": "person"
+       },
+       {
+        "x": 1610,
+        "y": 960,
+        "scale": 1.1,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "facing": "left",
+        "pose": "cough",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "He curses you through the wall. He calls you a coward. You don't *answer*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "w": 280,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 800,
+        "color": "#4f5c38",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "burning": false,
+        "type": "hill_barn"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "scale": 0.6,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "raise",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1350,
+        "y": 980,
+        "scale": 1.0,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "walk",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1250,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the third day, the dark swellings *appear*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 31,
+        "wall": "#5a4630",
+        "hearth": false,
+        "window": false,
+        "dark": true,
+        "type": "hut_in"
+       },
+       {
+        "x": 1000,
+        "y": 890,
+        "scale": 1.15,
+        "hat": "hood",
+        "tunic": "#6a4a5a",
+        "hoodColor": "#a52a2a",
+        "cape": "#a52a2a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        880,
+        800
+       ]
+      },
+      "label": "DAY 3"
+     }
+    },
+    {
+     "text": "On the fifth day, he stops *answering*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#7a5a3a",
+        "type": "rect"
+       },
+       {
+        "x0": 80,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 400,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 720,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 880,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 1040,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 1200,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 1360,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 1520,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 1840,
+        "w": 12,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x": 1100,
+        "y": 1450,
+        "scale": 2.6,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "left",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "color": "#2a0a00",
+        "opacity": 0.25,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "label": "DAY 5",
+      "overlay": "SILENCE.",
+      "overlayAt": 0.6,
+      "tint": [
+       "#000",
+       0.15
+      ]
+     }
+    },
+    {
+     "text": "You burn the barn. The cart. The silk. *Everything*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "w": 280,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 800,
+        "color": "#4f5c38",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "burning": true,
+        "type": "hill_barn"
+       },
+       {
+        "x": 300,
+        "y": 1000,
+        "scale": 1.0,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "item": "torch",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "And then the bells *start*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 860,
+        "color": "#4f5c38",
+        "type": "hills"
+       },
+       {
+        "x": 1250,
+        "y": 1000,
+        "scale": 1.2,
+        "bell": true,
+        "type": "church"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "Not here. In the next village. And the next. Every day, a new bell, ringing for the *dead*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#6f7f4a",
+        "type": "hills"
+       },
+       {
+        "x": 500,
+        "y": 800,
+        "scale": 0.35,
+        "bell": true,
+        "type": "church"
+       },
+       {
+        "x": 1100,
+        "y": 830,
+        "scale": 0.4,
+        "bell": true,
+        "type": "church"
+       },
+       {
+        "x": 1650,
+        "y": 790,
+        "scale": 0.3,
+        "bell": true,
+        "type": "church"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "count": 10,
+        "dx": 150,
+        "seed": 12,
+        "type": "crosses"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Travelers stop coming. The roads go *quiet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 740,
+        "color": "#7a8a4a",
+        "type": "hills"
+       },
+       {
+        "color": "#8a7a52",
+        "type": "field"
+       },
+       {
+        "x0": 860,
+        "y0": 900,
+        "w": 200,
+        "h": 200,
+        "color": "#a8946a",
+        "type": "rect"
+       },
+       {
+        "x": 400,
+        "y": 905,
+        "seed": 2,
+        "size": 1.4,
+        "type": "tree"
+       },
+       {
+        "x": 1550,
+        "y": 905,
+        "seed": 6,
+        "dead": true,
+        "size": 1.3,
+        "type": "tree"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then one morning, a mother and two kids walk up from the coast, begging to come *in*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "color": "#8a7a52",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 960,
+        "w": 900,
+        "type": "palisade"
+       },
+       {
+        "x": 1150,
+        "y": 970,
+        "scale": 1.15,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#5a6a7a",
+        "pose": "walk",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1330,
+        "y": 975,
+        "scale": 0.7,
+        "dress": false,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#7a4a3a",
+        "hair": "#8a5a2a",
+        "facing": "left",
+        "pose": "walk",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 980,
+        "scale": 0.6,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#6b7a4a",
+        "hair": "#8a5a2a",
+        "facing": "left",
+        "pose": "walk",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You send them up the hill, to wait forty days. It's the hardest thing you've ever done. And they *live*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        540
+       ]
+      }
+     }
+    },
+    {
+     "text": "From the hill, you can see smoke rising, three valleys away. At night, you can *smell* it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 700,
+        "color": "#4f5c38",
+        "type": "hills"
+       },
+       {
+        "x": 600,
+        "y": 640,
+        "scale": 1.2,
+        "type": "smoke"
+       },
+       {
+        "x": 1350,
+        "y": 660,
+        "scale": 1.4,
+        "type": "smoke"
+       },
+       {
+        "x": 960,
+        "y": 1100,
+        "scale": 1.5,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "right",
+        "pose": "stand",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "But in your village… *nothing*. Nobody sick. One week. Two. *Six*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 2,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 2,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 5,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "count": 6,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 300,
+        "x1": 1500,
+        "seed": 41,
+        "smile": true,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "SUMMER 1348"
+     }
+    },
+    {
+     "text": "People should be thanking you. Instead, they start to *whisper*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "count": 9,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 780,
+        "seed": 51,
+        "facing": "right",
+        "type": "crowd"
+       },
+       {
+        "x": 1500,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "left",
+        "pose": "walk",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        700,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "How does a stable boy know what's coming? How does he know where it comes *from*?",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2018",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 1400,
+        "scale": 2.4,
+        "tunic": "#7a4a3a",
+        "beard": true,
+        "hair": "#2a1d14",
+        "facing": "right",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1420,
+        "scale": 2.4,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6a4a5a",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Father Osric, the priest, has an answer. He says it in front of the whole *church*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#a39c8e",
+        "banners": [],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 930,
+        "y0": 180,
+        "w": 60,
+        "h": 320,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 850,
+        "y0": 260,
+        "w": 220,
+        "h": 56,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 360,
+        "h": 200,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.3,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "pose": "raise",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "count": 8,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 1750,
+        "seed": 61,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Only someone who *sent* the plague could know it was coming.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#a39c8e",
+        "banners": [],
+        "throne": false,
+        "type": "hall_in"
+       },
+       {
+        "x0": 930,
+        "y0": 180,
+        "w": 60,
+        "h": 320,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 850,
+        "y0": 260,
+        "w": 220,
+        "h": 56,
+        "color": "#5b4433",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 360,
+        "h": 200,
+        "color": "#6b4f39",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "angry": true,
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "HE SENT IT.",
+      "overlayAt": 0.5,
+      "tint": [
+       "#300000",
+       0.15
+      ]
+     }
+    },
+    {
+     "text": "A week later, little Maud, the miller's daughter, gets a fever. Her mother screams for the priest. Not for *you*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 41,
+        "bed": true,
+        "fire": true,
+        "hearthX": 380,
+        "type": "hut_in"
+       },
+       {
+        "x": 1360,
+        "y": 882,
+        "scale": 0.8,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#a0793f",
+        "hair": "#8a5a2a",
+        "pose": "lie",
+        "sick": true,
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "x": 900,
+        "y": 900,
+        "scale": 1.15,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6a4a5a",
+        "pose": "kneel",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, they come with *torches*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1650,
+        "y": 160,
+        "r": 48,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.9,
+        "lit": true,
+        "type": "cottage"
+       },
+       {
+        "x": 1450,
+        "y": 905,
+        "seed": 9,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "count": 14,
+        "y0": 900,
+        "y1": 1040,
+        "size": 0.85,
+        "item": "torch",
+        "itemShare": 0.7,
+        "angry": true,
+        "shout": true,
+        "seed": 71,
+        "x0": 500,
+        "x1": 1800,
+        "facing": "left",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "They drag you out of your bed, and into the *mud*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 6,
+        "type": "stars"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "pose": "lie",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1050,
+        "y": 980,
+        "scale": 1.15,
+        "tunic": "#7a4a3a",
+        "beard": true,
+        "angry": true,
+        "item": "torch",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 990,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "angry": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "The lord is two days away, riding back from London. Nobody is coming to *help* you.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "color": "#1a2218",
+        "type": "hills"
+       },
+       {
+        "color": "#22201a",
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 925,
+        "scale": 0.9,
+        "type": "manor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "tint": [
+       "#000",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "Your hands are tied. Someone throws a rope over the old oak *tree*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "color": "#22201a",
+        "type": "field"
+       },
+       {
+        "x": 1100,
+        "y": 925,
+        "seed": 9,
+        "size": 2.2,
+        "type": "tree"
+       },
+       {
+        "x0": 1010,
+        "y0": 520,
+        "w": 10,
+        "h": 300,
+        "color": "#c9a36a",
+        "type": "rect"
+       },
+       {
+        "x": 1010,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "bound": true,
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "count": 10,
+        "y0": 930,
+        "y1": 1060,
+        "size": 0.9,
+        "item": "torch",
+        "angry": true,
+        "seed": 81,
+        "x0": 200,
+        "x1": 700,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "You try to explain. Fleas. Rats. Nobody *hears* you.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "color": "#3a1408",
+        "opacity": 0.5,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "bound": true,
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        540
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Witch, they shout. He brought it *here*!",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1650,
+        "y": 160,
+        "r": 48,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.9,
+        "lit": true,
+        "type": "cottage"
+       },
+       {
+        "x": 1450,
+        "y": 905,
+        "seed": 9,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "count": 12,
+        "y0": 940,
+        "y1": 1060,
+        "size": 1.0,
+        "item": "torch",
+        "itemShare": 0.8,
+        "angry": true,
+        "shout": true,
+        "seed": 91,
+        "x0": 200,
+        "x1": 1750,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.18
+       ],
+       "shake": 4
+      },
+      "overlay": "WITCH!",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "And Father Osric raises his hand, to give the *signal*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "pose": "raise",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "color": "#300000",
+        "opacity": 0.2,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "The rope is tight around your neck. The crowd is screaming. You have one *sentence* left.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "x": 1100,
+        "y": 925,
+        "seed": 9,
+        "size": 2.2,
+        "type": "tree"
+       },
+       {
+        "color": "#22201a",
+        "type": "field"
+       },
+       {
+        "x0": 1010,
+        "y0": 520,
+        "w": 10,
+        "h": 280,
+        "color": "#c9a36a",
+        "type": "rect"
+       },
+       {
+        "x": 1010,
+        "y": 930,
+        "scale": 1.2,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "bound": true,
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "count": 10,
+        "y0": 930,
+        "y1": 1060,
+        "size": 0.9,
+        "item": "torch",
+        "angry": true,
+        "seed": 81,
+        "x0": 200,
+        "x1": 700,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        1010,
+        640
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Ask Maud where she got her *cloak*!",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "bound": true,
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "color": "#300000",
+        "opacity": 0.15,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ],
+       "shake": 3
+      },
+      "overlay": "ASK MAUD!",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Silence. Every head turns to the miller's *house*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1650,
+        "y": 160,
+        "r": 48,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.9,
+        "lit": true,
+        "type": "cottage"
+       },
+       {
+        "x": 1450,
+        "y": 905,
+        "seed": 9,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "count": 10,
+        "y0": 940,
+        "y1": 1060,
+        "size": 0.9,
+        "item": "torch",
+        "seed": 101,
+        "x0": 900,
+        "x1": 1750,
+        "facing": "left",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        500,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Her mother is holding her by the door. And around the little girl's shoulders is a red *cloak*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "x": 760,
+        "y": 930,
+        "seed": 4,
+        "door": "open",
+        "lit": true,
+        "scale": 1.2,
+        "type": "cottage"
+       },
+       {
+        "x": 940,
+        "y": 960,
+        "scale": 1.0,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#a0793f",
+        "hair": "#8a5a2a",
+        "cape": "#a52a2a",
+        "sick": true,
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 960,
+        "scale": 1.2,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6a4a5a",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The merchant's *cloak*. From the barn on the hill.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "w": 280,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 800,
+        "color": "#4f5c38",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "burning": false,
+        "type": "hill_barn"
+       },
+       {
+        "color": "#000",
+        "opacity": 0.2,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "THE MERCHANT'S CLOAK.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "She took it before you burned the barn. It was the most beautiful thing she had ever *seen*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 780,
+        "color": "#5d6e44",
+        "type": "hills"
+       },
+       {
+        "x0": 1300,
+        "y0": 480,
+        "w": 600,
+        "h": 460,
+        "color": "#7a5a3a",
+        "type": "rect"
+       },
+       {
+        "x0": 1440,
+        "y0": 640,
+        "w": 200,
+        "h": 300,
+        "color": "#2a2018",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 960,
+        "scale": 1.0,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#a0793f",
+        "hair": "#8a5a2a",
+        "item": "cloak",
+        "pose": "hold",
+        "smile": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1300,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You tell them to hold a torch close to the *wool*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1650,
+        "y": 160,
+        "r": 48,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.9,
+        "lit": true,
+        "type": "cottage"
+       },
+       {
+        "x": 1450,
+        "y": 905,
+        "seed": 9,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.15,
+        "tunic": "#7a4a3a",
+        "beard": true,
+        "item": "torch",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 990,
+        "scale": 1.0,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#a0793f",
+        "hair": "#8a5a2a",
+        "cape": "#a52a2a",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.3
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "And in the firelight, they see them. Tiny black specks. *Jumping*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#a52a2a",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 120,
+        "h": 6,
+        "color": "#8a1f1f",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 300,
+        "h": 6,
+        "color": "#8a1f1f",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 480,
+        "h": 6,
+        "color": "#8a1f1f",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 660,
+        "h": 6,
+        "color": "#8a1f1f",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 840,
+        "h": 6,
+        "color": "#8a1f1f",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 1000,
+        "h": 6,
+        "color": "#8a1f1f",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "w": 1300,
+        "h": 700,
+        "count": 70,
+        "type": "fleas"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "Fleas, you say. I *told* you.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1650,
+        "y": 160,
+        "r": 48,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "color": "#2a2620",
+        "type": "field"
+       },
+       {
+        "x": 300,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.9,
+        "lit": true,
+        "type": "cottage"
+       },
+       {
+        "x": 1450,
+        "y": 905,
+        "seed": 9,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 860,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "bound": true,
+        "type": "person"
+       },
+       {
+        "count": 8,
+        "y0": 950,
+        "y1": 1060,
+        "size": 0.95,
+        "item": "torch",
+        "seed": 111,
+        "x0": 1150,
+        "x1": 1800,
+        "facing": "left",
+        "pose": "scared",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody moves. Then a voice from the back. Cut him *down*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 19,
+        "type": "stars"
+       },
+       {
+        "top": 780,
+        "color": "#1a2218",
+        "type": "hills"
+       },
+       {
+        "color": "#22201a",
+        "type": "field"
+       },
+       {
+        "count": 10,
+        "y0": 940,
+        "y1": 1050,
+        "size": 0.9,
+        "item": "torch",
+        "seed": 121,
+        "x0": 300,
+        "x1": 1500,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1400,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's Edmund. Holding his father's *sword*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 17,
+        "type": "stars"
+       },
+       {
+        "color": "#22201a",
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 1450,
+        "scale": 2.5,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "item": "sword",
+        "pose": "hold",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "The same boy you saved with boiled water and *honey*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 17,
+        "type": "stars"
+       },
+       {
+        "color": "#22201a",
+        "type": "field"
+       },
+       {
+        "x": 1100,
+        "y": 960,
+        "scale": 1.1,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "item": "sword",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 960,
+        "scale": 1.2,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The cloak is burned that same night. Maud's family waits forty days in a hut on the *hill*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "type": "stars"
+       },
+       {
+        "top": 800,
+        "color": "#1f2a22",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "size": 1.4,
+        "type": "fire"
+       },
+       {
+        "x": 620,
+        "y": 970,
+        "scale": 1.15,
+        "tunic": "#5f7a4a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 970,
+        "scale": 0.9,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "And Maud is lucky. Her fever breaks. Nobody else gets *sick*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 180,
+        "w": 280,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 800,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "burning": false,
+        "type": "hill_barn"
+       },
+       {
+        "x": 700,
+        "y": 960,
+        "scale": 0.8,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#a0793f",
+        "hair": "#8a5a2a",
+        "pose": "cheer",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "FORTY DAYS LATER"
+     }
+    },
+    {
+     "text": "When the lord comes home, Father Osric is sent away, to a monastery far in the *north*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#6f7f4a",
+        "type": "hills"
+       },
+       {
+        "color": "#8a7a52",
+        "type": "field"
+       },
+       {
+        "x": 1100,
+        "y": 960,
+        "scale": 1.0,
+        "hat": "monk",
+        "tunic": "#3a3030",
+        "hair": "#8a8a8a",
+        "pose": "walk",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 500,
+        "y": 960,
+        "scale": 1.2,
+        "tunic": "#2f4f8a",
+        "cape": "#8a2f2f",
+        "beard": true,
+        "hair": "#3a2a20",
+        "hat": "cap",
+        "capColor": "#8a2f2f",
+        "legs": "#2a2a3a",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The plague moves on. Across England. Across *Europe*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 380,
+        "color": "#d8dde0",
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "type": "sea"
+       },
+       {
+        "x": 1180,
+        "y": 800,
+        "scale": 0.75,
+        "type": "ship"
+       },
+       {
+        "color": "#200000",
+        "opacity": 0.2,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "And when it is finally over, your village is still *standing*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 380,
+        "y": 170,
+        "w": 300,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "x": 1480,
+        "y": 230,
+        "w": 220,
+        "opacity": 0.5,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "color": "#8aa35a",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 1,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 1,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "count": 10,
+        "y0": 930,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 200,
+        "x1": 1750,
+        "seed": 131,
+        "pose": "cheer",
+        "smile": true,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "1350"
+     }
+    },
+    {
+     "text": "Fields full. Children playing. The church bell rings only for *weddings*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 300,
+        "y": 180,
+        "r": 60,
+        "type": "sun"
+       },
+       {
+        "top": 760,
+        "type": "hills"
+       },
+       {
+        "color": "#9a8a5a",
+        "type": "field"
+       },
+       {
+        "x": 1250,
+        "y": 925,
+        "scale": 1.0,
+        "bell": true,
+        "type": "church"
+       },
+       {
+        "x": 760,
+        "y": 950,
+        "scale": 1.15,
+        "tunic": "#2f4f8a",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 900,
+        "y": 950,
+        "scale": 1.15,
+        "dress": true,
+        "longHair": true,
+        "tunic": "#e8e0cc",
+        "hair": "#b9a37a",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 400,
+        "y": 960,
+        "scale": 0.8,
+        "dress": true,
+        "hat": "none",
+        "longHair": true,
+        "tunic": "#a0793f",
+        "hair": "#8a5a2a",
+        "pose": "cheer",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Years later, the old lord dies. Edmund becomes lord of the manor. And his steward, the man who runs everything, is a former stable *boy*.",
+     "scene": {
+      "elements": [
+       {
+        "throne": true,
+        "table": false,
+        "type": "hall_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#3f5f9a",
+        "hair": "#b9a37a",
+        "legs": "#2a2a3a",
+        "pose": "sit",
+        "beard": true,
+        "cape": "#8a2f2f",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "facing": "left",
+        "beard": true,
+        "cape": "#2f4f8a",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "YEARS LATER",
+      "overlay": "THE STEWARD.",
+      "overlayAt": 0.75
+     }
+    },
+    {
+     "text": "You dug a new well, far from the latrines. You taught the midwives to wash their *hands*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "w": 260,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#7f9a52",
+        "type": "hills"
+       },
+       {
+        "x": 200,
+        "y": 860,
+        "seed": 12,
+        "scale": 0.75,
+        "type": "cottage"
+       },
+       {
+        "x": 1720,
+        "y": 860,
+        "seed": 15,
+        "scale": 0.75,
+        "smoke": true,
+        "type": "cottage"
+       },
+       {
+        "color": "#8a7a52",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "type": "well"
+       },
+       {
+        "x": 700,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "beard": true,
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 930,
+        "scale": 1.15,
+        "dress": true,
+        "hat": "coif",
+        "tunic": "#6b7a4a",
+        "facing": "left",
+        "smile": true,
+        "item": "bowl",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody calls you a witch anymore. Now they just call you *lucky*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "top": 720,
+        "color": "#5d6e44",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 3,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 3,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 8,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 1700,
+        "y": 560,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "x": 800,
+        "y": 950,
+        "scale": 1.15,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "beard": true,
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, one winter evening, a traveling monk knocks on your *door*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "type": "stars"
+       },
+       {
+        "color": "#cfd6dc",
+        "type": "field"
+       },
+       {
+        "x": 800,
+        "y": 905,
+        "seed": 19,
+        "lit": true,
+        "thatch": "#c9ccd2",
+        "smoke": true,
+        "scale": 1.2,
+        "type": "cottage"
+       },
+       {
+        "x": 1220,
+        "y": 905,
+        "scale": 1.15,
+        "hat": "monk",
+        "tunic": "#5a5048",
+        "hair": "#cfcac0",
+        "beard": true,
+        "beardColor": "#d8d4cc",
+        "item": "staff",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "WINTER"
+     }
+    },
+    {
+     "text": "He is old. Thin. He looks at the pot of boiling water on your fire, and he *smiles*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 51,
+        "hearthX": 700,
+        "fire": false,
+        "windowSky": "#1a2238",
+        "type": "hut_in"
+       },
+       {
+        "x": 700,
+        "y": 930,
+        "type": "cauldron"
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "scale": 1.15,
+        "hat": "monk",
+        "tunic": "#5a5048",
+        "hair": "#cfcac0",
+        "beard": true,
+        "beardColor": "#d8d4cc",
+        "item": "staff",
+        "pose": "hold",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Boiled water. Clean hands. Forty days, he says. You're from the future too, aren't *you*?",
+     "scene": {
+      "elements": [
+       {
+        "seed": 53,
+        "wall": "#5a4630",
+        "hearth": false,
+        "window": false,
+        "type": "hut_in"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "hat": "monk",
+        "tunic": "#5a5048",
+        "hair": "#cfcac0",
+        "beard": true,
+        "beardColor": "#d8d4cc",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.08,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your blood turns to *ice*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 52,
+        "hearth": false,
+        "windowSky": "#1a2238",
+        "window": false,
+        "type": "hut_in"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "beard": true,
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "color": "#0a1430",
+        "opacity": 0.25,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "TOO?",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "I woke up here thirty years ago, he says. I knew the plague was coming *too*.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 51,
+        "hearthX": 700,
+        "fire": true,
+        "windowSky": "#1a2238",
+        "type": "hut_in"
+       },
+       {
+        "x": 500,
+        "y": 900,
+        "scale": 1.15,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "beard": true,
+        "facing": "right",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "scale": 1.15,
+        "hat": "monk",
+        "tunic": "#5a5048",
+        "hair": "#cfcac0",
+        "beard": true,
+        "beardColor": "#d8d4cc",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then why didn't you warn *anyone*?",
+     "scene": {
+      "elements": [
+       {
+        "seed": 55,
+        "wall": "#6b5038",
+        "hearth": false,
+        "window": false,
+        "type": "hut_in"
+       },
+       {
+        "x": 800,
+        "y": 1400,
+        "scale": 2.4,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "beard": true,
+        "facing": "right",
+        "angry": true,
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "color": "#300000",
+        "opacity": 0.15,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "He leans closer. Because the people who survive the plague are our great-great-grandparents.",
+     "scene": {
+      "elements": [
+       {
+        "seed": 51,
+        "hearth": false,
+        "window": false,
+        "type": "hut_in"
+       },
+       {
+        "x": 1000,
+        "y": 1500,
+        "scale": 2.9,
+        "hat": "monk",
+        "tunic": "#5a5048",
+        "hair": "#cfcac0",
+        "beard": true,
+        "beardColor": "#d8d4cc",
+        "type": "person"
+       },
+       {
+        "color": "#000",
+        "opacity": 0.25,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.18
+       ],
+       "focus": [
+        1000,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Change who lives… and maybe you and I are never *born*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#05060c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.9,
+        "hat": "monk",
+        "tunic": "#5a5048",
+        "hair": "#cfcac0",
+        "beard": true,
+        "beardColor": "#d8d4cc",
+        "opacity": 0.85,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "NEVER BORN.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "You look down at your hands. And for one second… they *flicker*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a140f",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1420,
+        "scale": 2.7,
+        "tunic": "#3f5a3a",
+        "hair": "#6b4226",
+        "legs": "#4a3a2a",
+        "beard": true,
+        "pose": "hold",
+        "shock": true,
+        "loop": {
+         "flicker": true
+        },
+        "type": "person"
+       },
+       {
+        "color": "#7fb0d8",
+        "opacity": 0.08,
+        "loop": {
+         "flicker": true
+        },
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        600
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "top": 720,
+        "color": "#5d6e44",
+        "type": "hills"
+       },
+       {
+        "color": "#7a6a48",
+        "seed": 1,
+        "type": "field"
+       },
+       {
+        "x": 1620,
+        "y": 905,
+        "scale": 0.72,
+        "type": "church"
+       },
+       {
+        "x": 260,
+        "y": 905,
+        "seed": 1,
+        "smoke": true,
+        "scale": 0.95,
+        "type": "cottage"
+       },
+       {
+        "x": 860,
+        "y": 905,
+        "seed": 4,
+        "scale": 0.85,
+        "type": "cottage"
+       },
+       {
+        "x": 1600,
+        "y": 600,
+        "r": 70,
+        "type": "sun"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

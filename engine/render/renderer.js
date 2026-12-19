@@ -408,8 +408,215 @@
   function doorway(p) { // open front door seen from inside the hallway: bright daylight outside
     const gid = uid('dw'); return `<defs><radialGradient id="${gid}"><stop offset="0" stop-color="#fff6d0" stop-opacity=".5"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></radialGradient></defs><rect x="-170" y="-560" width="340" height="560" fill="${p.out || '#dfeaf0'}" stroke="#3a2e22" stroke-width="18"/><rect x="-160" y="-120" width="320" height="120" fill="#8fa873"/><rect x="-60" y="-120" width="120" height="120" fill="#c9c2b0"/><polygon points="170,-566 300,-610 300,40 170,0" fill="${p.door || '#7a3b2e'}" stroke="${C.ink}" stroke-width="4"/><circle cx="282" cy="-270" r="9" fill="#d9c27a"/><circle r="620" cy="-280" fill="url(#${gid})"/><polygon points="-170,0 170,0 420,190 -420,190" fill="#fff3c4" opacity=".28"/>`; }
 
-  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect };
-  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside']);
+
+  // ---------- Stories assets (stories/ — medieval / other eras). Added for the nightly STORIES run. ----------
+  // person: villager of any era. outfit props: tunic, legs, hair, hat (none|hood|coif|crown|monk|helmet|cap|straw), dress, beard, skin, sick, pose, facing, item, bound
+  function person(p, S) {
+    const pose = p.pose || 'stand', f = p.facing === 'left' ? -1 : 1, sp = p.speed || (pose === 'run' ? 9 : 5);
+    const tun = p.tunic || '#8a6a45', legc = p.legs || '#5b4a3a', hair = p.hair || '#4a3324', skin = p.sick ? '#d9dcc0' : (p.skin || '#f1d9bf');
+    const dress = !!p.dress || p.hat === 'monk';
+    if (pose === 'lie') return g('translate(0 -48) rotate(-90)', person(Object.assign({}, p, { pose: 'stand', facing: 'right' }), 0));
+    let la = 0, ra = 0, bob = 0, ll = 0, rl = 0, lean = 0;
+    if (pose === 'walk' || pose === 'run') { const a = Math.sin(S * sp) * (pose === 'run' ? 34 : 22); ll = a; rl = -a; la = -a * .9; ra = a * .9; bob = Math.abs(Math.sin(S * sp)) * (pose === 'run' ? -10 : -5); lean = pose === 'run' ? 10 : 2; }
+    if (pose === 'scared') { la = -135; ra = 135; bob = Math.sin(S * 30) * 1.5; }
+    if (pose === 'point') ra = 90;
+    if (pose === 'hold') ra = 60;
+    if (pose === 'raise') ra = 140;
+    if (pose === 'cheer') { la = -135; ra = 135; bob = -Math.abs(Math.sin(S * 6)) * 10; }
+    if (pose === 'cough') { ra = 165; lean = 8; bob = Math.abs(Math.sin(S * 14)) * 3; }
+    if (pose === 'crouch') bob = 40;
+    if (pose === 'kneel') { bob = 46; la = 20; ra = 30; }
+    if (pose === 'sit') { bob = 52; la = 25; ra = 35; }
+    if (p.bound) { la = 25; ra = -25; }
+    const leg = (a, x) => `<line x1="${x}" y1="0" x2="${x + Math.sin(a * Math.PI / 180) * 92}" y2="${Math.cos(a * Math.PI / 180) * 92}" stroke="${legc}" stroke-width="12" stroke-linecap="round"/><line x1="${x}" y1="0" x2="${x + Math.sin(a * Math.PI / 180) * 92}" y2="${Math.cos(a * Math.PI / 180) * 92}" stroke="${C.ink}" stroke-width="3" stroke-linecap="round" opacity=".0"/>`;
+    const arm = a => `<line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 72}" y2="${Math.cos(a * Math.PI / 180) * 72}" stroke="${C.ink}" stroke-width="15" stroke-linecap="round"/><line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 64}" y2="${Math.cos(a * Math.PI / 180) * 64}" stroke="${tun}" stroke-width="9" stroke-linecap="round"/><circle cx="${Math.sin(a * Math.PI / 180) * 72}" cy="${Math.cos(a * Math.PI / 180) * 72}" r="8" fill="${skin}" stroke="${C.ink}" stroke-width="3"/>`;
+    let held = '';
+    if (p.item) { const hx = Math.sin(ra * Math.PI / 180) * 72, hy = Math.cos(ra * Math.PI / 180) * 72; held = g(`translate(${hx} ${hy})`, handheld(p.item, S)); }
+    let legs = '';
+    if (pose === 'kneel') legs = `<line x1="-8" y1="0" x2="-8" y2="46" stroke="${legc}" stroke-width="12" stroke-linecap="round"/><line x1="-8" y1="46" x2="-70" y2="46" stroke="${legc}" stroke-width="12" stroke-linecap="round"/><line x1="10" y1="0" x2="40" y2="40" stroke="${legc}" stroke-width="12" stroke-linecap="round"/><line x1="40" y1="40" x2="40" y2="46" stroke="${legc}" stroke-width="12" stroke-linecap="round"/>`;
+    else if (pose === 'sit') legs = `<line x1="-8" y1="0" x2="70" y2="40" stroke="${legc}" stroke-width="12" stroke-linecap="round"/><line x1="8" y1="0" x2="84" y2="34" stroke="${legc}" stroke-width="12" stroke-linecap="round"/>`;
+    else if (pose === 'crouch') legs = leg(54, 8) + leg(-54, -8);
+    else if (!dress) legs = leg(ll, -8) + leg(rl, 8);
+    else legs = `<ellipse cx="${-14 + ll * .3}" cy="2" rx="16" ry="7" fill="#3a2a20"/><ellipse cx="${16 + rl * .3}" cy="2" rx="16" ry="7" fill="#3a2a20"/>`;
+    const bodyH = dress ? 240 : 162;
+    const torso = dress
+      ? `<path d="M-26 -160 L26 -160 L${50} ${-2} L${-50} ${-2} Z" fill="${tun}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>`
+      : `<path d="M-26 -160 L26 -160 L38 6 L-38 6 Z" fill="${tun}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/><rect x="-33" y="-84" width="66" height="10" fill="${p.belt || '#3a2a20'}"/>`;
+    const deco = p.hat === 'crown' ? `<path d="M-26 -160 L26 -160 L40 -40 L-40 -40 Z" fill="none" stroke="#d9b23a" stroke-width="5"/>` : '';
+    let head = `<circle r="44" fill="${skin}" stroke="${C.ink}" stroke-width="4"/>`;
+    const hat = p.hat || 'none';
+    if (hat === 'none' || hat === 'crown' || hat === 'straw') head += `<path d="M-46 0 A46 46 0 0 1 46 0 L46 -6 Q30 -18 14 -14 Q-10 -6 -46 6 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.longHair) head += `<path d="M-44 -6 Q-58 40 -36 70 L-20 30 Z" fill="${hair}" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'hood') head = `<path d="M-60 40 Q-62 -62 0 -62 Q62 -62 60 40 Z" fill="${p.hoodColor || tun}" stroke="${C.ink}" stroke-width="4"/><circle cx="6" r="38" fill="${skin}" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'coif') head += `<path d="M-48 14 Q-50 -54 0 -52 Q50 -54 48 14 L36 12 Q34 -34 0 -36 Q-34 -34 -36 12 Z" fill="#efe9dc" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'crown') head += `<path d="M-34 -30 L-34 -66 L-18 -48 L0 -72 L18 -48 L34 -66 L34 -30 Z" fill="#e3b93a" stroke="${C.ink}" stroke-width="4"/>`;
+    if (hat === 'monk') head += `<path d="M-46 -2 A46 46 0 0 1 -30 -34 L30 -34 A46 46 0 0 1 46 -2 L40 -2 Q0 -18 -40 -2 Z" fill="${hair}" stroke="${C.ink}" stroke-width="3"/><path d="M-56 30 Q-62 66 0 70 Q62 66 56 30 Q30 52 0 52 Q-30 52 -56 30 Z" fill="${tun}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (hat === 'helmet') head += `<path d="M-50 -2 A50 50 0 0 1 50 -2 Z" fill="#9aa1a9" stroke="${C.ink}" stroke-width="4"/><rect x="-66" y="-6" width="132" height="10" rx="5" fill="#8a9098" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'cap') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${p.capColor || '#7a2f2f'}" stroke="${C.ink}" stroke-width="4"/><path d="M20 -40 Q50 -70 40 -30" fill="${p.capColor || '#7a2f2f'}" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'straw') head += `<ellipse cy="-24" rx="70" ry="14" fill="#d9bf6a" stroke="${C.ink}" stroke-width="3"/><path d="M-36 -26 Q-30 -64 0 -64 Q30 -64 36 -26 Z" fill="#d9bf6a" stroke="${C.ink}" stroke-width="3"/>`;
+    if (p.beard) head += `<path d="M-30 14 Q-26 62 10 64 Q40 60 44 14 Q20 30 -30 14 Z" fill="${p.beardColor || hair}" stroke="${C.ink}" stroke-width="3"/>`;
+    const eyes = pose === 'scared' || p.shock ? `<circle cx="22" cy="2" r="7" fill="#fff" stroke="${C.ink}" stroke-width="2"/><circle cx="23" cy="2" r="3" fill="${C.ink}"/>` : (p.eyesClosed ? `<line x1="16" y1="6" x2="30" y2="6" stroke="${C.ink}" stroke-width="3"/>` : `<circle cx="24" cy="4" r="5" fill="${C.ink}"/>`);
+    const brow = p.angry ? `<line x1="10" y1="-14" x2="34" y2="-6" stroke="${C.ink}" stroke-width="4" stroke-linecap="round"/>` : '';
+    const mouth = pose === 'scared' || pose === 'cough' || p.shout ? `<ellipse cx="30" cy="28" rx="7" ry="9" fill="${C.ink}"/>` : p.smile ? `<path d="M16 24 Q27 34 38 24" stroke="${C.ink}" stroke-width="3" fill="none" stroke-linecap="round"/>` : `<line x1="18" y1="28" x2="34" y2="28" stroke="${C.ink}" stroke-width="3" stroke-linecap="round"/>`;
+    const spots = p.sick ? `<circle cx="-14" cy="40" r="6" fill="#5a3a4a"/><circle cx="6" cy="44" r="4" fill="#5a3a4a"/><circle cx="-26" cy="20" r="4" fill="#5a3a4a"/>` : '';
+    const rope = p.bound ? `<path d="M-38 -110 L38 -110 M-38 -96 L38 -96" stroke="#c9a36a" stroke-width="7" stroke-linecap="round"/>` : '';
+    const body = `
+      <g transform="translate(0 ${bob}) rotate(${lean})">
+        ${legs}
+        ${p.cape ? `<path d="M-24 -158 L-70 -10 L-10 -20 Z" fill="${p.cape}" stroke="${C.ink}" stroke-width="4"/>` : ''}
+        ${Math.abs(la) > 100 ? '' : `<g transform="translate(-4 -140)">${arm(la)}</g>`}
+        ${torso}${deco}${rope}
+        ${Math.abs(ra) > 100 ? '' : `<g transform="translate(4 -140)">${arm(ra)}${held}</g>`}
+        <g transform="translate(0 -202)">${head}${eyes}${brow}${mouth}${spots}</g>
+        ${Math.abs(la) > 100 ? `<g transform="translate(-4 -140)">${arm(la)}</g>` : ''}${Math.abs(ra) > 100 ? `<g transform="translate(4 -140)">${arm(ra)}${held}</g>` : ''}
+      </g>`;
+    return `<g transform="translate(0 -92) scale(${f} 1)">${body}</g>`;
+  }
+  function handheld(k, S) {
+    switch (k) {
+      case 'torch': { const fl = 1 + .15 * Math.sin(S * 20); return `<line x1="0" y1="20" x2="0" y2="-90" stroke="#5b4433" stroke-width="10" stroke-linecap="round"/><g transform="translate(0 -95) scale(${.28 * fl})">${fire({ size: 1, glow: true }, S)}</g>`; }
+      case 'pole': return `<line x1="-20" y1="20" x2="300" y2="-30" stroke="#7a5a3a" stroke-width="10" stroke-linecap="round"/><g transform="translate(300 -10)"><rect x="-30" y="-20" width="60" height="44" rx="6" fill="#a8763e" stroke="${C.ink}" stroke-width="3"/></g>`;
+      case 'sword': return `<rect x="-4" y="-130" width="10" height="120" fill="#c9ccd2" stroke="${C.ink}" stroke-width="2"/><rect x="-22" y="-14" width="44" height="8" fill="#8a6a2a"/><rect x="-3" y="-8" width="8" height="24" fill="#5b4433"/>`;
+      case 'staff': return `<line x1="0" y1="90" x2="0" y2="-150" stroke="#6b4f39" stroke-width="10" stroke-linecap="round"/>`;
+      case 'bowl': return `<path d="M-30 -10 Q0 26 30 -10 Z" fill="#9a7048" stroke="${C.ink}" stroke-width="3"/><ellipse cy="-10" rx="30" ry="6" fill="#cfe6f0" stroke="${C.ink}" stroke-width="2"/>`;
+      case 'cloth': return `<path d="M-10 -6 L30 -10 L34 40 L-8 46 Z" fill="#efe9dc" stroke="${C.ink}" stroke-width="3"/>`;
+      case 'candle': { const fl = 1 + .2 * Math.sin(S * 18); return `<rect x="-7" y="-46" width="14" height="46" fill="#efe6c8" stroke="${C.ink}" stroke-width="2"/><ellipse cy="-58" rx="${6 * fl}" ry="${12 * fl}" fill="#ffcf5a"/><circle cy="-56" r="40" fill="#ffcf5a" opacity=".18"/>`; }
+      case 'rat': return `<g transform="scale(.6) translate(0 30)">${rat({}, S)}</g>`;
+      case 'cloak': return `<path d="M-10 0 Q40 -10 60 20 L50 110 Q10 120 -20 104 Z" fill="#a52a2a" stroke="${C.ink}" stroke-width="3"/>`;
+      case 'soap': return `<rect x="-24" y="-18" width="48" height="30" rx="8" fill="#efe2b8" stroke="${C.ink}" stroke-width="3"/>`;
+      case 'scroll': return `<rect x="-6" y="-40" width="60" height="70" fill="#efe2b8" stroke="${C.ink}" stroke-width="3"/><line x1="4" y1="-24" x2="44" y2="-24" stroke="#8a7a5a" stroke-width="3"/><line x1="4" y1="-10" x2="44" y2="-10" stroke="#8a7a5a" stroke-width="3"/><line x1="4" y1="4" x2="36" y2="4" stroke="#8a7a5a" stroke-width="3"/>`;
+      case 'bucket': return `<path d="M-26 -10 L26 -10 L20 44 L-20 44 Z" fill="#8a6a45" stroke="${C.ink}" stroke-width="3"/><path d="M-26 -10 Q0 -40 26 -10" stroke="${C.ink}" stroke-width="3" fill="none"/>`;
+      case 'phone': return `<rect x="-14" y="-26" width="28" height="50" rx="5" fill="#1f2530" stroke="${C.ink}" stroke-width="2"/><rect x="-10" y="-21" width="20" height="38" fill="#7fb0d8"/>`;
+      default: return '';
+    }
+  }
+  // cottage: medieval wattle-and-daub house with thatched roof. seed, w, h, wall, thatch, dark, door ('open'|'shut'|'boarded'), smoke
+  function cottage(p, S) {
+    const r = rng(p.seed || 3), w = p.w || 380, h = p.h || 190;
+    const walls = ['#e6d8b4', '#dccca2', '#e9dfc6', '#d3c29a'], wall = p.wall || walls[Math.floor(r() * walls.length)];
+    const th = p.thatch || ['#b99a52', '#a88a48', '#c2a35e'][Math.floor(r() * 3)], beam = '#5b4433';
+    const rh = 150 + r() * 40;
+    let o = `<rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" fill="${wall}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="${-w / 2}" y="${-h}" width="14" height="${h}" fill="${beam}"/><rect x="${w / 2 - 14}" y="${-h}" width="14" height="${h}" fill="${beam}"/><rect x="${-w / 2}" y="${-h * .55}" width="${w}" height="10" fill="${beam}"/>`;
+    if (r() < .6) o += `<line x1="${-w / 2 + 14}" y1="${-h * .55}" x2="${-w * .18}" y2="${-h}" stroke="${beam}" stroke-width="10"/><line x1="${w / 2 - 14}" y1="${-h * .55}" x2="${w * .18}" y2="${-h}" stroke="${beam}" stroke-width="10"/>`;
+    const dx = (r() - .5) * w * .3;
+    const dc = p.dark ? '#1a140f' : '#6b4f39';
+    if (p.door === 'open') o += `<rect x="${dx - 38}" y="-130" width="76" height="130" fill="#1a140f" stroke="${C.ink}" stroke-width="4"/>${p.lit ? `<rect x="${dx - 30}" y="-122" width="60" height="122" fill="#f2b46a" opacity=".7"/>` : ''}`;
+    else o += `<rect x="${dx - 38}" y="-130" width="76" height="130" fill="${dc}" stroke="${C.ink}" stroke-width="4"/><line x1="${dx}" y1="-130" x2="${dx}" y2="0" stroke="${C.ink}" stroke-width="2"/>`;
+    if (p.door === 'boarded') o += `<line x1="${dx - 50}" y1="-110" x2="${dx + 50}" y2="-40" stroke="#8a6a45" stroke-width="14"/><line x1="${dx + 50}" y1="-110" x2="${dx - 50}" y2="-40" stroke="#8a6a45" stroke-width="14"/>`;
+    if (p.mark) o += `<path d="M${dx - 24} -100 L${dx + 24} -52 M${dx + 24} -100 L${dx - 24} -52" stroke="#e8e4da" stroke-width="10" stroke-linecap="round"/>`;
+    const wx = dx < 0 ? w * .26 : -w * .26;
+    o += `<rect x="${wx - 30}" y="${-h * .5 + 16}" width="60" height="46" fill="${p.lit ? '#f2b46a' : '#2a2018'}" stroke="${C.ink}" stroke-width="4"/><line x1="${wx}" y1="${-h * .5 + 16}" x2="${wx}" y2="${-h * .5 + 62}" stroke="${beam}" stroke-width="5"/>`;
+    // thatch roof with rounded eaves
+    o += `<path d="M${-w / 2 - 44} ${-h + 18} Q${-w / 2 - 30} ${-h - 10} ${-w * .18} ${-h - rh} L${w * .18} ${-h - rh} Q${w / 2 + 30} ${-h - 10} ${w / 2 + 44} ${-h + 18} Z" fill="${th}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>`;
+    for (let i = 0; i < 9; i++) { const x = -w / 2 + i * w / 8; o += `<line x1="${x * .55}" y1="${-h - rh + 14}" x2="${x}" y2="${-h + 6}" stroke="${shade(th, -0.18)}" stroke-width="3"/>`; }
+    o += `<path d="M${-w * .18} ${-h - rh} L${w * .18} ${-h - rh}" stroke="${shade(th, -0.3)}" stroke-width="14" stroke-linecap="round"/>`;
+    if (p.smoke) { for (let i = 0; i < 4; i++) { const k = ((S * .25 + i / 4) % 1); o += `<circle cx="${w * .1 + Math.sin(k * 6 + i) * 16}" cy="${-h - rh - 20 - k * 200}" r="${18 + k * 34}" fill="#cfcac0" opacity="${(.5 * (1 - k)).toFixed(2)}"/>`; } }
+    return o;
+  }
+  // church: small stone parish church with square bell tower. bell (swinging), w
+  function church(p, S) {
+    const st = p.color || '#b8b2a4', w = p.w || 520, sh = shade(st, -0.15);
+    let o = `<rect x="${-w / 2}" y="-220" width="${w}" height="220" fill="${st}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<polygon points="${-w / 2 - 20},-220 ${-w * .1},-340 ${w / 2 + 20},-220" fill="#5a5148" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let x = -w / 2 + 70; x < w / 2 - 40; x += 110) o += `<path d="M${x - 20} -90 L${x - 20} -150 Q${x} -180 ${x + 20} -150 L${x + 20} -90 Z" fill="#3a3a48" stroke="${C.ink}" stroke-width="3"/>`;
+    // tower on the left
+    const tx = -w / 2 - 70;
+    o += `<rect x="${tx - 80}" y="-460" width="160" height="460" fill="${sh}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let x = tx - 80; x < tx + 80; x += 40) o += `<rect x="${x}" y="-490" width="24" height="32" fill="${sh}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<path d="M${tx - 34} -330 L${tx - 34} -400 Q${tx} -436 ${tx + 34} -400 L${tx + 34} -330 Z" fill="#1d1f24"/>`;
+    const sw = p.bell ? Math.sin(S * 4) * 22 : 0;
+    o += g(`translate(${tx} -396) rotate(${sw})`, `<path d="M-22 0 Q-22 -26 0 -28 Q22 -26 22 0 L28 54 L-28 54 Z" fill="#c9a23a" stroke="${C.ink}" stroke-width="3" transform="translate(0 0)"/>`);
+    o += `<path d="M${tx - 30} 0 L${tx - 30} -90 Q${tx} -130 ${tx + 30} -90 L${tx + 30} 0 Z" fill="#5b4433" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<line x1="${-w * .1}" y1="-340" x2="${-w * .1}" y2="-400" stroke="${C.ink}" stroke-width="7"/><line x1="${-w * .1 - 20}" y1="-380" x2="${-w * .1 + 20}" y2="-380" stroke="${C.ink}" stroke-width="7"/>`;
+    return o;
+  }
+  // manor: the lord's stone hall with a round tower and banner. banner color, lit
+  function manor(p, S) {
+    const st = p.color || '#a9a296', w = p.w || 700, bn = p.banner || '#2f4f8a';
+    let o = `<rect x="${-w / 2}" y="-300" width="${w}" height="300" fill="${st}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let x = -w / 2; x < w / 2; x += 50) o += `<rect x="${x}" y="-336" width="30" height="38" fill="${st}" stroke="${C.ink}" stroke-width="3"/>`;
+    for (let y = -280; y < 0; y += 40) for (let x = -w / 2 + ((y / 40) % 2 ? 0 : 30); x < w / 2 - 20; x += 60) o += `<rect x="${x}" y="${y}" width="56" height="36" fill="none" stroke="${shade(st, -0.12)}" stroke-width="2"/>`;
+    for (const x of [-w * .28, w * .28]) o += `<path d="M${x - 22} -170 L${x - 22} -230 Q${x} -256 ${x + 22} -230 L${x + 22} -170 Z" fill="${p.lit ? '#f2b46a' : '#2a2630'}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<path d="M-60 0 L-60 -140 Q0 -200 60 -140 L60 0 Z" fill="#5b4433" stroke="${C.ink}" stroke-width="4"/>`;
+    const tx = w / 2 + 40;
+    o += `<rect x="${tx - 90}" y="-520" width="180" height="520" fill="${shade(st, -0.08)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<polygon points="${tx - 110},-520 ${tx},-660 ${tx + 110},-520" fill="#4a4f5c" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="${tx - 16}" y="-420" width="32" height="60" fill="${p.lit ? '#f2b46a' : '#2a2630'}" stroke="${C.ink}" stroke-width="3"/>`;
+    const wave = Math.sin(S * 4) * 10;
+    o += `<line x1="${tx}" y1="-660" x2="${tx}" y2="-780" stroke="${C.ink}" stroke-width="6"/><path d="M${tx} -776 Q${tx + 50} ${-790 + wave} ${tx + 110} -770 L${tx + 110} -716 Q${tx + 50} ${-736 + wave} ${tx} -722 Z" fill="${bn}" stroke="${C.ink}" stroke-width="3"/>`;
+    return o;
+  }
+  function well(p) { return `<ellipse cy="-4" rx="110" ry="24" fill="#6f6a60"/><rect x="-110" y="-110" width="220" height="106" fill="#9a9488" stroke="${C.ink}" stroke-width="4"/>${[-110, -56, -2, 52].map((x, i) => `<rect x="${x + (i % 2) * 8}" y="-110" width="50" height="34" fill="none" stroke="#7a756b" stroke-width="2"/>`).join('')}<ellipse cy="-110" rx="110" ry="22" fill="#2a2620" stroke="${C.ink}" stroke-width="4"/><rect x="-100" y="-300" width="16" height="190" fill="#5b4433" stroke="${C.ink}" stroke-width="3"/><rect x="84" y="-300" width="16" height="190" fill="#5b4433" stroke="${C.ink}" stroke-width="3"/><polygon points="-140,-290 0,-370 140,-290" fill="#7a5a3a" stroke="${C.ink}" stroke-width="4"/><line x1="0" y1="-290" x2="0" y2="-170" stroke="#c9a36a" stroke-width="4"/><g transform="translate(0 -150)">${handheld('bucket', 0)}</g>`; }
+  // cauldron: iron pot over a fire, steam rising. fire:false for cold pot
+  function cauldron(p, S) {
+    let o = '';
+    if (p.fire !== false) o += g('translate(0 0) scale(.55)', fire({ size: 1 }, S));
+    o += `<line x1="-120" y1="0" x2="-80" y2="-230" stroke="#3a2a20" stroke-width="10"/><line x1="120" y1="0" x2="80" y2="-230" stroke="#3a2a20" stroke-width="10"/><line x1="-90" y1="-226" x2="90" y2="-226" stroke="#3a2a20" stroke-width="10"/>`;
+    o += `<path d="M-100 -150 Q-100 -40 0 -40 Q100 -40 100 -150 Z" fill="#2b2b30" stroke="${C.ink}" stroke-width="4"/><ellipse cy="-150" rx="104" ry="20" fill="#3a3a42" stroke="${C.ink}" stroke-width="4"/><ellipse cy="-150" rx="86" ry="13" fill="${p.liquid || '#b9d3dc'}"/>`;
+    if (p.steam !== false) for (let i = 0; i < 5; i++) { const k = ((S * .4 + i / 5) % 1); o += `<circle cx="${(i - 2) * 30 + Math.sin(k * 7 + i) * 14}" cy="${-170 - k * 220}" r="${14 + k * 30}" fill="#f2f2ee" opacity="${(.55 * (1 - k)).toFixed(2)}"/>`; }
+    return o;
+  }
+  function rat(p, S) { const t = Math.sin(S * 8) * 6; const c = p.color || '#5a524c'; return `<path d="M-70 -20 Q-130 ${-30 + t} -160 ${-10 + t}" stroke="#b58f86" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-30" rx="70" ry="34" fill="${c}" stroke="${C.ink}" stroke-width="4"/><path d="M50 -50 Q100 -36 96 -22 Q70 -10 40 -14 Z" fill="${c}" stroke="${C.ink}" stroke-width="4"/><circle cx="40" cy="-60" r="16" fill="#b58f86" stroke="${C.ink}" stroke-width="3"/><circle cx="70" cy="-38" r="5" fill="#d02a2a"/><circle cx="96" cy="-24" r="5" fill="#d98a9a"/><line x1="-30" y1="0" x2="-34" y2="-6" stroke="${C.ink}" stroke-width="5"/><line x1="30" y1="0" x2="28" y2="-6" stroke="${C.ink}" stroke-width="5"/>`; }
+  function rats(p, S) { const r = rng(p.seed || 5); let o = ''; for (let i = 0; i < (p.count || 6); i++) { const x = (p.x0 ?? -400) + r() * ((p.x1 ?? 400) - (p.x0 ?? -400)), y = r() * (p.dy || 60), s = (p.size || .5) * (0.8 + r() * .4), d = (r() < .5 ? -1 : 1); o += `<g transform="translate(${x + Math.sin(S * 2 + i) * 20} ${y}) scale(${s * d} ${s})">${rat(p, S + i)}</g>`; } return o; }
+  // fleas: tiny dark dots jumping (use on cloak/close-ups)
+  function fleas(p, S) { const r = rng(p.seed || 9); let o = ''; for (let i = 0; i < (p.count || 30); i++) { const x = (r() - .5) * (p.w || 400), y = (r() - .5) * (p.h || 200), j = Math.max(0, Math.sin(S * (3 + r() * 4) + i * 2)) * 18; o += `<ellipse cx="${x}" cy="${y - j}" rx="5" ry="4" fill="#2a1c14"/>`; } return o; }
+  // handcart: two-wheeled wooden cart with sacks
+  function cart(p, S) { const c = p.color || '#8a6a45'; const sp = p.moving ? S * 3 : 0; return `<rect x="-200" y="-150" width="340" height="70" fill="${c}" stroke="${C.ink}" stroke-width="4"/><line x1="140" y1="-120" x2="300" y2="-80" stroke="#5b4433" stroke-width="12" stroke-linecap="round"/>${p.load !== false ? `<ellipse cx="-110" cy="-170" rx="70" ry="40" fill="#cdbb8a" stroke="${C.ink}" stroke-width="3"/><ellipse cx="10" cy="-176" rx="70" ry="44" fill="#d8c79a" stroke="${C.ink}" stroke-width="3"/>${p.cloak ? `<path d="M-60 -200 Q0 -230 80 -190 L90 -150 L-70 -150 Z" fill="#a52a2a" stroke="${C.ink}" stroke-width="3"/>` : ''}` : ''}<g transform="translate(-30 -60) rotate(${sp * 57})"><circle r="58" fill="none" stroke="#5b4433" stroke-width="12"/>${[0, 45, 90, 135].map(a => `<line x1="${Math.cos(a * Math.PI / 180) * -56}" y1="${Math.sin(a * Math.PI / 180) * -56}" x2="${Math.cos(a * Math.PI / 180) * 56}" y2="${Math.sin(a * Math.PI / 180) * 56}" stroke="#5b4433" stroke-width="6"/>`).join('')}<circle r="12" fill="#3a2a20"/></g>`; }
+  // ship: medieval cog with one square sail, on water line y=0. sail color, flag
+  function ship(p, S) { const bob = Math.sin(S * 1.6) * 6, rl = Math.sin(S * 1.2) * 1.5; const sl = p.sail || '#e8dcc0'; return g(`translate(0 ${bob}) rotate(${rl})`, `<path d="M-300 -110 L300 -110 L250 0 L-250 0 Z" fill="#6b4a32" stroke="${C.ink}" stroke-width="5"/><rect x="-300" y="-150" width="90" height="40" fill="#6b4a32" stroke="${C.ink}" stroke-width="4"/><rect x="210" y="-150" width="90" height="40" fill="#6b4a32" stroke="${C.ink}" stroke-width="4"/>${[-200, -100, 0, 100, 200].map(x => `<line x1="${x}" y1="-108" x2="${x * .85}" y2="-4" stroke="#4a3020" stroke-width="3"/>`).join('')}<line x1="0" y1="-110" x2="0" y2="-560" stroke="#4a3020" stroke-width="14"/><path d="M-170 -520 Q0 -470 170 -520 L170 -220 Q0 -190 -170 -220 Z" fill="${sl}" stroke="${C.ink}" stroke-width="4"/>${p.cross ? `<path d="M0 -480 L0 -240 M-90 -370 L90 -370" stroke="#a52a2a" stroke-width="20"/>` : ''}<line x1="0" y1="-560" x2="70" y2="-545" stroke="${p.flag || '#a52a2a'}" stroke-width="18"/>`); }
+  function sea(p, S) { const y = p.top ?? 820, c = p.color || '#3f6b86'; let o = `<rect x="-400" y="${y}" width="${W + 800}" height="${H - y + 400}" fill="${c}"/>`; for (let i = 0; i < 18; i++) { const x = ((i * 173 + S * 30) % (W + 400)) - 200, yy = y + 30 + (i * 53) % (H - y); o += `<path d="M${x} ${yy} q20 -10 40 0 q20 10 40 0" stroke="${shade(c, .25)}" stroke-width="4" fill="none"/>`; } return o; }
+  // palisade wall + gate. open (0..1)
+  function palisade(p) { const w = p.w || 1400, op = p.open || 0; let o = ''; for (let x = -w / 2; x < w / 2; x += 46) { if (Math.abs(x) < 120) continue; const h = 260 + ((x * 7) % 30); o += `<path d="M${x} 0 L${x} ${-h} L${x + 21} ${-h - 30} L${x + 42} ${-h} L${x + 42} 0 Z" fill="#7a5a3a" stroke="${C.ink}" stroke-width="3"/>`; } o += `<rect x="-130" y="-330" width="20" height="330" fill="#5b4433" stroke="${C.ink}" stroke-width="3"/><rect x="110" y="-330" width="20" height="330" fill="#5b4433" stroke="${C.ink}" stroke-width="3"/><rect x="-140" y="-350" width="280" height="26" fill="#5b4433" stroke="${C.ink}" stroke-width="3"/>`; const gw = 110 * (1 - op); o += `<rect x="-110" y="-300" width="${gw}" height="300" fill="#8a6a45" stroke="${C.ink}" stroke-width="3"/><rect x="${110 - gw}" y="-300" width="${gw}" height="300" fill="#8a6a45" stroke="${C.ink}" stroke-width="3"/>`; return o; }
+  // hut_in: inside a medieval peasant hut (full frame): timber walls, straw floor, hearth, straw bed. dark, fire, bed (pallet with person lying?), window light
+  function hut_in(p, S) {
+    const dark = p.dark ? .5 : 0, wall = p.wall || '#8a7458';
+    let o = `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="${wall}"/>`;
+    for (let x = -200; x < W + 200; x += 260) o += `<rect x="${x}" y="-100" width="26" height="1100" fill="#4a3826"/>`;
+    o += `<rect x="-400" y="120" width="${W + 800}" height="24" fill="#4a3826"/>`;
+    o += `<rect x="-400" y="860" width="${W + 800}" height="400" fill="#b39a5a"/>`;
+    const r = rng(p.seed || 4); for (let i = 0; i < 70; i++) { const x = r() * W, y = 870 + r() * 220; o += `<line x1="${x}" y1="${y}" x2="${x + 20 + r() * 20}" y2="${y - 4 - r() * 8}" stroke="#8d7840" stroke-width="3"/>`; }
+    if (p.window !== false) o += `<rect x="${p.windowX || 1450}" y="320" width="160" height="130" fill="${p.windowSky || '#cfe2ea'}" stroke="#3a2a1c" stroke-width="10"/><line x1="${(p.windowX || 1450) + 80}" y1="320" x2="${(p.windowX || 1450) + 80}" y2="450" stroke="#3a2a1c" stroke-width="8"/>`;
+    if (p.hearth !== false) { const hx = p.hearthX || 420; o += `<ellipse cx="${hx}" cy="930" rx="170" ry="40" fill="#5a5048" stroke="${C.ink}" stroke-width="3"/>`; if (p.fire !== false) o += g(`translate(${hx} 925) scale(.6)`, fire({ size: 1 }, S)); }
+    if (p.bed) o += `<rect x="1080" y="880" width="520" height="70" rx="20" fill="#cdb878" stroke="${C.ink}" stroke-width="4"/><rect x="1100" y="868" width="480" height="30" rx="12" fill="#8a7a5a" stroke="${C.ink}" stroke-width="3"/>`;
+    if (p.items) { if (p.items.includes('table')) o += `<rect x="760" y="760" width="300" height="22" fill="#6b4f39" stroke="${C.ink}" stroke-width="3"/><rect x="780" y="782" width="16" height="110" fill="#5b4433"/><rect x="1024" y="782" width="16" height="110" fill="#5b4433"/><path d="M820 760 Q840 730 870 760 Z" fill="#9a7048" stroke="${C.ink}" stroke-width="2"/>`; if (p.items.includes('herbs')) for (let i = 0; i < 5; i++) o += `<line x1="${600 + i * 70}" y1="144" x2="${600 + i * 70}" y2="220" stroke="#5b4433" stroke-width="3"/><ellipse cx="${600 + i * 70}" cy="234" rx="18" ry="30" fill="${['#6f8a4a', '#8a9a5a', '#7a6a3a'][i % 3]}" stroke="${C.ink}" stroke-width="2"/>`; }
+    if (dark) o += `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="#05060c" opacity="${dark}"/>`;
+    return o;
+  }
+  // hall_in: inside the lord's great hall (full frame): stone walls, banners, long table, chair/throne at throneX
+  function hall_in(p, S) {
+    const st = p.color || '#8f897d'; let o = `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="${st}"/>`;
+    for (let y = -40; y < 880; y += 60) for (let x = -400 + ((y / 60) % 2 ? 0 : 50); x < W + 400; x += 100) o += `<rect x="${x}" y="${y}" width="96" height="56" fill="none" stroke="${shade(st, -0.14)}" stroke-width="3"/>`;
+    o += `<rect x="-400" y="880" width="${W + 800}" height="400" fill="#5a4a3a"/>`;
+    for (const x of (p.banners || [380, 1540])) o += `<rect x="${x - 70}" y="120" width="140" height="360" fill="${p.banner || '#2f4f8a'}" stroke="${C.ink}" stroke-width="4"/><path d="M${x - 70} 480 L${x} 430 L${x + 70} 480" fill="${st}"/><circle cx="${x}" cy="260" r="40" fill="#e3b93a" stroke="${C.ink}" stroke-width="3"/>`;
+    for (const x of [140, 960, 1780]) { const fl = 1 + .15 * Math.sin(S * 14 + x); o += `<rect x="${x - 8}" y="380" width="16" height="70" fill="#5b4433"/><ellipse cx="${x}" cy="${370}" rx="${16 * fl}" ry="${30 * fl}" fill="#ffb63a"/><circle cx="${x}" cy="370" r="90" fill="#ffb63a" opacity=".12"/>`; }
+    if (p.throne !== false) { const tx = p.throneX || 960; o += `<rect x="${tx - 110}" y="560" width="220" height="340" rx="16" fill="#6b3a2a" stroke="${C.ink}" stroke-width="5"/><rect x="${tx - 80}" y="600" width="160" height="220" fill="#8a2f2f" stroke="${C.ink}" stroke-width="3"/>`; }
+    if (p.table) o += `<rect x="200" y="780" width="1520" height="30" fill="#6b4f39" stroke="${C.ink}" stroke-width="4"/><rect x="240" y="810" width="20" height="90" fill="#5b4433"/><rect x="1660" y="810" width="20" height="90" fill="#5b4433"/>`;
+    return o;
+  }
+  // wound_closeup: a leg with a cut (infected/red or clean/bandaged). infected, bandage, clean
+  function wound_closeup(p) {
+    const skin = p.skin || '#f1d9bf';
+    let o = `<rect x="-900" y="-150" width="1800" height="300" rx="140" fill="${skin}" stroke="${C.ink}" stroke-width="6"/>`;
+    if (p.bandage) o += `<rect x="-230" y="-156" width="460" height="312" fill="#f2efe6" stroke="${C.ink}" stroke-width="5"/>${[-150, -50, 50, 150].map(x => `<line x1="${x}" y1="-156" x2="${x + 40}" y2="156" stroke="#d8d2c2" stroke-width="5"/>`).join('')}`;
+    else { if (p.infected) o += `<ellipse rx="330" ry="120" fill="#d2605a" opacity=".55"/><ellipse rx="220" ry="80" fill="#b83a3a" opacity=".6"/>`; o += `<path d="M-180 10 Q-60 -30 60 6 T180 -10" stroke="${p.infected ? '#5a1a1a' : '#a03030'}" stroke-width="22" fill="none" stroke-linecap="round"/>`; if (p.infected) o += `<ellipse cx="-40" cy="20" rx="26" ry="14" fill="#e3d27a"/><ellipse cx="90" cy="0" rx="18" ry="10" fill="#e3d27a"/>`; }
+    return o;
+  }
+  // hands_wash: two hands over a wooden basin with water (close-up). soap
+  function hands_wash(p, S) { const m = Math.sin(S * 6) * 14; const sk = p.skin || '#f1d9bf'; return `<ellipse cy="120" rx="420" ry="80" fill="#6b4f39" stroke="${C.ink}" stroke-width="6"/><ellipse cy="100" rx="380" ry="56" fill="#9fc8da"/><g transform="translate(${-90 + m} -10) rotate(20)"><rect x="-70" y="-60" width="140" height="120" rx="50" fill="${sk}" stroke="${C.ink}" stroke-width="5"/><rect x="-60" y="-260" width="110" height="210" fill="#8a6a45" stroke="${C.ink}" stroke-width="5"/></g><g transform="translate(${90 - m} -10) rotate(-20)"><rect x="-70" y="-60" width="140" height="120" rx="50" fill="${sk}" stroke="${C.ink}" stroke-width="5"/><rect x="-50" y="-260" width="110" height="210" fill="#8a6a45" stroke="${C.ink}" stroke-width="5"/></g>${p.soap ? [[-40, -40], [30, -70], [70, -20], [-80, 10], [0, 20]].map(([x, y], i) => `<circle cx="${x}" cy="${y - Math.abs(Math.sin(S * 3 + i)) * 20}" r="${14 + i * 2}" fill="#fff" opacity=".85" stroke="#cfe2ea" stroke-width="2"/>`).join('') : ''}`; }
+  // hill_barn: lonely wooden barn on a hill (quarantine barn). burning
+  function hill_barn(p, S) { let o = `<path d="M-600 40 Q0 -140 600 40 Z" fill="${p.hill || '#7a8a4a'}"/><g transform="translate(0 -70)"><rect x="-170" y="-200" width="340" height="200" fill="#7a5a3a" stroke="${C.ink}" stroke-width="4"/>${[-120, -60, 0, 60, 120].map(x => `<line x1="${x}" y1="-200" x2="${x}" y2="0" stroke="#5b4433" stroke-width="4"/>`).join('')}<polygon points="-200,-200 0,-320 200,-200" fill="#5a4030" stroke="${C.ink}" stroke-width="4"/><rect x="-50" y="-130" width="100" height="130" fill="#2a2018" stroke="${C.ink}" stroke-width="4"/>`; if (p.burning) o += g('translate(-60 -150) scale(1.1)', fire({ size: 1.2 }, S)) + g('translate(80 -230) scale(.9)', fire({ size: 1 }, S + 1)) + `<g opacity=".7">${[0, 1, 2, 3].map(i => { const k = ((S * .3 + i / 4) % 1); return `<circle cx="${Math.sin(k * 5 + i) * 40}" cy="${-340 - k * 300}" r="${40 + k * 70}" fill="#3a3540" opacity="${(1 - k).toFixed(2)}"/>`; }).join('')}</g>`; return o + '</g>'; }
+  // crowd of villagers (many persons). count, seed, x0, x1, y0, y1, pose, size, item (e.g. torch), facing
+  function crowd(p, S) { const r = rng(p.seed || 11); const tun = ['#8a6a45', '#6b7a4a', '#7a4a3a', '#5a6a7a', '#9a8a6a', '#6a4a5a', '#a0793f']; const hairs = ['#4a3324', '#2a1d14', '#8a5a2a', '#b9a37a', '#3a2a20']; const skins = ['#f1d9bf', '#e6c2a0', '#d4a983', '#f4e1cc', '#b98a64']; let list = []; for (let i = 0; i < (p.count || 10); i++) { const female = r() < .45; list.push({ x: (p.x0 ?? 200) + r() * ((p.x1 ?? 1700) - (p.x0 ?? 200)), y: (p.y0 ?? 900) + r() * ((p.y1 ?? 960) - (p.y0 ?? 900)), tunic: tun[Math.floor(r() * tun.length)], hair: hairs[Math.floor(r() * hairs.length)], skin: skins[Math.floor(r() * skins.length)], dress: female, hat: female ? (r() < .6 ? 'coif' : 'none') : (r() < .3 ? 'hood' : r() < .2 ? 'straw' : 'none'), beard: !female && r() < .4, longHair: female && r() < .3, ph: r() * 10, it: p.item && r() < (p.itemShare ?? .5) ? p.item : null }); } list.sort((a, b) => a.y - b.y); return list.map(q => g(`translate(${q.x} ${q.y}) scale(${(p.size || .8) * (0.85 + (q.y - (p.y0 ?? 900)) / 600)})`, person({ pose: p.pose || 'stand', facing: p.facing || (q.x < 960 ? 'right' : 'left'), tunic: q.tunic, hair: q.hair, skin: q.skin, dress: q.dress, hat: q.hat, beard: q.beard, longHair: q.longHair, item: q.it, angry: p.angry, shout: p.shout && Math.sin(S * 3 + q.ph) > 0, smile: p.smile }, S + q.ph))).join(''); }
+  // grave_crosses: row of small wooden crosses (distant graveyard). count
+  function crosses(p) { const r = rng(p.seed || 2); let o = ''; for (let i = 0; i < (p.count || 8); i++) { const x = (i - (p.count || 8) / 2) * (p.dx || 90) + r() * 20, h = 70 + r() * 30; o += `<g transform="translate(${x} 0) rotate(${(r() - .5) * 10})"><rect x="-7" y="${-h}" width="14" height="${h}" fill="#6b4f39" stroke="${C.ink}" stroke-width="2"/><rect x="-28" y="${-h + 18}" width="56" height="12" fill="#6b4f39" stroke="${C.ink}" stroke-width="2"/></g><ellipse cx="${x}" cy="4" rx="50" ry="10" fill="#5a4a30"/>`; } return o; }
+  // hills: rolling green countryside (full-frame background band). color, top (horizon y)
+  function hills(p) { const y = p.top || 760, c = p.color || '#8aa35a'; return `<path d="M-400 ${y} Q200 ${y - 140} 700 ${y - 40} T1500 ${y - 80} T2400 ${y - 20} L2400 1400 L-400 1400 Z" fill="${shade(c, -0.12)}"/><path d="M-400 ${y + 80} Q400 ${y - 40} 1000 ${y + 40} T2400 ${y + 20} L2400 1400 L-400 1400 Z" fill="${c}"/>`; }
+  // calendar page / parchment with big text lines (centre)
+  function parchment(p) { const w = p.w || 900, h = p.h || 560; return `<g transform="rotate(${p.tilt ?? -2})"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="18" fill="#efe2b8" stroke="${C.ink}" stroke-width="6"/>${(p.lines || []).map((l, i) => `<text x="0" y="${-h / 2 + 130 + i * (p.lh || 120)}" font-family="${p.font || 'Anton'}" font-size="${p.size || 96}" fill="${l.red ? '#a52a2a' : '#3a2a1c'}" text-anchor="middle" letter-spacing="2">${esc(l.t || l)}</text>`).join('')}</g>`; }
+
+  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment };
+  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills']);
 
   // ---------- animation ----------
   // element: {type, x, y, scale, rot, opacity, ...props, anim:[{prop,from,to,t0,t1,ease}], loop:{bob,shake,flicker,pulse}}
