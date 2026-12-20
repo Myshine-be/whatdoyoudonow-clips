@@ -22,15 +22,15 @@
   "scheduled": {
     "tiktok": {
       "through": "Ep 8 · Part 4",
-      "last_slot": "2026-12-21 02:00"
+      "last_slot": "2026-12-21 22:00"
     },
     "instagram": {
       "through": "Ep 8 · Part 4",
-      "last_slot": "2026-12-21 02:00"
+      "last_slot": "2026-12-21 22:00"
     },
     "facebook": {
       "through": "Ep 8 · Part 4",
-      "last_slot": "2026-12-21 02:00"
+      "last_slot": "2026-12-21 22:00"
     },
     "youtube": {
       "through": "Ep 8 (long)",
@@ -38,6 +38,6 @@
     }
   },
   "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool.",
-  "sync_rule": "18/12 20:20: Mo allows max 5 Silent City parts per platform per day, spread over the day: slots 02:00, 12:00, 15:00, 19:00, 22:00 Brussels. TikTok, Instagram and Facebook post the SAME part at the SAME time. YouTube long video 21:00 on the day of part 4.",
+  "sync_rule": "20/12: max 3 parts per platform per day at 02:00, 15:00, 22:00 Brussels; TikTok, Instagram and Facebook post the SAME part at the SAME time. YouTube long video 21:00 on the day of part 4.",
   "series_plan": "Ep 9 = Silent City FINALE (Mo 20/12). Then TRUE STORIES: #1 Hugh Glass (1823), one true story per episode (bible/true-stories.md)."
 }
