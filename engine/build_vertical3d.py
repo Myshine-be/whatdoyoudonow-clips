@@ -69,6 +69,7 @@ def build(epjson, part, out, mode="short"):
 
     Y = "&H0042C8F5"
     end_text = f"FOLLOW FOR\\NPART {part + 1}" if part < len(ep["parts"]) else f"FOLLOW FOR\\NEPISODE {ep['episode'] + 1}"
+    end_text = pdata.get("end_card") or end_text  # e.g. "THE END" (finale) or "FOLLOW FOR\\NTHE NEXT TRUE STORY"
     hook_end = rb[1]["t0"] if len(rb) > 2 else 3
     ass = os.path.join(work, f"p{part}_{mode}_3d.ass")
     head = f"""[Script Info]
