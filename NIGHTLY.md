@@ -26,6 +26,7 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 > Silent City episodes: the next build is **TRUE STORIES #1 — Hugh Glass (1823)**, then one different true story per episode. Read `bible/true-stories.md`
 > (research + sources.md are mandatory, never invent facts). Everything else in this file (word counts, tt2, 3D, QC, build, schedule, sync rule, captions)
 > applies the same way; use the file names, captions and series block from bible/true-stories.md instead of "The_Silent_City_Ep<NN>".
+> **Prepared by the daytime asset-prep task:** check `bible/true-stories.md` → "Upcoming queue" and `episodes/true<NN>-<slug>/research.md` (facts + sources, already checked) and `episodes/examples/s3d_<slug>.json` (tested shots). Use them; only add assets yourself if something is still missing.
 
 1. Read `bible/story.md` (world, rules, timeline, open threads), `bible/style.md` (rules from Mo), and the previous episode's `episodes/epNN/make.py` (scene style and helpers) and `engine/SCENES.md`.
 2. Write `episodes/ep<NN>/make.py` (copy the previous one's helpers). 4 parts, ~260–300 words each (~95–115 s; Andrew ≈ 2.7 words/s incl. pauses), 20–25 beats per part, scene change every 1–3 sentences, varied places, hook in the first 2 seconds of every part, cliffhanger at every part end, part 4 ends with "Episode <N+1> is coming. Follow so you don't miss it."

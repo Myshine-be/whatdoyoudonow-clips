@@ -36,6 +36,11 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
   5-hashtag set `#truestory #history #survival #animatedstory #whatwouldyoudo` (swap one for a story tag, e.g. #mountainman, #knight).
   TikTok title: "True Story #<NN> – <Name> · Part <M>". YouTube title: "<Curiosity title> | True Story: <Name> (<Year>)".
 
+## Upcoming queue (kept 2 stories ahead by the daytime asset-prep task)
+| # | Story | Research | 3D assets | Examples |
+|---|-------|----------|-----------|----------|
+| 1 | Hugh Glass (1823) | to do | done 20/12 (wilderness, prairie, fort, trapper, grizzly, horse, campfire…) | episodes/examples/s3d_hugh_glass.json |
+
 ## Log (update after every episode)
 | # | Story | Year | Folder |
 |---|-------|------|--------|
