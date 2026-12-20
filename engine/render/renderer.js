@@ -454,6 +454,9 @@
     if (hat === 'helmet') head += `<path d="M-50 -2 A50 50 0 0 1 50 -2 Z" fill="#9aa1a9" stroke="${C.ink}" stroke-width="4"/><rect x="-66" y="-6" width="132" height="10" rx="5" fill="#8a9098" stroke="${C.ink}" stroke-width="3"/>`;
     if (hat === 'cap') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${p.capColor || '#7a2f2f'}" stroke="${C.ink}" stroke-width="4"/><path d="M20 -40 Q50 -70 40 -30" fill="${p.capColor || '#7a2f2f'}" stroke="${C.ink}" stroke-width="3"/>`;
     if (hat === 'straw') head += `<ellipse cy="-24" rx="70" ry="14" fill="#d9bf6a" stroke="${C.ink}" stroke-width="3"/><path d="M-36 -26 Q-30 -64 0 -64 Q30 -64 36 -26 Z" fill="#d9bf6a" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'bowler') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/><ellipse cy="-22" rx="60" ry="11" fill="${p.capColor || '#2a2a30'}" stroke="${C.ink}" stroke-width="3"/><path d="M-36 -24 Q-36 -74 0 -74 Q36 -74 36 -24 Z" fill="${p.capColor || '#2a2a30'}" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'bonnet') head += `<path d="M-54 22 Q-60 -62 4 -60 Q56 -56 58 -6 L40 -4 Q36 -40 0 -42 Q-36 -40 -38 22 Z" fill="${p.capColor || '#c9b48a'}" stroke="${C.ink}" stroke-width="3"/><path d="M-30 30 L-46 70" stroke="${p.capColor || '#c9b48a'}" stroke-width="6"/>`;
+    if (hat === 'fireman') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/><path d="M-70 -14 Q0 -4 80 -20 L70 -30 Q0 -20 -64 -26 Z" fill="${p.capColor || '#2a2a30'}" stroke="${C.ink}" stroke-width="3"/><path d="M-38 -24 Q-36 -78 0 -78 Q38 -78 38 -24 Z" fill="${p.capColor || '#2a2a30'}" stroke="${C.ink}" stroke-width="3"/><rect x="18" y="-66" width="26" height="30" rx="4" fill="#c9a03a" stroke="${C.ink}" stroke-width="2"/>`;
     if (p.beard) head += `<path d="M-30 14 Q-26 62 10 64 Q40 60 44 14 Q20 30 -30 14 Z" fill="${p.beardColor || hair}" stroke="${C.ink}" stroke-width="3"/>`;
     const eyes = pose === 'scared' || p.shock ? `<circle cx="22" cy="2" r="7" fill="#fff" stroke="${C.ink}" stroke-width="2"/><circle cx="23" cy="2" r="3" fill="${C.ink}"/>` : (p.eyesClosed ? `<line x1="16" y1="6" x2="30" y2="6" stroke="${C.ink}" stroke-width="3"/>` : `<circle cx="24" cy="4" r="5" fill="${C.ink}"/>`);
     const brow = p.angry ? `<line x1="10" y1="-14" x2="34" y2="-6" stroke="${C.ink}" stroke-width="4" stroke-linecap="round"/>` : '';
@@ -487,6 +490,10 @@
       case 'scroll': return `<rect x="-6" y="-40" width="60" height="70" fill="#efe2b8" stroke="${C.ink}" stroke-width="3"/><line x1="4" y1="-24" x2="44" y2="-24" stroke="#8a7a5a" stroke-width="3"/><line x1="4" y1="-10" x2="44" y2="-10" stroke="#8a7a5a" stroke-width="3"/><line x1="4" y1="4" x2="36" y2="4" stroke="#8a7a5a" stroke-width="3"/>`;
       case 'bucket': return `<path d="M-26 -10 L26 -10 L20 44 L-20 44 Z" fill="#8a6a45" stroke="${C.ink}" stroke-width="3"/><path d="M-26 -10 Q0 -40 26 -10" stroke="${C.ink}" stroke-width="3" fill="none"/>`;
       case 'phone': return `<rect x="-14" y="-26" width="28" height="50" rx="5" fill="#1f2530" stroke="${C.ink}" stroke-width="2"/><rect x="-10" y="-21" width="20" height="38" fill="#7fb0d8"/>`;
+      case 'lantern': return g('translate(0 46)', lantern({}, S));
+      case 'bundle': return `<path d="M-10 -10 Q30 -40 70 -6 Q80 40 40 56 Q-10 60 -16 20 Z" fill="#c9b48a" stroke="${C.ink}" stroke-width="3"/><path d="M20 -24 Q30 -46 44 -26" stroke="${C.ink}" stroke-width="3" fill="none"/>`;
+      case 'blanket': return `<path d="M-14 -16 Q30 -34 74 -14 L86 120 Q40 136 -8 122 Z" fill="#3f4f66" stroke="${C.ink}" stroke-width="3"/><path d="M14 -10 L20 118 M46 -14 L58 124" stroke="#2f3d52" stroke-width="4"/><circle cx="40" cy="132" r="5" fill="#9fc8da"/>`;
+      case 'hose': return `<rect x="-6" y="-60" width="16" height="70" fill="#c9a03a" stroke="${C.ink}" stroke-width="2"/><path d="M2 10 Q-40 80 -10 160" stroke="#5b4433" stroke-width="14" fill="none"/>`;
       default: return '';
     }
   }
@@ -615,8 +622,118 @@
   // calendar page / parchment with big text lines (centre)
   function parchment(p) { const w = p.w || 900, h = p.h || 560; return `<g transform="rotate(${p.tilt ?? -2})"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="18" fill="#efe2b8" stroke="${C.ink}" stroke-width="6"/>${(p.lines || []).map((l, i) => `<text x="0" y="${-h / 2 + 130 + i * (p.lh || 120)}" font-family="${p.font || 'Anton'}" font-size="${p.size || 96}" fill="${l.red ? '#a52a2a' : '#3a2a1c'}" text-anchor="middle" letter-spacing="2">${esc(l.t || l)}</text>`).join('')}</g>`; }
 
-  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment };
-  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills']);
+  // ===== Stories assets: 1871 city (story 002, Great Chicago Fire) =====
+  // flame tongues helper (local, does not touch fire())
+  function _flames(w, h, S, seed, n) { const r = rng(seed || 5); let o = ''; n = n || Math.max(4, Math.round(w / 60)); for (let i = 0; i < n; i++) { const x = -w / 2 + (i + .5) * w / n + (r() - .5) * 20, ph = r() * 6, hh = h * (.6 + .4 * r()) * (1 + .18 * Math.sin(S * 8 + ph)), ww = w / n * .9; o += `<path d="M${x - ww} 0 Q${x - ww * .6} ${-hh * .55} ${x + Math.sin(S * 6 + ph) * ww * .3} ${-hh} Q${x + ww * .6} ${-hh * .55} ${x + ww} 0 Z" fill="${i % 2 ? '#ff8c2a' : '#ffb63a'}" opacity=".93"/>`; } for (let i = 0; i < n; i += 2) { const x = -w / 2 + (i + .5) * w / n; o += `<path d="M${x - 24} 0 Q${x} ${-h * .35 * (1 + .2 * Math.sin(S * 11 + i))} ${x + 24} 0 Z" fill="#ffe27a"/>`; } return o; }
+  // storefronts: row of 1870s wooden shops with false fronts on a plank sidewalk (feet at y=0). seed, count, dark, burning (0..1), lit, signs
+  function storefronts(p, S) {
+    const r = rng(p.seed || 3), n = p.count || 5, bw = p.bw || 340; let o = '', x = -n * bw / 2;
+    const sg0 = (p.seed || 3) * 7;
+    const walls = ['#b8946a', '#9a7a58', '#c7a77a', '#8a6a4a', '#a88a62', '#7f8a7a', '#a0705a'], signs = p.signs || ['DRY GOODS', 'HARDWARE', 'SALOON', 'BAKERY', 'LUMBER', 'HOTEL', 'GROCER', 'TAILOR', 'FEED STORE', 'DRUGS'];
+    for (let i = 0; i < n; i++) {
+      const w = bw - 10 - r() * 30, h = 330 + r() * 170, wall = p.dark ? shade(walls[Math.floor(r() * walls.length)], -0.55) : walls[Math.floor(r() * walls.length)], brick = r() < .25;
+      const wc = brick ? (p.dark ? '#4a2a22' : '#a5523e') : wall, sg = signs[(sg0 + i * 3) % signs.length];
+      o += `<rect x="${x}" y="${-h}" width="${w}" height="${h}" fill="${wc}" stroke="${C.ink}" stroke-width="4"/>`;
+      if (!brick) for (let yy = -h + 22; yy < -10; yy += 22) o += `<line x1="${x + 4}" y1="${yy}" x2="${x + w - 4}" y2="${yy}" stroke="${shade(wc, -0.15)}" stroke-width="2"/>`;
+      o += `<rect x="${x - 6}" y="${-h - 14}" width="${w + 12}" height="18" fill="${shade(wc, -0.25)}" stroke="${C.ink}" stroke-width="3"/>`;
+      o += `<rect x="${x + 20}" y="${-h + 24}" width="${w - 40}" height="46" fill="${p.dark ? '#2a2620' : '#efe2b8'}" stroke="${C.ink}" stroke-width="3"/><text x="${x + w / 2}" y="${-h + 58}" font-family="Anton" font-size="30" fill="${p.dark ? '#6a5a40' : '#3a2a1c'}" text-anchor="middle">${sg}</text>`;
+      const lit = p.lit && r() < .6, wcol = lit ? '#f3d27a' : (p.dark ? '#141820' : '#5a6e7a');
+      for (let k = 0; k < 2; k++) o += `<rect x="${x + 30 + k * (w - 60) / 2}" y="${-h + 100}" width="${(w - 60) / 2 - 20}" height="70" fill="${wcol}" stroke="${C.ink}" stroke-width="3"/>`;
+      o += `<rect x="${x + 22}" y="-190" width="${w * .42}" height="120" fill="${wcol}" stroke="${C.ink}" stroke-width="3"/><rect x="${x + w * .58}" y="-200" width="${w * .3}" height="200" fill="${shade(wc, -0.35)}" stroke="${C.ink}" stroke-width="3"/>`;
+      o += `<path d="M${x - 4} -210 L${x + w + 4} -210 L${x + w + 14} -184 L${x - 14} -184 Z" fill="${['#7a2f2f', '#2f4f5a', '#5a4a2a', '#3f5a3a'][i % 4]}" stroke="${C.ink}" stroke-width="3"/>`;
+      if (p.burning) { const b = p.burning; o += g(`translate(${x + w / 2} ${-h - 10})`, _flames(w * 1.1, 260 * b, S, i + 3)); if (b > .4) o += g(`translate(${x + w * .3} -100)`, _flames(w * .35, 110 * b, S, i + 9, 3)); }
+      x += bw;
+    }
+    o += `<rect x="${-n * bw / 2 - 60}" y="0" width="${n * bw + 120}" height="26" fill="${p.dark ? '#3a2e22' : '#8a6a45'}" stroke="${C.ink}" stroke-width="3"/>`;
+    for (let xx = -n * bw / 2 - 60; xx < n * bw / 2 + 60; xx += 46) o += `<line x1="${xx}" y1="0" x2="${xx}" y2="26" stroke="${C.ink}" stroke-width="2" opacity=".5"/>`;
+    return o;
+  }
+  // plank_street: full-frame dirt road with wooden plank sidewalk at the top edge. y, color, dark
+  function plank_street(p) { const y = p.y || GROUND, c = p.color || (p.dark ? '#3a3028' : '#8a7454'); let o = `<rect x="-400" y="${y}" width="${W + 800}" height="${H - y + 400}" fill="${c}"/><rect x="-400" y="${y}" width="${W + 800}" height="34" fill="${p.dark ? '#4a3a2a' : '#a07a50'}"/>`; for (let x = -400; x < W + 400; x += 52) o += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 34}" stroke="${C.ink}" stroke-width="2" opacity=".45"/>`; for (let i = 0; i < 10; i++) o += `<line x1="${-300 + i * 260}" y1="${y + 90 + (i % 3) * 40}" x2="${-180 + i * 260}" y2="${y + 92 + (i % 3) * 40}" stroke="${shade(c, -0.2)}" stroke-width="5" stroke-linecap="round"/>`; return o; }
+  // firestorm: full-frame wall of fire along the horizon + red glow. top (y of the flame base), h (flame height), color
+  function firestorm(p, S) { const y = p.top ?? 760, h = p.h || 380; const gid = uid('fs'); let o = `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a1a" stop-opacity="0"/><stop offset=".55" stop-color="#ff7a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ffb04a" stop-opacity=".85"/></linearGradient></defs><rect x="-400" y="${y - h * 2.2}" width="${W + 800}" height="${h * 2.2}" fill="url(#${gid})"/>`; o += g(`translate(${W / 2} ${y})`, _flames(W + 800, h, S, p.seed || 7, 26)); o += `<rect x="-400" y="${y - 4}" width="${W + 800}" height="${H - y + 404}" fill="${p.ground || '#2a1a12'}"/>`; return o; }
+  // embers: full-frame drifting sparks. count, seed, dir (1 = blow right, -1 = left), y0, y1
+  function embers(p, S) { const r = rng(p.seed || 13), d = p.dir ?? 1; let o = ''; for (let i = 0; i < (p.count || 60); i++) { const sp = 80 + r() * 160, x0 = r() * (W + 600) - 300, y0 = (p.y0 ?? 0) + r() * ((p.y1 ?? H) - (p.y0 ?? 0)); const x = ((x0 + d * S * sp) % (W + 600) + (W + 600)) % (W + 600) - 300, y = y0 - ((S * sp * .4 + i * 37) % 260) + Math.sin(S * 3 + i) * 12, s = 3 + r() * 6; o += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${s.toFixed(1)}" fill="${r() < .5 ? '#ffb63a' : '#ff6a1a'}" opacity="${(.5 + .5 * Math.abs(Math.sin(S * 7 + i))).toFixed(2)}"/>`; } return o; }
+  // courthouse: stone building with a domed cupola + bell. bell (swing), burning (0..1), fallen (cupola gone)
+  function courthouse(p, S) {
+    const wc = p.color || '#c9bfa6'; let o = `<rect x="-520" y="-300" width="1040" height="300" fill="${wc}" stroke="${C.ink}" stroke-width="5"/><rect x="-560" y="-330" width="1120" height="34" fill="${shade(wc, -0.15)}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let i = 0; i < 8; i++) { const x = -470 + i * 128; o += `<rect x="${x}" y="-260" width="64" height="100" rx="30" fill="${p.lit ? '#f3d27a' : '#3a4450'}" stroke="${C.ink}" stroke-width="3"/><rect x="${x}" y="-130" width="64" height="90" fill="${p.lit ? '#f3d27a' : '#3a4450'}" stroke="${C.ink}" stroke-width="3"/>`; }
+    o += `<rect x="-150" y="-430" width="300" height="100" fill="${shade(wc, .05)}" stroke="${C.ink}" stroke-width="4"/><polygon points="-190,-430 0,-500 190,-430" fill="${shade(wc, -0.1)}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (!p.fallen) { const sw = p.bell ? Math.sin(S * 5) * 18 : 0; o += `<rect x="-80" y="-640" width="160" height="150" fill="${shade(wc, .08)}" stroke="${C.ink}" stroke-width="4"/><rect x="-50" y="-620" width="100" height="110" rx="46" fill="#2a2a30" stroke="${C.ink}" stroke-width="3"/>`;
+      o += g(`translate(0 -615) rotate(${sw})`, `<path d="M-30 70 Q-30 10 0 6 Q30 10 30 70 Z" fill="#c9a03a" stroke="${C.ink}" stroke-width="3"/><circle cy="76" r="8" fill="#8a6a2a"/>`);
+      o += `<path d="M-100 -640 Q-100 -760 0 -770 Q100 -760 100 -640 Z" fill="#6f8a8a" stroke="${C.ink}" stroke-width="4"/><line x1="0" y1="-770" x2="0" y2="-820" stroke="${C.ink}" stroke-width="6"/>`; }
+    else o += `<path d="M-90 -500 L-60 -560 L-20 -520 L20 -575 L60 -530 L90 -500 Z" fill="#2a2a2e" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.burning) { const b = p.burning; o += g('translate(0 -500)', _flames(360, 320 * b, S, 4)); o += g('translate(-330 -330)', _flames(300, 200 * b, S, 8)); o += g('translate(330 -330)', _flames(300, 220 * b, S, 12)); }
+    o += `<rect x="-120" y="-150" width="240" height="150" fill="${shade(wc, -0.35)}" stroke="${C.ink}" stroke-width="4"/>${[-90, -30, 30, 90].map(x => `<rect x="${x - 12}" y="-150" width="24" height="150" fill="${shade(wc, .1)}" stroke="${C.ink}" stroke-width="3"/>`).join('')}<rect x="-560" y="-10" width="1120" height="20" fill="${shade(wc, -0.2)}" stroke="${C.ink}" stroke-width="3"/>`;
+    return o;
+  }
+  // water_tower: the 1869 limestone Gothic water tower (feet at y=0). color, glow (fire light)
+  function water_tower(p) {
+    const wc = p.color || '#d9c88f', dk = shade(wc, -0.2); let o = '';
+    o += `<rect x="-200" y="-260" width="400" height="260" fill="${wc}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (const x of [-200, 200]) o += `<rect x="${x - 34}" y="-330" width="68" height="330" fill="${dk}" stroke="${C.ink}" stroke-width="4"/><polygon points="${x - 40},-330 ${x},-400 ${x + 40},-330" fill="${dk}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<path d="M-60 0 L-60 -130 Q0 -190 60 -130 L60 0 Z" fill="#3a3020" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="-90" y="-760" width="180" height="500" fill="${wc}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let yy = -700; yy < -300; yy += 110) o += `<path d="M-24 ${yy + 70} L-24 ${yy + 10} Q0 ${yy - 14} 24 ${yy + 10} L24 ${yy + 70} Z" fill="#3a3020" stroke="${C.ink}" stroke-width="3"/>`;
+    for (const x of [-90, 90]) o += `<rect x="${x - 22}" y="-800" width="44" height="540" fill="${dk}" stroke="${C.ink}" stroke-width="3"/><polygon points="${x - 26},-800 ${x},-860 ${x + 26},-800" fill="${dk}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="-60" y="-900" width="120" height="140" fill="${shade(wc, .05)}" stroke="${C.ink}" stroke-width="4"/><path d="M-36 -790 L-36 -850 Q0 -880 36 -850 L36 -790 Z" fill="#3a3020" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<polygon points="-66,-900 0,-1060 66,-900" fill="${dk}" stroke="${C.ink}" stroke-width="4"/><line x1="0" y1="-1060" x2="0" y2="-1100" stroke="${C.ink}" stroke-width="5"/>`;
+    if (p.glow) o += `<rect x="-240" y="-1100" width="480" height="1100" fill="#ff7a2a" opacity="${p.glow}"/>`;
+    return o;
+  }
+  // waterworks: brick pumping station with tall chimney (feet at y=0). burning (0..1), dark
+  function waterworks(p, S) {
+    const wc = p.dark ? '#5a3a30' : '#a5523e'; let o = `<rect x="-470" y="-280" width="940" height="280" fill="${wc}" stroke="${C.ink}" stroke-width="5"/><polygon points="-500,-280 0,-400 500,-280" fill="#4a4f5c" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let i = 0; i < 6; i++) o += `<rect x="${-410 + i * 140}" y="-230" width="70" height="140" rx="30" fill="${p.dark ? '#1a1c22' : '#3a4450'}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="330" y="-760" width="90" height="480" fill="${shade(wc, -0.1)}" stroke="${C.ink}" stroke-width="4"/><rect x="320" y="-780" width="110" height="26" fill="${shade(wc, -0.25)}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="-80" y="-120" width="160" height="120" fill="#2a2018" stroke="${C.ink}" stroke-width="4"/><rect x="-200" y="-450" width="400" height="56" fill="#efe2b8" stroke="${C.ink}" stroke-width="3" opacity="0"/>`;
+    if (p.burning) { const b = p.burning; o += g('translate(-200 -330)', _flames(420, 260 * b, S, 21)); o += g('translate(180 -330)', _flames(360, 230 * b, S, 27)); }
+    return o;
+  }
+  // horse: simple flat horse standing on y=0, facing right. color, run
+  function horse(p, S) {
+    const c = p.color || '#6b4a32', mn = shade(c, -0.35), run = p.run, a = run ? Math.sin(S * 10) * 28 : 0;
+    const leg = (x, ph) => { const k = run ? Math.sin(S * 10 + ph) * 26 : 0; return `<line x1="${x}" y1="-150" x2="${x + Math.sin(k * Math.PI / 180) * 150}" y2="0" stroke="${c}" stroke-width="20" stroke-linecap="round"/><line x1="${x}" y1="-150" x2="${x + Math.sin(k * Math.PI / 180) * 150}" y2="0" stroke="${C.ink}" stroke-width="3" opacity=".25"/>`; };
+    return g(`translate(0 ${run ? -Math.abs(Math.sin(S * 10)) * 10 : 0})`, `${leg(-110, 0)}${leg(-80, 2)}${leg(90, 1)}${leg(120, 3)}<ellipse cx="0" cy="-200" rx="170" ry="70" fill="${c}" stroke="${C.ink}" stroke-width="4"/><path d="M110 -230 L190 -360 L240 -350 L180 -200 Z" fill="${c}" stroke="${C.ink}" stroke-width="4"/><path d="M180 -370 L300 -330 L290 -290 L190 -310 Z" fill="${c}" stroke="${C.ink}" stroke-width="4"/><circle cx="235" cy="-340" r="6" fill="${C.ink}"/><path d="M196 -372 L204 -400 L216 -368 Z" fill="${c}" stroke="${C.ink}" stroke-width="3"/><path d="M120 -240 Q150 -330 190 -370 L176 -300 Z" fill="${mn}"/><path d="M-170 -220 Q-230 ${-180 + a * .5} -210 -100 L-190 -110 Q-200 -170 -160 -200 Z" fill="${mn}"/>`);
+  }
+  // steamer: horse-drawn steam fire engine (feet at y=0), engine faces right. horse (default true), run, smoke
+  function steamer(p, S) {
+    const sp = p.run ? S * 4 : 0; const wheel = (x, r) => g(`translate(${x} ${-r}) rotate(${sp * 57})`, `<circle r="${r}" fill="none" stroke="#3a2a20" stroke-width="10"/>${[0, 45, 90, 135].map(a => `<line x1="${Math.cos(a * Math.PI / 180) * -r}" y1="${Math.sin(a * Math.PI / 180) * -r}" x2="${Math.cos(a * Math.PI / 180) * r}" y2="${Math.sin(a * Math.PI / 180) * r}" stroke="#3a2a20" stroke-width="5"/>`).join('')}<circle r="12" fill="#c9a03a"/>`);
+    let o = '';
+    if (p.smoke !== false) o += g('translate(-140 -470)', smoke({}, S));
+    o += `<rect x="-300" y="-200" width="420" height="40" fill="#a52a2a" stroke="${C.ink}" stroke-width="4"/><rect x="-190" y="-430" width="100" height="240" rx="40" fill="#c9a03a" stroke="${C.ink}" stroke-width="4"/><rect x="-160" y="-480" width="40" height="60" fill="#3a3a40" stroke="${C.ink}" stroke-width="3"/><rect x="-60" y="-300" width="140" height="100" fill="#a52a2a" stroke="${C.ink}" stroke-width="4"/><circle cx="10" cy="-320" r="30" fill="#c9a03a" stroke="${C.ink}" stroke-width="3"/>`;
+    o += wheel(-200, 90) + wheel(40, 70) + `<line x1="110" y1="-170" x2="${p.horse === false ? 260 : 300}" y2="-150" stroke="#5b4433" stroke-width="10"/>`;
+    if (p.horse !== false) o += g('translate(430 0) scale(.85)', horse({ color: p.horseColor || '#e9e2d4', run: p.run }, S));
+    return o;
+  }
+  // lamppost: gas street lamp (feet at y=0). lit
+  function lamppost(p) { return `<rect x="-8" y="-330" width="16" height="330" fill="#2a2e34" stroke="${C.ink}" stroke-width="2"/><rect x="-22" y="-20" width="44" height="20" fill="#2a2e34"/><path d="M-30 -330 L30 -330 L22 -390 L-22 -390 Z" fill="${p.lit ? '#f3d27a' : '#5a6470'}" stroke="${C.ink}" stroke-width="3"/><polygon points="-34,-390 0,-414 34,-390" fill="#2a2e34" stroke="${C.ink}" stroke-width="3"/>${p.lit ? '<circle cy="-360" r="90" fill="#f3d27a" opacity=".2"/>' : ''}`; }
+  // lantern: kerosene lantern (sits on y=0). lit, tipped
+  function lantern(p, S) { const fl = 1 + .15 * Math.sin(S * 16); const body = `<rect x="-26" y="-12" width="52" height="12" fill="#3a3a40" stroke="${C.ink}" stroke-width="3"/><path d="M-22 -12 L-22 -70 L22 -70 L22 -12 Z" fill="${p.lit !== false ? '#fbe6a0' : '#c9d2d8'}" stroke="${C.ink}" stroke-width="3" opacity=".9"/>${p.lit !== false ? `<ellipse cy="-36" rx="${7 * fl}" ry="${14 * fl}" fill="#ff9a2a"/>` : ''}<rect x="-26" y="-84" width="52" height="14" fill="#3a3a40" stroke="${C.ink}" stroke-width="3"/><path d="M-16 -84 Q0 -120 16 -84" stroke="${C.ink}" stroke-width="4" fill="none"/>${p.lit !== false ? '<circle cy="-40" r="70" fill="#ffcf5a" opacity=".2"/>' : ''}`; return p.tipped ? g('rotate(80) translate(0 -26)', body) : body; }
+  // cow: flat dairy cow standing on y=0, facing right
+  function cow(p, S) { const c = p.color || '#f1ece2', sp = p.spots || '#3a2a20', t = Math.sin(S * 2) * 10; return `${[-110, -70, 80, 120].map(x => `<rect x="${x - 11}" y="-140" width="22" height="140" fill="${c}" stroke="${C.ink}" stroke-width="3"/>`).join('')}<rect x="-170" y="-280" width="340" height="150" rx="50" fill="${c}" stroke="${C.ink}" stroke-width="4"/><ellipse cx="-60" cy="-230" rx="50" ry="34" fill="${sp}"/><ellipse cx="60" cy="-180" rx="38" ry="26" fill="${sp}"/><path d="M-170 -250 Q${-220 + t} -200 -200 -150" stroke="${C.ink}" stroke-width="6" fill="none"/><rect x="150" y="-320" width="110" height="100" rx="36" fill="${c}" stroke="${C.ink}" stroke-width="4"/><rect x="226" y="-266" width="48" height="44" rx="18" fill="#e9b8a8" stroke="${C.ink}" stroke-width="3"/><circle cx="210" cy="-290" r="7" fill="${C.ink}"/><path d="M160 -318 L140 -350 M200 -320 L214 -352" stroke="#d8cdb0" stroke-width="10" stroke-linecap="round"/><ellipse cx="-20" cy="-126" rx="30" ry="14" fill="#e9b8a8" stroke="${C.ink}" stroke-width="3"/>`; }
+  // headstone (feet at y=0): seed, cross
+  function headstone(p) { const r = rng(p.seed || 3), w = 70 + r() * 40, h = 100 + r() * 60, c = ['#9a9a96', '#8a8e92', '#aaa69a'][Math.floor(r() * 3)]; return g(`rotate(${(r() - .5) * 8})`, p.cross ? `<rect x="-10" y="${-h - 40}" width="20" height="${h + 40}" fill="${c}" stroke="${C.ink}" stroke-width="3"/><rect x="-40" y="${-h - 10}" width="80" height="20" fill="${c}" stroke="${C.ink}" stroke-width="3"/>` : `<path d="M${-w / 2} 0 L${-w / 2} ${-h + w / 2} A${w / 2} ${w / 2} 0 0 1 ${w / 2} ${-h + w / 2} L${w / 2} 0 Z" fill="${c}" stroke="${C.ink}" stroke-width="3"/><line x1="${-w / 4}" y1="${-h + w / 2}" x2="${w / 4}" y2="${-h + w / 2}" stroke="${shade(c, -0.3)}" stroke-width="4"/>`); }
+  // open_grave: empty grave hole with dirt mound (centre at y=0). w
+  function open_grave(p) { const w = p.w || 420; return `<path d="M${w / 2 - 20} -10 Q${w / 2 + 120} -110 ${w / 2 + 240} -6 Z" fill="#5a4030" stroke="${C.ink}" stroke-width="4"/><path d="M${-w / 2} -20 L${w / 2} -20 L${w / 2 - 30} 40 L${-w / 2 + 30} 40 Z" fill="#1e140e" stroke="${C.ink}" stroke-width="4"/><path d="M${-w / 2} -20 L${w / 2} -20" stroke="#7a5a40" stroke-width="8"/>`; }
+  // fire_map: simple map of 1871 Chicago (centre 960,544). step 0..4 (burned area grows), you [x,y] marker, labels
+  function fire_map(p) {
+    const st = p.step || 0; let o = `<rect x="-760" y="-440" width="1520" height="880" rx="18" fill="#efe2b8" stroke="${C.ink}" stroke-width="6"/><rect x="420" y="-430" width="330" height="860" fill="#7fa6bd"/><text x="585" y="-200" font-family="Anton" font-size="48" fill="#2f4f6a" text-anchor="middle" transform="rotate(90 585 -200)">LAKE MICHIGAN</text>`;
+    o += `<path d="M420 -60 L-140 -60 Q-200 -60 -230 -110 L-330 -430" stroke="#5f8aa6" stroke-width="34" fill="none"/><path d="M-140 -60 Q-210 -50 -250 20 L-300 430" stroke="#5f8aa6" stroke-width="34" fill="none"/>`;
+    const areas = ['', 'M-430 240 L-330 160 L-280 250 L-380 320 Z', 'M-430 240 L-280 60 L-140 -40 L420 -40 L420 300 L-120 320 L-380 320 Z', 'M-430 240 L-280 60 L-180 -110 L-240 -300 L-120 -430 L420 -430 L420 300 L-120 320 L-380 320 Z', 'M-430 240 L-280 60 L-200 -120 L-250 -320 L-180 -430 L420 -430 L420 300 L-120 320 L-380 320 Z'];
+    if (st) o += `<path d="${areas[Math.min(st, 4)]}" fill="#d0402a" opacity=".55" stroke="#a52a2a" stroke-width="4"/>`;
+    o += `<circle cx="-380" cy="260" r="20" fill="#a52a2a" stroke="${C.ink}" stroke-width="4"/>`;
+    for (const l of (p.labels || [])) o += `<text x="${l.x}" y="${l.y}" font-family="Anton" font-size="${l.size || 40}" fill="${l.color || '#3a2a1c'}" text-anchor="middle">${esc(l.t)}</text>`;
+    if (p.you) o += `<circle cx="${p.you[0]}" cy="${p.you[1]}" r="18" fill="#f5c842" stroke="${C.ink}" stroke-width="5"/><text x="${p.you[0]}" y="${p.you[1] - 34}" font-family="Anton" font-size="40" fill="${C.ink}" text-anchor="middle">YOU</text>`;
+    if (p.arrow) o += `<path d="M-330 200 L80 -260" stroke="#a52a2a" stroke-width="14" stroke-dasharray="30 20" fill="none"/><polygon points="100,-285 50,-262 82,-230" fill="#a52a2a"/>`;
+    return o;
+  }
+
+  // ruins: burned-out walls and chimneys (feet at y=0, spans ~ -1100..1100). seed, count, smoke
+  function ruins(p, S) { const r = rng(p.seed || 17), n = p.count || 9; let o = ''; for (let i = 0; i < n; i++) { const x = -1150 + i * 2300 / n + r() * 60, w = 120 + r() * 160, h = 120 + r() * 300, c = r() < .5 ? '#6a4a3e' : '#5a5650'; let d = `M${x} 0 L${x} ${-h}`; const k = 5; for (let j = 1; j <= k; j++) d += ` L${x + w * j / k} ${-h * (.45 + .55 * r())}`; d += ` L${x + w} 0 Z`; o += `<path d="${d}" fill="${c}" stroke="${C.ink}" stroke-width="4"/>`; if (r() < .6) o += `<rect x="${x + w * .3}" y="${-h * .6}" width="${w * .25}" height="${h * .3}" fill="#1d1f24" opacity=".7"/>`; if (r() < .45) o += `<rect x="${x + w + 10}" y="${-h - 80}" width="40" height="${h + 80}" fill="#7a4a3a" stroke="${C.ink}" stroke-width="3"/>`; if (p.smoke) o += g(`translate(${x + w / 2} ${-h * .5}) scale(.6)`, smoke({}, S + i)); } o += `<rect x="-1300" y="-6" width="2600" height="40" fill="#3a3632"/>`; for (let i = 0; i < 30; i++) o += `<ellipse cx="${-1200 + r() * 2400}" cy="${-4 + r() * 10}" rx="${20 + r() * 50}" ry="${6 + r() * 8}" fill="${r() < .5 ? '#4a4440' : '#2a2826'}"/>`; return o; }
+
+  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins };
+  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers']);
 
   // ---------- animation ----------
   // element: {type, x, y, scale, rot, opacity, ...props, anim:[{prop,from,to,t0,t1,ease}], loop:{bob,shake,flicker,pulse}}
