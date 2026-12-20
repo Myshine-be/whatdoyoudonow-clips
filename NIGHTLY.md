@@ -93,6 +93,8 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 - Commit + push again (logs, state, bible).
 
 ## Guardrails
+- **HANDOFF (Mo, 20/12/2026):** if a job cannot be finished (usage/credit limit, a run that may stop, an error you cannot fix after 2 tries), ChatGPT continues it from the repo. So **after every major step** (story written, each clip built, each post scheduled) update `handoff/CURRENT.md` (newest entry on top: job, what is done, what is left, exact next commands, "Ready to post" list) and commit + push it. Never schedule unfinished or unchecked clips. Also read `handoff/CURRENT.md` at the START of every run: if ChatGPT left finished clips under "Ready to post", check them (frames, length, watermark, end card) and schedule them by the normal rules, then mark them done there.
+
 - **Credits (Mo, 20/12/2026):** write in the night log how long the heavy steps took (writing, 3D renders, YouTube build) and flag anything unusually heavy (> 3 h total, a render retried several times) with "⚠️ ZWAAR" so the morning report tells Mo. If a step would clearly take far longer than normal, stop it, log it and push-notify Mo instead of burning credits.
 - Never delete or edit posts in Metricool. Never delete clips that are still scheduled.
 - If the repo grows over ~1.5 GB: delete clips of episodes whose posts are all PUBLISHED on both networks (git rm), and log it.

@@ -74,3 +74,7 @@ If Metricool says "account limit": stop and push-notify Mo.
 
 ## Credits (Mo, 20/12/2026)
 Log how long writing and the render took. Flag anything unusually heavy (> 2 h, repeated retries) with "⚠️ ZWAAR" in the Stories log section so the morning report tells Mo. If a step would clearly take far longer than normal, stop, log it and push-notify Mo.
+
+## Handoff (Mo, 20/12/2026)
+if a job cannot be finished (usage/credit limit, a run that may stop, an error you cannot fix after 2 tries), ChatGPT continues it from the repo. So **after every major step** (story written, each clip built, each post scheduled) update `handoff/CURRENT.md` (newest entry on top: job, what is done, what is left, exact next commands, "Ready to post" list) and commit + push it. Never schedule unfinished or unchecked clips. Also read `handoff/CURRENT.md` at the START of every run: if ChatGPT left finished clips under "Ready to post", check them (frames, length, watermark, end card) and schedule them by the normal rules, then mark them done there.
+
