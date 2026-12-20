@@ -57,4 +57,4 @@ Numbers below come from those sources; treat them as guidance, our own analytics
 
 ## Decision 20/12/2026 (Mo)
 - No extra 30-45 s short cuts on Facebook/Instagram and no YouTube Shorts copies. Keep the current setup as is.
-- Ana videos: TikTok via the Ana TikTok publisher only (Instagram is done by Muse); no other platforms.
+- Ana videos: the Ana publisher posts each video on TikTok AND on Ana's own Facebook page (Metricool brand 8917569, not the WhatDoYouDoNow page). Instagram is done by Muse. No other platforms.
