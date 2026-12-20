@@ -54,3 +54,7 @@ Numbers below come from those sources; treat them as guidance, our own analytics
 ## Open decisions (waiting for Mo)
 1. Use the short 30–45 s cut (hook-first, loopable) on Facebook and Instagram too, instead of the 80–130 s full part (better completion, and it saves render time).
 2. Also post every short cut as a YouTube Short that points to the long video.
+
+## Decision 20/12/2026 (Mo)
+- No extra 30-45 s short cuts on Facebook/Instagram and no YouTube Shorts copies. Keep the current setup as is.
+- Ana videos: TikTok via the Ana TikTok publisher only (Instagram is done by Muse); no other platforms.
