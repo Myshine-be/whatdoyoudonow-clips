@@ -71,6 +71,12 @@ const KINDS = {
   new:       {skin: '#1d1a22', coat: '#24202b', limb: '#1d1a22', eyes: 'big', ears: true, veins: true, long: 1.45, scale: 1.12, thin: .7},
   daywalker: {skin: '#a7aab0', coat: '#a7aab0', limb: '#9a9da4', eyes: 'none', scale: .62, thin: .85},
   person:    {skin: '#e8c9a8', coat: '#5a6a8a', limb: '#2a2a33', scale: 1},
+  // TRUE STORIES — historical people. Options: hat (cap|fur|brim|helmet|hood|none), beard (hex), coat/limb colours, belt
+  trapper:   {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', hat: 'fur', beard: '#6a4428', belt: '#3a2614', scale: 1},   // Hugh Glass (1823)
+  frontiersman: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', hat: 'brim', beard: '#3a2a1a', belt: '#2a1c10', scale: 1},
+  knight:    {skin: '#e8c9a8', coat: '#9aa0a8', limb: '#7a8088', hat: 'helmet', belt: '#5a3a22', scale: 1},
+  peasant:   {skin: '#e3bf98', coat: '#8a7a5a', limb: '#5a4a34', hat: 'hood', belt: '#3a2a1a', scale: 1},
+  caveman:   {skin: '#d9a97e', coat: '#7a5a3a', limb: '#c08a62', hat: 'none', beard: '#3a2414', hair: '#3a2414', scale: 1},
 };
 function makePerson(kind, opt = {}) {
   const K = Object.assign({}, KINDS[kind] || KINDS.person, opt);
@@ -88,6 +94,19 @@ function makePerson(kind, opt = {}) {
     const brim = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .03, 16, 1, false, -Math.PI / 2, Math.PI), cm); brim.position.set(0, .36, .22); brim.scale.set(1.2, 1, 1); neck.add(brim);
     eyeAt(-.1, .3, .27, .035, M('#111')); eyeAt(.1, .3, .27, .035, M('#111'));
   }
+  if (K.hat && K.hat !== 'none') {
+    const hm = M(K.hatColor || {fur: '#5a3e26', brim: '#3a2c1e', helmet: '#8a9098', hood: '#6a5a40'}[K.hat] || '#444', {flatShading: K.hat === 'fur'});
+    if (K.hat === 'fur') { const h = new THREE.Mesh(new THREE.SphereGeometry(.335, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2.4), hm); h.position.y = .36; h.scale.set(1, 1.15, 1); add(h, neck); cyl(.34, .34, .09, M('#4a3220'), 0, .43, 0, 14, neck); const tail = new THREE.Mesh(new THREE.CapsuleGeometry(.06, .5, 3, 6), M('#4a3220')); tail.position.set(.05, .38, -.3); tail.rotation.x = .9; neck.add(tail); }
+    if (K.hat === 'brim') { cyl(.2, .24, .26, hm, 0, .58, 0, 12, neck); cyl(.46, .46, .03, hm, 0, .46, 0, 18, neck); }
+    if (K.hat === 'helmet') { const hmm = M('#8a9098', {metalness: .7, roughness: .35, flatShading: false}); const h = new THREE.Mesh(new THREE.SphereGeometry(.33, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2.5), hmm); h.position.y = .32; add(h, neck);
+      const mail = new THREE.Mesh(new THREE.CylinderGeometry(.31, .34, .32, 14, 1, true, .8, Math.PI * 2 - 1.6), M('#7a7e86', {side: THREE.DoubleSide})); mail.position.y = .18; add(mail, neck); box(.04, .2, .04, hmm, 0, .36, .32, neck); }
+    if (K.hat === 'hood') { const h = new THREE.Mesh(new THREE.SphereGeometry(.36, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2.6), hm); h.position.set(0, .34, -.06); add(h, neck); const back = new THREE.Mesh(new THREE.CylinderGeometry(.33, .36, .36, 14, 1, true, .9, Math.PI * 2 - 1.8), M('#6a5a40', {side: THREE.DoubleSide})); back.position.set(0, .2, -.04); add(back, neck); }
+    eyeAt(-.1, .3, .27, .035, M('#111')); eyeAt(.1, .3, .27, .035, M('#111'));
+  }
+  if (K.beard) { const b = new THREE.Mesh(new THREE.SphereGeometry(.318, 16, 8, 0, Math.PI, Math.PI * .6, Math.PI * .32), M(K.beard, {flatShading: false, side: THREE.DoubleSide})); b.position.set(0, .3, .012); b.scale.set(1, 1.08, 1.04); add(b, neck);
+    const mu = new THREE.Mesh(new THREE.BoxGeometry(.16, .035, .04), M(K.beard)); mu.position.set(0, .21, .29); add(mu, neck); }
+  if (K.hair) { const h = new THREE.Mesh(new THREE.SphereGeometry(.33, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), M(K.hair)); h.position.y = .32; h.scale.set(1.05, 1.2, 1.1); add(h, neck); eyeAt(-.1, .3, .27, .035, M('#111')); eyeAt(.1, .3, .27, .035, M('#111')); }
+  if (K.belt) { const b = new THREE.Mesh(new THREE.TorusGeometry(.25 * th, .035, 6, 16), M(K.belt)); b.rotation.x = Math.PI / 2; b.position.y = .12; torso.add(b); }
   if (K.eyes === 'white') { const em = MB('#f4f4ee'); eyeAt(-.1, .32, .26, .06, em); eyeAt(.1, .32, .26, .06, em); }
   if (K.eyes === 'big') {
     const em = MB('#f2efe2'), pm = MB('#0a0a0a');
@@ -146,11 +165,65 @@ const ACTS = {
   climb(c, t) { const u = c.userData, p = t * 5; u.arms[0].sh.rotation.x = Math.PI - .4 + Math.sin(p) * .4; u.arms[1].sh.rotation.x = Math.PI - .4 - Math.sin(p) * .4;
     u.legs[0].hp.rotation.x = -.6 - Math.sin(p) * .5; u.legs[1].hp.rotation.x = -.6 + Math.sin(p) * .5; u.legs[0].kn.rotation.x = u.legs[1].kn.rotation.x = 1.1; },
   fall(c, t) { const u = c.userData; for (const a of u.arms) { a.sh.rotation.x = Math.PI * .8 + Math.sin(t * 9) * .3; } u.legs[0].hp.rotation.x = .5; u.legs[1].hp.rotation.x = -.3; u.legs[0].kn.rotation.x = .6; },
+  crawl(c, t) { c.rotation.x = Math.PI / 2 * .93; c.position.y += .32; const u = c.userData, p = t * 3.2;   // face down, dragging forward (+face direction)
+    u.neck.rotation.x = -1.0 + Math.sin(p * .5) * .05; u.arms[0].sh.rotation.x = Math.PI * .85 + Math.sin(p) * .45; u.arms[1].sh.rotation.x = Math.PI * .85 - Math.sin(p) * .45;
+    u.arms[0].el.rotation.x = u.arms[1].el.rotation.x = -.5; u.legs[0].hp.rotation.x = -.15 + Math.max(0, Math.sin(p)) * .5; u.legs[1].hp.rotation.x = -.05; u.legs[0].kn.rotation.x = .3 + Math.max(0, Math.sin(p)) * .8; },
+  limp(c, t, a) { const u = c.userData; gait(u, t * 4.5, .32, false); u.legs[1].kn.rotation.x = .05; u.legs[1].hp.rotation.x *= .4; u.chest.rotation.x = .25; u.chest.rotation.z = Math.sin(t * 4.5) * .08; u.arms[0].sh.rotation.x = -.3; u.arms[0].el.rotation.x = -1.4; },
+  carry_rifle(c, t) { ACTS.idle(c, t); const u = c.userData; u.arms[0].sh.rotation.x = -.6; u.arms[0].el.rotation.x = -1.1; u.arms[1].sh.rotation.x = -.3; u.arms[1].el.rotation.x = -1.3; },
+  aim(c, t) { const u = c.userData, k = ease(t / .5); u.arms[0].sh.rotation.x = -1.5 * k; u.arms[0].el.rotation.x = 0; u.arms[1].sh.rotation.x = -1.35 * k; u.arms[1].sh.rotation.z = .5 * k; u.arms[1].el.rotation.x = -.5 * k; u.neck.rotation.x = .1; },
   lie(c, t) { c.rotation.x = -Math.PI / 2; const u = c.userData; u.hip.position.y = .3 + Math.sin(t * 1.6) * .01; },
   scream(c, t) { const u = c.userData; u.neck.rotation.x = -.5; u.chest.rotation.x = -.2; for (const a of u.arms) { a.sh.rotation.x = -.6; a.el.rotation.x = -1.6 + Math.sin(t * 20) * .2; } },
   sit(c, t) { const u = c.userData; u.hip.position.y = .55; for (const l of u.legs) { l.hp.rotation.x = -1.5; l.kn.rotation.x = 1.5; } u.neck.rotation.x = .2 + Math.sin(t) * .03; },
 };
 let flashlightFor = null;
+
+// ---------------- animals (quadrupeds) ----------------
+const QUADS = {
+  grizzly: {fur: '#6a4a2e', dark: '#3e2a1a', snout: '#8a6a4a', len: 1.9, h: 1.0, leg: .55, legR: .17, head: .36, hump: true, scale: 1.15},
+  horse:   {fur: '#7a4a2a', dark: '#2a1a10', snout: '#5a3420', len: 2.0, h: 1.45, leg: .8, legR: .08, head: .3, neck: true, mane: '#2a1a10', scale: 1},
+  wolf:    {fur: '#8a8478', dark: '#4a4640', snout: '#a49e92', len: 1.2, h: .7, leg: .42, legR: .06, head: .22, scale: 1},
+};
+function makeQuad(kind) {
+  const Q = QUADS[kind]; const g = new THREE.Group(); const fur = M(Q.fur), dark = M(Q.dark);
+  const body = new THREE.Group(); body.position.y = Q.h; g.add(body);
+  const torso = new THREE.Mesh(new THREE.CapsuleGeometry(Q.h * .42, Q.len * .7, 5, 10), fur); torso.rotation.x = Math.PI / 2; add(torso, body);
+  if (Q.hump) { const hp = new THREE.Mesh(new THREE.SphereGeometry(Q.h * .4, 10, 8), fur); hp.position.set(0, Q.h * .3, Q.len * .25); add(hp, body); }
+  const neck = new THREE.Group(); neck.position.set(0, Q.neck ? Q.h * .35 : Q.h * .05, Q.len * .55); body.add(neck);
+  if (Q.neck) { const n = new THREE.Mesh(new THREE.CapsuleGeometry(.16, .7, 4, 8), fur); n.position.set(0, .3, .15); n.rotation.x = .6; add(n, neck); if (Q.mane) box(.06, .6, .25, M(Q.mane), 0, .45, .02, neck).rotation.x = .6; }
+  const head = new THREE.Group(); head.position.set(0, Q.neck ? .7 : 0, Q.neck ? .45 : Q.head * .8); neck.add(head);
+  if (Q.neck) head.rotation.x = .75;  // horse: long head pointing forward-down
+  const sk = new THREE.Mesh(new THREE.SphereGeometry(Q.head, 12, 10), fur); if (Q.neck) sk.scale.set(.8, .9, 1); add(sk, head);
+  const sn = new THREE.Mesh(new THREE.CapsuleGeometry(Q.head * (Q.neck ? .55 : .42), Q.head * (Q.neck ? 1.6 : .9), 4, 8), M(Q.snout)); sn.rotation.x = Math.PI / 2; sn.position.set(0, -Q.head * .2, Q.head * (Q.neck ? 1.3 : .95)); add(sn, head);
+  const nose = new THREE.Mesh(new THREE.SphereGeometry(Q.head * .16, 8, 6), M('#111')); nose.position.set(0, -Q.head * .12, Q.head * 1.62); head.add(nose);
+  for (const sx of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(Q.head * .11, 8, 6), MB('#0a0a0a')); e.position.set(sx * Q.head * .45, Q.head * .25, Q.head * .78); head.add(e);
+    const ear = new THREE.Mesh(Q.neck ? new THREE.ConeGeometry(Q.head * .2, Q.head * .6, 5) : new THREE.SphereGeometry(Q.head * .25, 8, 6), fur); ear.position.set(sx * Q.head * .6, Q.head * .85, 0); add(ear, head); }
+  const jaw = new THREE.Group(); jaw.position.set(0, -Q.head * .45, Q.head * .6); head.add(jaw);
+  const jm = new THREE.Mesh(new THREE.BoxGeometry(Q.head * .7, Q.head * .18, Q.head * 1.0), M(Q.snout)); jm.position.z = Q.head * .45; add(jm, jaw);
+  for (const sx of [-1, 1]) for (const z of [.8, .95]) { const t = new THREE.Mesh(new THREE.ConeGeometry(.02, .07, 4), MB('#f0ead8')); t.position.set(sx * Q.head * .22, Q.head * .1, Q.head * z); jaw.add(t); }
+  const legs = [];
+  for (const [sx, sz] of [[-1, 1], [1, 1], [-1, -1], [1, -1]]) {
+    const hp = new THREE.Group(); hp.position.set(sx * Q.h * .3, -Q.h * .15, sz * Q.len * .4); body.add(hp);
+    const up = limb(Q.leg * .55, Q.legR, fur); hp.add(up); const kn = new THREE.Group(); kn.position.y = -Q.leg * .6; up.add(kn); kn.add(limb(Q.leg * .5, Q.legR * .85, dark));
+    if (!Q.neck) { const paw = new THREE.Mesh(new THREE.SphereGeometry(Q.legR * 1.25, 8, 6), dark); paw.position.set(0, -Q.leg * .55, Q.legR * .4); paw.scale.y = .6; kn.add(paw); }
+    legs.push({hp, kn, front: sz > 0});
+  }
+  g.scale.setScalar(Q.scale); g.userData = {quad: true, Q, body, neck, head, jaw, legs}; scene.add(g); return g;
+}
+function resetQuad(u) { u.body.position.y = u.Q.h; u.body.rotation.set(0, 0, 0); u.neck.rotation.set(0, 0, 0); u.head.rotation.set(0, 0, 0); u.jaw.rotation.x = 0; for (const l of u.legs) { l.hp.rotation.set(0, 0, 0); l.kn.rotation.set(0, 0, 0); } }
+function quadGait(u, p, a) { u.legs.forEach((l, i) => { const ph = p + (i === 0 || i === 3 ? 0 : Math.PI); l.hp.rotation.x = Math.sin(ph) * a; l.kn.rotation.x = Math.max(0, Math.sin(ph + 1)) * a * (l.front ? -1 : 1) * .8; });
+  u.body.position.y = u.Q.h + Math.abs(Math.sin(p)) * a * .08; u.body.rotation.z = Math.sin(p) * .04; }
+const QACTS = {
+  idle(c, t) { const u = c.userData; u.body.position.y = u.Q.h + Math.sin(t * 1.8) * .015; u.neck.rotation.y = Math.sin(t * .6) * .25; u.neck.rotation.x = .1 + Math.sin(t * .9) * .08; },
+  sniff(c, t) { const u = c.userData; u.neck.rotation.x = .45 + Math.sin(t * 6) * .05; u.neck.rotation.y = Math.sin(t * .8) * .3; },
+  walk(c, t, a) { quadGait(c.userData, t * 5 * (a.speed || 1), .35); },
+  run(c, t, a) { const u = c.userData; quadGait(u, t * 10 * (a.speed || 1), .75); u.body.rotation.x = Math.sin(t * 10) * .06; u.jaw.rotation.x = .25; },
+  rear(c, t) { const u = c.userData, k = ease(t / .7); u.body.rotation.x = -1.0 * k; u.body.position.y = u.Q.h + .75 * k; u.neck.rotation.x = .9 * k;
+    for (const l of u.legs) { if (l.front) { l.hp.rotation.x = -.6 * k + Math.sin(t * 5) * .25 * k; l.kn.rotation.x = -.7 * k; } else { l.hp.rotation.x = 1.0 * k; } } u.jaw.rotation.x = .5 * k * (.7 + .3 * Math.sin(t * 9)); },
+  roar(c, t) { const u = c.userData; u.neck.rotation.x = -.2; u.jaw.rotation.x = .55 + Math.sin(t * 14) * .05; u.body.position.y = u.Q.h + Math.sin(t * 30) * .01; },
+  swipe(c, t) { QACTS.rear(c, Math.min(t, .7)); const u = c.userData, s = Math.sin(t * 6); u.legs[0].hp.rotation.x = -1.4 + s * .9; u.legs[1].hp.rotation.x = -1.0 - s * .9; u.jaw.rotation.x = .6; u.neck.rotation.y = s * .2; },
+  lie(c, t) { const u = c.userData; u.body.position.y = u.Q.h * .45; for (const l of u.legs) { l.hp.rotation.x = l.front ? -1.3 : 1.3; } u.neck.rotation.x = .3 + Math.sin(t) * .02; },
+  graze(c, t) { const u = c.userData; u.neck.rotation.x = 1.0 + Math.sin(t * 2) * .05; },
+};
 
 // ---------------- props ----------------
 const PROPS = {
@@ -173,6 +246,18 @@ const PROPS = {
   photo(p) { const g = new THREE.Group(); box(.4, .01, .3, MB('#f4f1e8'), 0, 0, 0, g, false); box(.34, .012, .2, M('#7a9ac0'), 0, 0, -.02, g, false); return g; },
   notebook(p) { const g = new THREE.Group(); box(.3, .04, .4, M('#3a2a5a'), 0, .02, 0, g); return g; },
   bed(p) { const g = new THREE.Group(); box(1.6, .45, 2.2, M('#5a3e2a'), 0, .22, 0, g); box(1.5, .2, 2.1, M('#e8e4dc'), 0, .55, 0, g); box(1.52, .1, 1.4, M('#3e5a8a'), 0, .7, .35, g); box(.8, .15, .4, M('#f4f2ee'), 0, .72, -.8, g); return g; },
+  rifle(p) { const g = new THREE.Group(); box(.04, .04, 1.25, M('#3a3a3e', {metalness: .6, roughness: .4}), 0, 0, .25, g); box(.07, .12, .55, M('#6a4426'), 0, -.03, -.45, g); return g; },
+  campfire(p) { const g = new THREE.Group(); for (let i = 0; i < 5; i++) { const l = cyl(.06, .07, .9, M('#4a3020'), 0, .12, 0, 6, g); l.rotation.set(Math.PI / 2, i * 1.25, 0); }
+    for (let i = 0; i < 8; i++) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(.13, 0), M('#6a6a66')); r.position.set(Math.cos(i * .8) * .6, .08, Math.sin(i * .8) * .6); add(r, g); }
+    const fl = []; for (let i = 0; i < 4; i++) { const f = new THREE.Mesh(new THREE.ConeGeometry(.16 - i * .025, .6 - i * .08, 6), MB(['#ff7a1a', '#ffb02e', '#ffd860', '#fff0a0'][i], {transparent: true, opacity: .9})); f.position.y = .35; g.add(f); fl.push(f); }
+    const L = new THREE.PointLight('#ff8a3a', p.power || 9, 16, 1.6); L.position.y = .7; L.castShadow = true; g.add(L);
+    updaters.push(t => { fl.forEach((f, i) => { f.scale.set(1 + Math.sin(t * 13 + i) * .12, 1 + Math.sin(t * 17 + i * 2) * .22, 1); f.rotation.y = t * (1 + i); }); L.intensity = (p.power || 9) * (.85 + .15 * Math.sin(t * 23) * Math.sin(t * 7)); }); return g; },
+  tent(p) { const g = new THREE.Group(); const t = new THREE.Mesh(new THREE.ConeGeometry(1.4, 2.2, 4), M(p.color || '#cbb894')); t.position.y = 1.1; t.rotation.y = Math.PI / 4; add(t, g); return g; },
+  log(p) { const g = new THREE.Group(); const l = cyl(.22, .25, p.l || 3, M('#5a3e26'), 0, .22, 0, 8, g); l.rotation.z = Math.PI / 2; return g; },
+  rock(p) { const g = new THREE.Group(); const r = new THREE.Mesh(new THREE.DodecahedronGeometry(p.s || 1, 0), M(p.color || '#7a766e')); r.position.y = (p.s || 1) * .5; r.scale.y = .7; add(r, g); return g; },
+  pine(p) { const g = new THREE.Group(), s = p.s || 1; cyl(.12 * s, .18 * s, 1.6 * s, M('#4a3222'), 0, .8 * s, 0, 6, g); for (let i = 0; i < 3; i++) { const c = new THREE.Mesh(new THREE.ConeGeometry((1.5 - i * .38) * s, 1.8 * s, 7), M(p.color || '#2f4a32')); c.position.y = (1.7 + i * 1.05) * s; add(c, g); } return g; },
+  canoe(p) { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CapsuleGeometry(.4, 3.4, 4, 8), M('#8a5a32')); c.rotation.x = Math.PI / 2; c.scale.set(1, 1, .5); c.position.y = .2; add(c, g); return g; },
+  blood(p) { const g = new THREE.Group(); for (let i = 0; i < 6; i++) { const d = new THREE.Mesh(new THREE.CircleGeometry(.08 + (i % 3) * .05, 8), MB('#5a0a0a')); d.rotation.x = -Math.PI / 2; d.position.set((i * .37) % 1 - .5, .02, (i * .61) % 1.2 - .6); g.add(d); } return g; },
   drawer(p) { const g = new THREE.Group(); box(.6, .6, .5, M('#6a4a30'), 0, .3, 0, g); box(.5, .18, .02, M('#7a5a3a'), 0, .4, .26, g); return g; },
 };
 
@@ -258,6 +343,35 @@ const SETS = {
     const water = new THREE.Mesh(new THREE.PlaneGeometry(40, 600), M('#2a4a6a', {roughness: .2})); water.rotation.x = -Math.PI / 2; water.position.y = -13.8; scene.add(water);
     for (const [x, z] of [[-20, -8], [-24, 6], [20, 9], [23, -6]]) { const t = PROPS.tree({s: 1.1}); t.position.set(x, 0, z); scene.add(t); }
   },
+  // TRUE STORIES — frontier (Hugh Glass, 1823). River along z at x≈18 (water x∈[12,24]); trees around; open grass x∈[-10,10].
+  wilderness() {
+    ground(spec.time === 'day' ? '#7a8a4a' : '#5e6a3e'); const r = seeded(spec.seed || 31);
+    const water = new THREE.Mesh(new THREE.PlaneGeometry(12, 600), M('#3a6a8a', {roughness: .15, metalness: .1})); water.rotation.x = -Math.PI / 2; water.position.set(18, .03, 0); scene.add(water);
+    for (let z = -150; z < 150; z += 2.5) { for (const sx of [11.6, 24.4]) { const s = new THREE.Mesh(new THREE.DodecahedronGeometry(.4 + r() * .4, 0), M('#8a8470')); s.position.set(sx + (r() - .5), .1, z + r()); s.scale.y = .5; scene.add(s); } }
+    for (let i = 0; i < 160; i++) { const x = (r() - .5) * 220, z = (r() - .5) * 220; if (Math.abs(x) < 12 && Math.abs(z) < 14) continue; if (x > 10 && x < 26) continue;
+      const t = PROPS.pine({s: .8 + r() * .9, color: ['#2f4a32', '#36533a', '#2a4030'][i % 3]}); t.position.set(x, 0, z); t.rotation.y = r() * 6; scene.add(t); }
+    for (let i = 0; i < 40; i++) { const g = new THREE.Mesh(new THREE.ConeGeometry(.06 + r() * .05, .3 + r() * .3, 4), M('#8a9a52')); g.position.set((r() - .5) * 24, .2, (r() - .5) * 26); scene.add(g); }
+    for (let i = 0; i < 8; i++) { const k = PROPS.rock({s: .6 + r() * 1.2}); k.position.set((r() - .5) * 40, 0, (r() - .5) * 40); if (Math.abs(k.position.x) > 5 || Math.abs(k.position.z) > 5) scene.add(k); }
+    const hills = M('#5a6a4a'); for (let i = 0; i < 12; i++) { const h = new THREE.Mesh(new THREE.SphereGeometry(50, 10, 6), hills); h.position.set(Math.cos(i * .55) * 240, -30, Math.sin(i * .55) * 240); scene.add(h); }
+  },
+  prairie() { // open grassland, few trees, big sky (the long crawl)
+    ground('#9a9258'); const r = seeded(spec.seed || 41);
+    for (let i = 0; i < 220; i++) { const g = new THREE.Mesh(new THREE.ConeGeometry(.05 + r() * .05, .25 + r() * .3, 4), M(['#a89a58', '#8a8a4a', '#b0a464'][i % 3])); g.position.set((r() - .5) * 60, .2, (r() - .5) * 60); scene.add(g); }
+    for (let i = 0; i < 6; i++) { const t = PROPS.tree({s: .9, color: '#5a6a3a'}); t.position.set((r() - .5) * 120, 0, -40 - r() * 80); scene.add(t); }
+    for (let i = 0; i < 10; i++) { const k = PROPS.rock({s: .4 + r() * .8}); k.position.set((r() - .5) * 50, 0, (r() - .5) * 50); scene.add(k); }
+    const hills = M('#7a7a4a'); for (let i = 0; i < 14; i++) { const h = new THREE.Mesh(new THREE.SphereGeometry(60, 10, 6), hills); h.position.set(Math.cos(i * .45) * 260, -42, Math.sin(i * .45) * 260); scene.add(h); }
+  },
+  fort() { // wooden stockade 30×30 centred at (0,0,-20), gate facing +z at (0,·,-5); blockhouse at (-10,·,-30)
+    ground('#7a7a48'); const wood = M('#7a5a3a'), r = seeded(51);
+    for (let i = -15; i <= 15; i += .6) for (const [x, z] of [[i, -35], [-15, -20 + i], [15, -20 + i]]) { const h = 4.2 + r() * .5; cyl(.28, .3, h, wood, x, h / 2, z, 6).castShadow = true; const tip = new THREE.Mesh(new THREE.ConeGeometry(.3, .5, 6), wood); tip.position.set(x, h + .25, z); scene.add(tip); }
+    for (let i = -15; i <= 15; i += .6) { if (Math.abs(i) < 2) continue; const h = 4.2 + r() * .5; cyl(.28, .3, h, wood, i, h / 2, -5, 6); }
+    box(4, .3, .3, M('#5a3e26'), 0, 4.3, -5);
+    const bh = new THREE.Group(); bh.position.set(-10, 0, -30); scene.add(bh); box(5, 4, 5, M('#6a4a30'), 0, 2, 0, bh); box(6, 2.5, 6, M('#5a3e26'), 0, 5.2, 0, bh);
+    for (let i = 0; i < 3; i++) { const t = PROPS.tent({color: '#d8c8a0'}); t.position.set(4 + i * 3.5, 0, -24); scene.add(t); }
+    const fire = PROPS.campfire({power: 6}); fire.position.set(3, 0, -15); scene.add(fire);
+    const water = new THREE.Mesh(new THREE.PlaneGeometry(14, 600), M('#3a6a8a', {roughness: .15})); water.rotation.x = -Math.PI / 2; water.position.set(30, .03, 0); scene.add(water);
+    for (let i = 0; i < 60; i++) { const x = (r() - .5) * 260, z = (r() - .5) * 260; if (Math.hypot(x, z + 20) < 40) continue; const t = PROPS.pine({s: .8 + r() * .8}); t.position.set(x, 0, z); scene.add(t); }
+  },
   hallway() { const wall = M('#c8c4b8'); box(3, .1, 30, M('#5a5a5a'), 0, -.05, 0); box(.2, 3, 30, wall, -1.5, 1.5, 0); box(.2, 3, 30, wall, 1.5, 1.5, 0); box(3, .1, 30, M('#e0ddd4'), 0, 3, 0);
     for (let z = -12; z <= 12; z += 6) { const l = new THREE.PointLight('#f0f4ff', spec.time === 'dark' ? 0 : 2.2, 7); l.position.set(0, 2.8, z); scene.add(l); box(.6, .04, .3, MB('#f0f4ff'), 0, 2.95, z, null, false); } },
   void() { ground('#1a1a22'); },
@@ -267,7 +381,7 @@ const SETS = {
 function targetOf(on) {
   if (Array.isArray(on)) return A(on);
   const c = cast[on || 'hero'] || Object.values(cast)[0]; if (!c) return V(0, 1, 0);
-  const p = V(); c.userData.neck.getWorldPosition(p); p.y += .1; return p;
+  const p = V(); (c.userData.quad ? c.userData.head : c.userData.neck).getWorldPosition(p); p.y += .1; return p;
 }
 const SHOTS = { // [distance, height offset, fov]
   extreme: [1.3, .05, 34], close: [2.2, .1, 36], medium: [4.2, .4, 38], wide: [9, 2, 40], extra_wide: [20, 6, 42],
@@ -321,12 +435,13 @@ window.setup = (s) => {
   for (const c of spec.cast || []) {
     const n = c.n || 1;
     for (let i = 0; i < n; i++) {
-      const o = makePerson(c.kind || 'hero'); const id = n > 1 ? `${c.id || c.kind}${i}` : (c.id || c.kind || 'hero');
+      const o = QUADS[c.kind] ? makeQuad(c.kind) : makePerson(c.kind || 'hero', c.look || {}); const id = n > 1 ? `${c.id || c.kind}${i}` : (c.id || c.kind || 'hero');
       const off = n > 1 ? V(((i * 7919) % 13) / 13 * (c.spread || 6) - (c.spread || 6) / 2, 0, ((i * 104729) % 17) / 17 * (c.spread || 6) - (c.spread || 6) / 2) : V();
       const from = A(c.at || [0, 0, 0]).clone().add(off), to = c.to ? A(c.to).clone().add(off) : null;
       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o;
+      if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
       if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
     }
   }
@@ -337,10 +452,10 @@ window.setup = (s) => {
 window.renderAt = (t, dur) => {
   dur = dur || spec.dur || 3;
   for (const o of Object.values(cast)) {
-    const c = o.userData.c, u = o.userData; resetPose(u); o.rotation.x = 0;
+    const c = o.userData.c, u = o.userData; u.quad ? resetQuad(u) : resetPose(u); o.rotation.x = 0;
     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall'].includes(c.act) ? Math.min(1, t / dur) : k);
-    (ACTS[c.act || 'idle'] || ACTS.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    const AC = u.quad ? QACTS : ACTS; (AC[c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
   }
   if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, -1.2, Math.cos(f) * 10))); }
   for (const u of updaters) u(t);

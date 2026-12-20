@@ -1,0 +1,280 @@
+{
+ "note": "Tested 3D shots for TRUE STORY #1 Hugh Glass (20/12/2026). Reuse/adapt; check stills.",
+ "confront_side": {
+  "set": "wilderness",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 180,
+    "act": "aim",
+    "holds": "rifle"
+   },
+   {
+    "kind": "grizzly",
+    "at": [
+     0.3,
+     0,
+     -3.2
+    ],
+    "face": 0,
+    "act": "swipe"
+   }
+  ],
+  "cam": {
+   "from": [
+    5.5,
+    1.4,
+    0.5
+   ],
+   "look": [
+    0.2,
+    1.7,
+    -1.6
+   ],
+   "fov": 48
+  }
+ },
+ "bear_low": {
+  "set": "wilderness",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 180,
+    "act": "aim",
+    "holds": "rifle"
+   },
+   {
+    "kind": "grizzly",
+    "at": [
+     0.3,
+     0,
+     -3.2
+    ],
+    "face": 0,
+    "act": "swipe"
+   }
+  ],
+  "cam": {
+   "shot": "low",
+   "on": "grizzly",
+   "angle": -20,
+   "dist": 4.5,
+   "h": -1.2
+  }
+ },
+ "after_attack_high": {
+  "set": "wilderness",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 180,
+    "act": "lie"
+   },
+   {
+    "kind": "grizzly",
+    "at": [
+     0.6,
+     0,
+     -1.6
+    ],
+    "face": 10,
+    "act": "roar"
+   }
+  ],
+  "cam": {
+   "shot": "high",
+   "on": "grizzly",
+   "angle": 40,
+   "dist": 5
+  }
+ },
+ "camp_night": {
+  "set": "wilderness",
+  "time": "night",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 90,
+    "act": "lie"
+   },
+   {
+    "kind": "frontiersman",
+    "id": "fitz",
+    "at": [
+     2.2,
+     0,
+     1.6
+    ],
+    "face": -120,
+    "act": "sit"
+   },
+   {
+    "kind": "frontiersman",
+    "id": "bridger",
+    "at": [
+     2.6,
+     0,
+     -1.2
+    ],
+    "face": -60,
+    "act": "sit",
+    "look": {
+     "beard": null,
+     "coat": "#5a5a46"
+    }
+   }
+  ],
+  "props": [
+   {
+    "type": "campfire",
+    "at": [
+     1.4,
+     0,
+     0
+    ]
+   }
+  ],
+  "cam": {
+   "shot": "wide",
+   "on": [
+    1.4,
+    1,
+    0
+   ],
+   "dist": 7,
+   "h": 2.5,
+   "angle": 200,
+   "move": "orbit"
+  }
+ },
+ "crawl_side": {
+  "set": "prairie",
+  "time": "sunset",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     0,
+     0,
+     1.2
+    ],
+    "face": 0,
+    "act": "crawl"
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "trapper",
+   "angle": 90,
+   "dist": 4,
+   "h": 0.2
+  }
+ },
+ "fort_arrival": {
+  "set": "fort",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     8
+    ],
+    "to": [
+     0,
+     0,
+     2
+    ],
+    "face": 180,
+    "act": "limp",
+    "holds": "rifle"
+   }
+  ],
+  "cam": {
+   "shot": "wide",
+   "on": "trapper",
+   "angle": 160,
+   "dist": 12,
+   "h": 3
+  }
+ },
+ "trapper_close": {
+  "set": "wilderness",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "trapper",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 0,
+    "act": "idle"
+   }
+  ],
+  "cam": {
+   "shot": "close",
+   "on": "trapper",
+   "angle": 25,
+   "move": "push"
+  }
+ },
+ "bear_walk": {
+  "set": "wilderness",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "grizzly",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 30,
+    "act": "walk",
+    "to": [
+     1,
+     0,
+     2
+    ]
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "grizzly",
+   "angle": 40,
+   "dist": 5,
+   "h": 0
+  }
+ }
+}

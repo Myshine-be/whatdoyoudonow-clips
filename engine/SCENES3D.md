@@ -26,19 +26,26 @@ Units are metres; y is up. `face` in degrees: 0 = character looks towards +z, 90
 - `bridge` — wooden bridge along x (x∈[-14,14], deck y=0, railings z=±1.5) over a ravine (water at y=-13.8).
 - `hallway` — narrow corridor along z (x∈[-1.5,1.5]), ceiling lamps (off with `time: "dark"`).
 - `void` — plain dark ground (fallback).
+- `wilderness` — frontier land (1800s North America): grass clearing x∈[-10,10], pine forest around, **river** along z at x≈18 (rocky banks at x≈11.6 and 24.4), hills. `seed` changes the layout.
+- `prairie` — open grassland with low grass, a few trees, rocks, wide horizon (long journeys, the crawl).
+- `fort` — wooden stockade (frontier fort): walls x=±15 and z=-35, gate wall at z=-5 with an opening at x∈[-2,2]; blockhouse (-10,·,-30), tents, campfire (3,0,-15); river at x≈30.
 
 **time**: `day`, `sunset`, `dusk`, `night` (moon + stars), `dark` (almost no light — use with a `flashlight` act or `lamp`/`flare` props).
 
 **kind** (characters, all ~1.8 m unless noted): `hero` (cap, grey hoodie, brown backpack), `old` (grey creature, white eyes, long arms, hunched),
 `new` (black speaker creature, big eyes with pupils, pointed ears, glowing veins, very long arms), `daywalker` (small grey, no face, ~1.1 m), `person`.
+History people (TRUE STORIES): `trapper` (Hugh Glass: fur hat, beard, buckskin), `frontiersman` (brim hat, beard), `knight` (helmet + mail), `peasant` (hood), `caveman` (hair, beard, hide).
+Change looks per character with `"look": {"coat": "#hex", "limb": "#hex", "skin": "#hex", "hat": "cap|fur|brim|helmet|hood|none", "beard": "#hex"|null, "hair": "#hex", "belt": "#hex"}` (e.g. two different trappers).
+`"holds": "rifle" | "knife"` puts the prop in the right hand.
+**Animals** (`kind`): `grizzly`, `horse`, `wolf` — acts: `idle`, `sniff`, `walk`, `run` (with `to`), `rear` (stands up), `roar`, `swipe` (rear + claw attack), `lie`, `graze`. The camera `on` an animal targets its head.
 A cast entry with `"n": 12, "spread": 8` makes a group (horde) around `at`.
 
 **act**: `idle`, `look` (`turn`: radians, `tilt`), `look_down`, `walk`, `run`, `sneak` (with `to`: moves from `at` to `to` over the beat),
 `wave`, `point`, `flashlight` (adds a real spotlight from the hand), `crouch`, `hang` (both arms up, legs swinging), `slide` (hang + move with `to`),
-`climb` (with `to`), `fall` (with `to`), `lie`, `sit`, `scream`.
+`climb` (with `to`), `fall` (with `to`), `lie`, `sit`, `scream`. History: `crawl` (face down, dragging forward; give `to`), `limp` (with `to`), `carry_rifle`, `aim`.
 
 **props**: `radio`, `knife`, `ladder` (`h`), `rope_ladder` (`h`), `crate`, `car` (`color`), `sac`, `tree` (`s`), `hay`, `barrel`, `flare` (red light),
-`lamp` (`color`, `power`, `range`), `photo`, `notebook`, `bed`, `drawer`. Optional `face`, `rot` [x,y,z degrees], `scale`.
+`lamp` (`color`, `power`, `range`), `photo`, `notebook`, `bed`, `drawer`. History: `rifle`, `campfire` (animated flames + flickering light), `tent`, `log` (`l`), `rock` (`s`), `pine` (`s`), `canoe`, `blood` (small dark stains, never gore). Optional `face`, `rot` [x,y,z degrees], `scale`.
 
 **cam**: `shot` = `extreme` | `close` | `medium` | `wide` | `extra_wide` | `low` | `high` | `top` | `over_shoulder` (with `at`: the point the hero looks at);
 `on` = character id (default `hero`) or [x,y,z]; `angle` = degrees around the character relative to where it faces (0 = in front, 90 = its left side, 180 = behind);
@@ -51,3 +58,6 @@ Free camera: `{"from": [x,y,z], "to": [x,y,z], "look": [x,y,z], "fov": 45}` (mov
 - Dark scenes need a light: `flashlight` act, `lamp`, `flare`, or `time: "night"` (moonlight), never `dark` without one.
 - First beat of every part/cut = the most dramatic image (hook). Show the hero's face (angle 0–60) at emotional moments.
 - **Adding a new set/prop/act** is allowed: add it to `scene3d.html` in the same low-poly style (flat-shaded `M()` materials), document it here, and never change how existing ones look (older episodes use them).
+
+
+Tested example shots: `episodes/examples/s3d_hugh_glass.json` (bear attack, camp at night, crawl, fort arrival, close-ups).
