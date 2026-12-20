@@ -78,3 +78,6 @@ Log how long writing and the render took. Flag anything unusually heavy (> 2 h, 
 ## Handoff (Mo, 20/12/2026)
 if a job cannot be finished (usage/credit limit, a run that may stop, an error you cannot fix after 2 tries), ChatGPT continues it from the repo. So **after every major step** (story written, each clip built, each post scheduled) update `handoff/CURRENT.md` (newest entry on top: job, what is done, what is left, exact next commands, "Ready to post" list) and commit + push it. Never schedule unfinished or unchecked clips. Also read `handoff/CURRENT.md` at the START of every run: if ChatGPT left finished clips under "Ready to post", check them (frames, length, watermark, end card) and schedule them by the normal rules, then mark them done there.
 
+
+## Titles, thumbnails, descriptions (Mo, 20/12/2026)
+Follow the YouTube long-video rules in `PLATFORMS.md`: thumbnail + title = one clear promise (≤ 4 big words on the thumbnail), the first 5–10 s of the story confirm it, description starts with hook + keywords, 3 hashtags.

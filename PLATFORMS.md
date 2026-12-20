@@ -1,0 +1,56 @@
+# Platform playbook — views & followers (research 20/12/2026, Mo's request)
+
+All four platforms reward the same core thing: **people watching to the end (watch time / completion)**. The differences are in
+what each one measures next (shares, sends, swipe-aways, search) and how captions/hashtags are read. Sources: Buffer, Hootsuite,
+Sprout Social, SocialPilot, Later, vidIQ, Metricool, SocialBee, ContentStudio (2026 guides; "Mosseri" = head of Instagram).
+Numbers below come from those sources; treat them as guidance, our own analytics decide.
+
+## Rules for every platform (all clips)
+- **Hook in the first 1–2 seconds**: start mid-action with the most dramatic image + big hook text. No intro, no slow build.
+- Burned-in captions always (many watch without sound) — the engine already does this.
+- Original content only (Meta and Instagram demote reposted/copied clips; ours are original — keep it that way, no watermarks of other apps).
+- Every caption ends with a reason to **comment** (a "what would you do?" question) — comments are a strong signal everywhere.
+- Never invent statistics in captions. English (US) only.
+
+## TikTok
+- Strongest signals: watch time + completion, then shares. Hashtags help reach (Buffer, 9.5 M posts: reach rose with each hashtag up to 5).
+- TikTok works as a **search engine**: it reads captions, spoken words and on-screen text. Put searchable keywords in the caption
+  (e.g. "zombie apocalypse story", "animated horror story", "true survival story", "what would you do").
+- **Caption template** (≤ 150 characters before hashtags):
+  `<hook line with 1–2 search keywords> <emoji> <question>? 👇` + exactly 5 hashtags: 3 niche + 1 broad + 1 brand.
+  Silent City: `#zombieapocalypse #animatedstory #horrorstory #storytime #thesilentcity`
+  True stories: `#truestory #history #survivalstory #storytime #<storytag>` (e.g. #hughglass, #mountainman)
+  Title: "<Series> – Ep N · Part M" / "True Story #N – <Name> · Part M". No #fyp (too broad to help matching).
+- Length: the short cut (30–45 s) for now. Creator Rewards only pays for videos ≥ 1 minute — once the account has 10,000 followers, switch TikTok to 61–90 s cuts.
+
+## Instagram (Reels)
+- Top signals (Mosseri): **watch time**, **sends per reach** (DM shares — the strongest signal for reaching non-followers), likes per reach.
+- Max **5 hashtags** (platform limit since Dec 2025). Hashtags help categorise, they don't create reach.
+- **Caption template**: line 1 = hook (this is what shows under the video), 1–2 short sentences of story, then a SEND prompt
+  ("Send this to the friend who wouldn't survive one night 👀") and the comment question, then the follow line, the "🎬 <Series> · Part M"
+  line and 5 hashtags. Keep it under ~300 characters before hashtags.
+  Silent City: `#zombieapocalypse #animatedstory #horrorstory #whatwouldyoudo #thesilentcity`
+  True stories: `#truestory #history #survivalstory #animatedstory #whatwouldyoudo`
+- Length: Reels under ~90 s get the best completion (Hootsuite). Our full parts are 80–130 s — see "Open decisions".
+- Trial Reels (shown to non-followers first) exist; can be used later to test two hooks.
+
+## Facebook (Reels)
+- Signals: watch time, **shares and saves** (more weight than likes), **rewatches** (a loop ending that flows back into the start helps),
+  originality, and freshness (Facebook shows many more same-day Reels). Spam hashtags or captions unrelated to the video are demoted.
+- **Caption template — SHORT**: one hook line (≤ 80 characters) + one question + "Follow for part N 👉" + max 3 relevant hashtags
+  (`#zombieapocalypse #animatedstory #thesilentcity` / `#truestory #history #survivalstory`). No long story text.
+- Optional for Mo (manual): sharing a new Reel into 2–3 relevant Facebook groups (horror stories, history) gives early views.
+- Length: no fixed best length — retention decides. See "Open decisions".
+
+## YouTube
+- **Shorts**: judged on "viewed vs. swiped away" and how long people stay; only *engaged views* count for the Partner Program.
+  Most swipes happen in the first ~2 seconds. Shorts are where most organic views come from; use them to point to the long video
+  (pinned comment / "Full episode on my channel"). Title = hook + keyword + "#shorts".
+- **Long videos**: thumbnail + title make ONE clear promise (thumbnail does most of the work: 2–3 elements, big contrast, ≤ 4 words);
+  the first 5–10 seconds must confirm that promise immediately. Series and playlists keep people watching the next video (session time).
+  Description: first 2 lines = hook + keywords; chapters; 3 hashtags (`#zombieapocalypse #animatedstory #survivalstory` / `#truestory #history #animatedstory`).
+  End screen / last line points to the next episode.
+
+## Open decisions (waiting for Mo)
+1. Use the short 30–45 s cut (hook-first, loopable) on Facebook and Instagram too, instead of the 80–130 s full part (better completion, and it saves render time).
+2. Also post every short cut as a YouTube Short that points to the long video.

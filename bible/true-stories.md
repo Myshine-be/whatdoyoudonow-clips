@@ -32,8 +32,7 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
   add them to engine/render3d/scene3d.html in the same low-poly style and document them in engine/SCENES3D.md. Check them on stills first.
 - Clip files: `clips/True_Story_<NN>_Part<M>_V.mp4` (Instagram/Facebook) and `_TTV.mp4` (TikTok); long video via build_youtube.py
   (→ clips/youtube/True_Story_<NN>_<Slug>_Full.mp4 + _Thumb.jpg).
-- Captions: same structure as The Silent City (hook line, 2–3 sentences, a question, follow line, "🎬 True Story #<NN> · Part <M>") with the
-  5-hashtag set `#truestory #history #survival #animatedstory #whatwouldyoudo` (swap one for a story tag, e.g. #mountainman, #knight).
+- Captions, hashtags and titles: per platform, exactly as in `PLATFORMS.md` (TikTok keywords + 5 tags, Instagram send-prompt + 5 tags, Facebook short + max 3 tags, YouTube title/description rules). Always "🎬 True Story #<NN> · Part <M>" on Instagram/Facebook.
   TikTok title: "True Story #<NN> – <Name> · Part <M>". YouTube title: "<Curiosity title> | True Story: <Name> (<Year>)".
 
 ## Upcoming queue (kept 2 stories ahead by the daytime asset-prep task)
