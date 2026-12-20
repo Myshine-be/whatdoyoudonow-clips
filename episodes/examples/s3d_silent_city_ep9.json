@@ -1,0 +1,292 @@
+{
+ "note": "Tested 3D shots for THE SILENT CITY Ep 9 FINALE (asset-prep 20/12/2026): garage roof + daywalkers, time 'sunrise', silo nest, fire prop (burning barn/silo). The speaker's over_shoulder in silo_inside hides the hero (existing cam behaviour) \u2014 use as-is or a free cam.",
+ "garage_daywalkers_night": {
+  "set": "rooftop",
+  "time": "night",
+  "cast": [
+   {
+    "kind": "hero",
+    "at": [
+     3,
+     0,
+     -10.6
+    ],
+    "face": 180,
+    "act": "flashlight"
+   },
+   {
+    "kind": "daywalker",
+    "id": "dw",
+    "n": 12,
+    "spread": 7,
+    "at": [
+     6,
+     -1.45,
+     -27
+    ],
+    "face": 0,
+    "act": "idle"
+   }
+  ],
+  "cam": {
+   "from": [
+    0.5,
+    2.6,
+    -6.5
+   ],
+   "look": [
+    6,
+    -1,
+    -27
+   ],
+   "fov": 40
+  }
+ },
+ "rooftop_sunrise_face": {
+  "set": "rooftop",
+  "time": "sunrise",
+  "cast": [
+   {
+    "kind": "hero",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 100,
+    "act": "look",
+    "turn": 0.1
+   }
+  ],
+  "cam": {
+   "shot": "close",
+   "angle": 20,
+   "move": "push"
+  }
+ },
+ "rooftop_sunrise_wide": {
+  "set": "rooftop",
+  "time": "sunrise",
+  "cast": [
+   {
+    "kind": "hero",
+    "at": [
+     8,
+     0,
+     -2
+    ],
+    "face": 100,
+    "act": "idle"
+   }
+  ],
+  "cam": {
+   "shot": "wide",
+   "angle": 200,
+   "dist": 10,
+   "h": 2.5
+  }
+ },
+ "daywalkers_in_sun": {
+  "set": "rooftop",
+  "time": "sunrise",
+  "cast": [
+   {
+    "kind": "daywalker",
+    "id": "dw",
+    "n": 12,
+    "spread": 7,
+    "at": [
+     6,
+     -1.45,
+     -29
+    ],
+    "face": 90,
+    "act": "look",
+    "turn": -0.6
+   }
+  ],
+  "cam": {
+   "from": [
+    -2,
+    1.8,
+    -12
+   ],
+   "look": [
+    6,
+    -1.2,
+    -29
+   ],
+   "fov": 42
+  }
+ },
+ "silo_nest_flare": {
+  "set": "silo_inside",
+  "time": "dark",
+  "cast": [
+   {
+    "kind": "hero",
+    "at": [
+     0,
+     0,
+     2.5
+    ],
+    "face": 180,
+    "act": "flashlight"
+   },
+   {
+    "kind": "new",
+    "id": "speaker",
+    "at": [
+     0,
+     0,
+     -3
+    ],
+    "face": 0,
+    "act": "idle"
+   }
+  ],
+  "props": [
+   {
+    "type": "flare",
+    "at": [
+     0.6,
+     0,
+     0.5
+    ]
+   }
+  ],
+  "cam": {
+   "shot": "over_shoulder",
+   "at": [
+    0,
+    1.9,
+    -3
+   ]
+  }
+ },
+ "barn_fire_sunset": {
+  "set": "farm",
+  "time": "dusk",
+  "cast": [
+   {
+    "kind": "hero",
+    "at": [
+     4,
+     0,
+     24
+    ],
+    "face": 150,
+    "act": "idle"
+   }
+  ],
+  "props": [
+   {
+    "type": "fire",
+    "at": [
+     16,
+     8.6,
+     10
+    ],
+    "s": 3
+   },
+   {
+    "type": "fire",
+    "at": [
+     19.5,
+     6.5,
+     8
+    ],
+    "s": 1.8,
+    "smoke": false
+   }
+  ],
+  "cam": {
+   "from": [
+    -2,
+    2.2,
+    36
+   ],
+   "look": [
+    13,
+    5.5,
+    11
+   ],
+   "fov": 42
+  }
+ },
+ "silo_burning": {
+  "set": "farm",
+  "time": "night",
+  "cast": [],
+  "props": [
+   {
+    "type": "fire",
+    "at": [
+     0,
+     19,
+     0
+    ],
+    "s": 2.5
+   },
+   {
+    "type": "fire",
+    "at": [
+     -2,
+     0,
+     3.4
+    ],
+    "s": 2
+   }
+  ],
+  "cam": {
+   "from": [
+    -14,
+    3,
+    26
+   ],
+   "look": [
+    0,
+    10,
+    0
+   ],
+   "fov": 45
+  }
+ },
+ "speaker_burns_sunrise": {
+  "set": "farm",
+  "time": "sunrise",
+  "cast": [
+   {
+    "kind": "new",
+    "id": "speaker",
+    "at": [
+     -6,
+     0,
+     8
+    ],
+    "face": 30,
+    "act": "scream"
+   }
+  ],
+  "props": [
+   {
+    "type": "fire",
+    "at": [
+     -6,
+     0,
+     8.3
+    ],
+    "s": 0.5,
+    "power": 6,
+    "smoke": false
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "speaker",
+   "angle": 20,
+   "dist": 6.5,
+   "h": -0.6
+  }
+ }
+}

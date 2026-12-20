@@ -28,24 +28,26 @@ Units are metres; y is up. `face` in degrees: 0 = character looks towards +z, 90
 - `void` — plain dark ground (fallback).
 - `wilderness` — frontier land (1800s North America): grass clearing x∈[-10,10], pine forest around, **river** along z at x≈18 (rocky banks at x≈11.6 and 24.4), hills. `seed` changes the layout.
 - `prairie` — open grassland with low grass, a few trees, rocks, wide horizon (long journeys, the crawl).
+- `alps` — high alpine pass (Ötzi, ~3,200 m, above the tree line): rocky ground with snow patches, open area x,z∈[-10,10], small **meltwater pool** at (6,0,-6), rock hollow at (-4,0,-4), snowy ridges at |x|>34, big peaks all around. `seed` changes rocks/snow.
 - `fort` — wooden stockade (frontier fort): walls x=±15 and z=-35, gate wall at z=-5 with an opening at x∈[-2,2]; blockhouse (-10,·,-30), tents, campfire (3,0,-15); river at x≈30.
 
-**time**: `day`, `sunset`, `dusk`, `night` (moon + stars), `dark` (almost no light — use with a `flashlight` act or `lamp`/`flare` props).
+**time**: `day`, `sunrise` (warm low sun in the east, +x — Silent City finale), `sunset`, `dusk`, `night` (moon + stars), `dark` (almost no light — use with a `flashlight` act or `lamp`/`flare` props).
 
 **kind** (characters, all ~1.8 m unless noted): `hero` (cap, grey hoodie, brown backpack), `old` (grey creature, white eyes, long arms, hunched),
 `new` (black speaker creature, big eyes with pupils, pointed ears, glowing veins, very long arms), `daywalker` (small grey, no face, ~1.1 m), `person`.
-History people (TRUE STORIES): `trapper` (Hugh Glass: fur hat, beard, buckskin), `frontiersman` (brim hat, beard), `knight` (helmet + mail), `peasant` (hood), `caveman` (hair, beard, hide).
-Change looks per character with `"look": {"coat": "#hex", "limb": "#hex", "skin": "#hex", "hat": "cap|fur|brim|helmet|hood|none", "beard": "#hex"|null, "hair": "#hex", "belt": "#hex"}` (e.g. two different trappers).
-`"holds": "rifle" | "knife"` puts the prop in the right hand.
-**Animals** (`kind`): `grizzly`, `horse`, `wolf` — acts: `idle`, `sniff`, `walk`, `run` (with `to`), `rear` (stands up), `roar`, `swipe` (rear + claw attack), `lie`, `graze`. The camera `on` an animal targets its head.
+History people (TRUE STORIES): `trapper` (Hugh Glass: fur hat, beard, buckskin), `frontiersman` (brim hat, beard), `knight` (helmet + mail), `peasant` (hood), `caveman` (hair, beard, hide), `iceman` (Ötzi c. 3300 BC: bearskin cap with chin strap, beard, coat of light/dark hide strips to the knees, quiver on the back; slightly smaller).
+Change looks per character with `"look": {"coat": "#hex", "limb": "#hex", "skin": "#hex", "hat": "cap|fur|brim|helmet|hood|bearcap|none", "beard": "#hex"|null, "hair": "#hex", "belt": "#hex"}` (e.g. two different trappers). Extra look keys: `"stripes": ["#light", "#dark"]` (striped coat), `"skirt": true` (coat to the knees, needs stripes), `"quiver": true`, `"cap": true` (navy cap, e.g. modern hikers). Turn them off with null/false (e.g. the Iceman's body in the ice).
+`"holds": "rifle" | "knife" | "bow" | "copper_axe"` puts the prop in the right hand (`bow` is vertical when the act is `aim`, hangs along the arm otherwise).
+**Animals** (`kind`): `grizzly`, `horse`, `wolf`, `ibex` (Alpine ibex, big ridged horns + goat beard) — acts: `idle`, `sniff`, `walk`, `run` (with `to`), `rear` (stands up), `roar`, `swipe` (rear + claw attack), `lie`, `graze`. The camera `on` an animal targets its head.
 A cast entry with `"n": 12, "spread": 8` makes a group (horde) around `at`.
 
 **act**: `idle`, `look` (`turn`: radians, `tilt`), `look_down`, `walk`, `run`, `sneak` (with `to`: moves from `at` to `to` over the beat),
 `wave`, `point`, `flashlight` (adds a real spotlight from the hand), `crouch`, `hang` (both arms up, legs swinging), `slide` (hang + move with `to`),
-`climb` (with `to`), `fall` (with `to`), `lie`, `sit`, `scream`. History: `crawl` (face down, dragging forward; give `to`), `limp` (with `to`), `carry_rifle`, `aim`.
+`climb` (with `to`), `fall` (with `to`), `lie`, `sit`, `scream`. History: `crawl` (face down, dragging forward; give `to`), `limp` (with `to`), `carry_rifle`, `aim`, `lie_face` (face down, arms by the side; here `face` = the direction the HEAD points — e.g. the Iceman found in the ice).
 
 **props**: `radio`, `knife`, `ladder` (`h`), `rope_ladder` (`h`), `crate`, `car` (`color`), `sac`, `tree` (`s`), `hay`, `barrel`, `flare` (red light),
-`lamp` (`color`, `power`, `range`), `photo`, `notebook`, `bed`, `drawer`. History: `rifle`, `campfire` (animated flames + flickering light), `tent`, `log` (`l`), `rock` (`s`), `pine` (`s`), `canoe`, `blood` (small dark stains, never gore). Optional `face`, `rot` [x,y,z degrees], `scale`.
+`lamp` (`color`, `power`, `range`), `photo`, `notebook`, `bed`, `drawer`. History: `rifle`, `campfire` (animated flames + flickering light), `tent`, `log` (`l`), `rock` (`s`), `pine` (`s`), `canoe`, `blood` (small dark stains, never gore). Ötzi: `bow` (1.82 m unfinished yew stave, vertical; `string: true` adds a string), `arrow` (points +z; flint tip, feathers), `copper_axe`, `quiver`, `birch_box`. Finale: `fire` (`s` size, `power`, `smoke: false`; animated flames + light + rising smoke — burning barn/silo/creature; put it ON a roof, not inside a building).
+Any prop with `"to": [x,y,z]` moves from `at` to `to` over the beat (e.g. a flying arrow: `{"type": "arrow", "at": [0,1.25,-6.5], "to": [0,1.2,-0.6]}`). Optional `face`, `rot` [x,y,z degrees], `scale`.
 
 **cam**: `shot` = `extreme` | `close` | `medium` | `wide` | `extra_wide` | `low` | `high` | `top` | `over_shoulder` (with `at`: the point the hero looks at);
 `on` = character id (default `hero`) or [x,y,z]; `angle` = degrees around the character relative to where it faces (0 = in front, 90 = its left side, 180 = behind);
@@ -60,4 +62,6 @@ Free camera: `{"from": [x,y,z], "to": [x,y,z], "look": [x,y,z], "fov": 45}` (mov
 - **Adding a new set/prop/act** is allowed: add it to `scene3d.html` in the same low-poly style (flat-shaded `M()` materials), document it here, and never change how existing ones look (older episodes use them).
 
 
-Tested example shots: `episodes/examples/s3d_hugh_glass.json` (bear attack, camp at night, crawl, fort arrival, close-ups).
+Tested example shots: `episodes/examples/s3d_hugh_glass.json` (bear attack, camp at night, crawl, fort arrival, close-ups),
+`episodes/examples/s3d_otzi.json` (Iceman close-up, walking to the pass, ibex, aiming the bow, resting with axe, flying arrow, 1991 hikers find the body, extra-wide pass, valley at sunset),
+`episodes/examples/s3d_silent_city_ep9.json` (finale: twelve daywalkers on the garage roof at night, rooftop sunrise close/wide, daywalkers in the sun, silo nest with flare, burning barn, burning silo, the speaker burning at sunrise).

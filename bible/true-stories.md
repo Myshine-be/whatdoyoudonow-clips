@@ -39,7 +39,8 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
 ## Upcoming queue (kept 2 stories ahead by the daytime asset-prep task)
 | # | Story | Research | 3D assets | Examples |
 |---|-------|----------|-----------|----------|
-| 1 | Hugh Glass (1823) | to do | done 20/12 (wilderness, prairie, fort, trapper, grizzly, horse, campfire…) | episodes/examples/s3d_hugh_glass.json |
+| 1 | Hugh Glass (1823) | done 20/12 → episodes/true01-hugh-glass/research.md (copy to sources.md) | done 20/12 (wilderness, prairie, fort, trapper, grizzly, horse, campfire…) | episodes/examples/s3d_hugh_glass.json |
+| 2 | Ötzi the Iceman (c. 3300 BC) — the world's oldest cold case | done 20/12 → episodes/true02-otzi/research.md | done 20/12 (alps pass, iceman, ibex, bow/arrow/copper axe, lie_face, moving arrow; valley = wilderness) | episodes/examples/s3d_otzi.json |
 
 ## Log (update after every episode)
 | # | Story | Year | Folder |
