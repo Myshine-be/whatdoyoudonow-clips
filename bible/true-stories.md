@@ -9,7 +9,7 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
 1. **Hugh Glass (1823)** — mauled by a grizzly, left for dead by the men paid to stay with him, survives and goes after them. ← FIRST (Mo's choice)
 2. Then choose yourself, one per episode, and log it below. Good candidates (verify first!): Ötzi the Iceman, William Marshal, Joan of Arc,
    Shackleton's Endurance crew, the Donner Party (handle with care), Spartacus, Juliane Koepcke, Mary Read & Anne Bonny, Hannibal crossing the Alps,
-   the 1906 Hachikō-style human stories… Prefer: dramatic survival or turning-point stories, clear protagonist, well documented, appealing to a
+   … Prefer: dramatic survival or turning-point stories, clear protagonist, well documented, appealing to a
    North/South American audience, no events in living memory with identifiable victims, nothing gory.
 
 ## Facts (most important rule)
