@@ -71,3 +71,6 @@ If Metricool says "account limit": stop and push-notify Mo.
 - `stories/state.json`: append to `done` {n, series, slug, title, premise (1 line), file, scheduled (date time), post id}; set `next_series` to the next in the rotation; `next_n` + 1.
 - Append a section "## Stories" to `logs/<YYYY-MM-DD>.md` (the daily report reads it): what was built, length, MB, scheduled time, problems.
 - Commit + push again (pull --rebase first).
+
+## Credits (Mo, 20/12/2026)
+Log how long writing and the render took. Flag anything unusually heavy (> 2 h, repeated retries) with "⚠️ ZWAAR" in the Stories log section so the morning report tells Mo. If a step would clearly take far longer than normal, stop, log it and push-notify Mo.
