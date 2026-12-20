@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "could-you-survive",
-  "next_n": 2,
+  "next_series": "the-neighbor",
+  "next_n": 3,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -18,6 +18,16 @@
       "file": "Story_001_The_Plague_Year",
       "scheduled": "2026-12-20 01:00 Europe/Brussels",
       "post_id": 475476368
+    },
+    {
+      "n": 2,
+      "series": "could-you-survive",
+      "slug": "002-the-night-chicago-burned",
+      "title": "The Night Chicago Burned",
+      "premise": "Fictional survivor in the Great Chicago Fire (8–10 Oct 1871): fire jumps both river branches, courthouse bell falls, waterworks burns, you stand in Lake Michigan and hide in an empty grave in Lincoln Park with a lost girl; facts: cow story made up (1893/1997), Peshtigo fire same night.",
+      "file": "Story_002_The_Night_Chicago_Burned",
+      "scheduled": "2026-12-21 01:00 Europe/Brussels",
+      "post_id": 476602909
     }
   ]
 }
