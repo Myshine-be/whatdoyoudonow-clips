@@ -18,6 +18,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import build_episode as be  # noqa: E402
 import panel_render  # noqa: E402
+import render3d  # noqa: E402
 
 PART_GAP = 0.45   # extra breath between parts
 END_CARD = 7.0
@@ -60,11 +61,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     open(path, "w").write(head + "\n".join(ev) + "\n")
 
 
-def make_thumb(ep, scene, text, out_jpg, t=0.6, badge=None):
+def make_thumb(ep, scene, text, out_jpg, t=0.6, badge=None, s3d=None):
     tmp = tempfile.mkdtemp()
     png = os.path.join(tmp, "s.png")
     from playwright.sync_api import sync_playwright
-    with sync_playwright() as p:
+    if s3d:  # 3D episode: still from the beat's 3D spec
+        png = render3d.stills([{"s3d": s3d, "dur": 3}], [t], tmp, size=(1920, 1080))[0]
+    else:
+      with sync_playwright() as p:
         b, pg = panel_render._page(p, 16 / 9)
         sc = json.loads(json.dumps(scene)); sc["overlay"] = None; sc["label"] = None
         pg.evaluate("s => setScene(s)", sc); pg.evaluate(f"draw({t}, 1.2)")
@@ -111,7 +115,8 @@ def main():
     out_mp4 = os.path.join(a.out, f"{pre}_Full.mp4")
     out_jpg = os.path.join(a.out, f"{pre}_Thumb.jpg")
     th = yt["thumb"]
-    make_thumb(ep, epd["parts"][th["part"] - 1]["beats"][th["beat"]]["scene"], th["text"], out_jpg, th.get("t", 0.6), (sr or {}).get("badge"))
+    tb = epd["parts"][th["part"] - 1]["beats"][th["beat"]]
+    make_thumb(ep, tb.get("scene"), th["text"], out_jpg, th.get("t", 0.6), (sr or {}).get("badge"), tb.get("s3d"))
     print(json.dumps({"thumb": out_jpg}), flush=True)
     if a.thumb_only:
         return
@@ -134,14 +139,15 @@ def main():
             for ch in be.chunk_words(words, midx):
                 txt = " ".join(f"{{\\c&H0042C8F5&}}{be.ass_escape(words[j]['w'])}{{\\c&H00FFFFFF&}}" if j in ch["hl"] else be.ass_escape(words[j]["w"]) for j in ch["idx"])
                 caps.append({"s": t + words[ch["idx"][0]]["s"] - 0.05, "e": t + words[ch["idx"][-1]]["e"] + 0.12, "text": txt})
-            scene = json.loads(json.dumps(b["scene"]))
-            audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur}); t += dur
+            scene = json.loads(json.dumps(b.get("scene") or {}))
+            audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d")}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < 0.5:
             caps[i]["e"] = caps[i + 1]["s"]
+    use3d = all(b.get("s3d") for b in rbeats)  # 3D episode (from Ep 9): every beat has an s3d spec
     end_scene = json.loads(json.dumps(rbeats[-1]["scene"])); end_scene["overlay"] = None
     end_scene["tint"] = ["#000000", 0.55]
-    rbeats.append({"scene": end_scene, "dur": END_CARD})
+    rbeats.append({"scene": end_scene, "dur": END_CARD, "s3d": rbeats[-1].get("s3d")})
     total = t + END_CARD
 
     wav = os.path.join(work, "yt.wav")
@@ -156,13 +162,18 @@ def main():
     panel = os.path.join(work, "yt_panel.mp4"); sigf = panel + ".sig"; sig = json.dumps(rbeats, sort_keys=True)
     print(f"YouTube Ep {ep}: {len(rbeats) - 1} beats, {total:.1f}s", flush=True)
     if not (os.path.exists(panel) and os.path.exists(sigf) and open(sigf).read() == sig):
-        panel_render.render_beats(rbeats, panel, fps=be.FPS, quality=85 if a.fast else 92, landscape=True)
+        if use3d:  # the end card continues the last beat; it is darkened below
+            r3 = [{"s3d": b["s3d"], "dur": b["dur"]} for b in rbeats[:-1]]; r3[-1]["dur"] += END_CARD
+            render3d.render_beats(r3, panel, fps=be.FPS, size=(1920, 1080))
+        else:
+            panel_render.render_beats([{k: v for k, v in b.items() if k != "s3d"} for b in rbeats], panel, fps=be.FPS, quality=85 if a.fast else 92, landscape=True)
         open(sigf, "w").write(sig)
     ass = os.path.join(work, "yt.ass")
     build_ass(ass, ep, epd.get("title", ""), caps, total, series=sr)
     # bitrate budget so the file stays under MAX_MB (GitHub 100 MB limit)
     vbr = int(min(6000, (MAX_MB * 8 * 1024 / total) - 160))
     vf = f"ass={ass}:fontsdir={os.path.join(HERE, 'fonts')}"
+    if use3d: vf = f"drawbox=x=0:y=0:w=1920:h=1080:color=black@0.55:t=fill:enable='gte(t,{total - END_CARD:.2f})'," + vf
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", panel, "-i", wav, "-vf", vf, "-map", "0:v", "-map", "1:a",
                     "-c:v", "libx264", "-preset", "veryfast" if a.fast else "medium", "-crf", "21", "-maxrate", f"{vbr}k", "-bufsize", f"{vbr * 2}k",
                     "-pix_fmt", "yuv420p", "-r", str(be.FPS), "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", out_mp4], check=True)

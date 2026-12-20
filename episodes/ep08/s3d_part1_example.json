@@ -1,0 +1,278 @@
+{
+ "note": "Ep 8 Part 1 TikTok cut (tt2) in 3D — Mo approved this style on 20/12/2026. Example of s3d specs.",
+ "tt2": {
+  "hook": "THE BOLT JUST SNAPPED.",
+  "tag": "YOU ARE THE LAST ONE ALIVE",
+  "beats": [
+   {
+    "from": 15,
+    "text": "Sixty feet up. Hanging from a rusty pipe. And the first bolt just *snapped*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        3.62,
+        11.6,
+        0.0
+       ],
+       "face": -90,
+       "act": "hang"
+      }
+     ],
+     "cam": {
+      "shot": "low",
+      "on": "hero",
+      "angle": 135,
+      "dist": 4.5,
+      "move": "push",
+      "shake": 1
+     }
+    }
+   },
+   {
+    "from": 1,
+    "text": "You're the last person alive on Earth. And you're stuck on top of a silo, fifty-two minutes before *sunset*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        0.6,
+        19.05,
+        1.2
+       ],
+       "face": 40,
+       "act": "look",
+       "turn": -0.5
+      }
+     ],
+     "cam": {
+      "shot": "extra_wide",
+      "on": "hero",
+      "angle": 20,
+      "move": "orbit",
+      "dist": 16,
+      "h": 3
+     }
+    }
+   },
+   {
+    "from": 3,
+    "text": "Below you, behind the open hatch, hundreds of sacs are *moving*. Stretching. Pushing. Waking up.",
+    "s3d": {
+     "set": "silo_inside",
+     "time": "dark",
+     "cast": [],
+     "cam": {
+      "from": [
+       0.3,
+       17.5,
+       0.6
+      ],
+      "to": [
+       0.2,
+       15.5,
+       0.4
+      ],
+      "look": [
+       0,
+       7,
+       0
+      ],
+      "on": [
+       0,
+       7,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "from": 8,
+    "text": "You look over the edge. Sixty feet of smooth concrete. If you jump, you *break*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        2.3,
+        18.8,
+        0.4
+       ],
+       "face": 90,
+       "act": "look_down"
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       1.2,
+       7
+      ],
+      "to": [
+       9.4,
+       1.4,
+       6.4
+      ],
+      "look": [
+       2.6,
+       17.5,
+       0.4
+      ],
+      "on": "hero",
+      "fov": 50
+     }
+    }
+   },
+   {
+    "from": 10,
+    "text": "Then you see it. A long metal *pipe*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        1.8,
+        18.9,
+        0.3
+       ],
+       "face": 90,
+       "act": "look_down"
+      }
+     ],
+     "cam": {
+      "from": [
+       11,
+       15,
+       9
+      ],
+      "to": [
+       9,
+       14,
+       7
+      ],
+      "look": [
+       3.3,
+       12,
+       0
+      ],
+      "on": "hero",
+      "fov": 40
+     }
+    }
+   },
+   {
+    "from": 17,
+    "text": "You hold your breath. And you let *go*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        3.62,
+        15.2,
+        0
+       ],
+       "face": -90,
+       "act": "hang"
+      }
+     ],
+     "cam": {
+      "shot": "medium",
+      "on": "hero",
+      "angle": 60,
+      "move": "push",
+      "h": -0.3
+     }
+    }
+   },
+   {
+    "from": 18,
+    "text": "You slide. Fast. Faster than you *planned*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        3.62,
+        15.0,
+        0
+       ],
+       "to": [
+        3.62,
+        8.5,
+        0
+       ],
+       "face": -90,
+       "act": "slide"
+      }
+     ],
+     "cam": {
+      "shot": "wide",
+      "on": "hero",
+      "angle": 120,
+      "dist": 10,
+      "move": "pull"
+     }
+    }
+   },
+   {
+    "from": 20,
+    "text": "And then, right above your head, the first bolt *snaps*.",
+    "s3d": {
+     "set": "farm",
+     "time": "sunset",
+     "cast": [
+      {
+       "kind": "hero",
+       "at": [
+        3.62,
+        9.6,
+        0
+       ],
+       "to": [
+        3.62,
+        9.2,
+        0
+       ],
+       "face": -90,
+       "act": "hang"
+      }
+     ],
+     "cam": {
+      "from": [
+       5.2,
+       10.4,
+       2.2
+      ],
+      "to": [
+       5.0,
+       10.6,
+       2.0
+      ],
+      "look": [
+       3.3,
+       13.0,
+       0
+      ],
+      "on": "hero",
+      "shake": 2
+     }
+    }
+   }
+  ]
+ }
+}

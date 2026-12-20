@@ -24,6 +24,7 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 ## 3. Write the next episode
 1. Read `bible/story.md` (world, rules, timeline, open threads), `bible/style.md` (rules from Mo), and the previous episode's `episodes/epNN/make.py` (scene style and helpers) and `engine/SCENES.md`.
 2. Write `episodes/ep<NN>/make.py` (copy the previous one's helpers). 4 parts, ~260–300 words each (~95–115 s; Andrew ≈ 2.7 words/s incl. pauses), 20–25 beats per part, scene change every 1–3 sentences, varied places, hook in the first 2 seconds of every part, cliffhanger at every part end, part 4 ends with "Episode <N+1> is coming. Follow so you don't miss it."
+   **3D FROM EPISODE 9 (Mo, 20/12/2026 — all networks, also YouTube):** read `engine/SCENES3D.md`. Every beat gets an `"s3d"` spec (set, time, cast, props, cam) instead of a 2D `scene`; write them in make.py (a helper like `S3(set, time, cast, cam, props)` keeps it short). Example: `episodes/ep08/s3d_part1_example.json`. Each `tt2` item of the form `{"from": i, "text": ...}` reuses beat i's `s3d` (you may add its own `"s3d"`). Vary the camera every beat; show the hero's face at emotional moments.
    **NEW VERTICAL STYLE (Mo, 18/12/2026 — all networks):** clips are built with `engine/build_vertical.py`: big 4:5 visual, hook text on top, NO "Episode/Part" header, big captions, WhatDoYouDoNow watermark. Every part needs:
    - `"tt_hook"`: 2–5 words of shock text in capitals for this part's biggest moment (e.g. "IT GRABBED YOUR WRIST."). It is shown on top during the first beat of the full (Instagram/Facebook) version.
    - `"tt2"`: the short TikTok cut (30–40 s, standalone for a viewer who saw nothing before): `{"hook": "<shock text>", "beats": [{"from": <beat idx>, "text": "<COLD OPEN: the most dramatic moment of this part, 1–2 short sentences>"}, {"from": <beat idx>, "text": "You're the last person alive… <one line of context>"}, <6–8 beat indexes that tell the part, ending on its cliffhanger>]}`. Pick `from` scenes where the hero stands still (no sliding) and is near the scene centre. See episodes/ep08/episode.json for 4 examples.
@@ -32,17 +33,18 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 3. Spell-check the narration carefully (TTS reads it literally). Numbers as words.
 3b. **YouTube long video (from Ep 6 on):** add a `youtube` block to the episode: `title` (≤ 100 chars, "The Silent City – Episode <N>: <Title> | Zombie Survival Animated Story"), `description` (hook paragraph, a question for comments, series line, "Subscribe so you don't miss Episode <N+1>.", end with `#zombie #survival #animation`), `tags` (~10), `thumb` = {part, beat, t, text}: the most striking scene of the episode and 2–4 words of shock text. Mark beats that only repeat the previous part's cliffhanger (usually the first beat of parts 2–4) with `yt=False` so the long version flows without repeats.
 4. `python3 episodes/ep<NN>/make.py` → word counts per part; adjust if a part is < 250 or > 310 words, or if the TikTok cut (beats without tt=False) is < 160 or > 200 words.
-5. QC: `python3 engine/qc.py episodes/ep<NN>/episode.json /tmp/qc` and LOOK at every sheet (Read the PNGs). Fix: empty/black edges, characters floating or overlapping text, unreadable dark scenes, wrong props for the sentence, repeated backgrounds. Re-run until clean.
+5. QC: `python3 engine/qc3d.py episodes/ep<NN>/episode.json /tmp/qc3d` (3D, from Ep 9; `engine/qc.py` for old 2D episodes) and LOOK at every sheet (Read the JPGs). Also fix: camera inside a wall/silo, character facing away at an emotional moment, scene too dark. Fix: empty/black edges, characters floating or overlapping text, unreadable dark scenes, wrong props for the sentence, repeated backgrounds. Re-run until clean.
 
 ## 4. Build
 ```bash
 python3 engine/pretts.py episodes/ep<NN>/episode.json            # voice for all beats in parallel (~5 min; re-run if a line FAILs)
-for M in 1 2 3 4; do python3 engine/build_vertical.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_V.mp4 full; done    # Instagram/Facebook, ~6 min each (run 2 in parallel)
-for M in 1 2 3 4; do python3 engine/build_vertical.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_TTV.mp4 short; done  # TikTok, ~3 min each
+# 3D (from Ep 9): build_vertical3d.py. (build_vertical.py = the 2D style, only for old episodes.)
+for M in 1 2 3 4; do python3 engine/build_vertical3d.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_V.mp4 full; done    # Instagram/Facebook, ~15 min each (run 2 in parallel)
+for M in 1 2 3 4; do python3 engine/build_vertical3d.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_TTV.mp4 short; done  # TikTok, ~6 min each
 # (engine/build_episode.py = old letterbox style, no longer used for social clips)
 ```
 ```bash
-python3 engine/build_youtube.py episodes/ep<NN>/episode.json   # ~20 min: clips/youtube/The_Silent_City_Ep<NN>_Full.mp4 (16:9, < 95 MB) + _Thumb.jpg
+python3 engine/build_youtube.py episodes/ep<NN>/episode.json   # renders 3D automatically when every beat has s3d; ~40 min: clips/youtube/The_Silent_City_Ep<NN>_Full.mp4 (16:9, < 95 MB) + _Thumb.jpg
 ```
 Check the long video: 5.5–8 min, size < 95 MB, frames at 5 s (title card), 25 %, 50 %, 75 %, end ("EPISODE N+1 IS COMING"); and look at the thumbnail.
 Check each clip: Instagram/Facebook parts (*_V.mp4) 80–130 s, TikTok cuts (*_TTV.mp4) 30–45 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
