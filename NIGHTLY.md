@@ -95,8 +95,8 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## Guardrails
 - **3D QUALITY GATE (Mo, 21/12/2026):** Mo found the 3D too simple (monster face, grey daywalkers, characters walking through
-  cars). Do NOT build a new 3D episode until the file `handoff/3D_UPGRADE_APPROVED.md` exists (written by the Scout agent after
-  it reviewed ChatGPT's upgrade, task `handoff/tasks/2026-12-21_other-3d-upgrade.md`). Until then: only finalize statuses, write
+  cars). Do NOT build a new 3D episode until the file `handoff/3D_UPGRADE_APPROVED.md` exists (written by Claude in chat after
+  Mo approved the v2 test video; status in `handoff/3D_UPGRADE_REVIEW.md`). Until then: only finalize statuses, write
   the log and stop. If TikTok or Instagram would have nothing queued for the next 24 h, push-notify Mo (Dutch) instead of building.
   Once approved: use the kinds listed in that file (e.g. `new_v2`, `daywalker_v2`, `hero_v2`) and run the qc3d clipping check.
 - **CHATGPT AS AGENT (Mo, 21/12/2026):** read `CHATGPT.md`. (1) Before writing a True Story episode, check `handoff/tasks/` for a
