@@ -1,5 +1,11 @@
 # Current state (updated by every run — newest first)
 
+<!--build_all-->
+## 2026-12-21 — manual session (Claude): faster, cheaper builds — DONE
+- New: `engine/build_all.py <episode.json>` = voice, clips, YouTube video, thumbnail and automatic checks in one command. `engine/autocheck.py` checks videos, `engine/parallel.py` renders on all CPU cores (same frames and encoder settings).
+- Measured on 2 cores: 3D 118 s -> 70 s, 2D 47 s -> 33 s for the same 16 s of video. NIGHTLY.md step 4 and stories/STORIES.md step 3 now use it.
+
+<!--/build_all-->
 <!--story003-->
 ## 2026-12-21 05:30 — nightly STORIES run (Claude): Story 003 "The Man Who Digs at Night" — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 22/12 01:00 (Metricool post 477890596). Next story: 004, series 100-days-on-mars.
