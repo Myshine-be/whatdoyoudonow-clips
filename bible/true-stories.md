@@ -44,3 +44,10 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
 ## Log (update after every episode)
 | # | Story | Year | Folder |
 |---|-------|------|--------|
+
+
+## ChatGPT research review (Mo, 21/12/2026)
+After the asset-prep agent (Scout) finishes `research.md` for a story, it creates a `review` task for ChatGPT in `handoff/tasks/`
+(format in `/CHATGPT.md`). On a later run Scout reads the `*.result.md`: every correction or extra fact is only used after Scout
+checked it itself against the source URL. Wrong facts get fixed in research.md; unverifiable suggestions are ignored and noted.
+Never wait for ChatGPT: if there is no result yet, the story goes on as prepared.
