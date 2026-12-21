@@ -27,7 +27,7 @@ class _Page:
         self.pg = self.b.new_page(viewport={"width": self.w, "height": self.h})
         self.errors = []
         self.pg.on("pageerror", lambda e: self.errors.append(str(e)))
-        self.pg.goto(f"http://127.0.0.1:{self.srv.server_address[1]}/scene3d.html?w={self.w}&h={self.h}")
+        self.pg.goto(f"http://127.0.0.1:{self.srv.server_address[1]}/scene3d.html?w={self.w}&h={self.h}" + ("&v2=1" if os.environ.get("WDYDN_V2") == "1" else ""))  # WDYDN_V2=1: old kinds -> v2 kinds
         self.pg.wait_for_function("window.ready === true", timeout=60000)
         return self
 

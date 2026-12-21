@@ -1,7 +1,7 @@
 # 3D upgrade v2 — review status (Claude, 21/12/2026)
 
-**Status: integrated in the production engine, WAITING FOR MO'S APPROVAL of the test video.**
-Scout / Studio: do NOT create `handoff/3D_UPGRADE_APPROVED.md` yourselves. Claude writes it in chat after Mo approves.
+**Status: APPROVED by Mo (21/12/2026 16:35)** — "niet wauw, maar wel beter"; he wants still more detail (more objects on the street,
+more detail in faces and jackets). See handoff/3D_UPGRADE_APPROVED.md.
 
 ## What was integrated
 - ChatGPT's `handoff/tasks/3d-upgrade/upgrade.patch` (new_v2, daywalker_v2, hero_v2, person_v2, obstacle avoidance,
@@ -22,3 +22,12 @@ Scout / Studio: do NOT create `handoff/3D_UPGRADE_APPROVED.md` yourselves. Claud
 ## Known limits (honest)
 Still a stylised low-poly look (software WebGL, ~0.25–0.35 s/frame). No crowd avoidance (two walkers can overlap),
 no dynamic re-planning, buildings are still simple boxes, no film grain.
+
+## Round 2 (Claude, 21/12 after Mo's feedback "meer detail")
+- `streetDressing()` (v2 street shots): curbs, rubbish-bag piles, bins with lids, fire hydrants, bent street signs, traffic
+  cones, crates, street lamps (some lit with a warm point light), shop fronts with awnings and boarded windows, papers,
+  bricks, manholes, puddles, an abandoned bike.
+- hero_v2/person_v2: lips, nostrils, hair under the cap, zipper teeth, shoulder seams, cuffs, elbow patches,
+  backpack straps with buckles.
+- `WDYDN_V2=1` env var: render3d.py loads scene3d with `?v2=1`, which maps every kind that has a `_v2` version to it —
+  used to re-render Ep 9 without touching its episode.json.
