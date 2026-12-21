@@ -63,7 +63,7 @@ LAMP = E("camp_lamp", x=560, y=1010)
 # ===================== CHAPTER 1 =====================
 P1 = [
     B("Your neighbor has been digging in his backyard. Every *night*.",
-      S(*yard(hx=1050, hole=OPEN, homeX=1500, extra=[miner(880, 1000, sc=1.5, pose="dig", item="shovel"), LAMP]), zoom=(1.0, 1.16), focus=[960, 760])),
+      S(*yard(hx=1290, hole=dict(glow=True, w=400), homeX=430, extra=[miner(1530, 1000, sc=1.75, facing="left", pose="dig", item="shovel"), E("camp_lamp", x=830, y=1010)]), zoom=(1.0, 1.12), focus=[1300, 900])),
     B("For forty-one *days*.",
       S(*yard(hx=960, hole=dict(glow=True), homeX=520, seed=8, extra=[miner(1180, 1000, sc=1.5, facing="left", pose="dig", item="shovel")]), overlay="41 DAYS.", overlayAt=.2, zoom=(1.12, 1.0), focus=[1000, 760])),
     B("It always starts at three in the morning. Not two fifty. Not three ten. *Three*.",
@@ -314,7 +314,10 @@ youtube = {
     "title": "My Neighbor Has Been Digging Every Night for 41 Days | The Neighbor",
     "description": "Your neighbor digs in his backyard every night at exactly 3:00 AM. Forty-one nights in a row. But there's no pile of dirt. Then a note shows up in your mailbox: do not sleep in the back room. And you sleep in the back room. An animated mystery story with a twist you won't see coming.\n\nWould YOU have climbed down that ladder? Tell me in the comments 👇\n\nThe Neighbor: strange people next door, and the truth behind their habits. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
     "tags": ["the neighbor", "creepy neighbor story", "strange neighbor", "animated mystery story", "animated story", "what would you do", "storytime animated", "mystery story with twist", "suspense story", "whatdoyoudonow"],
-    "thumb": {"part": 1, "beat": 0, "t": 0.6, "text": "WHAT'S HE HIDING?"},
+    "thumb": {"part": 1, "beat": 0, "t": 0.6, "text": "WHAT'S HE HIDING?",
+              "scene": S(E("sky", sky=["#1c3a6a", "#4a78b0"]), E("stars", seed=5), E("home", x=560, y=590, scale=.85, seed=4, color="#9aa38f", roof="#4b4f5c", night=.3, lit=[1, 2]),
+                         E("lawn", top=580, color="#7fa65a", night=.25), E("dig_hole", x=1450, y=900, w=620, glow=True),
+                         miner(1180, 960, sc=2.6, pose="dig", item="shovel", tunic="#8aa050", belt="#74883f", capColor="#d9483a"), zoom=(1.0, 1.0), vignette=.1)},
 }
 
 ep = {"episode": 3, "title": "The Man Who Digs at Night",

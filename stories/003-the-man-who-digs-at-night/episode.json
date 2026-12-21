@@ -28,7 +28,73 @@
    "part": 1,
    "beat": 0,
    "t": 0.6,
-   "text": "WHAT'S HE HIDING?"
+   "text": "WHAT'S HE HIDING?",
+   "scene": {
+    "elements": [
+     {
+      "sky": [
+       "#1c3a6a",
+       "#4a78b0"
+      ],
+      "type": "sky"
+     },
+     {
+      "seed": 5,
+      "type": "stars"
+     },
+     {
+      "x": 560,
+      "y": 590,
+      "scale": 0.85,
+      "seed": 4,
+      "color": "#9aa38f",
+      "roof": "#4b4f5c",
+      "night": 0.3,
+      "lit": [
+       1,
+       2
+      ],
+      "type": "home"
+     },
+     {
+      "top": 580,
+      "color": "#7fa65a",
+      "night": 0.25,
+      "type": "lawn"
+     },
+     {
+      "x": 1450,
+      "y": 900,
+      "w": 620,
+      "glow": true,
+      "type": "dig_hole"
+     },
+     {
+      "x": 1180,
+      "y": 960,
+      "scale": 2.6,
+      "tunic": "#8aa050",
+      "belt": "#74883f",
+      "legs": "#4a4a52",
+      "hat": "headlamp",
+      "capColor": "#d9483a",
+      "hair": "#d8d8d4",
+      "beard": true,
+      "beardColor": "#d8d8d4",
+      "glasses": true,
+      "pose": "dig",
+      "item": "shovel",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.1
+   }
   }
  },
  "summary": "Fiction. Walter Boone (7 Hollow Lane) digs in his yard every night at 3 AM for 41 nights; no dirt pile; a note says DO NOT SLEEP IN THE BACK ROOM. Your doors open by themselves, a crack appears, knocking under the floor. You find an old tunnel with new beams under your bed and have him taken away. That night the house collapses; Walter pulls you out. Twist: old coal mine under the street, he was holding up your house, the dirt went under your bed, his six letters looked like ads. Ending: you dig with him, and a new neighbour watches you with a notebook.",
@@ -63,7 +129,7 @@
         "type": "plank_fence"
        },
        {
-        "x": 1500,
+        "x": 430,
         "y": 862,
         "night": true,
         "lit": [],
@@ -80,17 +146,17 @@
         "type": "lawn"
        },
        {
-        "x": 1050,
+        "x": 1290,
         "y": 1000,
         "night": true,
         "glow": true,
-        "ladder": false,
+        "w": 400,
         "type": "dig_hole"
        },
        {
-        "x": 880,
+        "x": 1530,
         "y": 1000,
-        "scale": 1.5,
+        "scale": 1.75,
         "tunic": "#6a7a4a",
         "belt": "#5a6a3e",
         "legs": "#4a4a52",
@@ -100,12 +166,13 @@
         "beard": true,
         "beardColor": "#d8d8d4",
         "glasses": true,
+        "facing": "left",
         "pose": "dig",
         "item": "shovel",
         "type": "person"
        },
        {
-        "x": 560,
+        "x": 830,
         "y": 1010,
         "type": "camp_lamp"
        }
@@ -113,11 +180,11 @@
       "camera": {
        "zoom": [
         1.0,
-        1.16
+        1.12
        ],
        "focus": [
-        960,
-        760
+        1300,
+        900
        ]
       }
      }

@@ -116,7 +116,7 @@ def main():
     out_jpg = os.path.join(a.out, f"{pre}_Thumb.jpg")
     th = yt["thumb"]
     tb = epd["parts"][th["part"] - 1]["beats"][th["beat"]]
-    make_thumb(ep, tb.get("scene"), th["text"], out_jpg, th.get("t", 0.6), (sr or {}).get("badge"), tb.get("s3d"))
+    make_thumb(ep, th.get("scene") or tb.get("scene"), th["text"], out_jpg, th.get("t", 0.6), (sr or {}).get("badge"), None if th.get("scene") else tb.get("s3d"))  # thumb.scene = optional own 2D scene
     print(json.dumps({"thumb": out_jpg}), flush=True)
     if a.thumb_only:
         return
