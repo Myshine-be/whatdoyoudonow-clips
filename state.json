@@ -1,54 +1,55 @@
 {
-  "last_episode_built": 9,
-  "built": {
-    "6": {
-      "title": "Day Walker",
-      "parts": 4,
-      "youtube": true
-    },
-    "7": {
-      "title": "The Ladder",
-      "parts": 4,
-      "tt_cuts": true,
-      "youtube": true
-    },
-    "8": {
-      "title": "Fifty-Two Minutes",
-      "parts": 4,
-      "tt_cuts": true,
-      "youtube": true
-    },
-    "9": {
-      "title": "The Last Sunrise (FINALE)",
-      "parts": 4,
-      "tt_cuts": true,
-      "youtube": true,
-      "style": "3D"
-    }
+ "last_episode_built": 9,
+ "built": {
+  "6": {
+   "title": "Day Walker",
+   "parts": 4,
+   "youtube": true
   },
-  "scheduled": {
-    "tiktok": {
-      "through": "Ep 9 · Part 4",
-      "last_slot": "2026-12-23 02:00",
-      "next": "True Story #1 (Hugh Glass) from 2026-12-23 15:00"
-    },
-    "instagram": {
-      "through": "Ep 9 · Part 4",
-      "last_slot": "2026-12-23 02:00",
-      "next": "True Story #1 (Hugh Glass) from 2026-12-23 15:00"
-    },
-    "facebook": {
-      "through": "Ep 9 · Part 4 (Ep 8 P2–P4 drafted on purpose, skipped)",
-      "last_slot": "2026-12-22 15:00",
-      "next": "True Story #1 from 2026-12-22 22:00"
-    },
-    "youtube": {
-      "through": "Ep 9 (long)",
-      "last_slot": "2026-12-23 21:00"
-    }
+  "7": {
+   "title": "The Ladder",
+   "parts": 4,
+   "tt_cuts": true,
+   "youtube": true
   },
-  "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool.",
-  "sync_rule": "20/12: max 3 parts per platform per day at 02:00, 15:00, 22:00 Brussels; TikTok, Instagram and Facebook post the SAME part at the SAME time. YouTube long video 21:00 on the day of part 4.",
-  "series_plan": "The Silent City is FINISHED (Ep 9 finale built 21/12). Next build: TRUE STORY #1 Hugh Glass (1823), then #2 Ötzi (bible/true-stories.md).",
-  "facebook_rule": "20/12: Facebook runs ahead — new 3D episodes on the first free FB slots (02/15/22, max 3/day), not synced with TikTok/Instagram."
+  "8": {
+   "title": "Fifty-Two Minutes",
+   "parts": 4,
+   "tt_cuts": true,
+   "youtube": true
+  },
+  "9": {
+   "title": "The Last Sunrise (FINALE)",
+   "parts": 4,
+   "tt_cuts": true,
+   "youtube": true,
+   "style": "3D",
+   "v2": "21/12: re-rendered in 3D v2 (*_v2 files, episodes/ep09/episode_v2.json); old Ep 9 posts are drafts"
+  }
+ },
+ "scheduled": {
+  "tiktok": {
+   "through": "Ep 9 · Part 4",
+   "last_slot": "2026-12-23 02:00",
+   "next": "True Story #1 (Hugh Glass) from 2026-12-23 15:00"
+  },
+  "instagram": {
+   "through": "Ep 9 · Part 4",
+   "last_slot": "2026-12-23 02:00",
+   "next": "True Story #1 (Hugh Glass) from 2026-12-23 15:00"
+  },
+  "facebook": {
+   "through": "Ep 9 · Part 4 (Ep 8 P2–P4 drafted on purpose, skipped)",
+   "last_slot": "2026-12-22 15:00",
+   "next": "True Story #1 from 2026-12-22 22:00"
+  },
+  "youtube": {
+   "through": "Ep 9 (long)",
+   "last_slot": "2026-12-23 21:00"
+  }
+ },
+ "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool.",
+ "sync_rule": "20/12: max 3 parts per platform per day at 02:00, 15:00, 22:00 Brussels; TikTok, Instagram and Facebook post the SAME part at the SAME time. YouTube long video 21:00 on the day of part 4.",
+ "series_plan": "The Silent City is FINISHED (Ep 9 finale built 21/12). Next build: TRUE STORY #1 Hugh Glass (1823), then #2 Ötzi (bible/true-stories.md).",
+ "facebook_rule": "20/12: Facebook runs ahead — new 3D episodes on the first free FB slots (02/15/22, max 3/day), not synced with TikTok/Instagram."
 }

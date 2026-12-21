@@ -1,5 +1,12 @@
 # Current state (updated by every run — newest first)
 
+<!--ep9v2-->
+## 2026-12-21 18:55 — one-off (Claude): Ep 9 re-rendered in 3D v2 — DONE
+- All 12 pending Ep 9 posts now use the *_v2 clips (ids in logs/2026-12-21.md); the old posts are DRAFTS on purpose: never publish them. Slots are unchanged.
+- Next job unchanged: TRUE STORY #1 Hugh Glass, in v2 quality. Read the new "Extra v2 options" in engine/SCENES3D.md.
+- Ready to post: —
+
+<!--/ep9v2-->
 <!--story003-->
 ## 2026-12-21 05:30 — nightly STORIES run (Claude): Story 003 "The Man Who Digs at Night" — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 22/12 01:00 (Metricool post 477890596). Next story: 004, series 100-days-on-mars.
