@@ -7341,13 +7341,50 @@
        {
         "type": "fire",
         "at": [
-         -2.4,
+         -1.7,
          0,
-         2.9
+         2.6
         ],
-        "s": 0.8,
-        "power": 6,
-        "solid": false
+        "s": 1.15,
+        "power": 4,
+        "solid": false,
+        "smoke": false
+       },
+       {
+        "type": "fire",
+        "at": [
+         -2.0,
+         0,
+         3.25
+        ],
+        "s": 1.0,
+        "power": 0.01,
+        "solid": false,
+        "smoke": false
+       },
+       {
+        "type": "fire",
+        "at": [
+         -2.3,
+         0,
+         2.1
+        ],
+        "s": 0.95,
+        "power": 0.01,
+        "solid": false,
+        "smoke": false
+       },
+       {
+        "type": "fire",
+        "at": [
+         -3.2,
+         0,
+         2.3
+        ],
+        "s": 0.9,
+        "power": 2,
+        "solid": false,
+        "smoke": true
        }
       ]
      }
