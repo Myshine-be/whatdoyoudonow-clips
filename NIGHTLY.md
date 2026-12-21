@@ -94,6 +94,11 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 - Commit + push again (logs, state, bible).
 
 ## Guardrails
+- **3D QUALITY GATE (Mo, 21/12/2026):** Mo found the 3D too simple (monster face, grey daywalkers, characters walking through
+  cars). Do NOT build a new 3D episode until the file `handoff/3D_UPGRADE_APPROVED.md` exists (written by the Scout agent after
+  it reviewed ChatGPT's upgrade, task `handoff/tasks/2026-12-21_other-3d-upgrade.md`). Until then: only finalize statuses, write
+  the log and stop. If TikTok or Instagram would have nothing queued for the next 24 h, push-notify Mo (Dutch) instead of building.
+  Once approved: use the kinds listed in that file (e.g. `new_v2`, `daywalker_v2`, `hero_v2`) and run the qc3d clipping check.
 - **CHATGPT AS AGENT (Mo, 21/12/2026):** read `CHATGPT.md`. (1) Before writing a True Story episode, check `handoff/tasks/` for a
   `hooks` result for it (`*.result.md`): take ChatGPT's hook/title if it is stronger than yours (still max 12 words, true, hook in 2 s);
   if there is none, just write your own — never wait for ChatGPT. Also read the `review` result for that story (if any): every fact it flags as wrong, disputed, legend or reconstruction must NOT be narrated as certain fact (fix it, frame it as "accounts say…", or leave it out); verify a correction at its source URL before using it. (2) After building an episode, create the `hooks` task for the NEXT
