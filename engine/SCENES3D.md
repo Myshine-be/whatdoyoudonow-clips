@@ -75,3 +75,11 @@ Tested example shots: `episodes/examples/s3d_hugh_glass.json` (bear attack, camp
   `work_lamp` (tripod spotlight along +z; `off`, `turn_on`, `die`), `battery` (`level` 0–1), `lighter`, `smoke_column` (`h`; burning nest on the horizon, place it 100+ m away at y≈-40),
   `glint` (`s`; mirror flash far away), `facade` (window grid on an outside wall, origin = top centre, `w`, `h`).
 - `rooftop`: keep the area around (-7.5,0,4) free for `roof_house` with `face: 90` (door at x=-6, looking at the sunrise).
+
+## v2 characters and props (21/12/2026 — ChatGPT patch + Claude fixes; see handoff/3D_UPGRADE_REVIEW.md)
+Kinds: `new_v2` (the monster: hinged jaw that opens on `scream`, teeth, glowing eyes, claws, ribs), `daywalker_v2`
+(small grey ones, uneven walk), `hero_v2`, `person_v2` (faces with lids/brows/nose, collar, pockets, shoes).
+Any `_v2` kind (or `"v2": true` on the shot) turns on: moon + cold rim light and fog at night (`"moonlight": false` to keep the
+old light), contact shadows, `car_v2` instead of `car`, and obstacle avoidance for `walk`/`run` with `to` (`"avoid": false` to
+disable, `"avoid": true` to use it with old kinds). Props are solid unless `"solid": false`. `python3 engine/qc3d.py` fails a
+beat when a character overlaps a solid prop for 3 frames and prints OpenCV warnings (too dark / uniform / one tone).
