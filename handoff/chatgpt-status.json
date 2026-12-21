@@ -1,7 +1,7 @@
 {
-  "state": "running",
-  "step": "Hooks klaar; feiten en bronkwaliteit van Hugh Glass en Ötzi controleren.",
-  "updated_at": "2026-12-21T13:31:40.587836+01:00",
-  "last_result": "Twaalf alternatieve hooks en vier TikTok-titels voor Hugh Glass gemaakt.",
-  "next_up": "Research van Hugh Glass en Ötzi controleren."
+  "state": "idle",
+  "step": "Drie taken afgerond; resultaten staan naast de opdrachten.",
+  "updated_at": "2026-12-21T13:33:31.174478+01:00",
+  "last_result": "Twaalf Hugh Glass-hooks, vier TikTok-titels en researchreviews van Hugh Glass en Ötzi afgeleverd.",
+  "next_up": "Wacht op nieuwe open taken of een onvoltooide Claude-overdracht."
 }
