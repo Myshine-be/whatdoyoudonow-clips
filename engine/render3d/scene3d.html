@@ -146,7 +146,7 @@ function sculpt(g,kind){
   oval(n,skin,0,.325,.337,.055,.11,.07);
   for(let i=0;i<9;i++)oval(chest,ridge,0,.73-i*.083,-.193,.046,.054,.072);
  }else{
-  if(grey){oval(n,skin,0,.319,0,.282,.326,.278);oval(n,skin,0,.201,.062,.218,.2,.205);}
+  if(grey){oval(n,skin,0,.319,0,.282,.326,.278);oval(n,skin,0,.201,.062,.218,.2,.205);for(const m of n.children){m.receiveShadow=false;m.geometry=new THREE.SphereGeometry(1,48,32)}/* no jagged shadow seam on the face */}
   else oval(n,skin,0,.292,.01,.278,.352,.276); /* Claude 21/12: single head, no cheek seam */
   if(grey)oval(n,smooth('#2e2933'),0,.15,.262,.046,.006,.012);else oval(n,smooth('#783f37'),0,.139,.266,.081,.008,.009);
   const metal2=smooth('#8c929c');
@@ -155,6 +155,7 @@ function sculpt(g,kind){
    oval(n,smooth('#a8645a'),0,.152,.262,.055,.012,.014); oval(n,smooth('#9a5a50'),0,.137,.258,.05,.011,.013); /* lips */
    for(let j=0;j<14;j++)box(.018,.012,.012,metal2,0,.06+j*.044,.182,chest); /* zipper teeth */
    const cap=smooth('#273955');
+   oval(n,smooth('#2a211c'),0,.3,-.075,.287,.25,.245); /* hair at the back of the head (Claude 21/12: was two side ovals that looked like goggles) */
    oval(n,cap,0,.5,-.015,.302,.183,.305);
    oval(n,cap,0,.435,.229,.278,.023,.218);
    rod(chest,black,[0,.02,.15],[0,.66,.175],.009);
@@ -165,7 +166,7 @@ function sculpt(g,kind){
    oval(n,bone,s*.105,.301,.252,.058,.031,.023);
    oval(n,black,s*.101,.3,.274,.021,.024,.009);
    oval(n,skin,s*.105,.328,.255,.069,.015,.026,-s*.13);
-   oval(n,black,s*.018,.222,.31,.012,.008,.008); /* nostril */ oval(n,smooth('#2a211c'),s*.2,.36,-.06,.08,.13,.18); /* hair under the cap */
+   oval(n,black,s*.018,.222,.31,.012,.008,.008); /* nostril */ /* hair: one shell at the back of the head, see below */
    rod(chest,smooth('#3a4a64'),[s*.05,.66,.16],[s*.2,.62,.1],.006); /* shoulder seam */
    if(u.K.pack){const st=box(.075,.5,.022,smooth('#3b2a1c'),s*.15,.38,.205,chest);st.rotation.x=-.05;box(.09,.06,.03,metal2,s*.15,.44,.22,chest);} /* backpack strap + buckle */
    oval(n,black,s*.109,.36,.252,.079,.014,.025,s*.2);
@@ -592,7 +593,7 @@ const SETS = {
     for (const sx of [-1, 1]) for (let z = -160; z < 160; z += 14 + r() * 6) { const h = 8 + r() * 26, w = 10; box(w, h, 12, ms[(r() * 4) | 0], sx * (9 + w / 2), h / 2, z, null, true);
       for (let y = 3; y < h - 2; y += 3.5) for (const dz of [-3, 0, 3]) if (r() < .5) { const wn = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1.8), (spec.time !== 'day' && r() < .15) ? MB('#ffd28a') : M('#20242e', {roughness: .2})); wn.position.set(sx * 8.95, y, z + dz); wn.rotation.y = -sx * Math.PI / 2; scene.add(wn); } }
     const r2 = seeded(5);
-    for (let i = 0; i < 7; i++) { const c = PROPS.car({color: ['#7a2a2a', '#2a4a7a', '#8a8a8a', '#2a2a2a', '#6a6a3a'][i % 5]}); c.position.set((r2() < .5 ? -2.2 : 2.2), 0, -60 + i * 17 + r2() * 6); c.rotation.y = (r2() - .5) * .5; scene.add(c); solids.push(["street-car-"+i,c]); }
+    for (let i = 0; i < 7; i++) { const c = PROPS.car({color: ['#7a2a2a', '#2a4a7a', '#8a8a8a', '#2a2a2a', '#6a6a3a'][i % 5]}); c.position.set((r2() < .5 ? -2.2 : 2.2), 0, -60 + i * 17 + r2() * 6); c.rotation.y = (r2() - .5) * .5; if((spec.skip_cars||[]).includes(i))continue; scene.add(c); solids.push(["street-car-"+i,c]); }
     for (let z = -100; z < 100; z += 20) { cyl(.08, .08, 6, M('#3a3a40'), 5.6, 3, z, 6); }
     if (window.__v2) streetDressing();
   },
@@ -769,7 +770,7 @@ window.setup = (s) => {
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
       if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
-      if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
+      if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', c.beam ?? 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
     }
   }
   sunL.target.position.copy(targetOf(spec.cam?.on)); sunL.position.copy(sunL.target.position.clone().add(A(T.sunPos).normalize().multiplyScalar(80)));
@@ -785,7 +786,7 @@ window.renderAt = (t, dur) => {
     const AC = u.quad ? QACTS : ACTS; (AC[c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
     poseV2(o,t,dur);
   }
-  if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, -1.2, Math.cos(f) * 10))); }
+  if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, o.userData.c.aim ?? -1.2, Math.cos(f) * 10))); }
   for (const u of updaters) u(t);
   camFn(t, dur);
   if(window.boundsOnly)return window.overlaps();
