@@ -45,10 +45,9 @@ repeated backgrounds. Re-run until clean.
 
 ## 3. Build
 ```bash
-nohup python3 engine/build_all.py stories/<NNN>-<slug>/episode.json > /tmp/build.txt 2>&1 &    # voice + video + thumbnail + automatic checks, all CPU cores
+python3 engine/pretts.py stories/<NNN>-<slug>/episode.json
+python3 engine/build_youtube.py stories/<NNN>-<slug>/episode.json     # → clips/youtube/Story_<NNN>_<Slug>_Full.mp4 + _Thumb.jpg
 ```
-(Mo, 21/12/2026: use few credits.) Run it in the background, wait until it is finished without polling every few minutes, then read `/tmp/build.txt`
-and Read the one overview image it names + the thumbnail. Only open more frames if a line says CHECK or FAILED. Running it again skips what is unchanged.
 Check: 8:00–10:30 long, < 95 MB, frames at 3 s (title card shows the series name), 25 %, 50 %, 75 %, last 3 s ("A NEW STORY EVERY DAY"),
 and LOOK at the thumbnail. Fix and rebuild if needed. If the build fails twice: log, push-notify Mo, stop.
 

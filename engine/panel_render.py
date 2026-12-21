@@ -6,8 +6,6 @@ CLI preview:  python3 panel_render.py preview scene.json out.png [t]
 """
 import json, subprocess, sys, os, time
 from playwright.sync_api import sync_playwright
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import parallel
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PANEL = "file://" + os.path.join(HERE, "render", "panel.html")
@@ -22,14 +20,12 @@ def _page(p, scale=1):
     return b, pg
 
 
-def render_beats(beats, out_mp4, fps=30, quality=88, log=print, landscape=False, hide_wm=False, S0=0.0):
+def render_beats(beats, out_mp4, fps=30, quality=88, log=print, landscape=False, hide_wm=False):
     """landscape=True renders crisp 1920x1080 (YouTube) instead of the 1080x612 panel."""
-    frames = [int(round(b["dur"] * fps)) for b in beats]; total = sum(frames); nw = parallel.workers(len(beats), total)
-    if nw > 1:
-        return parallel.render("panel_render", beats, frames, out_mp4, nw, fps, starts=True, quality=quality, landscape=landscape, hide_wm=hide_wm)
+    total = sum(int(round(b["dur"] * fps)) for b in beats)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
                            *(["-vf", "scale=1920:1080"] if landscape else []), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out_mp4], stdin=subprocess.PIPE)
-    t0 = time.time(); done = 0; S = S0  # S0 = start time of this piece (parallel render)
+    t0 = time.time(); done = 0; S = 0.0
     with sync_playwright() as p:
         b, pg = _page(p, 16 / 9 if landscape else 1)
         clip = {"x": 0, "y": 0, "width": 1080, "height": 607.5 if landscape else 612}

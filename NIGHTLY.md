@@ -41,16 +41,20 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 4. `python3 episodes/ep<NN>/make.py` → word counts per part; adjust if a part is < 250 or > 310 words, or if the TikTok cut (beats without tt=False) is < 160 or > 200 words.
 5. QC: `python3 engine/qc3d.py episodes/ep<NN>/episode.json /tmp/qc3d` (3D, from Ep 9; `engine/qc.py` for old 2D episodes) and LOOK at every sheet (Read the JPGs). Also fix: camera inside a wall/silo, character facing away at an emotional moment, scene too dark. Fix: empty/black edges, characters floating or overlapping text, unreadable dark scenes, wrong props for the sentence, repeated backgrounds. Re-run until clean.
 
-## 4. Build (ONE command, Mo 21/12/2026: Python does the work, use as few credits as possible)
+## 4. Build
 ```bash
-nohup python3 engine/build_all.py episodes/ep<NN>/episode.json > /tmp/build.txt 2>&1 &     # voice, 4x _V, 4x _TTV, YouTube video + thumbnail, automatic checks
+python3 engine/pretts.py episodes/ep<NN>/episode.json            # voice for all beats in parallel (~5 min; re-run if a line FAILs)
+# 3D (from Ep 9): build_vertical3d.py. (build_vertical.py = the 2D style, only for old episodes.)
+for M in 1 2 3 4; do python3 engine/build_vertical3d.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_V.mp4 full; done    # Instagram/Facebook, ~15 min each (run 2 in parallel)
+for M in 1 2 3 4; do python3 engine/build_vertical3d.py episodes/ep<NN>/episode.json $M clips/The_Silent_City_Ep<NN>_Part${M}_TTV.mp4 short; done  # TikTok, ~6 min each
+# (engine/build_episode.py = old letterbox style, no longer used for social clips)
 ```
-- Takes ~1.5 h and needs no AI. Start it in the background and wait for it to finish; do NOT poll every few minutes and do not read build.log unless a line says FAILED.
-- Then read `/tmp/build.txt` (one line per file). `ALL OK` → Read the single overview image it names (one row per video) and the thumbnail, nothing else.
-- `CHECK` / `FAILED` → look only at that file, fix that beat, run the same command again: unchanged videos are skipped (`--parts 2`, `--only clips|youtube`, `--force` exist).
-- The checks cover length (V 75-135 s, TTV 25-50 s, YouTube 5-9 min), size < 95 MB, 30 fps, resolution, sound, loudness, black/frozen picture. They do NOT judge the story or the look: the QC sheets in step 3.5 stay mandatory.
-- Rendering uses all CPU cores by itself (engine/parallel.py), so never start two builds at the same time.
-- If the build fails twice: log it, push-notify Mo, stop.
+```bash
+python3 engine/build_youtube.py episodes/ep<NN>/episode.json   # renders 3D automatically when every beat has s3d; ~40 min: clips/youtube/The_Silent_City_Ep<NN>_Full.mp4 (16:9, < 95 MB) + _Thumb.jpg
+```
+Check the long video: 5.5–8 min, size < 95 MB, frames at 5 s (title card), 25 %, 50 %, 75 %, end ("EPISODE N+1 IS COMING"); and look at the thumbnail.
+Check each clip: Instagram/Facebook parts (*_V.mp4) 80–130 s, TikTok cuts (*_TTV.mp4) 30–45 s, then grab frames at 1 s, 30 %, 60 %, end (`ffmpeg -ss T -i clip -frames:v 1 x.png`) and look at them (header, captions, panel, end card).
+If something is wrong: fix and rebuild only that part (`--parts 2`). If the build fails twice: log it, push-notify Mo, stop.
 
 Commit + push (media must be public for Metricool):
 ```bash

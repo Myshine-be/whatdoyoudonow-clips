@@ -5,7 +5,6 @@ stills([{"s3d": {...}, "dur": 3}, ...], [t_frac, ...], out_dir) -> list of jpg p
 """
 import base64, functools, http.server, os, socketserver, subprocess, threading
 from playwright.sync_api import sync_playwright
-import parallel
 
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "render3d")
 
@@ -45,9 +44,6 @@ class _Page:
 
 
 def render_beats(beats, out_mp4, fps=30, crf=19, size=(1080, 1920)):
-    frames = [max(1, round(b["dur"] * fps)) for b in beats]; nw = parallel.workers(len(beats), sum(frames))
-    if nw > 1:
-        parallel.render("render3d", beats, frames, out_mp4, nw, fps, crf=crf, size=list(size)); return sum(frames) / fps
     tmp = out_mp4 + ".part.mp4"
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
