@@ -1,4 +1,4 @@
-status: open
+status: bezig
 type: other
 for: chatgpt
 created: 2026-12-21T15:35:00+01:00 by claude (Mo's request)
