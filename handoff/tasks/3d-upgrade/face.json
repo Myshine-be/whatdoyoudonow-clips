@@ -1,0 +1,25 @@
+{
+  "set": "street",
+  "time": "night",
+  "cam": {
+    "from": [
+      0.52,
+      2.52,
+      2.64
+    ],
+    "look": [
+      0,
+      2.43,
+      0.34
+    ],
+    "fov": 36,
+    "move": "still"
+  },
+  "cast": [
+    {
+      "kind": "new_v2",
+      "act": "scream"
+    }
+  ],
+  "props": []
+}

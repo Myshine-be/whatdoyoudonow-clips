@@ -1,0 +1,285 @@
+diff --git a/engine/qc3d.py b/engine/qc3d.py
+index 31a0931..27839f6 100644
+--- a/engine/qc3d.py
++++ b/engine/qc3d.py
+@@ -6,12 +6,38 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+ import cv2, numpy as np
+ import render3d
+ 
++def check_collisions(page, scene, duration, fps, label):
++    page.setup(scene)
++    failure = page.pg.evaluate("""([dur,fps])=>{
++      let counts=new Map();
++      window.boundsOnly=true;
++      try {
++        for(let i=0;i<Math.ceil(dur*fps);i++){
++          const next=new Map();
++          for(const pair of window.renderAt(i/fps,dur)){
++            const n=(counts.get(pair)||0)+1;
++            if(n>2)return [i,pair];
++            next.set(pair,n);
++          }
++          counts=next;
++        }
++      } finally {window.boundsOnly=false}
++    }""",[duration,fps])
++    if failure:
++        raise SystemExit(f"{label} frame {failure[0]}: overlap {failure[1]} (3 consecutive frames)")
++
++
+ ep = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+ for pi, part in enumerate(ep["parts"], 1):
+     beats = [b for b in part["beats"]]
+     missing = [i for i, b in enumerate(beats) if "s3d" not in b]
+     if missing: print(f"part {pi}: beats without s3d: {missing}")
+     paths = render3d.stills([{"s3d": b["s3d"], "dur": 3} for b in beats if "s3d" in b], [.15, .85], os.path.join(out, f"p{pi}"))
++    with render3d._Page(180,320) as page:
++        for index,b in enumerate(beats):
++            if "s3d" in b:
++                check_collisions(page,b["s3d"],b.get("dur") or b["s3d"].get("dur") or 3,
++                                 b.get("fps",ep.get("fps",30)),f"part {pi} beat {index}")
+     tiles = []
+     for k in range(0, len(paths), 2):
+         a, b = (cv2.resize(cv2.imread(p), (180, 320)) for p in paths[k:k + 2])
+diff --git a/engine/render3d/scene3d.html b/engine/render3d/scene3d.html
+index cd0297a..cfaa32c 100644
+--- a/engine/render3d/scene3d.html
++++ b/engine/render3d/scene3d.html
+@@ -82,6 +82,180 @@ const KINDS = {
+   iceman:    {skin: '#d4a47c', coat: '#8a6a48', limb: '#6a5038', hat: 'bearcap', beard: '#5e4028', belt: '#5a3a20', stripes: ['#b89a72', '#5a3e28'], skirt: true, quiver: true, scale: .93},   // Ötzi (c. 3300 BC): bearskin cap, striped goat/sheep-hide coat to the knees, quiver on the back
+   caveman:   {skin: '#d9a97e', coat: '#7a5a3a', limb: '#c08a62', hat: 'none', beard: '#3a2414', hair: '#3a2414', scale: 1},
+ };
++function sculpt(g,kind){
++ const u=g.userData,{neck:n,chest,hip}=u, beast=kind==='new_v2', grey=kind==='daywalker_v2';
++ u.v2=kind;
++ n.clear();hip.children[0].visible=false;
++ const smooth=color=>new THREE.MeshLambertMaterial({color});
++ const skin=smooth(beast?'#59475e':grey?'#b8b8bf':u.K.skin||'#ca9074'),black=smooth('#130f1b'),bone=smooth('#cbb997'),cloth=smooth(u.K.coat);
++ function oval(p,m,x,y,z,w,h,d,r=0){
++  const o=add(new THREE.Mesh(new THREE.SphereGeometry(1,16,12),m),p);
++  o.scale.set(w,h,d);o.position.set(x,y,z);o.rotation.z=r;return o;
++ }
++ function rod(p,m,a,b,r,q=r){
++  const v=A(b).sub(A(a)),o=cyl(q,r,v.length(),m,0,0,0,8,p);
++  o.position.copy(A(a).addScaledVector(v,.5));o.quaternion.setFromUnitVectors(V(0,1,0),v.normalize());return o;
++ }
++ function paint(glow){
++  const c=document.createElement('canvas');c.width=c.height=512;
++  const x=c.getContext('2d'),rand=seeded(71);
++  if(glow){
++   let grad=x.createRadialGradient(256,256,0,256,256,256);
++   grad.addColorStop(0,'#ffb771');grad.addColorStop(.28,'#ff501968');grad.addColorStop(1,'#ff310000');x.fillStyle=grad;x.fillRect(0,0,512,512);
++  }else{
++   x.fillStyle='#928999';x.fillRect(0,0,512,512);
++   for(let j=0;j<90;j++){
++    let a=rand()*512,b=rand()*512;
++    x.beginPath();x.moveTo(a,b);
++    for(let i=0;i<8;i++){a+=rand()*22-11;b+=rand()*10;x.lineTo(a,b)}
++    x.lineWidth=3;x.strokeStyle='#493e56';x.stroke();x.lineWidth=1.9;x.strokeStyle='#fff';x.stroke();
++   }
++  }return new THREE.CanvasTexture(c);
++ }
++ const body=beast||grey?skin:cloth;
++ oval(chest,body,0,.32,0,.32,.412,.209);
++ oval(hip,body,0,.1,0,.24,.25,.175);
++ oval(chest,skin,0,.69,0,.133,.22,.123);
++ if(beast){
++  skin.map=paint(false);
++  const ridge=smooth('#766073'),halo=paint(true),mouth=smooth('#360f21');
++  oval(n,skin,0,.38,-.095,.267,.372,.398);
++  oval(n,skin,0,.275,.162,.22,.21,.19);
++  oval(n,black,0,.144,.291,.159,.133,.066);
++  const jaw=u.mandible=new THREE.Group();jaw.position.set(0,.177,.122);n.add(jaw);
++  oval(jaw,skin,0,-.093,.135,.17,.061,.16);
++  oval(jaw,mouth,0,-.054,.155,.15,.035,.126);
++  for(let i=-6;i<=6;i++){
++   let x=i*.023,z=.428-x*x*3,h=.057+.018*Math.cos(i*3)+(+[4,5].includes(Math.abs(i)))*.052;
++   rod(n,bone,[x,.228,z],[x*.95,.228-h,z-.014],.014,.001);
++   rod(jaw,bone,[x,-.078,z-.146],[x*.92,-.009+h*.64,z-.143],.012,.001);
++  }
++  for(const s of [-1,1]){
++   oval(n,skin,s*.085,.243,.337,.099,.031,.083,-s*.28);
++   oval(n,black,s*.11,.348,.299,.103,.085,.061,s*.4);
++   oval(n,ridge,s*.116,.426,.288,.128,.036,.068,s*.13);
++   oval(n,skin,s*.189,.264,.217,.06,.154,.094,-s*.55);
++   oval(n,black,s*.032,.291,.399,.018,.041,.016,s*.22);
++   oval(n,M('#ffd397',{emissive:0xff691a,emissiveIntensity:4}),s*.111,.346,.36,.011,.014,.009);
++   const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:halo,blending:THREE.AdditiveBlending,depthWrite:false}));
++   glow.position.set(s*.111,.346,.382);glow.scale.setScalar(.155);n.add(glow);
++   for(let i=0;i<6;i++)oval(chest,ridge,s*.147,.56-i*.073,.149,.143,.021,.054,s*.29);
++   for(let i=0;i<4;i++)rod(n,skin,[s*(.035+i*.047),.43,.315-i*.012],[s*(.081+i*.041),.71-i*.042,-.13],.023,.004);
++   rod(jaw,skin,[s*.135,-.1,.16],[s*.191,.026,0],.045,.032);
++  }
++  oval(n,skin,0,.325,.337,.055,.11,.07);
++  for(let i=0;i<9;i++)oval(chest,ridge,0,.73-i*.083,-.193,.046,.054,.072);
++ }else{
++  oval(n,skin,0,.319,0,.282,.326,.278);
++  oval(n,skin,0,.201,.062,.218,.2,.205);
++  oval(n,grey?smooth('#716876'):smooth('#783f37'),0,.139,.258,.081,.008,.009);
++  if(!grey){
++   oval(n,skin,0,.241,.269,.047,.075,.05);
++   const cap=smooth('#273955');
++   oval(n,cap,0,.5,-.015,.302,.183,.305);
++   oval(n,cap,0,.435,.229,.278,.023,.218);
++   rod(chest,black,[0,.02,.15],[0,.66,.175],.009);
++  }
++  for(const s of [-1,1]){
++   oval(n,skin,s*.26,.247,0,.04,.067,.041);
++   if(grey){oval(n,smooth('#898996'),s*.108,.303,.25,.071,.044,.017,s*.13);continue}
++   oval(n,bone,s*.105,.301,.252,.058,.031,.023);
++   oval(n,black,s*.101,.3,.274,.021,.024,.009);
++   oval(n,skin,s*.105,.328,.255,.069,.015,.026,-s*.13);
++   oval(n,black,s*.109,.36,.252,.079,.014,.025,s*.2);
++   oval(chest,cloth,s*.15,.668,.136,.173,.065,.061,s*.61);
++   box(.122,.122,.04,cloth,s*.142,.38,.177,chest);
++   box(.137,.032,.056,black,s*.142,.432,.183,chest);
++   for(let j=0;j<3;j++)oval(chest,cloth,s*.137,.11+j*.049,.14,.12,.018,.034,s*.19);
++  }
++ }
++ for(const [i,{sh,el,hand}] of u.arms.entries()){
++  let s=i?1:-1;sh.position.x=s*.29;
++  oval(sh,body,0,-.15,0,.099,.272,.096);
++  oval(el,body,0,-.138,0,.077,.226,.078);
++  oval(hand,skin,0,-.035,0,.073,.097,.046);
++  for(let j=-2;j<=2;j++){
++   let y=beast?-.30+Math.abs(j)*.047:-.155+Math.abs(j)*.014,x=j*(beast?.055:.031);
++   rod(hand,skin,[j*.025,-.067,0],[x,y,.04],.019,.011);
++   if(beast)rod(hand,bone,[x,y,.04],[x,y-.08,.093],.014,.001);
++  }
++  const {hp,kn}=u.legs[i];
++  oval(hp,beast||grey?skin:black,0,-.167,0,.11,.285,.106);
++  oval(kn,beast||grey?skin:black,0,-.18,0,.08,.23,.09);
++  oval(kn,grey||beast?skin:black,0,-.473,.063,.098,.077,.162);
++  if(grey||beast)for(let j=-2;j<=2;j++)oval(kn,skin,j*.036,-.516,.19,.021,.029,.056-j*s*.007);
++  const shadow=oval(g,MB('#020412',{transparent:true,opacity:.57,depthWrite:false}),s*.13,.006,0,.15,.004,.26);
++  shadow.castShadow=false;shadow.receiveShadow=false;
++  u.legs[i].shadow=shadow;
++ }
++}
++let solids=[];
++const bounds=o=>new THREE.Box3().setFromObject(o,true);
++function plan(o){
++ const u=o.userData;
++ if(!u.to||!['walk','run'].includes(u.c.act)||!(spec.avoid??u.v2))return;
++ const boxes=solids.map(([id,obj])=>bounds(obj)).filter(b=>b.max.y>u.from.y&&b.min.y<u.from.y+2.6*o.scale.x);
++ for(const b of boxes){b.expandByScalar((u.mandible?1.52:1.04)*o.scale.x);b.min.y=-Infinity;b.max.y=Infinity}
++ function clear(a,b){
++  const v=b.clone().sub(a),len=v.length(),ray=new THREE.Ray(a,v.normalize());
++  return boxes.every(box=>{const hit=ray.intersectBox(box,V());return !box.containsPoint(a)&&(!hit||hit.distanceTo(a)>len)});
++ }
++ if(clear(u.from,u.to))return;
++ const nodes=[u.from,u.to];
++ for(const b of boxes)for(const x of [b.min.x-.06,b.max.x+.06])for(const z of [b.min.z-.06,b.max.z+.06])nodes.push(V(x,u.from.y,z));
++ const cost=nodes.map(()=>Infinity),prev=[],seen=new Set();cost[0]=0;
++ while(true){
++  let k=-1;
++  nodes.forEach((v,i)=>{if(!seen.has(i)&&cost[i]<(cost[k]??Infinity))k=i});
++  if(k<0){u.path=[u.from];return}
++  if(k===1)break;
++  seen.add(k);
++  nodes.forEach((v,i)=>{const d=cost[k]+nodes[k].distanceTo(v);
++   if(!seen.has(i)&&d<cost[i]&&clear(nodes[k],v)){cost[i]=d;prev[i]=k}
++  });
++ }
++ u.path=[];u.length=cost[1];
++ for(let i=1;i!==undefined;i=prev[i])u.path.unshift(nodes[i]);
++}
++function poseV2(o,t,dur){
++ const u=o.userData;
++ if(u.path){
++  o.position.copy(u.from);
++  let d=u.length*Math.min(1,t/dur);
++  for(let i=1;i<u.path.length;i++){
++   const a=u.path[i-1],b=u.path[i],l=a.distanceTo(b);
++   if(d<=l||i===u.path.length-1){o.position.copy(a).lerp(b,Math.min(1,d/l));o.rotation.y=Math.atan2(b.x-a.x,b.z-a.z);break}
++   d-=l;
++  }
++ }
++ if(!u.v2)return;
++ if(u.mandible){
++  for(const [i,a] of u.arms.entries()){a.sh.rotation.z=(i?1:-1)*.29;a.sh.rotation.x-=.33}
++  u.chest.rotation.x+=.22;u.neck.rotation.x-=.21;
++  u.mandible.rotation.x=u.c.act==='scream'?.8+.055*Math.sin(16*t):.39;
++  if(u.c.act==='scream'){u.neck.rotation.x=-.19;u.chest.rotation.x=.24}
++ }
++ if(u.v2==='daywalker_v2'&&u.c.act==='walk'){
++  const p=(t+u.ph)*4.3*(u.c.speed||1);
++  gait(u,p+.18*Math.sin(5*p),.35,false);u.neck.rotation.z=.055*Math.sin(3*p);
++ }
++ for(const l of u.legs){
++  const v=o.worldToLocal(l.kn.localToWorld(V(0,-.49,.07)));
++  l.shadow.position.set(v.x,.007,v.z);
++ }
++}
++window.overlaps=()=>{
++ const hits=[];
++ for(const [name,o] of Object.entries(cast)){
++  const b=bounds(o);
++  for(const [id,obj] of solids)if(b.intersectsBox(bounds(obj)))hits.push(name+' / '+id);
++ }return hits;
++};
++
++KINDS.new_v2={...KINDS.new,long:1.35,hunch:.18};
++KINDS.daywalker_v2={...KINDS.daywalker,long:1.19};
++KINDS.hero_v2={...KINDS.hero,skin:'#cf9172'};
++KINDS.person_v2={...KINDS.person};
+ function makePerson(kind, opt = {}) {
+   const K = Object.assign({}, KINDS[kind] || KINDS.person, opt);
+   const g = new THREE.Group(); const th = K.thin || 1, L = K.long || 1;
+@@ -139,6 +313,7 @@ function makePerson(kind, opt = {}) {
+   }
+   g.scale.setScalar(K.scale || 1);
+   g.userData = {hip, chest, neck, arms, legs, K};
++  if(kind.endsWith('_v2'))sculpt(g,kind);
+   scene.add(g); return g;
+ }
+ function resetPose(u) {
+@@ -353,7 +528,7 @@ const SETS = {
+     for (const sx of [-1, 1]) for (let z = -160; z < 160; z += 14 + r() * 6) { const h = 8 + r() * 26, w = 10; box(w, h, 12, ms[(r() * 4) | 0], sx * (9 + w / 2), h / 2, z, null, true);
+       for (let y = 3; y < h - 2; y += 3.5) for (const dz of [-3, 0, 3]) if (r() < .5) { const wn = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1.8), (spec.time !== 'day' && r() < .15) ? MB('#ffd28a') : M('#20242e', {roughness: .2})); wn.position.set(sx * 8.95, y, z + dz); wn.rotation.y = -sx * Math.PI / 2; scene.add(wn); } }
+     const r2 = seeded(5);
+-    for (let i = 0; i < 7; i++) { const c = PROPS.car({color: ['#7a2a2a', '#2a4a7a', '#8a8a8a', '#2a2a2a', '#6a6a3a'][i % 5]}); c.position.set((r2() < .5 ? -2.2 : 2.2), 0, -60 + i * 17 + r2() * 6); c.rotation.y = (r2() - .5) * .5; scene.add(c); }
++    for (let i = 0; i < 7; i++) { const c = PROPS.car({color: ['#7a2a2a', '#2a4a7a', '#8a8a8a', '#2a2a2a', '#6a6a3a'][i % 5]}); c.position.set((r2() < .5 ? -2.2 : 2.2), 0, -60 + i * 17 + r2() * 6); c.rotation.y = (r2() - .5) * .5; scene.add(c); solids.push(["street-car-"+i,c]); }
+     for (let z = -100; z < 100; z += 20) { cyl(.08, .08, 6, M('#3a3a40'), 5.6, 3, z, 6); }
+   },
+   room() { // interior 8×8, floor y=0, window on back wall (z=-4)
+@@ -505,8 +680,17 @@ window.setup = (s) => {
+   const inside = ['room', 'silo_inside', 'barn_inside', 'hallway'].includes(spec.set);
+   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
+   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
++  solids=[];
++  if(spec.time==='night'&&(spec.moonlight??spec.cast.some(c=>c.kind?.endsWith('_v2')))){
++    sunL.castShadow=false;
++    scene.fog=new THREE.Fog(T.fog,spec.fogNear??5,spec.fogFar??44);
++    for(const [x,y,z,color,intensity] of [[-4,5,4,0xc1daff,2.1],[3,2,-3,0x68baff,3.8]]){
++      const light=new THREE.DirectionalLight(color,intensity);light.position.set(x,y,z);scene.add(light);
++    }
++  }
+   (SETS[spec.set] || SETS.void)();
+   for (const p of spec.props || []) { const o = (PROPS[p.type] || PROPS.crate)(p); o.position.copy(A(p.at || [0, 0, 0])); o.rotation.y = (p.face || 0) * Math.PI / 180; if (p.rot) o.rotation.set(...p.rot.map(x => x * Math.PI / 180)); if (p.scale) o.scale.setScalar(p.scale); scene.add(o);
++    if(p.solid??!['arrow','knife','rifle','bow','blood','paper','flashlight'].includes(p.type))solids.push([p.id||p.type+'-'+solids.length,o]);
+     if (p.to) { const a0 = o.position.clone(), a1 = A(p.to); updaters.push(t => o.position.copy(a0).lerp(a1, Math.min(1, t / curDur))); } }   // moving prop (e.g. a flying arrow)
+   for (const c of spec.cast || []) {
+     const n = c.n || 1;
+@@ -516,7 +700,7 @@ window.setup = (s) => {
+       const from = A(c.at || [0, 0, 0]).clone().add(off), to = c.to ? A(c.to).clone().add(off) : null;
+       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
+       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
+-      o.position.copy(from); cast[id] = o;
++      o.position.copy(from); cast[id] = o; plan(o);
+       if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
+       if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
+     }
+@@ -532,10 +716,12 @@ window.renderAt = (t, dur) => {
+     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
+     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall'].includes(c.act) ? Math.min(1, t / dur) : k);
+     const AC = u.quad ? QACTS : ACTS; (AC[c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
++    poseV2(o,t,dur);
+   }
+   if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, -1.2, Math.cos(f) * 10))); }
+   for (const u of updaters) u(t);
+   camFn(t, dur);
++  if(window.boundsOnly)return window.overlaps();
+   renderer.render(scene, cam);
+   return renderer.domElement.toDataURL('image/jpeg', 0.92);
+ };

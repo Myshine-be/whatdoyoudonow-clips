@@ -1,0 +1,25 @@
+{
+  "set": "street",
+  "time": "night",
+  "cam": {
+    "from": [
+      0.45,
+      2.33,
+      2.23
+    ],
+    "look": [
+      0,
+      2.1,
+      0
+    ],
+    "fov": 36,
+    "move": "still"
+  },
+  "cast": [
+    {
+      "kind": "hero_v2",
+      "act": "idle"
+    }
+  ],
+  "props": []
+}
