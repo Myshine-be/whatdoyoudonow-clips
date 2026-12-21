@@ -37,7 +37,7 @@ def build(epjson, part, out, mode="short"):
     pdata = ep["parts"][part - 1]
     spec = pdata["tt2"] if mode == "short" else {"hook": pdata.get("tt_hook") or "THE SILENT CITY", "beats": list(range(len(pdata["beats"])))}
     if mode == "full" and "tag" in pdata.get("tt2", {}): spec["tag"] = pdata["tt2"]["tag"]
-    work = os.path.join(tempfile.gettempdir(), f"wdydn_v2_ep{ep['episode']}")
+    work = os.path.join(tempfile.gettempdir(), f"wdydn_v2_{ep['series']['file']}" if ep.get("series") else f"wdydn_v2_ep{ep['episode']}")  # stories have their own cache (episode numbers overlap)
     os.makedirs(work, exist_ok=True)
     beats = []
     for it in spec["beats"]:

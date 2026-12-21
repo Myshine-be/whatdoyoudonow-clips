@@ -34,6 +34,7 @@ personal data. Facts only (what really happened), no guesses.
 | `scout` | Daytime asset prep (13:23): research (e.g. Ötzi) + 3D sets |
 | `analist` | Daily report (09:17) |
 | `publisher` | Ana TikTok publisher (16:45, 21:15, 23:45) — also updates `agents/muse` |
+| `knipper` | YouTube Shorts from the long story videos (06:17), see stories/SHORTS.md |
 
 ## Mirror ChatGPT's status (every agent that has the repo, Mo 21/12/2026)
 ChatGPT cannot write to the dashboard. At the end of your run read `handoff/chatgpt-status.json`; if its `updated_at` is newer
