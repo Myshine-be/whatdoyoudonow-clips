@@ -1,9 +1,8 @@
 # Current state (updated by every run — newest first)
 
 <!--story003-->
-## 2026-12-21 — nightly STORIES run (Claude): Story 003 "The Man Who Digs at Night" (The Neighbor)
-- Done: story, new suburb assets, QC sheets checked.
-- Left: `python3 engine/pretts.py stories/003-the-man-who-digs-at-night/episode.json` → `python3 engine/build_youtube.py stories/003-the-man-who-digs-at-night/episode.json` → check → push → schedule YouTube 22/12 01:00 → state.json + log.
+## 2026-12-21 05:30 — nightly STORIES run (Claude): Story 003 "The Man Who Digs at Night" — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 22/12 01:00 (Metricool post 477890596). Next story: 004, series 100-days-on-mars.
 - Ready to post: —
 
 <!--/story003-->

@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "the-neighbor",
-  "next_n": 3,
+  "next_series": "100-days-on-mars",
+  "next_n": 4,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -28,6 +28,16 @@
       "file": "Story_002_The_Night_Chicago_Burned",
       "scheduled": "2026-12-21 01:00 Europe/Brussels",
       "post_id": 476602909
+    },
+    {
+      "n": 3,
+      "series": "the-neighbor",
+      "slug": "003-the-man-who-digs-at-night",
+      "title": "The Man Who Digs at Night",
+      "premise": "Neighbour Walter digs every night at 3 AM for 41 nights, no dirt pile, note 'do not sleep in the back room'; you find a tunnel under your bed and have him arrested; twist: old coal mine under Hollow Lane, he was holding up your house; ending: you dig along and a new neighbour spies on you.",
+      "file": "Story_003_The_Man_Who_Digs_at_Night",
+      "scheduled": "2026-12-22 01:00 Europe/Brussels",
+      "post_id": 477890596
     }
   ]
 }
