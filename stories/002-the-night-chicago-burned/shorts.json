@@ -35,6 +35,12 @@
      "animated story",
      "whatdoyoudonow"
     ]
+   },
+   "scheduled": {
+    "date": "2026-12-21T19:30:00+01:00",
+    "post_id": 478629446,
+    "uuid": "-408201694939561636",
+    "seconds": 47.1
    }
   }
  ]
