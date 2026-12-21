@@ -34,6 +34,8 @@ const TIMES = {
   dusk:    {top: '#141b3a', mid: '#4a3a6e', bot: '#c0607a', fog: '#3d3558', hemi: ['#9a8ad0', '#2a2440', 1.1], amb: .45, sun: ['#c08aff', .7], sunPos: [25, 10, -90], disc: null, exp: 1.3, stars: true},
   night:   {top: '#05070f', mid: '#0e1630', bot: '#1c2748', fog: '#0c1226', hemi: ['#5a6ea8', '#0a0c14', .55], amb: .25, sun: ['#9fb4ff', .55], sunPos: [-30, 60, -60], disc: '#e8eeff', exp: 1.45, stars: true, moon: true},
   sunrise: {top: '#3a5a9a', mid: '#f0a27a', bot: '#ffe0a0', fog: '#e8b89a', hemi: ['#ffe2c0', '#5a5a78', 1.6], amb: .55, sun: ['#ffc890', 2.5], sunPos: [70, 14, -60], disc: '#fff1c8', exp: 1.15, stars: false},   // Ep 9 finale: the sun comes up (east = +x)
+  moonlit: {top: '#0a1024', mid: '#1b2a56', bot: '#33477c', fog: '#1a2546', hemi: ['#8aa0e0', '#1a1e30', 1.25], amb: .5, sun: ['#b4c4ff', 1.3], sunPos: [-30, 60, -60], disc: '#e8eeff', exp: 1.5, stars: true, moon: true},   // brighter night (readable on phones)
+  predawn: {top: '#0a1230', mid: '#34386a', bot: '#d8805a', fog: '#4a4668', hemi: ['#8f96d0', '#2a2440', 1.0], amb: .4, sun: ['#ffb890', .5], sunPos: [70, 8, -60], disc: null, exp: 1.35, stars: true},   // Ep 9: last minutes before sunrise
   dark:    {top: '#000', mid: '#05060a', bot: '#0a0b10', fog: '#050608', hemi: ['#30344a', '#000', .25], amb: .12, sun: ['#000', 0], sunPos: [0, 50, 0], disc: null, exp: 1.5, stars: false},
 };
 function makeSky(T) {
@@ -240,6 +242,36 @@ const QACTS = {
 
 // ---------------- props ----------------
 const PROPS = {
+  // --- Ep 9 finale ---
+  fill(p) { const g = new THREE.Group(); const l = new THREE.PointLight(p.color || '#ffd28a', p.power || 6, p.range || 14); g.add(l); return g; },   // invisible light
+  flare_off(p) { const g = new THREE.Group(); cyl(.03, .03, .3, M('#cc2a2a'), 0, .15, 0, 8, g); cyl(.032, .032, .05, M('#e8e0d0'), 0, .3, 0, 8, g); return g; },
+  torch(p) { const g = new THREE.Group(); cyl(.035, .035, .22, M('#3a3d46'), 0, .11, 0, 10, g); cyl(.06, .04, .08, M('#c8ccd4'), 0, .26, 0, 10, g); return g; },   // flashlight lying around
+  // stairhouse on a roof, 3×2.7×3, door on its +z side; open / openTo in degrees (animated over the beat), bolt on the outside
+  roof_house(p) { const g = new THREE.Group(), w = M('#57506a'); box(3, 2.7, 3, w, 0, 1.35, 0, g); box(3.3, .15, 3.3, M('#3d3550'), 0, 2.78, 0, g);
+    box(1.3, 2.25, .04, MB('#050508'), 0, 1.13, 1.5, g, false); box(1.5, .1, .12, M('#2a2632'), 0, 2.3, 1.52, g); for (const x of [-.7, .7]) box(.1, 2.3, .12, M('#2a2632'), x, 1.15, 1.52, g);
+    const hinge = new THREE.Group(); hinge.position.set(-.64, 0, 1.56); g.add(hinge); const st = M('#8c929c', {metalness: .5, roughness: .5}); box(1.28, 2.22, .07, st, .64, 1.12, 0, hinge); box(1.0, .06, .03, M('#5c626c'), .64, .5, .05, hinge); box(1.0, .06, .03, M('#5c626c'), .64, 1.75, .05, hinge);
+    const bolt = box(.5, .07, .07, M('#d8a83a', {metalness: .6, roughness: .4}), p.bolt ? 1.12 : .9, 1.15, .08, hinge);
+    const o0 = p.open || 0, o1 = p.openTo ?? o0; updaters.push(t => { const k = Math.min(1, t / Math.max(.1, curDur * (p.at_frac || .6))); hinge.rotation.y = -lerp(o0, o1, k * k) * Math.PI / 180; if (p.boltTo) bolt.position.x = lerp(.9, 1.12, ease(t / curDur * 1.6)); }); return g; },
+  // heavy interior steel door in a frame (stands against a wall, front = +z); shake: rattles when hit
+  steel_door(p) { const g = new THREE.Group(), st = M('#7c828c', {metalness: .5, roughness: .5}); box(1.7, 2.6, .12, M('#3a3a42'), 0, 1.3, 0, g); const d = box(1.4, 2.4, .1, st, 0, 1.22, .08, g);
+    for (const y of [.5, 1.25, 2]) box(1.3, .08, .04, M('#565c66'), 0, y - 1.22, .06, d); box(.5, .09, .08, M('#d8a83a', {metalness: .6, roughness: .4}), .5, .05, .1, d); box(.08, .3, .1, M('#2a2a30'), .5, -.25, .09, d);
+    if (p.shake) updaters.push(t => { const h = Math.max(0, 1 - (t % 1.1) * 4); d.position.z = .08 + h * .05 * p.shake; d.rotation.y = Math.sin(t * 70) * .012 * h * p.shake; }); return g; },
+  crack(p) { const g = new THREE.Group(), m = MB('#0c0a0a'); let x = 0, y = 0; const r = seeded(p.seed || 4); for (let i = 0; i < (p.n || 7); i++) { const a = -1.1 + r() * 1.6, l = .22 + r() * .2, nx = x + Math.sin(a) * l * .8, ny = y - l * .8; const b = box(.035 + .03 * r(), Math.hypot(nx - x, ny - y) + .04, .02, m, (x + nx) / 2, (y + ny) / 2, 0, g, false); b.rotation.z = Math.atan2(nx - x, -(ny - y)); x = nx; y = ny; } return g; },
+  // tripod work lamp, shines along +z; die: true = flickers out over the beat, off: true = no light, turn_on: true = switches on at 25 %
+  work_lamp(p) { const g = new THREE.Group(), k = M('#e0a020'); for (const a of [0, 2.1, 4.2]) { const l = cyl(.025, .025, 1.5, M('#2a2a30'), Math.sin(a) * .22, .7, Math.cos(a) * .22, 6, g); l.rotation.set(-Math.cos(a) * .3, 0, Math.sin(a) * .3); }
+    box(.6, .4, .16, k, 0, 1.55, 0, g); const face = box(.5, .3, .02, new THREE.MeshBasicMaterial({color: '#ffffff'}), 0, 1.55, .09, g, false);
+    const sp = new THREE.SpotLight('#f4f6ff', 0, 40, .5, .5, 1.1); sp.position.set(0, 1.55, .15); sp.target.position.set(0, 1.2, 8); sp.castShadow = true; g.add(sp); g.add(sp.target);
+    updaters.push(t => { const f = t / curDur; let v = p.off ? 0 : 1; if (p.turn_on) v = f > .25 ? 1 : 0; if (p.die) v = f > .75 ? 0 : (Math.sin(t * 31) + Math.sin(t * 17) > -.2 ? 1 - f * .8 : .1); sp.intensity = v * (p.power || 90); face.material.color.setScalar(.12 + .88 * v); }); return g; },
+  battery(p) { const g = new THREE.Group(); box(.7, .5, .45, M('#23262e'), 0, .25, 0, g); box(.5, .22, .02, MB('#0a0c10'), 0, .3, .235, g, false); const n = Math.max(1, Math.round((p.level ?? 1) * 5)); for (let i = 0; i < 5; i++) if (i < n) box(.07, .15, .02, MB(n <= 1 ? '#ff3a2a' : '#5ae07a'), -.18 + i * .09, .3, .25, g, false); for (const x of [-.2, .2]) cyl(.04, .04, .08, M('#aa3a2a'), x, .54, 0, 8, g); return g; },
+  lighter(p) { const g = new THREE.Group(); box(.07, .13, .04, M('#d8dde4', {metalness: .8, roughness: .25}), 0, .065, 0, g); box(.07, .05, .04, M('#c03a2a'), 0, .155, 0, g); return g; },
+  // far-away smoke column (burning nest on the horizon), h metres high
+  smoke_column(p) { const g = new THREE.Group(), h = p.h || 70, r = seeded(p.seed || 3), n = 26; for (let i = 0; i < n; i++) { const m = MB(['#4a4048', '#5a4c52', '#3c343e'][i % 3], {transparent: true, opacity: .8, fog: false}), s = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 1), m), ph = i / n, dx = r() - .5; g.add(s); updaters.push(t => { const k = (ph + t * .012) % 1; s.position.set(dx * 3 + k * k * h * .3, k * h, dx * 2); s.scale.setScalar(2 + k * h * .13); m.opacity = .85 * (1 - k * k * .9); }); }
+    const f = new THREE.Mesh(new THREE.SphereGeometry(4, 8, 6), MB('#ff8a3a', {fog: false, transparent: true, opacity: .8})); g.add(f); updaters.push(t => f.scale.setScalar(1 + .15 * Math.sin(t * 9 + h))); return g; },
+  // mirror flash in the distance (always faces the camera)
+  glint(p) { const g = new THREE.Group(), s = p.s || 3, ms = []; for (const [w, h] of [[s * 6, s * .18], [s * .18, s * 6], [s, s]]) { const m = MB('#ffffff', {transparent: true, fog: false, depthTest: false}); ms.push(m); g.add(new THREE.Mesh(w === h ? new THREE.CircleGeometry(s * .5, 20) : new THREE.PlaneGeometry(w, h), m)); }
+    updaters.push(t => { g.lookAt(cam.position); const v = Math.max(0, Math.sin(t * 4.2)) ** 3; g.scale.setScalar(.35 + v); ms.forEach(m => m.opacity = .15 + .85 * v); }); return g; },
+  // window grid on an outside wall (front = +z), w×h metres, origin = top centre
+  facade(p) { const g = new THREE.Group(), w = p.w || 22, h = p.h || 38; for (let y = 2.2; y < h; y += 3.6) for (let x = -w / 2 + 1.5; x < w / 2; x += 3.4) { box(1.7, 1.9, .06, M('#8a8494'), x, -y, .02, g, false); box(1.45, 1.65, .06, M('#141a28', {roughness: .2, metalness: .3}), x, -y, .05, g, false); } return g; },
   radio(p) { const g = new THREE.Group(); box(.5, .3, .18, M('#2e2e33'), 0, .15, 0, g); box(.2, .14, .02, MB('#7fe0a0'), .1, .18, .1, g, false); const an = cyl(.01, .01, .5, M('#aaa'), -.18, .5, 0, 6, g); an.rotation.z = .3; return g; },
   knife(p) { const g = new THREE.Group(); box(.04, .02, .32, M('#d9dde3', {metalness: .8, roughness: .2}), 0, 0, .16, g); box(.05, .04, .14, M('#2a1a12'), 0, 0, -.07, g); return g; },
   ladder(p) { const g = new THREE.Group(), h = p.h || 6, m = M('#c89a5a'); box(.06, h, .06, m, -.3, h / 2, 0, g); box(.06, h, .06, m, .3, h / 2, 0, g); for (let y = .3; y < h; y += .4) box(.6, .05, .05, m, 0, y, 0, g); return g; },

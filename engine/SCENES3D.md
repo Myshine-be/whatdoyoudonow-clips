@@ -65,3 +65,13 @@ Free camera: `{"from": [x,y,z], "to": [x,y,z], "look": [x,y,z], "fov": 45}` (mov
 Tested example shots: `episodes/examples/s3d_hugh_glass.json` (bear attack, camp at night, crawl, fort arrival, close-ups),
 `episodes/examples/s3d_otzi.json` (Iceman close-up, walking to the pass, ibex, aiming the bow, resting with axe, flying arrow, 1991 hikers find the body, extra-wide pass, valley at sunset),
 `episodes/examples/s3d_silent_city_ep9.json` (finale: twelve daywalkers on the garage roof at night, rooftop sunrise close/wide, daywalkers in the sun, silo nest with flare, burning barn, burning silo, the speaker burning at sunrise).
+
+## Added for Ep 9 (finale)
+- time `moonlit`: a brighter `night` — use it for outdoor night scenes (plain `night` is hard to read on phones).
+- props `fill` (invisible point light: `color`, `power`, `range`; use instead of `lamp` when the glowing ball would be in frame), `flare_off`, `torch`.
+- Vertical framing is NARROW: half the visible width ≈ 0.22 × distance at fov 44. Two characters side by side need 4–5 m distance.
+- time `predawn`: last minutes before sunrise (orange horizon, stars still visible).
+- props: `roof_house` (stairhouse 3×2.7×3, door on +z; `open`/`openTo` degrees animated, `bolt`, `boltTo`), `steel_door` (`shake`), `crack` (`n`, `seed`; flat on a wall, grows down),
+  `work_lamp` (tripod spotlight along +z; `off`, `turn_on`, `die`), `battery` (`level` 0–1), `lighter`, `smoke_column` (`h`; burning nest on the horizon, place it 100+ m away at y≈-40),
+  `glint` (`s`; mirror flash far away), `facade` (window grid on an outside wall, origin = top centre, `w`, `h`).
+- `rooftop`: keep the area around (-7.5,0,4) free for `roof_house` with `face: 90` (door at x=-6, looking at the sunrise).
