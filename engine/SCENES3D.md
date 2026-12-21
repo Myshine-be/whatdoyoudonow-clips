@@ -83,3 +83,11 @@ Any `_v2` kind (or `"v2": true` on the shot) turns on: moon + cold rim light and
 old light), contact shadows, `car_v2` instead of `car`, and obstacle avoidance for `walk`/`run` with `to` (`"avoid": false` to
 disable, `"avoid": true` to use it with old kinds). Props are solid unless `"solid": false`. `python3 engine/qc3d.py` fails a
 beat when a character overlaps a solid prop for 3 frames and prints OpenCV warnings (too dark / uniform / one tone).
+
+### Extra v2 options (Ep 9 re-render, 21/12/2026)
+- `"skip_cars": [3]` on a `street` shot removes abandoned car number 3 (0–6) — car 3 stands in the middle of a horde at z≈-9.
+- `flashlight` cast entry: `"aim"` (height of the beam target 10 m ahead, default -1.2; 1.6 lights a face) and `"beam"` (strength, default 60; 20 for close subjects, otherwise the monster turns pink).
+- `"turn": 0` in `look` means the default 0.6! Use `"turn": 0.001` to look straight ahead.
+- `roof_house` / `fire`: give `"solid": false` when a character stands in the doorway or burns, otherwise the avoidance freezes it.
+- v2 heads are bigger: use `dist` ≈ 15 % larger than in v1 for `close`/`extreme`. Fire next to a body: put the flames IN FRONT of the legs.
+- Example of a v1 → v2 conversion: `episodes/ep09/make_v2.py` (writes episode_v2.json; render with `WDYDN_V2=1`).
