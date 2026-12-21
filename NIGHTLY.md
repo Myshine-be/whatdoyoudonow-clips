@@ -96,7 +96,7 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 ## Guardrails
 - **CHATGPT AS AGENT (Mo, 21/12/2026):** read `CHATGPT.md`. (1) Before writing a True Story episode, check `handoff/tasks/` for a
   `hooks` result for it (`*.result.md`): take ChatGPT's hook/title if it is stronger than yours (still max 12 words, true, hook in 2 s);
-  if there is none, just write your own — never wait for ChatGPT. (2) After building an episode, create the `hooks` task for the NEXT
+  if there is none, just write your own — never wait for ChatGPT. Also read the `review` result for that story (if any): every fact it flags as wrong, disputed, legend or reconstruction must NOT be narrated as certain fact (fix it, frame it as "accounts say…", or leave it out); verify a correction at its source URL before using it. (2) After building an episode, create the `hooks` task for the NEXT
   True Story in the queue (if its research is ready and no such task exists yet) by the format in CHATGPT.md.
 - **HANDOFF (Mo, 20/12/2026):** if a job cannot be finished (usage/credit limit, a run that may stop, an error you cannot fix after 2 tries), ChatGPT continues it from the repo. So **after every major step** (story written, each clip built, each post scheduled) update `handoff/CURRENT.md` (newest entry on top: job, what is done, what is left, exact next commands, "Ready to post" list) and commit + push it. Never schedule unfinished or unchecked clips. Also read `handoff/CURRENT.md` at the START of every run: if ChatGPT left finished clips under "Ready to post", check them (frames, length, watermark, end card) and schedule them by the normal rules, then mark them done there.
 
