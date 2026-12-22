@@ -1,5 +1,5 @@
 {
- "note": "Tested 3D shots for TRUE STORY #2 Ötzi the Iceman (c. 3300 BC), asset-prep 20/12/2026. Sets: alps (pass), wilderness (valley). iceman, ibex, bow/arrow/copper_axe/birch_box, lie_face, moving prop ('to'). Reuse/adapt; check stills.",
+ "note": "Tested 3D shots for TRUE STORY #2 Ötzi the Iceman (c. 3300 BC), asset-prep 20/12/2026. Sets: alps (pass), wilderness (valley). iceman, ibex, bow/arrow/copper_axe/birch_box, lie_face, moving prop ('to'). Reuse/adapt; check stills. | 22/12 (Scout, after the ChatGPT review): use `iceman_v2` (v2 face, dark skin per 2023 DNA, striped coat) for Ötzi; his bow was UNFINISHED and unstrung -> never let Ötzi himself `aim` (aim_bow = only for the unknown attacker, far away, as a silhouette). He was right-handed.",
  "iceman_close": {
   "set": "alps",
   "time": "day",
@@ -330,6 +330,58 @@
    "angle": -25,
    "dist": 3.6,
    "move": "push"
+  }
+ },
+ "iceman_v2_close": {
+  "set": "alps",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "iceman_v2",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 20,
+    "act": "look",
+    "turn": 0.001
+   }
+  ],
+  "cam": {
+   "shot": "close",
+   "angle": 20,
+   "dist": 2.5,
+   "move": "push"
+  }
+ },
+ "iceman_v2_climb": {
+  "set": "alps",
+  "time": "sunset",
+  "cast": [
+   {
+    "kind": "iceman_v2",
+    "id": "iceman",
+    "at": [
+     -3,
+     0,
+     5
+    ],
+    "to": [
+     0,
+     0,
+     1
+    ],
+    "act": "walk",
+    "holds": "copper_axe"
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "iceman",
+   "angle": 30,
+   "dist": 5,
+   "move": "static"
   }
  }
 }

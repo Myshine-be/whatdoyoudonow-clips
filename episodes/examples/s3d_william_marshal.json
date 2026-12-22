@@ -1,0 +1,531 @@
+{
+ "note": "Tested 3D shots for TRUE STORY #3 William Marshal (c. 1146-1219), asset-prep 22/12/2026 (v2 historical people). Sets: castle (timber for Newbury 1152, stone for Lincoln 1217, camp), tourney, church_inside. Kinds: marshal_v2, knight_v2, soldier_v2, king_v2, lord_v2, queen_v2, boy_v2. Props: trebuchet, shield, sword, lance, banner, pavilion, hedge, effigy. Riders: 'rides' + horse 'caparison'.",
+ "newbury_boy": {
+  "set": "castle",
+  "timber": true,
+  "time": "day",
+  "props": [
+   {
+    "type": "trebuchet",
+    "at": [
+     0,
+     0,
+     6
+    ],
+    "face": 0
+   }
+  ],
+  "cast": [
+   {
+    "kind": "boy_v2",
+    "id": "boy",
+    "at": [
+     1.6,
+     0,
+     9.6
+    ],
+    "face": 200,
+    "act": "look",
+    "turn": 0.001,
+    "tilt": -0.25
+   },
+   {
+    "kind": "soldier_v2",
+    "id": "guard",
+    "at": [
+     3.4,
+     0,
+     9.2
+    ],
+    "face": 220,
+    "act": "idle"
+   }
+  ],
+  "cam": {
+   "shot": "close",
+   "on": "boy",
+   "angle": 20,
+   "dist": 2.0,
+   "h": -0.25,
+   "move": "push"
+  }
+ },
+ "newbury_engine": {
+  "set": "castle",
+  "timber": true,
+  "time": "day",
+  "props": [
+   {
+    "type": "trebuchet",
+    "at": [
+     0,
+     0,
+     6
+    ],
+    "face": 0
+   }
+  ],
+  "cast": [
+   {
+    "kind": "boy_v2",
+    "id": "boy",
+    "at": [
+     2.2,
+     0,
+     9.0
+    ],
+    "face": 200,
+    "act": "look",
+    "turn": 0.3,
+    "tilt": -0.3
+   },
+   {
+    "kind": "soldier_v2",
+    "at": [
+     -0.6,
+     0,
+     2.3
+    ],
+    "face": 180,
+    "act": "hold_hands",
+    "look": {
+     "hat": "none",
+     "hair": "#4a3020"
+    }
+   }
+  ],
+  "cam": {
+   "from": [
+    8,
+    2.2,
+    15
+   ],
+   "to": [
+    7,
+    2.0,
+    14
+   ],
+   "look": [
+    0.5,
+    2.6,
+    6
+   ],
+   "fov": 44
+  }
+ },
+ "father_on_wall": {
+  "set": "castle",
+  "timber": true,
+  "time": "day",
+  "cast": [
+   {
+    "kind": "lord_v2",
+    "id": "father",
+    "at": [
+     -5,
+     3.43,
+     -12.8
+    ],
+    "face": 0,
+    "act": "point"
+   }
+  ],
+  "cam": {
+   "from": [
+    -3.5,
+    1.6,
+    -4
+   ],
+   "to": [
+    -3.8,
+    1.4,
+    -4.6
+   ],
+   "look": [
+    -5,
+    5,
+    -12.4
+   ],
+   "fov": 42
+  }
+ },
+ "king_stops": {
+  "set": "castle",
+  "timber": true,
+  "time": "day",
+  "camp": true,
+  "props": [
+   {
+    "type": "trebuchet",
+    "at": [
+     -4,
+     0,
+     4
+    ],
+    "face": 0
+   }
+  ],
+  "cast": [
+   {
+    "kind": "king_v2",
+    "id": "king",
+    "at": [
+     0,
+     0,
+     8
+    ],
+    "face": 200,
+    "act": "stop"
+   },
+   {
+    "kind": "boy_v2",
+    "id": "boy",
+    "at": [
+     -0.9,
+     0,
+     6.6
+    ],
+    "face": 20,
+    "act": "idle"
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "king",
+   "angle": 20,
+   "dist": 4.6,
+   "move": "push"
+  }
+ },
+ "king_and_boy": {
+  "set": "tourney",
+  "time": "sunset",
+  "seed": 33,
+  "cast": [
+   {
+    "kind": "king_v2",
+    "id": "king",
+    "at": [
+     -0.2,
+     0,
+     0
+    ],
+    "face": 80,
+    "act": "look_down"
+   },
+   {
+    "kind": "boy_v2",
+    "id": "boy",
+    "at": [
+     1.1,
+     0,
+     0.1
+    ],
+    "face": -100,
+    "act": "child_play"
+   }
+  ],
+  "cam": {
+   "from": [
+    3.0,
+    1.55,
+    2.4
+   ],
+   "look": [
+    0.3,
+    1.25,
+    0
+   ],
+   "fov": 42
+  }
+ },
+ "ambush_hedge": {
+  "set": "prairie",
+  "time": "sunset",
+  "v2": true,
+  "props": [
+   {
+    "type": "hedge",
+    "at": [
+     0,
+     0,
+     -1.2
+    ],
+    "l": 9
+   }
+  ],
+  "cast": [
+   {
+    "kind": "marshal_v2",
+    "id": "william",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 10,
+    "act": "guard",
+    "holds": "sword",
+    "shield": {
+     "arms": [
+      "#d9a521",
+      "#2e7a3a"
+     ]
+    },
+    "look": {
+     "surcoat": null,
+     "hat": "nasal"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "william",
+   "angle": 25,
+   "dist": 4,
+   "move": "push",
+   "shake": 1
+  }
+ },
+ "tourney_charge": {
+  "set": "tourney",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "horse",
+    "id": "horse",
+    "at": [
+     -6,
+     0,
+     2
+    ],
+    "to": [
+     4,
+     0,
+     2
+    ],
+    "face": 90,
+    "act": "run",
+    "caparison": [
+     "#d9a521",
+     "#2e7a3a"
+    ]
+   },
+   {
+    "kind": "marshal_v2",
+    "id": "william",
+    "rides": "horse",
+    "act": "charge",
+    "holds": "lance",
+    "shield": "marshal",
+    "look": {
+     "surcoat": null,
+     "hat": "nasal"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "wide",
+   "on": "william",
+   "angle": -65,
+   "dist": 8.5,
+   "h": 0,
+   "move": "static"
+  }
+ },
+ "spare_richard": {
+  "set": "prairie",
+  "time": "sunset",
+  "v2": true,
+  "cast": [
+   {
+    "kind": "horse",
+    "id": "h2",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": -40,
+    "act": "idle"
+   },
+   {
+    "kind": "lord_v2",
+    "id": "richard",
+    "rides": "h2",
+    "act": "look",
+    "turn": 0.4,
+    "look": {
+     "coat": "#b3201e",
+     "tunic": "#b3201e",
+     "cloak": null,
+     "hair": "#b0703a",
+     "beard": "#b0703a"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "richard",
+   "angle": 35,
+   "dist": 5.2,
+   "h": -0.3,
+   "move": "push"
+  }
+ },
+ "lincoln_old_marshal": {
+  "set": "castle",
+  "time": "sunrise",
+  "cast": [
+   {
+    "kind": "horse",
+    "id": "horse",
+    "at": [
+     0,
+     0,
+     6
+    ],
+    "face": 180,
+    "act": "idle",
+    "caparison": "marshal"
+   },
+   {
+    "kind": "marshal_v2",
+    "id": "william",
+    "rides": "horse",
+    "act": "raise",
+    "holds": "sword",
+    "shield": "marshal",
+    "look": {
+     "hair": "#d4d0c8",
+     "beard": "#d4d0c8"
+    }
+   },
+   {
+    "kind": "knight_v2",
+    "at": [
+     -2.5,
+     0,
+     8
+    ],
+    "face": 180,
+    "act": "idle",
+    "holds": "sword",
+    "shield": "royal"
+   },
+   {
+    "kind": "soldier_v2",
+    "at": [
+     2.4,
+     0,
+     8.6
+    ],
+    "face": 190,
+    "act": "idle"
+   }
+  ],
+  "props": [
+   {
+    "type": "banner",
+    "at": [
+     -1.6,
+     0,
+     9.5
+    ],
+    "arms": "royal"
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "william",
+   "angle": 65,
+   "dist": 6,
+   "move": "push"
+  }
+ },
+ "regent_kneels": {
+  "set": "castle",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "boy_v2",
+    "id": "henry",
+    "at": [
+     0,
+     0,
+     3
+    ],
+    "face": 180,
+    "act": "idle",
+    "scale": 1.2,
+    "look": {
+     "tunic": "#b3201e",
+     "coat": "#b3201e",
+     "crown": true,
+     "hair": "#b0803a"
+    }
+   },
+   {
+    "kind": "marshal_v2",
+    "id": "william",
+    "at": [
+     0,
+     0,
+     1.6
+    ],
+    "face": 0,
+    "act": "kneel",
+    "look": {
+     "hair": "#d4d0c8",
+     "beard": "#d4d0c8"
+    }
+   }
+  ],
+  "cam": {
+   "from": [
+    4.6,
+    1.25,
+    2.3
+   ],
+   "look": [
+    0,
+    1.0,
+    2.3
+   ],
+   "fov": 40
+  }
+ },
+ "temple_effigy": {
+  "set": "church_inside",
+  "time": "day",
+  "props": [
+   {
+    "type": "effigy",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "cast": [],
+  "cam": {
+   "from": [
+    1.6,
+    3.2,
+    3.2
+   ],
+   "to": [
+    1.1,
+    2.6,
+    2.4
+   ],
+   "look": [
+    0,
+    0.6,
+    0
+   ],
+   "fov": 44
+  }
+ }
+}

@@ -91,3 +91,27 @@ beat when a character overlaps a solid prop for 3 frames and prints OpenCV warni
 - `roof_house` / `fire`: give `"solid": false` when a character stands in the doorway or burns, otherwise the avoidance freezes it.
 - v2 heads are bigger: use `dist` ≈ 15 % larger than in v1 for `close`/`extreme`. Fire next to a body: put the flames IN FRONT of the legs.
 - Example of a v1 → v2 conversion: `episodes/ep09/make_v2.py` (writes episode_v2.json; render with `WDYDN_V2=1`).
+
+## TRUE STORIES in v2 — historical people + medieval sets (Scout 22/12/2026, True Story #3 William Marshal)
+New `_v2` kinds with the v2 face but NO modern clothes (`hist: true`): `iceman_v2` (Ötzi: dark skin per 2023 DNA, striped hide
+coat to the knees, bearskin cap, quiver — use this for Ötzi from now on), `knight_v2` (mail hauberk + coif + conical nasal helmet),
+`marshal_v2` (William Marshal: mail, coif, brown hair, surcoat in his arms gold/green with a red lion; slightly tall),
+`soldier_v2` (quilted gambeson + nasal helmet), `king_v2` (long red robe, blue cloak, crown, grey-brown beard: King Stephen),
+`lord_v2` (tunic + cloak, beard: John Marshal; Richard = `"look": {"coat": "#b3201e", "tunic": "#b3201e", "cloak": null, "hair": "#b0703a", "beard": "#b0703a"}`),
+`queen_v2` (gown, veil, crown: Eleanor), `boy_v2` (5-year-old William, scale .58; with `"scale": 1.2` + `"look": {"crown": true, "tunic": "#b3201e", "coat": "#b3201e"}` = Henry III aged 9), `peasant_v2`.
+Look keys for these kinds: `hat` (`coif` | `nasal` | `greathelm` (hides the face) | `veil` | `bearcap` | `hood` | `none`), `crown`, `hair`, `beard`, `longHair`,
+`mail`, `quilt`, `tunic` (true or colour), `robe`, `gown`, `cloak` (colour or null), `surcoat` (`"marshal"` | `"royal"` | ["#c1","#c2"] | null — no surcoats in 1150s–1180s!), `belt`, `child`.
+Old knights grey hair: `"look": {"hair": "#d4d0c8", "beard": "#d4d0c8"}`.
+Cast extras: `"shield": "marshal" | "royal" | "#hex" | ["#c1","#c2"] | {"arms": …, "shape": "kite"|"heater"}` (carried on the left in front of the body; kite for 1150–1190).
+**Riders**: horse entry with an `id`, then the person with `"rides": "<horse id>"` (list the horse first). Rider acts: `ride` (reins), `charge` (lance forward,
+use `"holds": "lance"`), `raise` (sword up), `look`. Horse extras: `"caparison": "marshal" | "royal" | ["#c1","#c2"]`, `"saddle": true` (automatic with a rider).
+The camera follows a moving rider with `"on": "<rider id>"` (static move) — a fixed `from` loses a galloping horse.
+New acts: `raise`, `stop` (king's hand out: "stop!"), `kneel`, `guard` (sword + shield up), `strike` (sword blows, loop), `hold_hands` (hands forward, e.g. pulling
+ropes), `child_play` (sitting, hands moving). Do NOT use `kneel`/`sit` with `robe`/`gown` kinds (the robe goes through the floor) — use `look_down`.
+Props: `sword` (grip at origin, blade along +z like `knife`), `lance` (3.6 m), `shield` (`arms`, `shape`, `lean`), `banner` (`arms`), `pavilion` (`colors`, `r`),
+`trebuchet` (traction trebuchet, ropes/short arm toward local -z = the target, long arm + sling down at +z; `arm` 0 = loaded … 1 = thrown, `fire: true` animates it,
+`stone: true`; keep people ≥ 2 m from its centre or qc3d flags an overlap), `hedge` (`l`), `effigy` (stone knight on a tomb), `church_column`.
+Sets: `castle` (stone curtain wall: outer face z=-10.75, gate x∈[-1.3,1.3], towers, keep; `"timber": true` = wooden palisade on a motte (Newbury 1152),
+wall-walk: stand at y=3.43, z=-12.8 behind the palisade; `"camp": true` = pavilions + royal banner in the field at z 14–20), `tourney` (green field, pavilions
+in an arc behind z≈-14…-24, banners at z=-12, rail at z=-9, church far away), `church_inside` (Temple Church "Round": columns at radius 5, use with `effigy` at 0,0,0).
+Tested examples: `episodes/examples/s3d_william_marshal.json` (11 shots), `episodes/examples/s3d_otzi.json` → `iceman_v2_close`, `iceman_v2_climb`.

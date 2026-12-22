@@ -1,5 +1,17 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1222-->
+## 2026-12-22 14:55 — daytime asset prep (Claude Scout): Ötzi review applied + True Story #3 William Marshal prepared — DONE
+- Ötzi (#2, tonight): ChatGPT review checked at iceman.it and applied in episodes/true02-otzi/research.md (RIGHT-handed, profession unknown, bowstring
+  in the quiver → never show Ötzi aiming/with a strung bow, deerskin shoes, hikers Erika & Helmut Simon, no "30 minutes", route = reconstruction).
+  NEW `iceman_v2` kind (v2 face, dark skin per 2023 DNA): use it for Ötzi (examples iceman_v2_close / iceman_v2_climb in s3d_otzi.json).
+- #3 William Marshal: research.md (8 sources, D/H marked), review task handoff/tasks/2026-12-22_review-william-marshal.md (open for ChatGPT),
+  v2 historical people + castle/tourney/church sets, riders, shields, trebuchet, effigy in scene3d.html (SCENES3D.md "TRUE STORIES in v2"),
+  11 tested shots in episodes/examples/s3d_william_marshal.json (qc3d clean). Regression: ep08 + Hugh Glass + Ötzi + v2 shots pixel-identical.
+- Left: nothing blocking. Next Scout run: apply ChatGPT's Marshal review; prepare #4 (vary era: antiquity or explorers).
+- Ready to post: —
+
+<!--/scout1222-->
 <!--story004-->
 ## 2026-12-22 05:40 — nightly STORIES run (Claude): Story 004 "The Voice on Mars" — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 23/12 01:00 (Metricool post 479790511). Next story: 005, series reborn-as-nobody (new setting, never repeat 1347).

@@ -39,7 +39,8 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
 | # | Story | Research | 3D assets | Examples |
 |---|-------|----------|-----------|----------|
 | 1 | Hugh Glass (1823) — BUILT 22/12 | done 20/12 → episodes/true01-hugh-glass/research.md (copy to sources.md) | done 20/12 (wilderness, prairie, fort, trapper, grizzly, horse, campfire…) | episodes/examples/s3d_hugh_glass.json |
-| 2 | Ötzi the Iceman (c. 3300 BC) — the world's oldest cold case | done 20/12 → episodes/true02-otzi/research.md | done 20/12 (alps pass, iceman, ibex, bow/arrow/copper axe, lie_face, moving arrow; valley = wilderness) | episodes/examples/s3d_otzi.json |
+| 2 | Ötzi the Iceman (c. 3300 BC) — a 5,300-year-old mystery | done 20/12, ChatGPT review applied 22/12 → episodes/true02-otzi/research.md | done 20/12 + `iceman_v2` 22/12 (dark skin per DNA; unstrung bow — never let Ötzi aim) | episodes/examples/s3d_otzi.json |
+| 3 | William Marshal (1152–1219) — the boy who was almost thrown from a siege engine, the knight who spared Richard the Lionheart, the regent who charged at 70 | done 22/12 → episodes/true03-william-marshal/research.md (review task for ChatGPT open) | done 22/12 v2 (castle timber/stone, tourney, church_inside; marshal/knight/soldier/king/lord/queen/boy _v2; riders, shields, trebuchet, effigy) | episodes/examples/s3d_william_marshal.json |
 
 ## Log (update after every episode)
 | # | Story | Year | Folder |
