@@ -37,6 +37,12 @@
      "animated story",
      "whatdoyoudonow"
     ]
+   },
+   "scheduled": {
+    "date": "2026-12-22T15:30:00+01:00",
+    "post_id": 479848977,
+    "uuid": "4354063500869912392",
+    "seconds": 54.1
    }
   },
   {
@@ -76,6 +82,12 @@
      "animated story",
      "whatdoyoudonow"
     ]
+   },
+   "scheduled": {
+    "date": "2026-12-22T19:30:00+01:00",
+    "post_id": 479849060,
+    "uuid": "3566519533257376202",
+    "seconds": 51.3
    }
   },
   {
@@ -116,6 +128,12 @@
      "animated story",
      "whatdoyoudonow"
     ]
+   },
+   "scheduled": {
+    "date": "2026-12-22T23:30:00+01:00",
+    "post_id": 479849113,
+    "uuid": "8841284969239561669",
+    "seconds": 49.1
    }
   },
   {
@@ -158,6 +176,12 @@
      "animated story",
      "whatdoyoudonow"
     ]
+   },
+   "scheduled": {
+    "date": "2026-12-23T15:30:00+01:00",
+    "post_id": 479849132,
+    "uuid": "-6803943647275956860",
+    "seconds": 43.9
    }
   }
  ]
