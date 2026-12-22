@@ -2598,7 +2598,7 @@
      "text": "Later, those two men will tell Andrew Henry that Hugh Glass is *dead*.",
      "s3d": {
       "set": "wilderness",
-      "time": "dusk",
+      "time": "sunset",
       "cast": [
        {
         "kind": "frontiersman",
@@ -2629,22 +2629,12 @@
        }
       ],
       "cam": {
-       "from": [
-        3.8,
-        1.7,
-        -0.6
-       ],
-       "look": [
-        0,
-        1.4,
-        -1.3
-       ],
-       "fov": 44,
-       "to": [
-        3.5,
-        1.65,
-        -0.8
-       ]
+       "shot": "wide",
+       "on": "henry",
+       "angle": 90,
+       "move": "static",
+       "dist": 7,
+       "h": 0.2
       },
       "props": [
        {
@@ -2791,22 +2781,12 @@
        }
       ],
       "cam": {
-       "from": [
-        1.2,
-        1.4,
-        2.6
-       ],
-       "look": [
-        0,
-        0.3,
-        -6
-       ],
-       "fov": 46,
-       "to": [
-        1.0,
-        1.6,
-        2.8
-       ]
+       "shot": "medium",
+       "on": "glass",
+       "angle": 130,
+       "move": "static",
+       "dist": 4.5,
+       "h": 1.0
       },
       "props": [],
       "v2": true
@@ -3050,22 +3030,12 @@
        }
       ],
       "cam": {
-       "from": [
-        0.8,
-        1.4,
-        2.4
-       ],
-       "look": [
-        0,
-        0.3,
-        -6
-       ],
-       "fov": 46,
-       "to": [
-        0.6,
-        1.3,
-        2.0
-       ]
+       "shot": "medium",
+       "on": "glass",
+       "angle": 140,
+       "move": "pull",
+       "dist": 4.5,
+       "h": 1.0
       },
       "props": [],
       "v2": true
@@ -3329,12 +3299,22 @@
        }
       ],
       "cam": {
-       "shot": "medium",
-       "on": "wolf0",
-       "angle": -50,
-       "move": "push",
-       "dist": 4,
-       "h": 0.8
+       "from": [
+        0,
+        2.6,
+        5.5
+       ],
+       "look": [
+        0,
+        0.4,
+        -0.5
+       ],
+       "fov": 46,
+       "to": [
+        0,
+        2.4,
+        5.0
+       ]
       },
       "props": [
        {
@@ -3392,17 +3372,12 @@
        }
       ],
       "cam": {
-       "from": [
-        -1,
-        1.8,
-        4.8
-       ],
-       "look": [
-        -0.5,
-        0.5,
-        0
-       ],
-       "fov": 48
+       "shot": "medium",
+       "on": "glass",
+       "angle": 120,
+       "move": "static",
+       "dist": 4.5,
+       "h": 1.0
       },
       "props": [
        {
@@ -4409,9 +4384,9 @@
         "kind": "frontiersman",
         "id": "bridger",
         "at": [
-         0.7,
+         0.4,
          0,
-         -14
+         -12.9
         ],
         "face": -15,
         "act": "idle",
@@ -4422,11 +4397,17 @@
        }
       ],
       "cam": {
-       "shot": "medium",
-       "on": "glass",
-       "angle": -75,
-       "move": "push",
-       "dist": 4.4
+       "from": [
+        6.5,
+        1.7,
+        -11.0
+       ],
+       "look": [
+        0.2,
+        1.4,
+        -12.25
+       ],
+       "fov": 44
       },
       "props": [
        {
@@ -4667,50 +4648,29 @@
      "s3d": {
       "set": "fort",
       "time": "day",
-      "cast": [],
-      "cam": {
-       "from": [
-        1.6,
-        1.6,
-        1.6
-       ],
-       "look": [
-        0,
-        0.85,
-        0
-       ],
-       "fov": 40,
-       "to": [
-        1.3,
-        1.5,
-        1.3
-       ]
-      },
-      "props": [
+      "cast": [
        {
-        "type": "crate",
+        "kind": "trapper",
+        "id": "glass",
         "at": [
          0,
          0,
          0
         ],
-        "scale": 0.9,
-        "solid": false
-       },
-       {
-        "type": "rifle",
-        "at": [
-         0,
-         0.82,
-         0
-        ],
-        "rot": [
-         0,
-         30,
-         90
-        ]
+        "face": 20,
+        "act": "carry_rifle",
+        "holds": "rifle"
        }
       ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": -35,
+       "move": "orbit",
+       "dist": 2.8,
+       "h": -0.2
+      },
+      "props": [],
       "v2": true
      }
     },
