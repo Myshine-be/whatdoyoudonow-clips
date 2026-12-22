@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "100-days-on-mars",
-  "next_n": 4,
+  "next_series": "reborn-as-nobody",
+  "next_n": 5,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -38,6 +38,16 @@
       "file": "Story_003_The_Man_Who_Digs_at_Night",
       "scheduled": "2026-12-22 01:00 Europe/Brussels",
       "post_id": 477890596
+    },
+    {
+      "n": 4,
+      "series": "100-days-on-mars",
+      "slug": "004-the-voice-on-mars",
+      "title": "The Voice on Mars",
+      "premise": "Alone on Harbor Base (Mars) for 100 days by choice; oxygen machine fails day 1; day 31 at 2:14 AM a woman (Dana Ward, pilot of the secret Kestrel capsule) calls on the radio; Earth says nobody else is on Mars and low oxygen confuses the brain; dust storm breaks the antenna; you drive 60 km against orders and find her alive; air for one, Kestrel's purple grow lamps save the greenhouse, leak on day 81; day 100 the commander expects one confused astronaut and finds two.",
+      "file": "Story_004_The_Voice_on_Mars",
+      "scheduled": "2026-12-23 01:00 Europe/Brussels",
+      "post_id": 479790511
     }
   ]
 }

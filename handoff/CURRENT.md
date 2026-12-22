@@ -1,10 +1,8 @@
 # Current state (updated by every run — newest first)
 
 <!--story004-->
-## 2026-12-22 04:50 — nightly STORIES run (Claude): Story 004 "The Voice on Mars" — BUILDING
-- Written + QC'd: stories/004-the-voice-on-mars/ (1,505 words, 127 beats, new Mars assets in renderer.js, documented in SCENES.md).
-- Left: `python3 engine/build_youtube.py stories/004-the-voice-on-mars/episode.json` → clips/youtube/Story_004_The_Voice_on_Mars_Full.mp4 + _Thumb.jpg, check, push,
-  schedule YouTube 23/12 01:00 Europe/Brussels (brand 8832947, youtube only; title/description/tags in episode.json "youtube"). Then stories/state.json + logs/2026-12-22.md "## Stories".
+## 2026-12-22 05:40 — nightly STORIES run (Claude): Story 004 "The Voice on Mars" — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 23/12 01:00 (Metricool post 479790511). Next story: 005, series reborn-as-nobody (new setting, never repeat 1347).
 - Ready to post: —
 
 <!--/story004-->
