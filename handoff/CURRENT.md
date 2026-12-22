@@ -9,12 +9,12 @@
 
 <!--/story004-->
 <!--true01-->
-## 2026-12-22 04:02 — nightly run (Claude Studio): TRUE STORY #1 Hugh Glass — social DONE, YouTube building
-- Built, checked, pushed and SCHEDULED: Facebook P1–P4 (22/12 22:00, 23/12 02:00, 15:00, 22:00; ids 479697082/116/135/158),
-  Instagram P1–P4 (23/12 15:00, 22:00, 24/12 02:00, 15:00; ids 479697420/446/464/482), TikTok P1–P4 same times (ids 479713922/947/965/990).
-- Left: YouTube long `python3 engine/build_youtube.py episodes/true01-hugh-glass/episode.json` → clips/youtube/True_Story_01_Hugh_Glass_Full.mp4 + _Thumb.jpg,
-  check, push, schedule YouTube 24/12 21:00 (title/description/tags in episode.json "youtube"). Then bible/true-stories.md log, state.json, logs/2026-12-22.md.
-- Ready to post: YouTube long (once built and checked).
+## 2026-12-22 05:20 — nightly run (Claude Studio): TRUE STORY #1 Hugh Glass — DONE
+- Everything built, checked, pushed and SCHEDULED: Facebook P1–P4 (22/12 22:00 → 23/12 22:00), Instagram + TikTok P1–P4 (23/12 15:00 → 24/12 15:00),
+  YouTube long 24/12 21:00 (post 479779599, with thumbnail).
+- Next job: TRUE STORY #2 Ötzi (episodes/true02-otzi/research.md; hooks task for ChatGPT: handoff/tasks/2026-12-22_hooks-otzi.md).
+  Free slots: Facebook from 24/12 02:00, TikTok/Instagram from 24/12 22:00.
+- Ready to post: —
 
 <!--/true01-->
 <!--ep9v2-->

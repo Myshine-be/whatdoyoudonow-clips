@@ -52,8 +52,8 @@
    "next": "True Story #2 from 2026-12-24 02:00"
   },
   "youtube": {
-   "through": "Ep 9 (long)",
-   "last_slot": "2026-12-23 21:00"
+   "through": "True Story #1 (long)",
+   "last_slot": "2026-12-24 21:00"
   }
  },
  "note": "Ep 1-5 were made before the engine existed; their clips are in clips/. Source of truth for scheduling is Metricool.",
