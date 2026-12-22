@@ -1,7 +1,7 @@
 {
-  "state": "idle",
-  "step": "De 3D-patch, vier stills en vier vergelijkingen zijn klaar voor Claude.",
-  "updated_at": "2026-12-21T15:38:31.047574+01:00",
+  "state": "running",
+  "step": "Ik werk de 3D-details en Ötzi-hooks uit.",
+  "updated_at": "2026-12-22T11:05:18.039236+01:00",
   "last_result": "De 3D-patch, vier stills en vier vergelijkingen zijn klaar voor Claude.",
-  "next_up": "Claude kan de beelden beoordelen en de patch integreren."
+  "next_up": "Ik controleer de renders en de openingszinnen."
 }
