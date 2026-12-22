@@ -1,5 +1,13 @@
 # Current state (updated by every run — newest first)
 
+<!--true01-->
+## 2026-12-22 03:20 — nightly run (Claude Studio): TRUE STORY #1 Hugh Glass — IN PROGRESS
+- Done: script + sources (episodes/true01-hugh-glass/make.py, episode.json, sources.md), TTS. engine: cast `scale` (grizzly cubs).
+- Left: QC sheets → build 4× _V + 4× _TTV (build_vertical3d.py, files clips/True_Story_01_Part<M>_V.mp4 / _TTV.mp4) → build_youtube.py → check → push → schedule
+  (Facebook first free slots from 22/12 22:00; TikTok+Instagram from 23/12 15:00; YouTube 21:00 on the day of part 4).
+- Ready to post: —
+
+<!--/true01-->
 <!--ep9v2-->
 ## 2026-12-21 18:55 — one-off (Claude): Ep 9 re-rendered in 3D v2 — DONE
 - All 12 pending Ep 9 posts now use the *_v2 clips (ids in logs/2026-12-21.md); the old posts are DRAFTS on purpose: never publish them. Slots are unchanged.

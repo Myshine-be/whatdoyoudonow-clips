@@ -766,6 +766,7 @@ window.setup = (s) => {
       const o = QUADS[c.kind] ? makeQuad(c.kind) : makePerson(c.kind || 'hero', c.look || {}); const id = n > 1 ? `${c.id || c.kind}${i}` : (c.id || c.kind || 'hero');
       const off = n > 1 ? V(((i * 7919) % 13) / 13 * (c.spread || 6) - (c.spread || 6) / 2, 0, ((i * 104729) % 17) / 17 * (c.spread || 6) - (c.spread || 6) / 2) : V();
       const from = A(c.at || [0, 0, 0]).clone().add(off), to = c.to ? A(c.to).clone().add(off) : null;
+      if (c.scale) o.scale.multiplyScalar(c.scale);   // e.g. grizzly cubs (True Story #1)
       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
