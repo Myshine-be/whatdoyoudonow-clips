@@ -1,11 +1,12 @@
 # Current state (updated by every run — newest first)
 
 <!--true01-->
-## 2026-12-22 03:20 — nightly run (Claude Studio): TRUE STORY #1 Hugh Glass — IN PROGRESS
-- Done: script + sources (episodes/true01-hugh-glass/make.py, episode.json, sources.md), TTS. engine: cast `scale` (grizzly cubs).
-- Left: QC sheets → build 4× _V + 4× _TTV (build_vertical3d.py, files clips/True_Story_01_Part<M>_V.mp4 / _TTV.mp4) → build_youtube.py → check → push → schedule
-  (Facebook first free slots from 22/12 22:00; TikTok+Instagram from 23/12 15:00; YouTube 21:00 on the day of part 4).
-- Ready to post: —
+## 2026-12-22 04:02 — nightly run (Claude Studio): TRUE STORY #1 Hugh Glass — social DONE, YouTube building
+- Built, checked, pushed and SCHEDULED: Facebook P1–P4 (22/12 22:00, 23/12 02:00, 15:00, 22:00; ids 479697082/116/135/158),
+  Instagram P1–P4 (23/12 15:00, 22:00, 24/12 02:00, 15:00; ids 479697420/446/464/482), TikTok P1–P4 same times (ids 479713922/947/965/990).
+- Left: YouTube long `python3 engine/build_youtube.py episodes/true01-hugh-glass/episode.json` → clips/youtube/True_Story_01_Hugh_Glass_Full.mp4 + _Thumb.jpg,
+  check, push, schedule YouTube 24/12 21:00 (title/description/tags in episode.json "youtube"). Then bible/true-stories.md log, state.json, logs/2026-12-22.md.
+- Ready to post: YouTube long (once built and checked).
 
 <!--/true01-->
 <!--ep9v2-->
