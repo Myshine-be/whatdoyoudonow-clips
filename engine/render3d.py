@@ -18,8 +18,8 @@ def _server():
 
 
 class _Page:
-    def __init__(self, w=1080, h=1920):
-        self.w, self.h = w, h
+    def __init__(self, w=1080, h=1920, page="scene3d.html"):  # page="explode3d.html" for exploded-view explainers
+        self.w, self.h, self.page = w, h, page
 
     def __enter__(self):
         self.srv = _server(); self.pw = sync_playwright().start()
@@ -27,7 +27,7 @@ class _Page:
         self.pg = self.b.new_page(viewport={"width": self.w, "height": self.h})
         self.errors = []
         self.pg.on("pageerror", lambda e: self.errors.append(str(e)))
-        self.pg.goto(f"http://127.0.0.1:{self.srv.server_address[1]}/scene3d.html?w={self.w}&h={self.h}" + ("&v2=1" if os.environ.get("WDYDN_V2") == "1" else ""))  # WDYDN_V2=1: old kinds -> v2 kinds
+        self.pg.goto(f"http://127.0.0.1:{self.srv.server_address[1]}/{self.page}?w={self.w}&h={self.h}" + ("&v2=1" if os.environ.get("WDYDN_V2") == "1" else ""))  # WDYDN_V2=1: old kinds -> v2 kinds
         self.pg.wait_for_function("window.ready === true", timeout=60000)
         return self
 
@@ -43,12 +43,12 @@ class _Page:
         self.b.close(); self.pw.stop(); self.srv.shutdown()
 
 
-def render_beats(beats, out_mp4, fps=30, crf=19, size=(1080, 1920)):
+def render_beats(beats, out_mp4, fps=30, crf=19, size=(1080, 1920), page="scene3d.html"):
     tmp = out_mp4 + ".part.mp4"
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     total = 0
-    with _Page(*size) as p:
+    with _Page(*size, page=page) as p:
         for b in beats:
             p.setup(b["s3d"]); n = max(1, round(b["dur"] * fps))
             for i in range(n):
@@ -60,9 +60,9 @@ def render_beats(beats, out_mp4, fps=30, crf=19, size=(1080, 1920)):
     return total / fps
 
 
-def stills(beats, fracs, out_dir, size=(1080, 1920)):
+def stills(beats, fracs, out_dir, size=(1080, 1920), page="scene3d.html"):
     os.makedirs(out_dir, exist_ok=True); paths = []
-    with _Page(*size) as p:
+    with _Page(*size, page=page) as p:
         for bi, b in enumerate(beats):
             p.setup(b["s3d"])
             for f in fracs:

@@ -115,3 +115,6 @@ Sets: `castle` (stone curtain wall: outer face z=-10.75, gate x∈[-1.3,1.3], to
 wall-walk: stand at y=3.43, z=-12.8 behind the palisade; `"camp": true` = pavilions + royal banner in the field at z 14–20), `tourney` (green field, pavilions
 in an arc behind z≈-14…-24, banners at z=-12, rail at z=-9, church far away), `church_inside` (Temple Church "Round": columns at radius 5, use with `effigy` at 0,0,0).
 Tested examples: `episodes/examples/s3d_william_marshal.json` (11 shots), `episodes/examples/s3d_otzi.json` → `iceman_v2_close`, `iceman_v2_climb`.
+
+## Exploded-view explainer beats
+See EXPLODE3D.md — separate page `render3d/explode3d.html`, render with `page="explode3d.html"`.

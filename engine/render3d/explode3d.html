@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0b0d14;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+</head><body>
+<script type="module">
+// Exploded-view explainer renderer ("how is it put together"). Same contract as scene3d.html:
+// window.ready, window.setup(spec), window.renderAt(t, dur) -> JPEG data URL. See engine/EXPLODE3D.md.
+// Idea from the 3D-explainer prompts (heart / watch / turbofan "Explode"): everything procedural, no assets,
+// parts slide apart along their own direction, each with a name label + one line, technical-drawing overlay.
+import * as THREE from 'three';
+const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
+const gl = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+gl.setSize(W, H); gl.setPixelRatio(1); gl.shadowMap.enabled = true; gl.toneMapping = THREE.ACESFilmicToneMapping; gl.outputColorSpace = THREE.SRGBColorSpace;
+const out = document.createElement('canvas'); out.width = W; out.height = H; const g2 = out.getContext('2d');
+document.body.appendChild(out);
+let scene, cam, parts = [], SPEC;
+const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3), lerp = (a, b, k) => a + (b - a) * k;
+const M = (c, o = {}) => new THREE.MeshStandardMaterial({color: c, roughness: o.r ?? .75, metalness: o.m ?? 0, ...(o.x || {})});
+function mesh(geo, mat, x = 0, y = 0, z = 0, grp) { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; grp && grp.add(m); return m; }
+const cyl = (r1, r2, h, s = 16) => new THREE.CylinderGeometry(r1, r2, h, s);
+
+// ---------- procedural part builders (units: metres, real sizes where known) ----------
+const WOOD = '#8a5a34', YEW = '#a8693a', ASH = '#b99366', HIDE = '#6b4a2e', BARK = '#d9cfb8', FLINT = '#9a9183', COPPER = '#c47a45';
+const B = {
+  axe(p) { // yew haft ~60 cm, trapezoid copper blade (research.md)
+    const g = new THREE.Group();
+    const haft = mesh(cyl(.016, .02, .6, 12), M(YEW), 0, 0, 0, g);
+    mesh(new THREE.BoxGeometry(.05, .12, .045), M(YEW), 0, .27, 0, g); // forked head of the haft
+    const sh = new THREE.Shape(); sh.moveTo(0, -.02); sh.lineTo(.095, -.04); sh.lineTo(.1, .04); sh.lineTo(0, .02); sh.closePath();
+    const bl = mesh(new THREE.ExtrudeGeometry(sh, {depth: .012, bevelEnabled: true, bevelSize: .003, bevelThickness: .003}), M(COPPER, {r: .35, m: .9}), .005, .27, -.006, g);
+    for (let i = 0; i < 6; i++) mesh(new THREE.TorusGeometry(.03, .004, 6, 16), M('#3b2a1c'), 0, .245 + i * .012, 0, g).rotation.x = Math.PI / 2; // binding
+    return g;
+  },
+  dagger(p) { // flint blade, ash handle, 13 cm total
+    const g = new THREE.Group();
+    mesh(cyl(.011, .013, .06, 10), M(ASH), 0, -.03, 0, g);
+    const sh = new THREE.Shape(); sh.moveTo(-.012, 0); sh.lineTo(.012, 0); sh.lineTo(0, .07); sh.closePath();
+    mesh(new THREE.ExtrudeGeometry(sh, {depth: .006, bevelEnabled: true, bevelSize: .002, bevelThickness: .002}), M(FLINT, {r: .5}), 0, 0, -.003, g);
+    return g;
+  },
+  sheath(p) { // woven lime bast
+    const g = new THREE.Group(); const m = mesh(new THREE.ConeGeometry(.03, .14, 10, 6), M('#a89a6a', {r: .95}), 0, 0, 0, g); m.rotation.x = Math.PI;
+    for (let i = 0; i < 6; i++) mesh(new THREE.TorusGeometry(.026 - i * .003, .002, 4, 14), M('#7d7048'), 0, .05 - i * .02, 0, g).rotation.x = Math.PI / 2;
+    return g;
+  },
+  bow(p) { // unfinished yew stave 1.82 m, NOT strung (no string on the stave)
+    const g = new THREE.Group(), pts = [];
+    for (let i = 0; i <= 20; i++) { const y = -.91 + i * .091; pts.push(new THREE.Vector3(Math.sin(i / 20 * Math.PI) * .015, y, 0)); }
+    const c = new THREE.CatmullRomCurve3(pts);
+    mesh(new THREE.TubeGeometry(c, 40, .014, 8), M(YEW, {r: .8}), 0, 0, 0, g);
+    return g;
+  },
+  quiver(p) { // deer hide quiver
+    const g = new THREE.Group();
+    mesh(cyl(.06, .055, .9, 14, 1, true), M('#8a6440', {r: .95, x: {side: THREE.DoubleSide}}), 0, 0, 0, g);
+    mesh(new THREE.TorusGeometry(.06, .006, 6, 20), M('#5a3d24'), 0, .45, 0, g).rotation.x = Math.PI / 2;
+    mesh(cyl(.055, .055, .01, 14), M('#5a3d24'), 0, -.45, 0, g);
+    for (let i = 0; i < 4; i++) mesh(new THREE.TorusGeometry(.061, .003, 4, 20), M('#5a3d24'), 0, -.3 + i * .2, 0, g).rotation.x = Math.PI / 2;
+    mesh(new THREE.BoxGeometry(.02, .92, .03), M('#4a321e'), .06, 0, 0, g); // stiffening rod
+    return g;
+  },
+  arrow(p) { // shaft; finished ones get flint tip + fletching
+    const g = new THREE.Group(); const L = .85;
+    mesh(cyl(.0045, .0045, L, 6), M(p.finished ? '#a98a5c' : '#c7ad83'), 0, 0, 0, g);
+    if (p.finished) {
+      mesh(new THREE.ConeGeometry(.01, .035, 6), M(FLINT), 0, L / 2 + .015, 0, g);
+      for (let k = 0; k < 2; k++) { const f = mesh(new THREE.PlaneGeometry(.02, .1), M('#5a5048', {x: {side: THREE.DoubleSide}}), 0, -L / 2 + .07, 0, g); f.rotation.y = k * Math.PI / 2; }
+    }
+    return g;
+  },
+  string(p) { const g = new THREE.Group(); const t = mesh(new THREE.TorusGeometry(.045, .003, 6, 40), M('#cbb994'), 0, 0, 0, g); for (let i = 1; i < 4; i++) mesh(new THREE.TorusGeometry(.045 - i * .006, .003, 6, 40), M('#cbb994'), 0, 0, i * .004, g); return g; },
+  container(p) { // birch-bark cylinder
+    const g = new THREE.Group();
+    mesh(cyl(.085, .085, .2, 20, 1), M(BARK, {r: .9}), 0, 0, 0, g);
+    for (let i = 0; i < 5; i++) mesh(new THREE.BoxGeometry(.172, .003, .003), M('#3a3128'), 0, -.07 + i * .035, .07, g);
+    if (p.embers) { const e = mesh(cyl(.07, .07, .02, 16), M('#1c1814', {r: 1}), 0, .095, 0, g); }
+    return g;
+  },
+  fungus(p) { const g = new THREE.Group(); for (let i = 0; i < 2; i++) { const s = mesh(new THREE.SphereGeometry(.025, 10, 8), M('#d8cdb4', {r: 1}), i * .06 - .03, 0, 0, g); s.scale.set(1.2, .7, 1); } mesh(new THREE.BoxGeometry(.2, .004, .01), M(HIDE), 0, 0, 0, g); return g; },
+};
+
+function setup(spec) {
+  SPEC = spec; scene = new THREE.Scene(); scene.background = new THREE.Color(spec.bg || '#0b0d14');
+  scene.fog = new THREE.Fog(scene.background, 6, 14);
+  cam = new THREE.PerspectiveCamera(spec.fov || 32, W / H, .05, 50);
+  scene.add(new THREE.HemisphereLight('#c9d6ff', '#1a140e', .55));
+  const key = new THREE.DirectionalLight('#ffe2bf', 2.4); key.position.set(2.5, 4, 3); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, {left: -2, right: 2, top: 2, bottom: -2}); scene.add(key);
+  const rim = new THREE.DirectionalLight('#8ab4ff', 1.2); rim.position.set(-3, 2, -3); scene.add(rim);
+  const floor = mesh(new THREE.CircleGeometry(6, 48), M('#10131b', {r: 1}), 0, spec.floorY ?? -1.15, 0, scene); floor.rotation.x = -Math.PI / 2; floor.castShadow = false;
+  const grid = new THREE.PolarGridHelper(3, 12, 6, 64, '#24304a', '#1a2234'); grid.position.y = (spec.floorY ?? -1.15) + .001; scene.add(grid);
+  parts = spec.parts.map((p, i) => {
+    const o = B[p.kind](p); o.userData = p; if (p.rot) o.rotation.set(...p.rot.map(d => d * Math.PI / 180));
+    o.position.set(...p.home); scene.add(o);
+    return {o, p, home: new THREE.Vector3(...p.home), out: new THREE.Vector3(...(p.out || p.home)), i};
+  });
+}
+
+let PLACED = [];
+function label(x, y, side, title, sub, a) {
+  g2.font = '600 40px Inter, sans-serif'; let tw = g2.measureText(title).width; g2.font = '400 30px Inter, sans-serif'; tw = Math.max(tw, sub ? g2.measureText(sub).width : 0);
+  if (side > 0 && x + 70 + tw > W - 60) side = -1; else if (side < 0 && x - 70 - tw < 60) side = 1;  // stay inside the frame
+  let ly = y; const box = () => side > 0 ? [x + 66, ly - 84, x + 70 + tw, ly + 8] : [x - 70 - tw, ly - 84, x - 66, ly + 8];
+  for (let n = 0; n < 12 && PLACED.some(r => { const b = box(); return b[0] < r[2] && b[2] > r[0] && b[1] < r[3] && b[3] > r[1]; }); n++) ly += 30;  // nudge down past earlier labels
+  PLACED.push(box());
+  g2.globalAlpha = a; const pad = 18, tx = side > 0 ? x + 70 : x - 70;
+  g2.shadowColor = 'rgba(5,7,12,.95)'; g2.shadowBlur = 14;  // halo so labels stay readable over parts
+  g2.strokeStyle = 'rgba(238,240,245,.55)'; g2.lineWidth = 2; g2.beginPath(); g2.moveTo(x, y); g2.lineTo(x + side * 40, ly - 30); g2.lineTo(tx, ly - 30); g2.stroke();
+  g2.fillStyle = '#eef0f5'; g2.beginPath(); g2.arc(x, y, 5, 0, 7); g2.fill();
+  g2.textAlign = side > 0 ? 'left' : 'right'; g2.textBaseline = 'alphabetic';
+  g2.font = '600 40px Inter, sans-serif'; g2.fillText(title, tx + side * pad * .3, ly - 42);
+  if (sub) { g2.font = '400 30px Inter, sans-serif'; g2.fillStyle = '#a3a9b8'; g2.fillText(sub, tx + side * pad * .3, ly - 2); }
+  g2.globalAlpha = 1; g2.shadowBlur = 0;
+}
+
+function renderAt(t, dur) {
+  const S = SPEC, k = t / dur, ex = S.explode || [.18, .62];
+  // camera: slow orbit + push-in
+  const a = (S.orbit0 ?? -25) + (S.orbitDeg ?? 40) * k, r = lerp(S.dist0 ?? 5.2, S.dist1 ?? 4.4, ease(k));
+  cam.position.set(Math.sin(a * Math.PI / 180) * r, S.camY ?? .55, Math.cos(a * Math.PI / 180) * r); cam.lookAt(0, S.lookY ?? 0, 0);
+  const n = parts.length;
+  for (const P of parts) { // staggered slide out
+    const st = ex[0] + (ex[1] - ex[0]) * .55 * (P.i / Math.max(1, n - 1)), e = ease((k - st) / ((ex[1] - ex[0]) * .45));
+    P.o.position.lerpVectors(P.home, P.out, e); P.e = e;
+    P.o.rotation.y = (P.p.rot ? P.p.rot[1] * Math.PI / 180 : 0) + (P.p.spin ? e * P.p.spin * Math.PI / 180 : 0);
+  }
+  gl.render(scene, cam);
+  g2.clearRect(0, 0, W, H); g2.drawImage(gl.domElement, 0, 0);
+  // technical-drawing overlay: thin frame + ticks (calm, not neon)
+  g2.strokeStyle = 'rgba(238,240,245,.10)'; g2.lineWidth = 2; g2.strokeRect(40, 40, W - 80, H - 80);
+  for (let i = 0; i <= 20; i++) { const y = 40 + (H - 80) * i / 20; g2.beginPath(); g2.moveTo(40, y); g2.lineTo(i % 5 ? 52 : 64, y); g2.stroke(); }
+  // title
+  const ta = Math.min(1, k / .06);
+  g2.globalAlpha = ta; g2.textAlign = 'left'; g2.fillStyle = '#eef0f5'; g2.font = '600 64px Inter, sans-serif'; g2.fillText(S.title || '', 90, 190);
+  if (S.subtitle) { g2.fillStyle = '#a3a9b8'; g2.font = '400 36px Inter, sans-serif'; g2.fillText(S.subtitle, 90, 244); }
+  g2.globalAlpha = 1;
+  // labels follow the part's anchor in screen space
+  PLACED = [[0, 0, W, 290]];  // title block is off-limits for labels
+  for (const P of parts) {
+    if (!P.p.label) continue; const la = Math.max(0, Math.min(1, (P.e - .7) / .3)); if (!la) continue;
+    const v = P.o.localToWorld(new THREE.Vector3(...(P.p.anchor || [0, 0, 0]))).project(cam);
+    label((v.x + 1) / 2 * W, (1 - v.y) / 2 * H, P.p.side || (v.x > 0 ? 1 : -1), P.p.label, P.p.note, la);
+  }
+  return out.toDataURL('image/jpeg', .92);
+}
+window.setup = setup; window.renderAt = renderAt; window.ready = true;
+</script></body></html>
