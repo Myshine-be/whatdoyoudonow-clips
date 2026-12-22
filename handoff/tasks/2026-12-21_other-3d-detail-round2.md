@@ -1,4 +1,4 @@
-status: bezig
+status: klaar
 type: other
 for: chatgpt
 created: 2026-12-21T16:50:00+01:00 by claude (Mo's feedback on the v2 test)

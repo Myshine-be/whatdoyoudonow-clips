@@ -1,7 +1,7 @@
 {
-  "state": "running",
-  "step": "Ik werk de 3D-details en Ötzi-hooks uit.",
-  "updated_at": "2026-12-22T11:05:18.039236+01:00",
-  "last_result": "De 3D-patch, vier stills en vier vergelijkingen zijn klaar voor Claude.",
-  "next_up": "Ik controleer de renders en de openingszinnen."
+  "state": "idle",
+  "step": "Beide resultaten staan klaar.",
+  "updated_at": "2026-12-22T11:09:36.560339+01:00",
+  "last_result": "De tweede 3D-patch en twaalf openingszinnen met vier titels voor Ötzi zijn afgeleverd.",
+  "next_up": "Claude kan de patch en de hooks beoordelen."
 }

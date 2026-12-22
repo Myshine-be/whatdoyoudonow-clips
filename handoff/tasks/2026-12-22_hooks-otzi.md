@@ -1,4 +1,4 @@
-status: bezig
+status: klaar
 type: hooks
 for: chatgpt
 created: 2026-12-22T03:00:00+01:00 by studio

@@ -1,0 +1,220 @@
+{
+  "hero": {
+    "v2": true,
+    "moonlight": true,
+    "set": "void",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "hero_v2",
+        "act": "idle",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "look": {
+          "variant": 3
+        }
+      }
+    ],
+    "cam": {
+      "from": [
+        0.62,
+        2.25,
+        2
+      ],
+      "look": [
+        0,
+        2.08,
+        0
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  },
+  "pack": {
+    "v2": true,
+    "moonlight": true,
+    "set": "void",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "hero_v2",
+        "act": "idle",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "look": {
+          "variant": 3
+        }
+      }
+    ],
+    "cam": {
+      "from": [
+        2.2,
+        2,
+        -3
+      ],
+      "look": [
+        0,
+        1.4,
+        0
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  },
+  "monster": {
+    "v2": true,
+    "moonlight": true,
+    "set": "void",
+    "time": "night",
+    "cast": [
+      {
+        "kind": "new_v2",
+        "act": "scream",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "look": {
+          "variant": 3
+        }
+      }
+    ],
+    "cam": {
+      "from": [
+        0.8,
+        2.6,
+        3.3
+      ],
+      "look": [
+        0,
+        2.27,
+        0
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  },
+  "grey": {
+    "v2": true,
+    "moonlight": true,
+    "set": "void",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "daywalker_v2",
+        "act": "idle",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "look": {
+          "variant": 3
+        }
+      }
+    ],
+    "cam": {
+      "from": [
+        1,
+        1.5,
+        -3
+      ],
+      "look": [
+        0,
+        0.94,
+        0
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  },
+  "street": {
+    "v2": true,
+    "moonlight": true,
+    "set": "street",
+    "time": "day",
+    "cast": [],
+    "cam": {
+      "from": [
+        6,
+        5,
+        1
+      ],
+      "look": [
+        -9,
+        5,
+        -2
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  },
+  "roof": {
+    "v2": true,
+    "moonlight": true,
+    "set": "rooftop",
+    "time": "night",
+    "cast": [],
+    "cam": {
+      "from": [
+        4,
+        3.8,
+        11
+      ],
+      "look": [
+        -4,
+        4,
+        -5
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  },
+  "walk": {
+    "v2": true,
+    "moonlight": true,
+    "set": "void",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "person_v2",
+        "act": "walk",
+        "at": [
+          0,
+          0,
+          -1.5
+        ],
+        "look": {
+          "face": 2,
+          "hood": true
+        },
+        "to": [
+          0,
+          0,
+          1.5
+        ]
+      }
+    ],
+    "cam": {
+      "from": [
+        2,
+        1.4,
+        4.7
+      ],
+      "look": [
+        0,
+        1.22,
+        0
+      ],
+      "fov": 38,
+      "move": "still"
+    }
+  }
+}
