@@ -1,5 +1,13 @@
 # Current state (updated by every run — newest first)
 
+<!--story004-->
+## 2026-12-22 04:50 — nightly STORIES run (Claude): Story 004 "The Voice on Mars" — BUILDING
+- Written + QC'd: stories/004-the-voice-on-mars/ (1,505 words, 127 beats, new Mars assets in renderer.js, documented in SCENES.md).
+- Left: `python3 engine/build_youtube.py stories/004-the-voice-on-mars/episode.json` → clips/youtube/Story_004_The_Voice_on_Mars_Full.mp4 + _Thumb.jpg, check, push,
+  schedule YouTube 23/12 01:00 Europe/Brussels (brand 8832947, youtube only; title/description/tags in episode.json "youtube"). Then stories/state.json + logs/2026-12-22.md "## Stories".
+- Ready to post: —
+
+<!--/story004-->
 <!--true01-->
 ## 2026-12-22 04:02 — nightly run (Claude Studio): TRUE STORY #1 Hugh Glass — social DONE, YouTube building
 - Built, checked, pushed and SCHEDULED: Facebook P1–P4 (22/12 22:00, 23/12 02:00, 15:00, 22:00; ids 479697082/116/135/158),

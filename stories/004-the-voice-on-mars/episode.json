@@ -1,0 +1,5863 @@
+{
+ "episode": 4,
+ "title": "The Voice on Mars",
+ "series": {
+  "name": "100 DAYS ON MARS",
+  "label": "DAY 1 OF 100",
+  "file": "Story_004_The_Voice_on_Mars",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "100 DAYS ON MARS"
+ },
+ "youtube": {
+  "title": "You're Alone on Mars. Then Someone Calls Your Radio | 100 Days on Mars",
+  "description": "You're the only person on Mars. Day thirty-one, two fourteen in the morning, the radio wakes you up: \"Hello? Is anybody at Harbor Base?\" Earth says there's nobody else on Mars, and that low oxygen can confuse the brain. So who is calling? An animated survival story about being alone on Mars for one hundred days.\n\nWould YOU have taken the rover? Tell me in the comments 👇\n\n100 Days on Mars: you are the last one left on a remote base, one day counter, one problem at a time. This story is fiction. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "100 days on mars",
+   "alone on mars",
+   "mars survival story",
+   "animated story",
+   "space survival story",
+   "what would you do",
+   "storytime animated",
+   "sci fi story",
+   "mars base",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 22,
+   "t": 0.6,
+   "text": "WHO IS CALLING?",
+   "scene": {
+    "elements": [
+     {
+      "mode": "night",
+      "type": "mars_sky"
+     },
+     {
+      "seed": 6,
+      "type": "stars"
+     },
+     {
+      "x": 1600,
+      "y": 170,
+      "type": "earth_dot"
+     },
+     {
+      "top": 560,
+      "color": "#6a3a28",
+      "type": "hills"
+     },
+     {
+      "top": 600,
+      "seed": 8,
+      "night": 0.3,
+      "color": "#c8683e",
+      "type": "mars_ground"
+     },
+     {
+      "x": 1560,
+      "y": 640,
+      "scale": 0.5,
+      "lit": true,
+      "night": 0.25,
+      "type": "dome"
+     },
+     {
+      "x": 1560,
+      "y": 1040,
+      "scale": 1.05,
+      "wave": true,
+      "type": "radio_set"
+     },
+     {
+      "x": 1000,
+      "y": 1500,
+      "scale": 2.8,
+      "tunic": "#ece8e0",
+      "belt": "#3f6fa0",
+      "legs": "#d8dcde",
+      "hat": "astro",
+      "suit": true,
+      "capColor": "#3f6fa0",
+      "hair": "#4a3324",
+      "shock": true,
+      "facing": "right",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.1
+   }
+  }
+ },
+ "summary": "Fiction. You stay alone on Harbor Base for 100 days until the next crew lands. Day 1 the oxygen machine fails; you fix it. Day 31 at 2:14 AM a woman calls on the radio: Dana Ward, pilot of the Kestrel, crashed 60 km north. Earth says nobody else is on Mars and low oxygen can confuse the brain. A dust storm breaks the big antenna (text only). Day 52 she has three days of air; you drive out against orders, find a parachute and the capsule; she is alive. Twist: her company called the test flight uncrewed and hid the crash. Air for one: rest, Kestrel's purple grow lamps revive the greenhouse, a leak on day 81. Day 100 the commander expects one confused astronaut and finds two.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Day one. The oxygen alarm won't *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "alarm": true,
+        "type": "hab_in"
+       },
+       {
+        "x": 1100,
+        "y": 1330,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        560
+       ],
+       "shake": 3
+      },
+      "label": "DAY 1"
+     }
+    },
+    {
+     "text": "You're on Mars. And you are completely *alone*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 7,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 668.0,
+        "y": 920,
+        "scale": 0.6400000000000001,
+        "n": 3,
+        "night": 0,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 1180,
+        "y": 900,
+        "scale": 0.8,
+        "night": 0,
+        "lit": false,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 520,
+        "y": 1000,
+        "scale": 0.9,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        900,
+        760
+       ]
+      },
+      "overlay": "ALONE.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "Yesterday, your three crewmates climbed into their ship and flew home. You stayed behind. On *purpose*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 11,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1240,
+        "y": 880,
+        "scale": 0.7,
+        "flame": true,
+        "name": "ARES 4",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 880,
+          "to": 150,
+          "t0": 0.1,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "lander"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "DAY 0"
+     }
+    },
+    {
+     "text": "Somebody has to keep the base running until the next crew lands. In one hundred *days*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 3,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 460.0,
+        "y": 920,
+        "scale": 0.8,
+        "n": 3,
+        "night": 0,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 1100,
+        "y": 900,
+        "scale": 1.0,
+        "night": 0,
+        "lit": false,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 420,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "item": "wrench",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "overlay": "100 DAYS.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "You're the first person ever to live alone on another *planet*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 840,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 21,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "scale": 0.35,
+        "type": "dome"
+       },
+       {
+        "x": 640,
+        "y": 1000,
+        "scale": 1.7,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.18,
+        1.0
+       ],
+       "focus": [
+        900,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Earth calls it an experiment. You call it the best job in the solar *system*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 25,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 184.0,
+        "y": 920,
+        "scale": 0.7200000000000001,
+        "n": 3,
+        "night": 0,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 760,
+        "y": 900,
+        "scale": 0.9,
+        "night": 0,
+        "lit": false,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 1480,
+        "y": 1000,
+        "scale": 0.7,
+        "type": "rover"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And on the very first morning, the air is running *out*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a1a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 62,
+        "label": "OXYGEN",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 62,
+          "to": 38,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your oxygen machine, the one thing that keeps you alive, has gone *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "screensX": 1400,
+        "type": "hab_in"
+       },
+       {
+        "x": 620,
+        "y": 900,
+        "scale": 1.3,
+        "broken": true,
+        "type": "oxy_machine"
+       },
+       {
+        "x": 1060,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        760,
+        620
+       ]
+      },
+      "tint": [
+       "#300",
+       0.18
+      ]
+     }
+    },
+    {
+     "text": "Outside, the air is almost all carbon dioxide. And it's far too thin to *breathe*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 780,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 5,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1330,
+        "scale": 2.7,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "stand",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "overlay": "CO₂",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "So you open the panel, and you get to *work*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "screensX": 1450,
+        "type": "hab_in"
+       },
+       {
+        "x": 760,
+        "y": 900,
+        "scale": 1.3,
+        "broken": true,
+        "type": "oxy_machine"
+       },
+       {
+        "x": 1080,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "pose": "crouch",
+        "item": "wrench",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        880,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "It splits water into hydrogen and oxygen. Somewhere inside, a wire has burned *through*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3e46",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1220,
+        "scale": 2.6,
+        "broken": true,
+        "type": "oxy_machine"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1100,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Four hours later, your hands are shaking. Then the alarm goes *quiet*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "screensX": 1450,
+        "type": "hab_in"
+       },
+       {
+        "x": 760,
+        "y": 900,
+        "scale": 1.3,
+        "type": "oxy_machine"
+       },
+       {
+        "x": 1120,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "pose": "sit",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      },
+      "overlay": "O₂ OK",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "You breathe. And you start to *count*.",
+     "scene": {
+      "elements": [
+       {
+        "tally": 1,
+        "tallyX": 300,
+        "type": "hab_in"
+       },
+       {
+        "x": 560,
+        "y": 1330,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        400,
+        300
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day nine. You talk to Earth every single evening. But every message takes minutes to get there, and minutes more to come *back*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HARBOR BASE → EARTH",
+        "lines": [
+         "Day 9. All systems OK.",
+         "Oxygen: normal.",
+         "Sending...",
+         "",
+         {
+          "t": "Reply in ~40 minutes",
+          "red": true
+         }
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 9"
+     }
+    },
+    {
+     "text": "So you get used to talking to *nobody*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 560,
+        "y": 990,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "item": "tablet",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        600,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "You play music. You talk to the plants. You even give the rover a name. You call it *Biscuit*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 27,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.1,
+        "type": "rover"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "point",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "BISCUIT.",
+      "overlayAt": 0.75
+     }
+    },
+    {
+     "text": "A day here is about forty minutes longer than a day at home. You sleep in the extra *time*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 700,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 1740,
+        "y": 650,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.2
+       ],
+       "focus": [
+        1500,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "And every evening, you watch the sun go down. On Mars, the sunset is *blue*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "sunX": 1300,
+        "type": "mars_sky"
+       },
+       {
+        "top": 840,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 9,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 420,
+        "y": 900,
+        "scale": 0.5,
+        "lit": true,
+        "night": 0.15,
+        "type": "dome"
+       },
+       {
+        "x": 860,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1200,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day twenty-three. The greenhouse lights *flicker*.",
+     "scene": {
+      "elements": [
+       {
+        "health": 0.9,
+        "loop": {
+         "flicker": true
+        },
+        "type": "greenhouse_in"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 23"
+     }
+    },
+    {
+     "text": "Then they go out completely. And over the next three days, half of your plants *die*.",
+     "scene": {
+      "elements": [
+       {
+        "health": 0.25,
+        "lights": false,
+        "seed": 3,
+        "type": "greenhouse_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You fix what you can. You save the potatoes. You lose the *tomatoes*.",
+     "scene": {
+      "elements": [
+       {
+        "health": 0.6,
+        "seed": 5,
+        "type": "greenhouse_in"
+       },
+       {
+        "x": 1200,
+        "y": 1040,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "wrench",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Potatoes for breakfast. Potatoes for lunch. Potatoes for *dinner*.",
+     "scene": {
+      "elements": [
+       {
+        "screensX": 1350,
+        "windowX": 420,
+        "type": "hab_in"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "item": "bowl",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        860,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, you cross out day thirty on the wall, and you feel almost *proud*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "tally": 30,
+        "tallyX": 120,
+        "screens": false,
+        "windowX": 1500,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        700,
+        380
+       ]
+      }
+     }
+    },
+    {
+     "text": "You sleep well that night. For the last time in a very long *time*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 700,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 1740,
+        "y": 650,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.12
+       ],
+       "focus": [
+        1500,
+        640
+       ]
+      },
+      "tint": [
+       "#000",
+       0.15
+      ]
+     }
+    },
+    {
+     "text": "Day thirty-one. Two fourteen in the *morning*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "top": 820,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 13,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 320.0,
+        "y": 920,
+        "scale": 0.8,
+        "n": 3,
+        "night": 0.5,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.0,
+        "night": 0.5,
+        "lit": false,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "type": "earth_dot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "DAY 31 · 2:14 AM"
+     }
+    },
+    {
+     "text": "You wake up because the radio is making a *sound*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 500,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 1620,
+        "y": 720,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        1500,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "Static. Then a *voice*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.16
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Hello? Is anybody at Harbor *Base*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.16,
+        1.24
+       ],
+       "focus": [
+        800,
+        700
+       ]
+      },
+      "overlay": "“HELLO?”",
+      "overlayAt": 0.1
+     }
+    },
+    {
+     "text": "Is anybody there? Please. Please *answer*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 15,
+        "type": "stars"
+       },
+       {
+        "top": 820,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 15,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 448.0,
+        "y": 920,
+        "scale": 0.6400000000000001,
+        "n": 3,
+        "night": 0.5,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.8,
+        "night": 0.5,
+        "lit": true,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 1250,
+        "y": 190,
+        "type": "earth_dot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      },
+      "overlay": "“PLEASE ANSWER.”",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "It's a woman's voice. Weak. Tired. And very, very *real*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.8,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "But there are exactly zero other people on *Mars*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 17,
+        "type": "stars"
+       },
+       {
+        "x": 1150,
+        "y": 170,
+        "label": "EARTH",
+        "type": "earth_dot"
+       },
+       {
+        "top": 860,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 900,
+        "seed": 17,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 910,
+        "scale": 0.3,
+        "lit": true,
+        "night": 0.5,
+        "type": "dome"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        860
+       ]
+      },
+      "overlay": "0 OTHER PEOPLE.",
+      "overlayAt": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "So who is *calling*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 1580,
+        "y": 1270,
+        "scale": 2.5,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1200,
+        600
+       ]
+      },
+      "overlay": "WHO IS CALLING?",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "Who is this? you whisper. The voice coughs. Then it *answers*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 1580,
+        "y": 1250,
+        "scale": 2.4,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "radio",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1200,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "My name is Dana Ward. I'm the pilot of the Kestrel. We crashed. Sixty kilometers north of *you*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "labels": [
+         {
+          "t": "HARBOR BASE",
+          "x": -420,
+          "y": 340
+         },
+         {
+          "t": "KESTREL?",
+          "x": 380,
+          "y": -320,
+          "color": "#ff6a5a"
+         },
+         {
+          "t": "60 KM",
+          "x": 40,
+          "y": 80,
+          "color": "#f5c842"
+         }
+        ],
+        "route": 1,
+        "type": "mars_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You've never heard of a ship called Kestrel. Nobody *has*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "SEARCH: SHIPS ON MARS",
+        "lines": [
+         "ARES 4 ...... home",
+         "HOPE 2 ...... on the way",
+         "",
+         {
+          "t": "KESTREL ..... NO RECORD",
+          "red": true
+         }
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you write to Earth, and you wait for the *answer*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 520,
+        "y": 990,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "item": "tablet",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        600,
+        600
+       ]
+      },
+      "label": "3:02 AM"
+     }
+    },
+    {
+     "text": "You stare at the screen for forty minutes. Then the answer *arrives*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "screensX": 960,
+        "window": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1330,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "stand",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        440
+       ]
+      },
+      "label": "3:42 AM"
+     }
+    },
+    {
+     "text": "There is no Kestrel. There is nobody else on Mars. Please *rest*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "MISSION CONTROL",
+        "lines": [
+         "There is no Kestrel.",
+         "There is nobody else on Mars.",
+         "Please rest."
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And then one more line. On day one, your oxygen was low. And low oxygen can confuse the *brain*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a1416",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "MISSION CONTROL",
+        "lines": [
+         "There is no Kestrel.",
+         "There is nobody else on Mars.",
+         "Please rest.",
+         {
+          "t": "Day 1: your oxygen was low.",
+          "red": true
+         },
+         {
+          "t": "Low oxygen can confuse the brain.",
+          "red": true
+         }
+        ],
+        "size": 54,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.35
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "You read it three times. And for the first time, you're *afraid* of yourself.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.8,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "tint": [
+       "#000",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "You check your own numbers. Day one was bad. Maybe bad enough to break *something*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a1d24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 38,
+        "label": "DAY 1",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 38,
+          "to": 38,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Because they could be right. What if she's only in your *head*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 600,
+        "type": "hab_in"
+       },
+       {
+        "x": 1500,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You switch the radio off. You lie in the dark. You don't *sleep*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "dark": true,
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 700,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 1740,
+        "y": 650,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.2
+       ],
+       "focus": [
+        1500,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "The next night, at two fourteen exactly, she calls *again*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "label": "DAY 32 · 2:14 AM"
+     }
+    },
+    {
+     "text": "She says her name again and again, like she's scared you'll *forget* it.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 1600,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "“DANA. DANA WARD.”",
+      "overlayAt": 0.25
+     }
+    },
+    {
+     "text": "She tells you about her home in Arizona. Her dog. Her little brother, who thinks she's on a training trip in *Texas*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "screensX": 1350,
+        "windowX": 420,
+        "type": "hab_in"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "scale": 0.9,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You record every word, and you send the recordings to *Earth*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "UPLOAD",
+        "lines": [
+         "dana_day32.wav",
+         "dana_day33.wav",
+         "dana_day34.wav",
+         "Sending..."
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Earth writes back. We hear nothing but *static*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "screensX": 960,
+        "window": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1330,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        440
+       ]
+      },
+      "overlay": "“ONLY STATIC.”",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Day forty-four. The sky turns dark *orange*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "storm",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 19,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 460.0,
+        "y": 920,
+        "scale": 0.8,
+        "n": 3,
+        "night": 0,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 1100,
+        "y": 900,
+        "scale": 1.0,
+        "night": 0,
+        "lit": false,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "density": 0.35,
+        "seed": 19,
+        "type": "dust_storm"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 44"
+     }
+    },
+    {
+     "text": "Then the dust storm *hits*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "storm",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 19,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 460.0,
+        "y": 920,
+        "scale": 0.8,
+        "n": 3,
+        "night": 0,
+        "dust": 0.4,
+        "type": "solar_array"
+       },
+       {
+        "x": 1100,
+        "y": 900,
+        "scale": 1.0,
+        "night": 0,
+        "lit": false,
+        "dust": 0.4,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "density": 1,
+        "seed": 19,
+        "type": "dust_storm"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.14
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "It swallows the sun. And your solar panels start to *starve*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "storm",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 23,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "scale": 1.4,
+        "n": 4,
+        "dust": 0.8,
+        "type": "solar_array"
+       },
+       {
+        "density": 0.9,
+        "seed": 4,
+        "type": "dust_storm"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Without the sun, the base gets colder every day. You sleep in your jacket, under every blanket you can *find*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 700,
+        "stormy": true,
+        "type": "hab_in"
+       },
+       {
+        "x": 1740,
+        "y": 650,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "item": "blanket",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.2
+       ],
+       "focus": [
+        1400,
+        640
+       ]
+      },
+      "tint": [
+       "#0a1a30",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "The power drops. The heat drops. And the big antenna snaps in the *wind*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "storm",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 29,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": -132.0,
+        "y": 920,
+        "scale": 1.04,
+        "n": 3,
+        "night": 0,
+        "dust": 0.6,
+        "type": "solar_array"
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "scale": 1.3,
+        "night": 0,
+        "lit": false,
+        "dust": 0.6,
+        "dishBroken": true,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "density": 0.8,
+        "seed": 29,
+        "type": "dust_storm"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1150,
+        560
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Now you can only send short lines of text. No pictures. No *sound*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "LINK STATUS",
+        "lines": [
+         {
+          "t": "MAIN ANTENNA: OFFLINE",
+          "red": true
+         },
+         "Backup link: text only",
+         "Pictures: NO",
+         "Sound: NO"
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You go outside, and you brush the dust off the panels. Again. And again. And *again*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "storm",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 31,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1060,
+        "y": 980,
+        "scale": 1.3,
+        "n": 3,
+        "dust": 0.5,
+        "type": "solar_array"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "dig",
+        "item": "brush",
+        "type": "person"
+       },
+       {
+        "density": 0.75,
+        "seed": 8,
+        "type": "dust_storm"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And every night, Dana's voice gets a little *weaker*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#000",
+        "opacity": 0.35,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.3
+       ],
+       "focus": [
+        800,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "On day fifty-two, she says something *new*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "stormy": true,
+        "type": "hab_in"
+       },
+       {
+        "x": 600,
+        "y": 900,
+        "scale": 1.1,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "pose": "sit",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      },
+      "label": "DAY 52"
+     }
+    },
+    {
+     "text": "I have three days of air left. Please. I know you're *there*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.2
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "overlay": "3 DAYS OF AIR.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "Earth sends you an order. Do not leave the base. Stay *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "MISSION CONTROL",
+        "lines": [
+         {
+          "t": "DO NOT LEAVE THE BASE.",
+          "red": true
+         },
+         {
+          "t": "STAY INSIDE.",
+          "red": true
+         },
+         "This is an order."
+        ],
+        "size": 64,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you drive out there and find nothing, you could die out there. *Alone*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "route": 0.5,
+        "animProps": [
+         "route"
+        ],
+        "anim": [
+         {
+          "prop": "route",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "labels": [
+         {
+          "t": "60 KM",
+          "x": 40,
+          "y": 80,
+          "color": "#f5c842"
+         },
+         {
+          "t": "NOTHING?",
+          "x": 380,
+          "y": -320,
+          "color": "#ff6a5a"
+         }
+        ],
+        "type": "mars_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look at the rover. You look at the *radio*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 37,
+        "type": "stars"
+       },
+       {
+        "top": 820,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 37,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 774.0,
+        "y": 920,
+        "scale": 0.7200000000000001,
+        "n": 3,
+        "night": 0.5,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "scale": 0.9,
+        "night": 0.5,
+        "lit": true,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 520,
+        "y": 1010,
+        "scale": 0.9,
+        "night": 0.5,
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        700,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "You leave one message for Earth. Gone to get Dana. Back in two *days*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HARBOR BASE → EARTH",
+        "lines": [
+         "Gone to get Dana.",
+         "Back in two days."
+        ],
+        "size": 72,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then you put on your *suit*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "animProps": [
+         "open"
+        ],
+        "anim": [
+         {
+          "prop": "open",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.35,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "light": "green",
+        "type": "airlock_in"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.4,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "The rover rolls out into the *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 41,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 160,
+        "label": "EARTH",
+        "type": "earth_dot"
+       },
+       {
+        "top": 820,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 41,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "moving": true,
+        "lights": true,
+        "night": 0.4,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "DAY 52 · 11:40 PM"
+     }
+    },
+    {
+     "text": "Sixty kilometers. On Earth, that's under an hour on the highway. Here, it's a whole night of rocks and *craters*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 43,
+        "type": "stars"
+       },
+       {
+        "top": 720,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 43,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.35,
+        "moving": true,
+        "lights": true,
+        "night": 0.4,
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.25,
+        1.25
+       ],
+       "pan": [
+        [
+         200,
+         0
+        ],
+        [
+         -200,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "Outside, it's colder than any winter on *Earth*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 44,
+        "type": "stars"
+       },
+       {
+        "top": 840,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 44,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 0.8,
+        "lights": true,
+        "moving": true,
+        "night": 0.4,
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "tint": [
+       "#0a2040",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "You drive slowly. One broken wheel out here, and nobody is coming to *help*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 45,
+        "type": "stars"
+       },
+       {
+        "top": 860,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 900,
+        "seed": 45,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1140,
+        "scale": 1.8,
+        "moving": true,
+        "lights": true,
+        "night": 0.4,
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        600,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every hour, you call her name on the *radio*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 47,
+        "type": "stars"
+       },
+       {
+        "top": 660,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 700,
+        "seed": 47,
+        "night": 0.5,
+        "tracks": 1000,
+        "type": "mars_ground"
+       },
+       {
+        "hud": "CH 4 · CALLING",
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    },
+    {
+     "text": "Dana? Dana, can you hear *me*?",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 49,
+        "type": "stars"
+       },
+       {
+        "top": 680,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 720,
+        "seed": 49,
+        "night": 0.5,
+        "tracks": 900,
+        "type": "mars_ground"
+       },
+       {
+        "hud": "CH 4 · NO SIGNAL",
+        "hudRed": true,
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.1
+       ]
+      },
+      "overlay": "“DANA?”",
+      "overlayAt": 0.1
+     }
+    },
+    {
+     "text": "Nothing. Just static. You start to talk to yourself, just to hear one voice that you know is *real*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 52,
+        "type": "stars"
+       },
+       {
+        "top": 650,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 690,
+        "seed": 52,
+        "night": 0.5,
+        "tracks": 960,
+        "type": "mars_ground"
+       },
+       {
+        "hud": "CH 4 · NO SIGNAL",
+        "hudRed": true,
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "The sun comes up. And the empty desert goes on and *on*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "sunX": 500,
+        "type": "mars_sky"
+       },
+       {
+        "top": 840,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 53,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 0.7,
+        "moving": true,
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Morning. You reach the exact spot she gave you. And there's *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 55,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1500,
+        "y": 990,
+        "scale": 0.6,
+        "type": "rover"
+       },
+       {
+        "x": 860,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "60 KM NORTH",
+      "overlay": "NOTHING.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "No ship. No tracks. No Dana. Just red rock in every *direction*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 800,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 57,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 990,
+        "scale": 0.6,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.3
+       ],
+       "pan": [
+        [
+         -220,
+         0
+        ],
+        [
+         220,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "And a cold thought creeps into your helmet. Earth was right. You drove all this way for a *ghost*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 780,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 59,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1330,
+        "scale": 2.7,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "stand",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "You sit down in the red dust, and for a long minute, you don't *move*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 60,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1450,
+        "y": 990,
+        "scale": 0.6,
+        "type": "rover"
+       },
+       {
+        "x": 760,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        800,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "You turn back toward the rover. And then, out of the corner of your eye, something *flashes*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 61,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 520,
+        "y": 1000,
+        "scale": 0.8,
+        "type": "rover"
+       },
+       {
+        "x": 1060,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1650,
+        "y": 860,
+        "color": "#ff8a3a",
+        "speed": 10,
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1300,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "Orange. Bright orange. Half buried in the *sand*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 700,
+        "seed": 63,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "w": 1300,
+        "type": "parachute"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "A *parachute*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 780,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 65,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "w": 700,
+        "type": "parachute"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "crouch",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "A PARACHUTE.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "You follow the lines over the next *hill*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 860,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 900,
+        "seed": 67,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "And there it is. A small white capsule, lying on its side in the *dust*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 69,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "scale": 1.3,
+        "smoke": false,
+        "type": "capsule"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "The name on the side says *Kestrel*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 780,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 71,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1150,
+        "y": 1010,
+        "scale": 1.9,
+        "chute": false,
+        "type": "capsule"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      },
+      "overlay": "KESTREL.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "There's a dent in the side as big as a car door. The heat shield is cracked in *half*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 800,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 72,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1150,
+        "y": 1010,
+        "scale": 1.8,
+        "chute": false,
+        "smoke": true,
+        "type": "capsule"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        900,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You bang on the hatch. No *answer*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 73,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1150,
+        "y": 990,
+        "scale": 1.3,
+        "chute": false,
+        "type": "capsule"
+       },
+       {
+        "x": 620,
+        "y": 1000,
+        "scale": 1.4,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        760
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "You pull it open. And in the dark, something *moves*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#0e1014",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1380,
+        "scale": 2.8,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "stand",
+        "eyesClosed": true,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0.2,
+          "to": 1,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "hud": "LIGHT ON",
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "She's thin. Her oxygen tank reads almost zero. But she's *alive*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 75,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 1450,
+        "y": 990,
+        "scale": 1.1,
+        "chute": false,
+        "hatch": true,
+        "type": "capsule"
+       },
+       {
+        "x": 720,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#e8763a",
+        "belt": "#1f4a7a",
+        "legs": "#d9d2c4",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#1f4a7a",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "packColor": "#c9ced2",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 1050,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "pose": "kneel",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        880,
+        860
+       ]
+      },
+      "overlay": "ALIVE.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "She looks at you like you're the ghost. You came, she *whispers*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 740,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 780,
+        "seed": 77,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1330,
+        "scale": 2.7,
+        "tunic": "#e8763a",
+        "belt": "#1f4a7a",
+        "legs": "#d9d2c4",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#1f4a7a",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "packColor": "#c9ced2",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You give her your spare oxygen. She breathes like she's been holding her breath for three *weeks*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 78,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 860,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#e8763a",
+        "belt": "#1f4a7a",
+        "legs": "#d9d2c4",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#1f4a7a",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "packColor": "#c9ced2",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "facing": "left",
+        "pose": "hold",
+        "item": "tablet",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the drive home, she tells you the *truth*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 840,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 79,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "moving": true,
+        "lights": true,
+        "night": 0.15,
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Kestrel was a private test flight. Her company told the whole world the ship was *empty*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HALCYON SPACE · NEWS",
+        "lines": [
+         "Kestrel test flight:",
+         "launch success.",
+         {
+          "t": "Crew on board: NONE",
+          "red": true
+         }
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "If it worked, they'd say: surprise, a person flew to Mars. If it failed, nobody would ever *know*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "top": 880,
+        "color": "#7f9a5c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.75,
+        "flame": true,
+        "name": "KESTREL",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 900,
+          "to": 300,
+          "t0": 0.2,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "lander"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "EARTH · LAUNCH DAY"
+     }
+    },
+    {
+     "text": "Dana was supposed to be their big *surprise*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 780,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 80,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1330,
+        "scale": 2.7,
+        "tunic": "#e8763a",
+        "belt": "#1f4a7a",
+        "legs": "#d9d2c4",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#1f4a7a",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "packColor": "#c9ced2",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "It failed. And they never told *anyone*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 81,
+        "type": "stars"
+       },
+       {
+        "top": 820,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 81,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 990,
+        "scale": 1.2,
+        "smoke": true,
+        "night": 0.5,
+        "type": "capsule"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "Officially, I don't exist, she *says*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.8,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You get her back to the base. But one number on the screen makes your stomach *drop*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 560,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        560,
+        440
+       ]
+      }
+     }
+    },
+    {
+     "text": "The oxygen machine was built for *one*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3e46",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1100,
+        "scale": 2.1,
+        "type": "oxy_machine"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "overlay": "BUILT FOR ONE.",
+      "overlayAt": 0.3,
+      "tint": [
+       "#300",
+       0.15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Day fifty-four. Two people. Air for *one*.",
+     "scene": {
+      "elements": [
+       {
+        "screensX": 1300,
+        "windowX": 420,
+        "type": "hab_in"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 54"
+     }
+    },
+    {
+     "text": "Earth's numbers say the air runs out before day one *hundred*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "OXYGEN FORECAST",
+        "lines": [
+         "Crew: 2",
+         "Machine: built for 1",
+         {
+          "t": "Runs out: before Day 100",
+          "red": true
+         }
+        ],
+        "size": 58,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you make rules. Move slowly. Talk quietly. Sleep as much as you *can*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 500,
+        "sky": "night",
+        "type": "hab_in"
+       },
+       {
+        "x": 1740,
+        "y": 650,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "sit",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.16
+       ],
+       "focus": [
+        1400,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "A body at rest uses less *air*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a1a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 41,
+        "label": "OXYGEN",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 41,
+          "to": 44,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You play cards. You whisper jokes. Dana wins every single *game*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "screensX": 1400,
+        "windowX": 420,
+        "type": "hab_in"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "sit",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "You write to Earth. She is real. She is here. Her name is Dana *Ward*.",
+     "scene": {
+      "elements": [
+       {
+        "screensX": 960,
+        "window": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "item": "tablet",
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        620
+       ]
+      },
+      "overlay": "SHE IS REAL.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Earth answers. Please complete your medical *checklist*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "MISSION CONTROL",
+        "lines": [
+         "Please complete your",
+         {
+          "t": "medical checklist.",
+          "red": true
+         },
+         "Daily. Thank you."
+        ],
+        "size": 66,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Dana laughs for the first time. So I'm still a ghost, she *says*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.8,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day sixty-one. The greenhouse is still half dead. And Dana has an *idea*.",
+     "scene": {
+      "elements": [
+       {
+        "health": 0.35,
+        "lights": false,
+        "seed": 9,
+        "type": "greenhouse_in"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "point",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 61"
+     }
+    },
+    {
+     "text": "Kestrel carried grow lamps. Bright purple ones, built to test plants on *Mars*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 83,
+        "night": 0,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 990,
+        "scale": 1.3,
+        "chute": false,
+        "hatch": true,
+        "type": "capsule"
+       },
+       {
+        "x": 830,
+        "y": 760,
+        "color": "#d98aff",
+        "speed": 4,
+        "type": "beacon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you drive all the way back to the capsule, and you take every last *one*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "day",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 840,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 85,
+        "night": 0,
+        "tracks": 1300,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "moving": true,
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1200,
+          "to": 760,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rover"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "One week later, the greenhouse is *green* again.",
+     "scene": {
+      "elements": [
+       {
+        "health": 1,
+        "purple": true,
+        "seed": 11,
+        "type": "greenhouse_in"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1260,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "DAY 68"
+     }
+    },
+    {
+     "text": "Dana names the biggest potato Earth. Because Earth doesn't believe in her *either*.",
+     "scene": {
+      "elements": [
+       {
+        "health": 1,
+        "purple": true,
+        "seed": 12,
+        "type": "greenhouse_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.7,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "smile": true,
+        "item": "bowl",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "And more plants make more oxygen. Not a lot. But *enough*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a1a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 40,
+        "label": "OXYGEN",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 40,
+          "to": 55,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day eighty-one. A hissing sound wakes you *up*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "alarm": true,
+        "sky": "night",
+        "bunk": true,
+        "bunkX": 1380,
+        "screens": false,
+        "windowX": 600,
+        "type": "hab_in"
+       },
+       {
+        "x": 1620,
+        "y": 720,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        1500,
+        620
+       ]
+      },
+      "label": "DAY 81"
+     }
+    },
+    {
+     "text": "Somewhere in the wall, there's a tiny hole. And the air is *leaking* out.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 87,
+        "type": "stars"
+       },
+       {
+        "top": 820,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 87,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "night": 0.5,
+        "lit": true,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": true,
+        "type": "dome"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.5
+       ],
+       "focus": [
+        1150,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You can't find it. The alarm screams. The gauge *falls*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a1a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 52,
+        "label": "OXYGEN",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 52,
+          "to": 21,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Dana tears a page out of a notebook, and holds it up near the wall. It bends toward the *hole*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "alarm": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x0": 1100,
+        "y0": 520,
+        "w": 60,
+        "h": 90,
+        "color": "#f4f0e6",
+        "rot": 0,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 0,
+          "to": 40,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x": 1300,
+        "y": 990,
+        "scale": 1.35,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1150,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You slap a patch over it. And the hissing *stops*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 980,
+        "y": 990,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "item": "patch",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1340,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You both sit on the floor, laughing and shaking at the same *time*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "sit",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day ninety-nine. Neither of you can *sleep*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "sky": "night",
+        "tally": 99,
+        "tallyX": 120,
+        "screens": false,
+        "windowX": 1500,
+        "type": "hab_in"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1160,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 99"
+     }
+    },
+    {
+     "text": "At two fourteen, out of habit, Dana picks up the radio. Hello? Is anybody *there*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "wave": true,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 1580,
+        "y": 1270,
+        "scale": 2.5,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "pose": "hold",
+        "item": "radio",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1200,
+        640
+       ]
+      },
+      "label": "2:14 AM"
+     }
+    },
+    {
+     "text": "Day one hundred. The day you've been counting toward since the *alarm*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 89,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 384.0,
+        "y": 920,
+        "scale": 0.7200000000000001,
+        "n": 3,
+        "night": 0.15,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.9,
+        "night": 0.15,
+        "lit": true,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "DAY 100",
+      "overlay": "DAY 100.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "A bright light falls out of the *sky*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "top": 820,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 91,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 152.0,
+        "y": 920,
+        "scale": 0.5599999999999999,
+        "n": 3,
+        "night": 0.15,
+        "dust": 0,
+        "type": "solar_array"
+       },
+       {
+        "x": 600,
+        "y": 900,
+        "scale": 0.7,
+        "night": 0.15,
+        "lit": true,
+        "dust": 0,
+        "dishBroken": false,
+        "breach": false,
+        "type": "dome"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "scale": 0.7,
+        "flame": true,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 150,
+          "to": 900,
+          "t0": 0,
+          "t1": 0.9,
+          "ease": "out"
+         }
+        ],
+        "type": "lander"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The new crew walks in. Their commander is ready to find one tired, confused *astronaut*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0.9,
+        "light": "green",
+        "type": "airlock_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.4,
+        "tunic": "#f4f0e6",
+        "belt": "#a5423a",
+        "legs": "#c9ced2",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#a5423a",
+        "hair": "#d8c08a",
+        "longHair": true,
+        "skin": "#f1d9c6",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1150,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Instead, she finds *two*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "hab_in"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1020,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "smile": true,
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "x": 1560,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#f4f0e6",
+        "belt": "#a5423a",
+        "legs": "#c9ced2",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#a5423a",
+        "hair": "#d8c08a",
+        "longHair": true,
+        "skin": "#f1d9c6",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "TWO.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "The commander stares at Dana for a long time. Then she asks: Who is *that*?",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.8,
+        "tunic": "#f4f0e6",
+        "belt": "#a5423a",
+        "legs": "#c9ced2",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#a5423a",
+        "hair": "#d8c08a",
+        "longHair": true,
+        "skin": "#f1d9c6",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Dana smiles. Tell my company I'm a little *late*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "screens": false,
+        "type": "hab_in"
+       },
+       {
+        "x": 960,
+        "y": 1310,
+        "scale": 2.8,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, Earth finally gets a picture. Two people. One base. And a greenhouse full of purple *light*.",
+     "scene": {
+      "elements": [
+       {
+        "health": 1,
+        "purple": true,
+        "seed": 13,
+        "type": "greenhouse_in"
+       },
+       {
+        "x": 800,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#f5c842",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#1f4a7a",
+        "belt": "#e8763a",
+        "legs": "#2a2a30",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "smile": true,
+        "facing": "left",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day one hundred and one. Dana makes her first call home. And this time, Earth *answers*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "KESTREL · DANA WARD",
+        "lines": [
+         "Calling home...",
+         "",
+         {
+          "t": "CONNECTED.",
+          "red": false
+         }
+        ],
+        "size": 80,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "DAY 101"
+     }
+    },
+    {
+     "text": "And the woman who didn't exist becomes the first person ever rescued from *Mars*.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "dusk",
+        "sun": true,
+        "sunX": 1500,
+        "type": "mars_sky"
+       },
+       {
+        "top": 840,
+        "color": "#8a4a30",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 93,
+        "night": 0.15,
+        "type": "mars_ground"
+       },
+       {
+        "x": 480,
+        "y": 900,
+        "scale": 0.6,
+        "lit": true,
+        "night": 0.15,
+        "type": "dome"
+       },
+       {
+        "x": 1600,
+        "y": 900,
+        "scale": 0.5,
+        "night": 0.15,
+        "type": "lander"
+       },
+       {
+        "x": 860,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#ece8e0",
+        "belt": "#3f6fa0",
+        "legs": "#d8dcde",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#3f6fa0",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1060,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#e8763a",
+        "belt": "#1f4a7a",
+        "legs": "#d9d2c4",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#1f4a7a",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#c99a72",
+        "packColor": "#c9ced2",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "mode": "night",
+        "sun": true,
+        "type": "mars_sky"
+       },
+       {
+        "seed": 95,
+        "type": "stars"
+       },
+       {
+        "x": 1300,
+        "y": 200,
+        "label": "EARTH",
+        "type": "earth_dot"
+       },
+       {
+        "top": 860,
+        "color": "#4a2a22",
+        "type": "hills"
+       },
+       {
+        "top": 900,
+        "seed": 95,
+        "night": 0.5,
+        "type": "mars_ground"
+       },
+       {
+        "x": 960,
+        "y": 910,
+        "scale": 0.5,
+        "lit": true,
+        "night": 0.5,
+        "type": "dome"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
