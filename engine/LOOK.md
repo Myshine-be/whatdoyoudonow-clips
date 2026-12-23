@@ -1,0 +1,56 @@
+# LOOK v3 — keyword passes (no more bare, smooth, amateur 3D)
+
+Source: Mo's screen recording 23/12/2026 — prompting.atlas ("15 keywords, 15 AI agents": pirate cove, ramen street)
+and simualtions3d ("10 keywords": cottage by a waterfall). Their method: one base scene, then ONE agent per keyword
+adds ONE pass, each visibly better than the step before. We do the same in code.
+
+Turn it on per shot with `"look": true` (or an object with overrides, see below), or for a whole render with
+`WDYDN_LOOK=1` / `?look=1`. Off = old pipeline, byte-identical (checked 23/12).
+Code: `engine/render3d/look.js`, hooked into scene3d.html at the end of setup() and in renderAt().
+
+## The keyword list (all 40 seen in the videos) → status in our engine
+
+| Keyword | What it means | Status |
+|---|---|---|
+| Procedural Texture | noise grain on every surface, no image files | ✅ look.js (world-space fbm on all standard materials) |
+| Tile Color Variation | big soft colour patches so nothing is one flat colour | ✅ |
+| Ambient Occlusion | dark contact where things meet the ground | ✅ contact AO (height-based) — full SSAO: todo |
+| PBR Materials / Physically Based Rendering | roughness varies, light reflects the sky | ✅ sky IBL (PMREM) + roughness noise |
+| Soft Shadows / Shadow Mapping | sharp map, soft edges, tight frustum | ✅ 4096 map, radius 4, normalBias |
+| Water Shader | moving ripples, fresnel, sky reflection | ✅ animated normals on water materials |
+| Instanced Foliage | thousands of grass blades, one draw call, wind | ✅ 26k blades, wind sway (wilderness/prairie/farm/fort/bridge) |
+| Particle System | dust, fireflies, snow, embers, petals | ✅ dust (day/inside), fireflies (night grass), snow (alps/polar) — embers: todo near campfire |
+| Volumetric Light / god rays | light shafts | ✅ day/sunset/sunrise |
+| Bloom | bright things glow | ✅ HDR bloom (2 mip levels) |
+| Color Grading | movie colours: cool shadows, warm highlights | ✅ per time of day (GRADE table) |
+| Film Grain + Vignette | cinema texture, dark corners | ✅ |
+| Fur Shading | real strands on bears/wolves | ✅ strands grown on the body, move with the limbs |
+| Emissive Material / Emissive Lighting / Window Light | lit windows, lanterns, fire | ✅ existing MB windows/fire now glow via bloom — window point lights: todo |
+| Atmospheric Scattering | sky brighter around the sun, haze | ◐ fog + sky gradient — sun-glow sky shader: todo |
+| Blue Hour | deep blue dusk palette | ◐ `dusk`/`predawn` times + grade |
+| Displacement Mapping | real bumps in rock/cliffs/terrain | todo (vertex noise on rocks + hills) |
+| Texture Splatting | grass/dirt/rock blended on the ground by slope/height | todo |
+| Decal Projection | logos, stains, blood, scratches projected onto surfaces | todo |
+| Alpha Mask | leaf cards (palm/pine needles) instead of solid cones | todo |
+| Peeling Paint | worn paint revealing wood | todo (noise threshold in the surface pass) |
+| Interior Mapping | fake rooms behind windows | todo |
+| Caustics | light patterns under shallow water | todo |
+| Planar Reflection | mirror-like water/wet street | todo (wet street at night = rain shots) |
+| Rain Streaks | rain particles + streaks | todo |
+| Bioluminescence | glowing water | only if the story is true to it |
+| Wispy Vapor | steam/smoke ribbons (food, breath, chimneys) | todo |
+| Cloth Simulation | flags, curtains, coats moving | todo |
+| Secondary Action | small extra movement (tail, ears, breath) | todo |
+| Walk Cycle | proper stepping animation | ◐ exists, polish todo |
+| Tracking Shot | camera follows the subject | ◐ camera moves exist |
+| Procedural Modeling | buildings/objects built piece by piece in code | ✅ (how the engine works) |
+
+## Overrides
+`"look": {"grass": false, "fur": false, "rays": false, "particles": "snow"|"dust"|"fireflies"|"embers"|null,
+"bloom": 0.6, "grain": 0.03, "vignette": 0.3, "grassCount": 26000, "grassR": 13, "post": false}`
+
+## Rules
+- Every new 3D shot uses `"look": true` once Mo has approved the look (see handoff/LOOK_APPROVED.md when it exists).
+- Each todo keyword = one small task (one pass, before/after still, QC). Never mix several passes in one task.
+- Facts stay facts: a pass only changes how things look, never adds things that weren't there (no fireflies
+  or glowing water in a story where that would be wrong).

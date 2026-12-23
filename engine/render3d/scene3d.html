@@ -7,6 +7,7 @@
 // The Silent City — 3D beat renderer (low-poly). Driven by one "s3d" spec per beat; see engine/SCENES3D.md.
 // window.setup(spec) builds the beat's world, window.renderAt(t) renders local time t (s) and returns a JPEG data URL.
 import * as THREE from 'three';
+import {applyLook, lookRender} from './look.js';   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
 renderer.setSize(W, H); renderer.setPixelRatio(1);
@@ -1258,6 +1259,8 @@ window.setup = (s) => {
   histSetup(cast);
   sunL.target.position.copy(targetOf(spec.cam?.on)); sunL.position.copy(sunL.target.position.clone().add(A(T.sunPos).normalize().multiplyScalar(80)));
   setupCam(spec.cam);
+  window.__look = !!(spec.look ?? (Q.get('look') === '1'));
+  if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast);
   return true;
 };
 window.renderAt = (t, dur) => {
@@ -1275,7 +1278,7 @@ window.renderAt = (t, dur) => {
   for (const u of updaters) u(t);
   camFn(t, dur);
   if(window.boundsOnly)return window.overlaps();
-  renderer.render(scene, cam);
+  if (window.__look) lookRender(renderer, scene, cam, t); else renderer.render(scene, cam);
   return renderer.domElement.toDataURL('image/jpeg', 0.92);
 };
 window.ready = true;
