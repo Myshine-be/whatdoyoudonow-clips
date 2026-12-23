@@ -26,6 +26,7 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
   `"s3d"`, `tt_hook` + `tt2` per part, `yt=False` on repeated cliffhanger beats.
 - `"series": {"name": "TRUE STORY", "label": "<NAME · YEAR in caps>", "file": "True_Story_<NN>_<Slug>", "end": "A NEW TRUE STORY IS COMING",
   "end2": "SUBSCRIBE SO YOU DON'T MISS IT", "badge": "TRUE STORY"}`. Part 4: `"end_card": "FOLLOW FOR\\NTHE NEXT TRUE STORY"`.
+- Script structure: bible/STORY_LOOP.md (stakes, big question, head fake that is still true, re-hook).
 - Hook in the first 2 seconds of every part; part 4 ends with the true ending + one surprising real fact, then
   "Follow for the next true story."
 - New 3D sets/characters/animals are needed (e.g. wilderness, river, campfire, fort, grizzly bear, horse, castle, battlefield, cave):
