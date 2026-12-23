@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "reborn-as-nobody",
-  "next_n": 5,
+  "next_series": "could-you-survive",
+  "next_n": 6,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -48,6 +48,16 @@
       "file": "Story_004_The_Voice_on_Mars",
       "scheduled": "2026-12-23 01:00 Europe/Brussels",
       "post_id": 479790511
+    },
+    {
+      "n": 5,
+      "series": "reborn-as-nobody",
+      "slug": "005-the-viking-compass",
+      "title": "The Viking Compass",
+      "premise": "Drown on a Norway boat tour, wake up around 870 as Kol, a thrall on Bjorn the Red's farm; magnetise a needle on a lodestone (compass); steersman Grim drifts south in fog and throws the bowl overboard; second needle leads to Iceland; Grim steals a fake needle and rows in circles; Kol freed (freedom ale), becomes Kol the Steersman; twist: grandson sails west — Vikings reach North America ~1000.",
+      "file": "Story_005_The_Viking_Compass",
+      "scheduled": "2026-12-24 01:00 Europe/Brussels",
+      "post_id": 481712123
     }
   ]
 }

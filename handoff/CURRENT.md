@@ -1,9 +1,8 @@
 # Current state (updated by every run — newest first)
 
 <!--story005-->
-## 2026-12-23 04:35 — nightly STORIES run (Claude): Story 005 "The Viking Compass" — IN PROGRESS
-- Done: story written (stories/005-the-viking-compass/make.py, 1,505 words, 116 beats), sources.md, new Viking assets in renderer.js (documented in SCENES.md), QC sheets checked, TTS done.
-- Left: build (`python3 engine/build_youtube.py stories/005-the-viking-compass/episode.json`), check frames + thumbnail, commit + push, schedule YouTube 24/12 01:00 Europe/Brussels (brand 8832947), state.json + log.
+## 2026-12-23 05:05 — nightly STORIES run (Claude): Story 005 "The Viking Compass" — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 24/12 01:00 (Metricool post 481712123). Next story: 006, series could-you-survive (real event, every fact WebSearch-checked).
 - Ready to post: —
 
 <!--/story005-->
