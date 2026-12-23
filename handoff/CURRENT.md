@@ -1,5 +1,12 @@
 # Current state (updated by every run — newest first)
 
+<!--story005-->
+## 2026-12-23 04:35 — nightly STORIES run (Claude): Story 005 "The Viking Compass" — IN PROGRESS
+- Done: story written (stories/005-the-viking-compass/make.py, 1,505 words, 116 beats), sources.md, new Viking assets in renderer.js (documented in SCENES.md), QC sheets checked, TTS done.
+- Left: build (`python3 engine/build_youtube.py stories/005-the-viking-compass/episode.json`), check frames + thumbnail, commit + push, schedule YouTube 24/12 01:00 Europe/Brussels (brand 8832947), state.json + log.
+- Ready to post: —
+
+<!--/story005-->
 <!--scout1222-->
 ## 2026-12-22 14:55 — daytime asset prep (Claude Scout): Ötzi review applied + True Story #3 William Marshal prepared — DONE
 - Ötzi (#2, tonight): ChatGPT review checked at iceman.it and applied in episodes/true02-otzi/research.md (RIGHT-handed, profession unknown, bowstring

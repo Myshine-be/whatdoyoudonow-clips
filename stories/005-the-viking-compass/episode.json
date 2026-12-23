@@ -1,0 +1,5755 @@
+{
+ "episode": 5,
+ "title": "The Viking Compass",
+ "series": {
+  "name": "REBORN AS NOBODY",
+  "label": "VIKING AGE · 870",
+  "file": "Story_005_The_Viking_Compass",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "REBORN AS NOBODY"
+ },
+ "youtube": {
+  "title": "I Woke Up as a Viking Slave. Then I Made a Compass | Reborn as Nobody",
+  "description": "You die on a boat tour in Norway, and wake up around the year 870 as Kol, a thrall (slave) on a Viking farm. Your master wants to sail west to Iceland, through fog that can last for days. Nobody on board has a compass. But you know how to make one: a needle, a magnetic stone and a bowl of water. An animated Viking story about being reborn as a nobody.\n\nWould YOU have told the Vikings about the compass? Tell me in the comments 👇\n\nReborn as Nobody: you die today and wake up as a nobody in another era, with everything you know now. The characters are fictional. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "reborn as nobody",
+   "viking story",
+   "vikings",
+   "viking slave",
+   "compass",
+   "iceland",
+   "animated story",
+   "what would you do",
+   "time travel story",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 27,
+   "t": 0.6,
+   "text": "I MADE A COMPASS",
+   "scene": {
+    "elements": [
+     {
+      "sky": "overcast",
+      "type": "sky"
+     },
+     {
+      "top": 560,
+      "color": "#4a6270",
+      "type": "sea"
+     },
+     {
+      "x": 1500,
+      "y": 700,
+      "scale": 0.4,
+      "crew": 4,
+      "type": "knarr"
+     },
+     {
+      "density": 0.45,
+      "type": "fog"
+     },
+     {
+      "x": 1420,
+      "y": 760,
+      "scale": 0.55,
+      "angle": 0,
+      "type": "compass_bowl"
+     },
+     {
+      "x": 700,
+      "y": 1500,
+      "scale": 2.8,
+      "tunic": "#7a6f5e",
+      "hair": "#4a3324",
+      "legs": "#4a3f34",
+      "belt": "#3a2a20",
+      "shock": true,
+      "facing": "right",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.1
+   }
+  }
+ },
+ "summary": "You drown on a boat tour in Norway and wake up around 870 as Kol, a thrall on Bjorn the Red's farm. Bjorn plans to sail west to newly settled Iceland; steersman Grim navigates by sun, stars and birds. Bjorn's son plays with a lodestone; you magnetise a needle, float it on a wood chip: a compass. Grim calls it magic; Bjorn tests it under the star that never moves and takes you both. Fog for days; your needle shows Grim drifting south; Grim throws the bowl overboard. You kept the stone, Sigrid gives a needle, Bjorn's cup; Bjorn steers west; storm; a raven leads to Iceland. Bjorn wants to keep you as his treasure; Grim steals needle and stone at knifepoint and rows off — but you gave him an unmagnetised needle; he rows in circles and washes back. Bjorn frees you (freedom ale), you become Kol the Steersman, marry Sigrid, teach only your family. Twist: you give the stone to your grandson: keep going west — around 1000 AD Vikings reach North America; maybe they had help.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "You just woke up as a Viking's slave. And you're the only person alive who knows how to make a *compass*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.48,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1560,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.18,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 1450,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "item": "axe",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 760,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "cup",
+        "pose": "hold",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ],
+       "shake": 1
+      },
+      "overlay": "THE ONLY ONE.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "One second ago, you were on a boat tour in Norway, leaning over the rail for the perfect *photo*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 720,
+        "water": "#4d7f9a",
+        "type": "fjord"
+       },
+       {
+        "x0": -300,
+        "y0": 820,
+        "w": 2520,
+        "h": 24,
+        "color": "#e8ecef",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 844,
+        "w": 2520,
+        "h": 400,
+        "color": "#f4f6f8",
+        "type": "rect"
+       },
+       {
+        "x0": -100,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 120,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 340,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 560,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 1000,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 1220,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 1440,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 1660,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": 1880,
+        "y0": 700,
+        "w": 12,
+        "h": 130,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 696,
+        "w": 2520,
+        "h": 14,
+        "color": "#c9ced2",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 980,
+        "scale": 1.3,
+        "tunic": "#e8763a",
+        "legs": "#2f3a52",
+        "hat": "beanie",
+        "capColor": "#2f6fa0",
+        "hair": "#4a3324",
+        "item": "phone",
+        "pose": "raise",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The boat rolls. Your foot slips. And the water is so cold it feels like *fire*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0f3346",
+        "type": "rect"
+       },
+       {
+        "y0": 0,
+        "h": 120,
+        "color": "#4d7f9a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 1.3,
+        "tunic": "#e8763a",
+        "legs": "#2f3a52",
+        "hat": "beanie",
+        "capColor": "#2f6fa0",
+        "hair": "#4a3324",
+        "pose": "scared",
+        "rot": -30,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 500,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x0": 900,
+        "y0": 0,
+        "w": 18,
+        "h": 18,
+        "rx": 9,
+        "color": "#a8cde0",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 600,
+          "to": 150,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 940,
+        "y0": 0,
+        "w": 18,
+        "h": 18,
+        "rx": 9,
+        "color": "#a8cde0",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 550,
+          "to": 90,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 980,
+        "y0": 0,
+        "w": 18,
+        "h": 18,
+        "rx": 9,
+        "color": "#a8cde0",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 500,
+          "to": 30,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1020,
+        "y0": 0,
+        "w": 18,
+        "h": 18,
+        "rx": 9,
+        "color": "#a8cde0",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 450,
+          "to": -30,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      },
+      "overlay": "COLD.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "Then… *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#000000",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.0
+       ]
+      },
+      "overlay": "NOTHING.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You wake up coughing. Smoke stings your eyes. You're lying on a dirt floor, next to a *fire*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.35,
+        "shields": false,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 560,
+        "y": 1040,
+        "scale": 1.1,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        700,
+        860
+       ]
+      },
+      "label": "NORWAY · AROUND 870"
+     }
+    },
+    {
+     "text": "An old woman in a gray headscarf pokes you with her foot. Up, Kol. The water won't carry *itself*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 1300,
+        "loom": true,
+        "loomX": 300,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 760,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1050,
+        "y": 1040,
+        "scale": 1.1,
+        "dress": true,
+        "hat": "scarf",
+        "capColor": "#8a8a8a",
+        "tunic": "#6a5f52",
+        "facing": "left",
+        "pose": "point",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Kol. That's your name now. And around here, Kol isn't really a person. He's a *thrall*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#24170f",
+        "type": "rect"
+       },
+       {
+        "x": 300,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "THRALL.",
+      "overlayAt": 0.7
+     }
+    },
+    {
+     "text": "A thrall is a slave. You can be bought. You can be sold. Like a *cow*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 700,
+        "snow": true,
+        "night": 0,
+        "shore": 880,
+        "type": "fjord"
+       },
+       {
+        "x": 1400,
+        "y": 950,
+        "scale": 0.75,
+        "snow": false,
+        "turf": "#5f7a3a",
+        "night": false,
+        "smoke": true,
+        "lit": false,
+        "type": "longhouse"
+       },
+       {
+        "x": 520,
+        "y": 990,
+        "scale": 0.9,
+        "type": "cow"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "bucket",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 840,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Outside, snow covers everything. Steep mountains drop straight into black *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 140,
+        "w": 360,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "snow": true,
+        "seed": 8,
+        "type": "fjord"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.14,
+        1.14
+       ],
+       "pan": [
+        [
+         160,
+         0
+        ],
+        [
+         -160,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "A long house with a roof made of grass, and smoke rising through a hole in the *top*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 700,
+        "snow": true,
+        "night": 0,
+        "shore": 880,
+        "type": "fjord"
+       },
+       {
+        "x": 960,
+        "y": 950,
+        "scale": 0.75,
+        "snow": false,
+        "turf": "#5f7a3a",
+        "night": false,
+        "smoke": true,
+        "lit": false,
+        "type": "longhouse"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "And under a wooden shelter by the shore, a ship. A *Viking* ship.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 700,
+        "snow": true,
+        "shore": 900,
+        "seed": 12,
+        "type": "fjord"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.8,
+        "sailUp": false,
+        "dragon": true,
+        "type": "knarr"
+       },
+       {
+        "x0": 380,
+        "y0": 430,
+        "w": 1160,
+        "h": 40,
+        "color": "#5b3c26",
+        "type": "rect"
+       },
+       {
+        "x0": 400,
+        "y0": 470,
+        "w": 30,
+        "h": 460,
+        "color": "#5b3c26",
+        "type": "rect"
+       },
+       {
+        "x0": 1490,
+        "y0": 470,
+        "w": 30,
+        "h": 460,
+        "color": "#5b3c26",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "At night, around the fire, you hear the men talk about an island far to the *west*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 960,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 520,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "beard": true,
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1360,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a4a3a",
+        "beard": true,
+        "hair": "#b9a37a",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1720,
+        "y": 1000,
+        "scale": 1.0,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "pose": "crouch",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "They call it *Iceland*. And people have only just started to settle *there*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 1.05,
+        "route": 0,
+        "wrong": 0,
+        "labels": [
+         {
+          "t": "NORWAY",
+          "x": 590,
+          "y": 250
+         },
+         {
+          "t": "ICELAND",
+          "x": -450,
+          "y": -150
+         }
+        ],
+        "type": "north_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        500,
+        380
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your stomach drops. You know this. It's the Viking Age. Around the year eight hundred and *seventy*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "THE VIKING AGE",
+         {
+          "t": "AROUND 870 AD",
+          "red": true
+         }
+        ],
+        "size": 110,
+        "lh": 160,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then your master stands up by the fire. Bjorn the Red. Big, loud, with a beard like a *fox*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 700,
+        "loom": true,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 1100,
+        "y": 1040,
+        "scale": 1.35,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "count": 6,
+        "y0": 980,
+        "y1": 1060,
+        "size": 0.85,
+        "x0": 200,
+        "x1": 700,
+        "seed": 5,
+        "pose": "sit",
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "In spring, he says, we sell the farm. We sail west. Free land, for everyone brave enough to take *it*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#24170f",
+        "type": "rect"
+       },
+       {
+        "x": 1650,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "shout": true,
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "The free men cheer. The thralls don't. Because thralls carry everything, and they don't get *land*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 1250,
+        "type": "longhouse_in"
+       },
+       {
+        "count": 7,
+        "y0": 980,
+        "y1": 1060,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 900,
+        "seed": 9,
+        "pose": "cheer",
+        "smile": true,
+        "type": "crowd"
+       },
+       {
+        "x": 1500,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1700,
+        "y": 1040,
+        "scale": 1.0,
+        "dress": true,
+        "hat": "scarf",
+        "capColor": "#8a8a8a",
+        "tunic": "#6a5f52",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Next to Bjorn sits his steersman. Grim. Dark beard. Cold *eyes*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#24170f",
+        "type": "rect"
+       },
+       {
+        "x": 350,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 1060,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1060,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Grim finds the way with the sun, the stars and the birds. He has never been *lost*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "r": 60,
+        "type": "sun"
+       },
+       {
+        "top": 600,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 500,
+        "y": 300,
+        "scale": 1.5,
+        "type": "raven"
+       },
+       {
+        "x": 1100,
+        "y": 760,
+        "scale": 0.8,
+        "crew": 6,
+        "crewSeed": 3,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "But you know something about the sea between Norway and Iceland. *Fog*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#5a7484",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 740,
+        "scale": 0.7,
+        "crew": 5,
+        "type": "knarr"
+       },
+       {
+        "density": 0.75,
+        "seed": 560,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "FOG.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Fog that can last for days. No sun. No stars. Nothing to steer *by*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#4a5e6a",
+        "type": "sea"
+       },
+       {
+        "x": 1250,
+        "y": 700,
+        "scale": 0.45,
+        "crew": 4,
+        "opacity": 0.7,
+        "type": "knarr"
+       },
+       {
+        "density": 1,
+        "seed": 520,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "You have no phone. No map. No *GPS*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.4,
+        "shields": false,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, one evening, you see Bjorn's little son playing with a black *stone*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 1300,
+        "loom": true,
+        "loomX": 500,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 860,
+        "y": 1040,
+        "scale": 0.75,
+        "tunic": "#3f6fa0",
+        "hair": "#c9773a",
+        "item": "stone",
+        "pose": "hold",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1600,
+        "y": 1040,
+        "scale": 1.1,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "He holds it near his mother's sewing needles. And the needles *jump* to it.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 620,
+        "needles": 4,
+        "type": "lodestone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your heart is pounding. Because that's not magic. That's a *magnet*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.45,
+        "shields": false,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "A MAGNET.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "That night, you steal one needle. You stroke it along the stone. Same direction. Again and *again*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#241a12",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "needles": 1,
+        "stroke": 0,
+        "animProps": [
+         "stroke"
+        ],
+        "anim": [
+         {
+          "prop": "stroke",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.45,
+          "ease": "inout"
+         },
+         {
+          "prop": "stroke",
+          "from": 0,
+          "to": 1,
+          "t0": 0.5,
+          "t1": 0.95,
+          "ease": "inout"
+         }
+        ],
+        "type": "lodestone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#000",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "You lay it on a wood chip, in a bowl of *water*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2018",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 80,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 80,
+          "to": 70,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "The needle turns. Slowly. And it stops. Pointing *north*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2018",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 70,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 70,
+          "to": 0,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "label": "NORTH",
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You spin the bowl. It turns back. Every single *time*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1d140e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": -140,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": -140,
+          "to": 0,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then a voice behind you. What is *that*, thrall?",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.5,
+        "hearthX": 1500,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 560,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "crouch",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1040,
+        "scale": 1.4,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Grim grabs your wrist. Thralls who play with magic, he says, end up in the *fjord*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "top": 720,
+        "snow": true,
+        "night": 0.85,
+        "shore": 880,
+        "type": "fjord"
+       },
+       {
+        "x": 1050,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        520
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Grim drags you across the snow, straight to Bjorn's high *seat*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 500,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 1500,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 800,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "He says you stole iron. He says you talk to *spirits*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 1400,
+        "loom": true,
+        "loomX": 300,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 800,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "pose": "point",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "The whole hall goes quiet. Nobody here would ever take a thrall's word over *Grim's*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.25,
+        "hearthX": 960,
+        "type": "longhouse_in"
+       },
+       {
+        "count": 9,
+        "y0": 980,
+        "y1": 1060,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 1750,
+        "seed": 21,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn looks at you for a long time. Then he says one word. *Show*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#24170f",
+        "type": "rect"
+       },
+       {
+        "x": 1600,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "SHOW.",
+      "overlayAt": 0.7
+     }
+    },
+    {
+     "text": "Your hands are shaking. You put the bowl on the floor, and lay down the *needle*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 1500,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 900,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "kneel",
+        "item": "bowl",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "It turns. And it stops. Pointing at the wall, toward the *north*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2a1e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 120,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 120,
+          "to": 0,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn turns the bowl. Again. And again. The needle comes back every *time*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1e16",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": -90,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": -90,
+          "to": 0,
+          "t0": 0,
+          "t1": 0.7,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "He carries the bowl outside, under the night sky, and looks up at the one star that never *moves*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "count": 180,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "snow": true,
+        "night": 0.75,
+        "shore": 900,
+        "seed": 4,
+        "type": "fjord"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "item": "bowl",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x0": 1490,
+        "y0": 140,
+        "w": 24,
+        "h": 24,
+        "rx": 12,
+        "color": "#fff6c8",
+        "loop": {
+         "pulse": 0.2
+        },
+        "type": "rect"
+       },
+       {
+        "x0": 1462,
+        "y0": 112,
+        "w": 80,
+        "h": 80,
+        "rx": 40,
+        "color": "#fff6c8",
+        "opacity": 0.18,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The needle points right at *it*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0c1220",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 14,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 14,
+          "to": 0,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "label": "NORTH STAR",
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "A needle that knows where north is, Bjorn says quietly. Even in *fog*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 33,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "snow": true,
+        "night": 0.8,
+        "shore": 900,
+        "seed": 6,
+        "type": "fjord"
+       },
+       {
+        "x": 900,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Even in fog, you say. Even at *night*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 35,
+        "count": 200,
+        "type": "stars"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 1000,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Grim spits in the snow. A slave's trick. I don't need a *needle*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 3,
+        "type": "stars"
+       },
+       {
+        "x": 1600,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 700,
+        "snow": true,
+        "night": 0.8,
+        "shore": 880,
+        "type": "fjord"
+       },
+       {
+        "x": 1450,
+        "y": 950,
+        "scale": 0.75,
+        "snow": false,
+        "turf": "#2a3420",
+        "night": true,
+        "smoke": true,
+        "lit": true,
+        "type": "longhouse"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "right",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn just smiles. Then you'll both sail on my ship. And we'll see who is *right*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 37,
+        "type": "stars"
+       },
+       {
+        "color": "#2a2e36",
+        "type": "field"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.15,
+        "night": true,
+        "lit": true,
+        "snow": true,
+        "door": "open",
+        "type": "longhouse"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1550,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "In spring, the ice melts. And the ship is loaded with everything the family *owns*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 600,
+        "y": 160,
+        "w": 320,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "shore": 900,
+        "seed": 14,
+        "type": "fjord"
+       },
+       {
+        "x": 1150,
+        "y": 900,
+        "scale": 0.75,
+        "sailUp": false,
+        "cargo": true,
+        "type": "knarr"
+       },
+       {
+        "x": 420,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "sack",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 560,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "kind": "barrel",
+        "x": 700,
+        "y": 1000,
+        "type": "viking_gear"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "SPRING"
+     }
+    },
+    {
+     "text": "Sheep. Cows. Barrels of water. Seeds. Tools. And people, packed in between *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1560,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "kind": "sheep",
+        "x": 380,
+        "y": 1000,
+        "type": "viking_gear"
+       },
+       {
+        "kind": "barrel",
+        "x": 700,
+        "y": 990,
+        "type": "viking_gear"
+       },
+       {
+        "kind": "chest",
+        "x": 1250,
+        "y": 1000,
+        "type": "viking_gear"
+       },
+       {
+        "count": 5,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.9,
+        "x0": 850,
+        "x1": 1150,
+        "seed": 41,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn's daughter Sigrid sits down beside you. She's the only one who never calls you *thrall*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 300,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "x": 820,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1010,
+        "scale": 1.1,
+        "dress": true,
+        "longHair": true,
+        "hair": "#e0c27a",
+        "tunic": "#3f6fa0",
+        "pose": "sit",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The ship slides out of the fjord, and Norway gets smaller and *smaller*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 700,
+        "seed": 16,
+        "type": "fjord"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "scale": 0.8,
+        "crew": 6,
+        "anim": [
+         {
+          "prop": "scale",
+          "from": 0.8,
+          "to": 0.35,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 800,
+          "to": 720,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.04
+       ]
+      }
+     }
+    },
+    {
+     "text": "The first days are easy. Blue sky. Grim steers by the sun, and he's *proud*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 400,
+        "y": 160,
+        "r": 56,
+        "type": "sun"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1700,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": false,
+        "item": "oar",
+        "pose": "hold",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1350,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 2"
+     }
+    },
+    {
+     "text": "Then, on the fifth morning, the world turns *grey*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#5a7484",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 0.75,
+        "crew": 6,
+        "type": "knarr"
+       },
+       {
+        "density": 0,
+        "animProps": [
+         "density"
+        ],
+        "anim": [
+         {
+          "prop": "density",
+          "from": 0,
+          "to": 1,
+          "t0": 0.1,
+          "t1": 0.9,
+          "ease": "inout"
+         }
+        ],
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 5"
+     }
+    },
+    {
+     "text": "Fog. Thick, wet, silent fog. You can't even see the front of your own *ship*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#5a7484",
+        "type": "sea"
+       },
+       {
+        "density": 0.68,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1560,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.255,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "One day. Two days. Three. No sun. No *stars*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 540,
+        "color": "#4a5e6a",
+        "type": "sea"
+       },
+       {
+        "x": 700,
+        "y": 720,
+        "scale": 0.55,
+        "crew": 4,
+        "type": "knarr"
+       },
+       {
+        "density": 0.9,
+        "seed": 540,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.1
+       ],
+       "pan": [
+        [
+         -100,
+         0
+        ],
+        [
+         100,
+         0
+        ]
+       ]
+      },
+      "label": "DAY 8"
+     }
+    },
+    {
+     "text": "Grim steers by feel. The men whisper. And the water barrels are getting *light*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#4f6874",
+        "type": "sea"
+       },
+       {
+        "density": 0.48,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 300,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.18,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 1450,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "item": "oar",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 5,
+        "y0": 990,
+        "y1": 1030,
+        "size": 0.85,
+        "x0": 500,
+        "x1": 1100,
+        "seed": 47,
+        "pose": "sit",
+        "type": "crowd"
+       },
+       {
+        "kind": "barrel",
+        "x": 1700,
+        "y": 1010,
+        "type": "viking_gear"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "In secret, you put your bowl down on the deck. And your blood goes *cold*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#5a5650",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 0,
+        "sea": true,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 0,
+          "to": 150,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Grim isn't sailing west. For days, he's been turning *south*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 1.05,
+        "route": 0,
+        "wrong": 0,
+        "labels": [
+         {
+          "t": "NORWAY",
+          "x": 590,
+          "y": 250
+         },
+         {
+          "t": "ICELAND",
+          "x": -450,
+          "y": -150
+         }
+        ],
+        "ship": [
+         -120,
+         240
+        ],
+        "type": "north_map",
+        "animProps": [
+         "wrong"
+        ],
+        "anim": [
+         {
+          "prop": "wrong",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "South means open ocean. Nothing but water, until the barrels run *dry*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 480,
+        "color": "#4a6270",
+        "type": "sea"
+       },
+       {
+        "density": 0.4,
+        "seed": 480,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "overlay": "NOTHING.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "You go straight to Bjorn. Grim is taking us the wrong *way*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.4,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1750,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.15,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "pose": "point",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "Grim tears the bowl out of your hands. Your needle lies, *thrall*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.4,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 250,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.15,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "item": "bowl",
+        "pose": "raise",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "And he throws it over the *side*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "color": "#4a6270",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 300,
+        "scale": 0.15,
+        "ripple": false,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 200,
+          "to": 700,
+          "t0": 0,
+          "t1": 0.6,
+          "ease": "in"
+         },
+         {
+          "prop": "opacity",
+          "from": 1,
+          "to": 0,
+          "t0": 0.6,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       },
+       {
+        "density": 0.35,
+        "seed": 640,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Your needle sinks into the grey sea. And the fog closes around the *ship*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a4e5a",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.6,
+        "crew": 5,
+        "type": "knarr"
+       },
+       {
+        "density": 1,
+        "seed": 520,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "GONE.",
+      "overlayAt": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Everyone is looking at you now. Grim smiles. No needle. No *magic*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.44000000000000006,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1700,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.165,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "count": 6,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 700,
+        "seed": 51,
+        "facing": "right",
+        "type": "crowd"
+       },
+       {
+        "x": 1150,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": false,
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "But Grim doesn't know one thing. You never let go of the *stone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#4a6270",
+        "type": "sea"
+       },
+       {
+        "density": 0.5,
+        "type": "fog"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "stone",
+        "pose": "hold",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's been in your pocket since the night you made the first *needle*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2a30",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "needles": 0,
+        "type": "lodestone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "You need a new needle. And Sigrid is already pulling one out of her sewing *bag*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.32000000000000006,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 300,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.12,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 860,
+        "y": 1010,
+        "scale": 1.15,
+        "dress": true,
+        "longHair": true,
+        "hair": "#e0c27a",
+        "tunic": "#3f6fa0",
+        "item": "needle",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        680
+       ]
+      }
+     }
+    },
+    {
+     "text": "Stroke. Stroke. Stroke. Your fingers are freezing, but you don't *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a3e44",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "needles": 0,
+        "stroke": 0,
+        "animProps": [
+         "stroke"
+        ],
+        "anim": [
+         {
+          "prop": "stroke",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.3,
+          "ease": "inout"
+         },
+         {
+          "prop": "stroke",
+          "from": 0,
+          "to": 1,
+          "t0": 0.33,
+          "t1": 0.63,
+          "ease": "inout"
+         },
+         {
+          "prop": "stroke",
+          "from": 0,
+          "to": 1,
+          "t0": 0.66,
+          "t1": 0.96,
+          "ease": "inout"
+         }
+        ],
+        "type": "lodestone"
+       },
+       {
+        "density": 0.3,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "No bowl now. So you use Bjorn's drinking cup, full of *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.32000000000000006,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1600,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.12,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "cup",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        680
+       ]
+      }
+     }
+    },
+    {
+     "text": "The ship rolls. The needle wobbles. And then it *settles*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#4a4844",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": -60,
+        "sea": true,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": -60,
+          "to": 0,
+          "t0": 0,
+          "t1": 0.85,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn looks at the cup. Then at Grim. Then he takes the steering oar *himself*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "density": 0.32000000000000006,
+        "seed": 11,
+        "type": "fog"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 250,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "density": 0.12,
+        "seed": 17,
+        "type": "fog"
+       },
+       {
+        "x": 1200,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "item": "oar",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Turn the ship, he shouts. *West*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#4f6874",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 0.75,
+        "crew": 6,
+        "rot": 0,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": 0,
+          "to": -4,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knarr"
+       },
+       {
+        "density": 0.35,
+        "seed": 600,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "WEST.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "Grim says nothing. But you can feel him watching you. All *night*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": true,
+        "mastX": 1700,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "seed": 1,
+        "count": 40,
+        "type": "stars"
+       },
+       {
+        "x": 1100,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then the storm *hits*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#2f4450",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "scale": 0.75,
+        "crew": 6,
+        "storm": true,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 5
+      },
+      "label": "NIGHT",
+      "overlay": "STORM.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "In the dark, Grim leans close. Let your little needle save you now, *thrall*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#10141a",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "color": "#8ab0d0",
+        "opacity": 0.06,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        520
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Waves as high as the sail. Ice cold water pours over the *side*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#2f4450",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": true,
+        "night": false,
+        "mastX": 1650,
+        "wet": true,
+        "type": "deck"
+       },
+       {
+        "count": 6,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 200,
+        "x1": 1300,
+        "seed": 61,
+        "pose": "scared",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "You hold that little cup against your chest, like it's your own *heart*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#2f4450",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": true,
+        "night": false,
+        "mastX": 300,
+        "wet": true,
+        "type": "deck"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "cup",
+        "pose": "hold",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "And every time lightning flashes, you check the *needle*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1e24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 10,
+        "sea": true,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 10,
+          "to": 0,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       },
+       {
+        "color": "#ffffff",
+        "opacity": 0,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.7,
+          "t0": 0.3,
+          "t1": 0.35,
+          "ease": "inout"
+         },
+         {
+          "prop": "opacity",
+          "from": 0.7,
+          "to": 0,
+          "t0": 0.35,
+          "t1": 0.5,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "By morning, the storm is gone. And so is the *fog*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 620,
+        "color": "#4d7590",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 790,
+        "scale": 0.75,
+        "crew": 6,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "DAY 11"
+     }
+    },
+    {
+     "text": "Bjorn opens a little wooden cage. If the raven sees land, it will fly toward *it*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1700,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 560,
+        "scale": 1.2,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 640,
+          "to": 200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "x",
+          "from": 960,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "raven"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The raven circles once. Twice. Then it flies straight *ahead*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#4d7590",
+        "type": "sea"
+       },
+       {
+        "x": 600,
+        "y": 400,
+        "scale": 1.6,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 450,
+          "to": 300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "raven"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.04
+       ]
+      }
+     }
+    },
+    {
+     "text": "And there, on the edge of the sky… white *mountains*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "beach": false,
+        "night": 0,
+        "type": "ice_coast"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ice. Black sand. A whole new *land*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "beach": 900,
+        "night": 0,
+        "type": "ice_coast"
+       },
+       {
+        "x": 1450,
+        "y": 860,
+        "scale": 0.45,
+        "crew": 4,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "ICELAND"
+     }
+    },
+    {
+     "text": "Only Grim doesn't cheer. He just stares at the cup in your *hands*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 300,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "cup",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1050,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "The people cheer so loud, the sheep start *screaming*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "rail": 760,
+        "storm": false,
+        "night": false,
+        "mastX": 1700,
+        "wet": false,
+        "type": "deck"
+       },
+       {
+        "count": 8,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.85,
+        "x0": 150,
+        "x1": 1400,
+        "seed": 71,
+        "pose": "cheer",
+        "smile": true,
+        "type": "crowd"
+       },
+       {
+        "kind": "sheep",
+        "x": 1550,
+        "y": 1020,
+        "type": "viking_gear"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn grabs your shoulders. You found it, Kol. You *found* it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "beach": 880,
+        "type": "ice_coast"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.4,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "smile": true,
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "For the first time in this life, someone says your name like it really *matters*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 320,
+        "opacity": 0.7,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, they build a fire on the black *beach*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "beach": 880,
+        "night": 0.8,
+        "type": "ice_coast"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "size": 1.2,
+        "type": "fire"
+       },
+       {
+        "count": 6,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.8,
+        "x0": 500,
+        "x1": 1450,
+        "seed": 77,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And Bjorn says something that makes your chest go tight. That needle is worth more than *gold*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 19,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "beach": 860,
+        "night": 0.85,
+        "type": "ice_coast"
+       },
+       {
+        "x": 1350,
+        "y": 1000,
+        "size": 1.1,
+        "type": "fire"
+       },
+       {
+        "x": 860,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        860,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody will ever take it from me. And nobody will ever take *you*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#24170f",
+        "type": "rect"
+       },
+       {
+        "x": 450,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 1060,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1060,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You understand. You're not going to be free. You're going to be his *treasure*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0c0a08",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.08,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "HIS TREASURE.",
+      "overlayAt": 0.65
+     }
+    },
+    {
+     "text": "And in the dark, someone else is listening. *Grim*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "beach": 860,
+        "night": 0.9,
+        "type": "ice_coast"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "color": "#000",
+        "opacity": 0.25,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1300,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Hours later, you wake up. There's a knife at your *throat*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#08080c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "shock": true,
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 1600,
+        "y": 1480,
+        "scale": 2.75,
+        "facing": "left",
+        "item": "knife",
+        "pose": "point",
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1200,
+        520
+       ],
+       "shake": 2
+      },
+      "overlay": "DON'T MOVE.",
+      "overlayAt": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Give me the needle, Grim whispers. And the *stone*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0c0a0a",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "item": "knife",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.06,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You don't fight. You hand him *everything*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "beach": 880,
+        "night": 0.9,
+        "type": "ice_coast"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "item": "stone",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": true,
+        "facing": "left",
+        "item": "knife",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "He pushes the ship's little boat into the water, and rows away into the *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 27,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#1a2a36",
+        "type": "sea"
+       },
+       {
+        "x": 1100,
+        "y": 820,
+        "scale": 0.32,
+        "sailUp": false,
+        "rowing": true,
+        "crew": 1,
+        "night": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knarr"
+       },
+       {
+        "density": 0.4,
+        "color": "#4a5260",
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "With a magic needle, he thinks, he can go anywhere. He can be a *king*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14181e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": false,
+        "smile": true,
+        "item": "needle",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Sigrid runs up to you, crying. He took it. He took *everything*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "beach": 880,
+        "night": 0.8,
+        "type": "ice_coast"
+       },
+       {
+        "x": 400,
+        "y": 990,
+        "size": 0.8,
+        "type": "fire"
+       },
+       {
+        "x": 1150,
+        "y": 1010,
+        "scale": 1.15,
+        "dress": true,
+        "longHair": true,
+        "hair": "#e0c27a",
+        "tunic": "#3f6fa0",
+        "facing": "left",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 850,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You smile. And you pull a thin thread out of your *sleeve*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#24170f",
+        "type": "rect"
+       },
+       {
+        "x": 1550,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "smile": true,
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the end of it hangs the real *needle*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a140f",
+        "type": "rect"
+       },
+       {
+        "x0": 955,
+        "y0": 0,
+        "w": 4,
+        "h": 470,
+        "color": "#e8dcc0",
+        "type": "rect"
+       },
+       {
+        "x0": 956,
+        "y0": 470,
+        "w": 8,
+        "h": 180,
+        "rx": 4,
+        "color": "#c9ced2",
+        "loop": {
+         "bob": 6
+        },
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "THE REAL ONE.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "The one you gave Grim is a plain sewing needle. It points wherever it *wants*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1e24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 40,
+        "sea": true,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 40,
+          "to": 160,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "And Grim never learned the trick. He thinks the magic is in the *needle*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#4a5e6a",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "scale": 0.4,
+        "sailUp": false,
+        "rowing": true,
+        "crew": 1,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": -10,
+          "to": 10,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knarr"
+       },
+       {
+        "density": 0.85,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "He rows in circles for three days. Then the sea pushes him back onto the *beach*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "beach": 900,
+        "night": 0,
+        "type": "ice_coast"
+       },
+       {
+        "x": 1200,
+        "y": 960,
+        "scale": 0.3,
+        "sailUp": false,
+        "crew": 0,
+        "rot": 8,
+        "type": "knarr"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": false,
+        "pose": "kneel",
+        "sick": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "3 DAYS LATER"
+     }
+    },
+    {
+     "text": "Bjorn could kill him. Instead, the great steersman now digs *ditches*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#5f7a3a",
+        "type": "hills"
+       },
+       {
+        "color": "#6f6a4a",
+        "type": "field"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#2f4a3a",
+        "hair": "#3a2c24",
+        "beard": true,
+        "beardColor": "#4a3a30",
+        "legs": "#2a2a2a",
+        "angry": false,
+        "pose": "dig",
+        "item": "shovel",
+        "type": "person"
+       },
+       {
+        "x": 1550,
+        "y": 960,
+        "scale": 0.55,
+        "type": "longhouse"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And that same week, Bjorn throws a feast in the new hall, and calls you up in front of *everyone*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 960,
+        "type": "longhouse_in"
+       },
+       {
+        "count": 9,
+        "y0": 1020,
+        "y1": 1060,
+        "size": 0.85,
+        "x0": 120,
+        "x1": 1800,
+        "seed": 91,
+        "pose": "sit",
+        "type": "crowd"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#7a6f5e",
+        "hair": "#4a3324",
+        "legs": "#4a3f34",
+        "belt": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "ICELAND"
+     }
+    },
+    {
+     "text": "You were a thrall, he says. Today, you're a free *man*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1c12",
+        "type": "rect"
+       },
+       {
+        "x": 1600,
+        "y": 1080,
+        "size": 1.3,
+        "type": "fire"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#8a3a2a",
+        "hair": "#c9773a",
+        "beard": true,
+        "beardColor": "#c9773a",
+        "cape": "#2f4f8a",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "smile": true,
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "color": "#ff9a3a",
+        "opacity": 0.07,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "FREE.",
+      "overlayAt": 0.65
+     }
+    },
+    {
+     "text": "The freedom ale goes around. And for the first time in this life, nobody calls you *thrall*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 500,
+        "loom": true,
+        "loomX": 1700,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.25,
+        "tunic": "#2f5f7a",
+        "hair": "#4a3324",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "cape": "#7a3a2a",
+        "beard": false,
+        "item": "cup",
+        "pose": "raise",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "count": 6,
+        "y0": 980,
+        "y1": 1060,
+        "size": 0.85,
+        "x0": 200,
+        "x1": 760,
+        "seed": 93,
+        "pose": "cheer",
+        "smile": true,
+        "type": "crowd"
+       },
+       {
+        "x": 1250,
+        "y": 1020,
+        "scale": 1.1,
+        "dress": true,
+        "longHair": true,
+        "hair": "#e0c27a",
+        "tunic": "#3f6fa0",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bjorn gives you land by a quiet fjord. A farm. And his steering *oar*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1400,
+        "y": 180,
+        "w": 300,
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "top": 720,
+        "shore": 900,
+        "seed": 19,
+        "water": "#4d8aa6",
+        "type": "fjord"
+       },
+       {
+        "x": 1300,
+        "y": 950,
+        "scale": 0.6,
+        "smoke": true,
+        "type": "longhouse"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2f5f7a",
+        "hair": "#4a3324",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "cape": "#7a3a2a",
+        "beard": false,
+        "item": "oar",
+        "pose": "hold",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Soon, every captain on the island wants Kol the *Steersman*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "r": 60,
+        "type": "sun"
+       },
+       {
+        "top": 620,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 500,
+        "y": 800,
+        "scale": 0.5,
+        "crew": 4,
+        "phase": 1,
+        "type": "knarr"
+       },
+       {
+        "x": 1450,
+        "y": 780,
+        "scale": 0.65,
+        "crew": 5,
+        "dragon": true,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "YEARS LATER",
+      "overlay": "KOL THE STEERSMAN.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "You marry Sigrid. And you teach the trick of the stone only to your own *children*.",
+     "scene": {
+      "elements": [
+       {
+        "hearthX": 1400,
+        "type": "longhouse_in"
+       },
+       {
+        "x": 600,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#2f5f7a",
+        "hair": "#4a3324",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "cape": "#7a3a2a",
+        "beard": true,
+        "type": "person"
+       },
+       {
+        "x": 850,
+        "y": 1020,
+        "scale": 1.1,
+        "dress": true,
+        "longHair": true,
+        "hair": "#e0c27a",
+        "tunic": "#3f6fa0",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1020,
+        "scale": 0.7,
+        "tunic": "#3f6fa0",
+        "hair": "#e0c27a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1020,
+        "scale": 0.6,
+        "tunic": "#7a3a2a",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Because you've seen what people do for a needle that knows the *way*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 620,
+        "needles": 2,
+        "type": "lodestone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "tint": [
+       "#000",
+       0.15
+      ]
+     }
+    },
+    {
+     "text": "You grow old by the sea. And one evening, your grandson asks you for one more *story*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1600,
+        "y": 640,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "top": 740,
+        "shore": 920,
+        "seed": 23,
+        "water": "#6a7a9a",
+        "type": "fjord"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2f5f7a",
+        "hair": "#cfcac0",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "cape": "#7a3a2a",
+        "beard": true,
+        "beardColor": "#e8e4dc",
+        "pose": "sit",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1010,
+        "scale": 0.75,
+        "tunic": "#5a7a3a",
+        "hair": "#c9773a",
+        "facing": "left",
+        "pose": "sit",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "MANY YEARS LATER"
+     }
+    },
+    {
+     "text": "You give him the stone, and the needle. And you tell him: keep going *west*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "top": 740,
+        "seed": 24,
+        "water": "#6a7a9a",
+        "type": "fjord"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.75,
+        "tunic": "#2f5f7a",
+        "hair": "#cfcac0",
+        "legs": "#3a3a42",
+        "belt": "#c9a03a",
+        "cape": "#7a3a2a",
+        "beard": true,
+        "beardColor": "#e8e4dc",
+        "item": "stone",
+        "pose": "hold",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You never see what happens next. But history *does*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "color": "#4a5a7a",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "scale": 0.6,
+        "crew": 6,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 600,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "scale",
+          "from": 0.6,
+          "to": 0.3,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Around the year one thousand, Vikings sail west of Greenland, and land in North *America*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "top": 740,
+        "color": "#4f7a3a",
+        "type": "hills"
+       },
+       {
+        "x": 300,
+        "y": 780,
+        "seed": 2,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 560,
+        "y": 780,
+        "seed": 5,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1300,
+        "y": 780,
+        "seed": 8,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1640,
+        "y": 780,
+        "seed": 3,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.6,
+        "crew": 5,
+        "sailUp": false,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "AROUND 1000 AD",
+      "overlay": "AMERICA.",
+      "overlayAt": 0.7
+     }
+    },
+    {
+     "text": "Almost five hundred years before *Columbus*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14100c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "NORTH AMERICA",
+         {
+          "t": "VIKINGS ~1000 AD",
+          "red": true
+         },
+         "COLUMBUS 1492"
+        ],
+        "size": 96,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "And you remember the question your history teacher could never answer. How did they find the *way*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 580,
+        "color": "#5a7484",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "scale": 0.7,
+        "crew": 6,
+        "type": "knarr"
+       },
+       {
+        "density": 0.8,
+        "seed": 580,
+        "type": "fog"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Maybe they had a little help. From a slave who knew where north *was*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0c0a08",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.95,
+        "angle": 30,
+        "sea": false,
+        "animProps": [
+         "angle"
+        ],
+        "anim": [
+         {
+          "prop": "angle",
+          "from": 30,
+          "to": 0,
+          "t0": 0,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "label": "NORTH",
+        "type": "compass_bowl"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 620,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "top": 740,
+        "seed": 27,
+        "water": "#6a7a9a",
+        "type": "fjord"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "scale": 0.6,
+        "crew": 5,
+        "type": "knarr"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
