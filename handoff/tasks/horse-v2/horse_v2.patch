@@ -1,0 +1,123 @@
+diff --git a/engine/render3d/scene3d.html b/engine/render3d/scene3d.html
+index 7113dcf..59414b7 100644
+--- a/engine/render3d/scene3d.html
++++ b/engine/render3d/scene3d.html
+@@ -380,7 +380,99 @@ const QUADS = {
+   ibex:    {fur: '#8a7458', dark: '#4a3a2a', snout: '#7a6448', len: 1.1, h: .78, leg: .5, legR: .05, head: .17, horns: true, scale: 1},   // Alpine ibex (Ötzi): big curved horns
+   wolf:    {fur: '#8a8478', dark: '#4a4640', snout: '#a49e92', len: 1.2, h: .7, leg: .42, legR: .06, head: .22, scale: 1},
+ };
++QUADS.horse_v2={...QUADS.horse,h:1.45,len:2};
++function buildCourser(){
++ const Q=QUADS.horse_v2, legs=[];
++ const group=(p,x,y,z)=>{const a=new THREE.Group();p.add(a);a.position.set(x,y,z);return a};
++ const g=group(scene,0,0,0),body=group(g,0,Q.h,0);
++ const coat=L2('#93462b'),bay=L2('#713421'),mane=L2('#291b1c'),black=L2('#161216'),cream=L2('#efdbc0'),horn=L2('#483939');
++ function shape(p,m,x,y,z,w,h,d,angle=0){
++  const a=add(new THREE.Mesh(new THREE.SphereGeometry(1,18,12),m),p);
++  a.scale.set(w,h,d);a.position.set(x,y,z);a.rotation.x=angle;return a;
++ }
++ function lock(p,m,a,b,c,r){
++  const path=new THREE.QuadraticBezierCurve3(A(a),A(b),A(c));
++  add(new THREE.Mesh(new THREE.TubeGeometry(path,7,r,6,false),m),p);
++ }
++ shape(body,coat,0,.005,0,.432,.535,1.05);
++ shape(body,coat,0,.02,-.689,.462,.552,.54);
++ shape(body,coat,0,.01,.649,.426,.562,.506);
++ const neck=group(body,0,.18,.69),head=group(neck,0,.965,.615),jaw=group(head,0,-.038,0);
++ shape(neck,coat,0,.413,.264,.316,.817,.366,.519);
++ shape(neck,coat,0,.732,.427,.25,.535,.315,.57);
++ shape(head,coat,0,.016,.034,.238,.308,.285);
++ shape(head,coat,0,-.169,.277,.18,.209,.439,.69);
++ shape(jaw,bay,0,-.294,.213,.157,.129,.367,.69);
++ shape(head,horn,0,-.401,.531,.197,.165,.183,.57);
++ shape(head,black,0,-.49,.535,.168,.026,.153,.54);
++ shape(jaw,horn,0,-.497,.486,.153,.081,.145,.54);
++ shape(head,cream,0,-.034,.414,.051,.035,.267,.692);
++ for(const s of [-1,1]){
++  shape(head,bay,s*.141,-.09,.035,.112,.187,.178);
++  shape(head,black,s*.19,.055,.195,.061,.048,.061);
++  shape(head,MB('#fff4d6'),s*.221,.073,.237,.011,.011,.011);
++  shape(head,coat,s*.183,.103,.188,.072,.028,.093,.24);
++  shape(head,black,s*.137,-.366,.64,.041,.063,.029,.56).rotation.y=s*.52;
++  for(const [m,z,r] of [[bay,0,.081],[mane,.044,.05]]){
++   const ear=shape(head,m,s*.135,.343,z,r,.194,r,.16);ear.rotation.z=-s*.215;
++  }
++ }
++ for(let j=0;j<14;j++){
++  const f=j/14,y=.24+f*.79,z=f*.55-.155;
++  lock(neck,j%3?mane:black,[0,y,z],[.26,y+.24,z-.09],[.288,y-.12,z+.062],.054);
++  lock(neck,mane,[0,y,z],[-.135,y+.185,z-.11],[-.195,y+.065,z],.05);
++ }
++ for(let j=-3;j<=3;j++)lock(head,mane,[j*.025,.263,-.128],[j*.044,.412,.218],[j*.02-.053,.12+.013*j,.313],.031);
++ const tail=group(body,0,.266,-1.036);
++ for(let j=-5;j<=5;j++)lock(tail,j%2?mane:black,[j*.015,0,0],[j*.037,-.35,-.487],[j*.024,-1.29+.047*Math.abs(j),-.37-.026*j],.046);
++ for(const front of [true,false])for(const side of [-1,1]){
++  const hp=group(body,side*.245,-.08,front?.696:-.706);
++  const kn=group(hp,0,-.62,0),foot=group(kn,0,-.59,0);
++  shape(hp,coat,0,-.063,0,.194,.428,front?.219:.262);
++  cyl(.135,.076,.441,bay,0,-.402,0,12,hp);
++  shape(kn,bay,0,0,front?0:-.022,.088,.118,front?.089:.122);
++  cyl(.076,.056,.525,mane,0,-.286,0,12,kn);
++  shape(kn,mane,0,-.5,0,.076,.079,.084);
++  cyl(.07,.111,.156,horn,0,-.08,.029,12,foot).scale.z=1.28;
++  legs.push({hp,kn,foot,front,side});
++ }
++ g.userData={Q,body,neck,head,jaw,legs,quad:true,tail,courser:true};return g;
++}
++function courserPose(u,t){
++ const {body,neck,legs,tail,c,Q}=u,p=t*10*(c.speed||1),run=c.act==='run',rear=c.act==='rear';
++ const lift=rear?ease(t/.78):0;
++ body.position.z=0;tail.rotation.set(-.065,.09*Math.sin(3*t),0);
++ if(run){
++  body.position.y=Q.h+.063*Math.sin(p-.65);
++  body.rotation.x=.066*Math.cos(p);body.rotation.z=.019*Math.sin(p);
++  neck.rotation.x=.23+.095*Math.sin(p);u.jaw.rotation.x=.04;
++  tail.rotation.x=.91+.115*Math.sin(p);
++ }
++ if(rear){
++  const a=.873*lift;
++  body.rotation.x=-a;body.position.y=Q.h+.706*Math.sin(a)+.08*(Math.cos(a)-1);
++  body.position.z=-.706+.706*Math.cos(a)-.08*Math.sin(a);
++  neck.rotation.x=.57*lift;tail.rotation.x=a+.13;
++ }
++ for(const l of legs){
++  const {front,hp,kn,side,foot}=l;
++  if(run||rear){
++   const f=p+(front?0:3.47)+side*.51;
++   const reach=run?.55*Math.sin(f):0;
++   const fold=run?.87*Math.pow((1+Math.cos(f))*.5,2):0;
++   kn.rotation.x=front?fold+.13:-fold-.27;
++   hp.rotation.x=reach-kn.rotation.x*.5-body.rotation.x;
++   if(rear){
++    hp.rotation.x=front?lift*(-.93+.13*Math.sin(p+side)):lift*.873;
++    kn.rotation.x=front?1.52*lift:0;
++   }
++  }
++  foot.rotation.x=-body.rotation.x-hp.rotation.x-kn.rotation.x;
++ }
++}
++
+ function makeQuad(kind) {
++  if(kind==='horse_v2')return buildCourser();
+   const Q = QUADS[kind]; const g = new THREE.Group(); const fur = M(Q.fur), dark = M(Q.dark);
+   const body = new THREE.Group(); body.position.y = Q.h; g.add(body);
+   const torso = new THREE.Mesh(new THREE.CapsuleGeometry(Q.h * .42, Q.len * .7, 5, 10), fur); torso.rotation.x = Math.PI / 2; add(torso, body);
+@@ -882,6 +974,10 @@ function histPost(t, dur) {
+   for (const o of Object.values(cast)) { const c = o.userData.c; if (!c || !c.rides) continue; const h = cast[c.rides]; if (!h) continue;
+     const u = o.userData, hb = V(); h.userData.body.getWorldPosition(hb);
+     o.rotation.y = h.rotation.y; o.position.set(hb.x, hb.y + h.userData.Q.h * .42 * h.scale.y - 1.02 * o.scale.y + .12, hb.z);
++    if(h.userData.courser){
++      const seat=h.userData.body.localToWorld(V(0,h.userData.Q.h*.42+.12,0));
++      o.position.copy(seat);o.position.y-=1.02*o.scale.y;
++    }
+     const back = V(-Math.sin(h.rotation.y), 0, -Math.cos(h.rotation.y)).multiplyScalar(.1); o.position.add(back);
+     u.hip.position.y = 1.05; u.hip.rotation.set(0, 0, 0);
+     for (const [i, l] of u.legs.entries()) { const s = i ? 1 : -1; l.hp.rotation.set(-.55, 0, s * .62); l.kn.rotation.set(.9, 0, -s * .55); }
+@@ -1048,6 +1144,7 @@ window.renderAt = (t, dur) => {
+     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
+     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall'].includes(c.act) ? Math.min(1, t / dur) : k);
+     const AC = u.quad ? QACTS : ACTS; (AC[c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
++    if(u.courser)courserPose(u,t+u.ph);
+     poseV2(o,t,dur);
+   }
+   histPost(t,dur);

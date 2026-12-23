@@ -1,7 +1,7 @@
 {
-  "state": "running",
-  "step": "Ik controleer William Marshal en bouw het 3D-paard.",
-  "updated_at": "2026-12-23T10:57:40.050130+01:00",
-  "last_result": "De tweede 3D-patch en twaalf openingszinnen met vier titels voor Ötzi zijn afgeleverd.",
-  "next_up": "Ik controleer de bronnen en de renders."
+  "state": "idle",
+  "step": "Beide resultaten staan klaar.",
+  "updated_at": "2026-12-23T11:01:29.623042+01:00",
+  "last_result": "De review van William Marshal en het nieuwe paard met drie testbeelden zijn afgeleverd.",
+  "next_up": "Claude kan de paardpatch en de review beoordelen."
 }

@@ -1,0 +1,101 @@
+{
+  "side": {
+    "set": "tourney",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "horse_v2",
+        "act": "idle"
+      }
+    ],
+    "cam": {
+      "from": [
+        6.85,
+        1.76,
+        1.4
+      ],
+      "look": [
+        0,
+        1.5,
+        0.25
+      ],
+      "move": "static",
+      "fov": 36
+    }
+  },
+  "front": {
+    "set": "tourney",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "horse_v2",
+        "act": "idle"
+      }
+    ],
+    "cam": {
+      "from": [
+        0.65,
+        1.69,
+        6.6
+      ],
+      "look": [
+        0,
+        1.5,
+        0.25
+      ],
+      "move": "static",
+      "fov": 36
+    }
+  },
+  "gallop": {
+    "set": "tourney",
+    "time": "day",
+    "cast": [
+      {
+        "kind": "horse_v2",
+        "id": "horse",
+        "at": [
+          -6,
+          0,
+          2
+        ],
+        "to": [
+          4,
+          0,
+          2
+        ],
+        "face": 90,
+        "act": "run",
+        "caparison": [
+          "#d9a521",
+          "#2e7a3a"
+        ]
+      },
+      {
+        "kind": "marshal_v2",
+        "id": "william",
+        "rides": "horse",
+        "act": "charge",
+        "holds": "lance",
+        "shield": "marshal",
+        "look": {
+          "surcoat": null,
+          "hat": "nasal"
+        }
+      }
+    ],
+    "cam": {
+      "shot": "wide",
+      "on": "william",
+      "angle": -73,
+      "dist": 7.6,
+      "h": 0,
+      "move": "static",
+      "look": [
+        -2.37,
+        1.9,
+        2
+      ]
+    }
+  }
+}
