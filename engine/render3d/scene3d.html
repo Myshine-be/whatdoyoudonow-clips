@@ -1101,6 +1101,122 @@ Object.assign(SETS, {
   },
 });
 
+// ---------------- TRUE STORY #4 Shackleton's Endurance (Scout 23/12/2026) — additive: polar times, explorer_v2, ship, boats, ice sets ----------------
+Object.assign(TIMES, {
+  polar: {top: '#6f93c4', mid: '#c4d6e6', bot: '#f2ecdf', fog: '#d6e0ea', hemi: ['#ffffff', '#8a9ab0', 1.7], amb: .55, sun: ['#ffe8c8', 2.2], sunPos: [60, 22, -70], disc: '#fff6e0', exp: 1.0, stars: false},   // low Antarctic sun, pale sky
+  storm: {top: '#4a5560', mid: '#6a7682', bot: '#9aa4ac', fog: '#5a6670', hemi: ['#b0bcc8', '#2a3038', 1.3], amb: .5, sun: ['#c8d0d8', 1.1], sunPos: [-20, 50, -40], disc: null, exp: 1.2, stars: false},       // grey storm (Southern Ocean)
+});
+Object.assign(KINDS, {
+  // Endurance men 1914–16: green Burberry gabardine smock + trousers over wool (Burberry plc 2024), wool cap; beards grow on the ice
+  explorer_v2: {hist: true, skin: '#e0a888', coat: '#5e6a46', limb: '#4e5840', shoe: '#3a2a1e', smock: true, hat: 'woolcap', hatColor: '#3a3a40', hair: '#4a3626', mitts: '#5a4a3a', scale: 1},
+});
+// extra histDress pieces for explorer_v2 (only run when the K keys exist → older kinds unchanged)
+const _histDressOld = histDress;
+histDress = function (g) { _histDressOld(g); const u = g.userData, K = u.K; if (!K || !(K.smock || K.hat === 'woolcap' || K.hat === 'balaclava' || K.mitts)) return;
+  const L = (c, o = {}) => new THREE.MeshLambertMaterial(Object.assign({color: c, side: THREE.DoubleSide}, o)), n = u.neck, F = Math.PI / 2;
+  const shell = (p, m, y, r, sy, ps, pl, ts, tl) => { const o = new THREE.Mesh(new THREE.SphereGeometry(r, 28, 18, ps, pl, ts, tl), m); o.position.set(0, y, 0); o.scale.y = sy; o.castShadow = true; p.add(o); return o; };
+  if (K.hat === 'woolcap') { const wm = L(K.hatColor || '#3a3a40'); shell(n, wm, .3, .314, 1.36, 0, Math.PI * 2, 0, Math.PI * .37); }   // knitted beanie (no brim)
+  if (K.hat === 'balaclava') { const wm = L(K.hatColor || '#5a5048'); shell(n, wm, .3, .312, 1.2, 0, Math.PI * 2, 0, Math.PI * .34);
+    shell(n, L(K.hatColor || '#5a5048'), .3, .306, 1.2, F + .85, Math.PI * 2 - 1.7, Math.PI * .24, Math.PI * .6); }
+  if (K.smock) { const sm = L(K.coat); const t = new THREE.Mesh(new THREE.CylinderGeometry(.27, .36, .42, 24, 1, true), sm); t.position.y = -.12; t.castShadow = true; u.hip.add(t);   // smock skirt over the hips
+    const hood = new THREE.Mesh(new THREE.TorusGeometry(.2, .07, 8, 20, Math.PI * 1.3), L(K.coat)); hood.rotation.set(F + .25, 0, Math.PI * 1.35); hood.position.set(0, .62, -.08); u.chest.add(hood); }   // hood down, rolled on the shoulders
+  if (K.mitts) for (const a of u.arms) { const h = a.el.children.find(o => o.isGroup); const m = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), L(K.mitts)); m.scale.set(.085, .11, .065); m.position.y = -.3; a.el.add(m); }
+};
+// polar props
+const ICE = () => M('#eef4f8', {roughness: .55}), ICE2 = () => M('#cfe0ec', {roughness: .5});
+Object.assign(PROPS, {
+  // Endurance: three-masted barquentine (square sails/yards on the foremast only), black wooden hull, white rail, one funnel, 44 m long along z (bow +z).
+  // Options: tilt (degrees, list to port), crushed: true (pressure ice piled on the sides + broken yards), sink (0..1 lowers it), name: true (brass ENDURANCE + star on the stern).
+  // People on deck: deck y = 4.4 (x∈[-3,3], z∈[-17,17]) — give the ship "solid": false then.
+  endurance(p) { const g = new THREE.Group(), s = new THREE.Group(); g.add(s); const blk = M('#1c1c20'), wht = M('#e8e4da'), wood = M('#9a7a52'), dkw = M('#6a5038'), rope = M('#2a241c');
+    const hullShape = new THREE.Shape(); hullShape.moveTo(-3.8, 0); hullShape.lineTo(3.8, 0); hullShape.lineTo(3.3, -3.6); hullShape.quadraticCurveTo(0, -4.6, -3.3, -3.6); hullShape.lineTo(-3.8, 0);
+    const hull = new THREE.Mesh(new THREE.ExtrudeGeometry(hullShape, {depth: 34, bevelEnabled: false}), blk); hull.position.set(0, 3.2, -17); add(hull, s);
+    const bg = new THREE.ConeGeometry(3.8 * Math.SQRT2, 9, 4, 1); bg.rotateY(Math.PI / 4); bg.rotateX(F); const bow = new THREE.Mesh(bg, blk); bow.scale.set(1, .62, 1); bow.position.set(0, .85, 21.5); add(bow, s); const fd = new THREE.Shape(); fd.moveTo(-3.75, 0); fd.lineTo(3.75, 0); fd.lineTo(0, 8.8); const fdk = new THREE.Mesh(new THREE.ShapeGeometry(fd), new THREE.MeshStandardMaterial({color: '#9a7a52', roughness: .9, side: THREE.DoubleSide})); fdk.rotation.x = F; fdk.position.set(0, 3.23, 17); add(fdk, s);
+    const stern = new THREE.Mesh(new THREE.CylinderGeometry(3.8, 3.2, 3.6, 16, 1, false, Math.PI / 2, Math.PI), blk); stern.position.set(0, 1.4, -17); stern.scale.z = .5; add(stern, s);
+    box(7.4, .25, 34, wood, 0, 3.1, 0, s); box(.25, .7, 34, wht, 3.75, 3.55, 0, s); box(.25, .7, 34, wht, -3.75, 3.55, 0, s);   // deck + white rail
+    for (const sx of [-1, 1]) { const r = box(.25, .7, 8.4, wht, sx * 1.95, 3.0, 21.4, s); r.rotation.y = -sx * .46; }
+    box(.3, .5, 7.5, wht, 0, 3.0, -17.1, s).rotation.y = F;
+    box(4.5, 2.0, 6, wood, 0, 4.2, -6, s); box(4.8, .2, 6.3, dkw, 0, 5.25, -6, s);   // deck house
+    cyl(.45, .5, 3.2, M('#d8c8a8'), 0, 6.8, -9.5, 14, s); cyl(.5, .5, .4, blk, 0, 8.5, -9.5, 14, s);   // funnel (buff, black top)
+    box(.25, .25, 6, dkw, 0, 3.6, 25, s).rotation.x = -.25;   // bowsprit
+    const masts = [[13, 30, true], [0.5, 28, false], [-11, 24, false]];
+    for (const [z, h, square] of masts) { cyl(.22, .32, h, dkw, 0, 3.2 + h / 2, z, 10, s);
+      if (square) for (let i = 0; i < 5; i++) { const y = 9 + i * 4.4, w = 13 - i * 2; const yard = cyl(.12, .12, w, dkw, 0, y, z, 6, s); yard.rotation.z = F; if (p.crushed && i === 2) yard.rotation.z = F + .35;
+          const sail = box(w * .9, 2.6, .05, wht, 0, y - 1.55, z + .2, s); sail.visible = !!p.sails; }
+      else { const boom = cyl(.12, .12, 9, dkw, 0, 6.2, z - 4.4, 6, s); boom.rotation.x = F; const gaff = cyl(.1, .1, 6, dkw, 0, h - 4, z - 2.6, 6, s); gaff.rotation.x = F - .5; }
+      for (const sx of [-1, 1]) { const st = cyl(.03, .03, Math.hypot(h - 2, 3.4), rope, sx * 1.75, 3.4 + (h - 2) / 2, z - .3, 4, s); st.rotation.z = sx * Math.atan2(3.4, h - 2); } }   // shrouds
+    for (const [z0, z1, y0, y1] of [[13, 25, 31, 3.8], [13, .5, 30, 30], [.5, -11, 28, 26], [-11, -17, 26, 3.6]]) { const a = V(0, y0 + 2.4, z0), b = V(0, y1, z1), m = cyl(.03, .03, a.distanceTo(b), rope, 0, 0, 0, 4, s); m.position.copy(a).lerp(b, .5); m.lookAt(b); m.rotateX(F); }   // stays
+    for (const sx of [-1, 1]) for (const z of [-12, 2]) { const boat = PROPS.lifeboat({}); boat.scale.setScalar(.8); boat.position.set(sx * 2.6, 3.3, z); s.add(boat); }
+    if (p.name) { const t = canvasTex('endname2', 512, 160, (x, w, h) => { x.fillStyle = '#1c1c20'; x.fillRect(0, 0, w, h); x.fillStyle = '#d8b050'; x.font = 'bold 64px serif'; x.textAlign = 'center'; x.fillText('ENDURANCE', w / 2, 62);
+        x.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2 - F, r = i % 2 ? 14 : 34; x.lineTo(w / 2 + Math.cos(a) * r, 112 + Math.sin(a) * r); } x.fill(); });   // name above a five-pointed star (as on the wreck, NatGeo 2022)
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(5, 1.56), new THREE.MeshBasicMaterial({map: t})); pl.position.set(0, 2.5, -18.95); pl.rotation.y = Math.PI; s.add(pl); }
+    if (p.crushed) { const r = seeded(p.seed || 5); for (const sx of [-1, 1]) for (let i = 0; i < 22; i++) { const b = box(1.5 + r() * 2.5, .8 + r() * 1.6, 1.4 + r() * 2.4, r() < .5 ? ICE() : ICE2(), sx * (4.4 + r() * 2.2), .6 + r() * 2.2, -16 + i * 1.6, g); b.rotation.set((r() - .5) * 1.2, r(), sx * (.4 + r() * .6)); } }
+    s.rotation.z = -(p.tilt || 0) * Math.PI / 180; s.position.y = 1.2 - (p.sink || 0) * 10;
+    if (p.groan) updaters.push(t => { s.rotation.z = -(p.tilt || 0) * Math.PI / 180 + Math.sin(t * 9) * .004 * p.groan; });
+    return g; },
+  // ship's whaler, ~6.9 m (James Caird 22.5 ft) along z, bow +z. caird: true = canvas deck + small mast & sail; name: "JAMES CAIRD" text on the bow is not drawn (too small).
+  // bob: true rocks the boat (use on the sea set). upturned: true = keel up (Elephant Island hut: on a stone wall, add "hut": true for walls + canvas).
+  lifeboat(p) { const g = new THREE.Group(), b = new THREE.Group(); g.add(b); const wood = M(p.color || '#a07a4a'), dk = M('#6a4a2e');
+    const sh = new THREE.Shape(); sh.moveTo(-1.0, .9); sh.lineTo(1.0, .9); sh.quadraticCurveTo(.95, .1, 0, 0); sh.quadraticCurveTo(-.95, .1, -1.0, .9);
+    const hull = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, {depth: 5.0, bevelEnabled: false}), wood); hull.position.z = -2.5; add(hull, b);
+    for (const z of [2.5, -2.5]) { const tip = new THREE.Mesh(new THREE.ConeGeometry(1.0, 1.0, 4, 1), wood); tip.rotation.set(z > 0 ? F : -F, Math.PI / 4, 0); tip.scale.set(.72, 1, .65); tip.position.set(0, .55, z + Math.sign(z) * .5); add(tip, b); }
+    box(1.9, .08, 4.9, M('#5a4030'), 0, .55, 0, b); for (const z of [-1.4, 0, 1.4]) box(1.9, .07, .25, dk, 0, .75, z, b);   // floor + thwarts
+    for (const sx of [-1, 1]) box(.08, .12, 5.1, dk, sx * .98, .92, 0, b);   // gunwales
+    if (p.caird) { box(1.95, .05, 4.2, M('#cfc4a8'), 0, .95, -.3, b); cyl(.06, .07, 4.2, dk, 0, 3.0, .9, 6, b); const sail = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 2.6), new THREE.MeshLambertMaterial({color: '#d8ccb0', side: THREE.DoubleSide})); sail.position.set(0, 2.6, .4); sail.rotation.y = F - .25; add(sail, b);
+      const pump = cyl(.05, .05, .5, dk, .5, 1.15, -1.8, 6, b); }
+    if (p.upturned) { b.rotation.z = Math.PI; b.position.y = (p.hut ? 1.45 : .95); if (p.hut) { const r = seeded(13); for (const sx of [-1, 1]) for (let i = 0; i < 9; i++) { const st = PROPS.rock({s: .22 + r() * .1, color: ['#5a5652', '#6a6560', '#4e4a46'][i % 3]}); st.position.set(sx * 1.15, 0, -2.6 + i * .65); g.add(st); }
+        const cv = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.3), new THREE.MeshLambertMaterial({color: '#bfb49a', side: THREE.DoubleSide})); cv.position.set(0, .7, 3.0); g.add(cv); } }
+    if (p.bob) updaters.push(t => { b.rotation.x = Math.sin(t * 1.7) * .06; b.rotation.z = Math.sin(t * 1.3 + 1) * .05; });   // gentle: crew in the boat are not attached
+    return g; },
+  polar_tent(p) { const g = new THREE.Group(), m = new THREE.MeshLambertMaterial({color: p.color || '#e4dccb', side: THREE.DoubleSide}); const t = new THREE.Mesh(new THREE.ConeGeometry(1.5, 2.3, 8, 1, true), m); t.position.y = 1.15; add(t, g);
+    const door = new THREE.Mesh(new THREE.PlaneGeometry(.6, .9), MB('#2a2620')); door.position.set(0, .45, 1.28); door.rotation.x = -.5; g.add(door); cyl(.03, .03, .4, M('#6a4a2e'), 0, 2.4, 0, 5, g); return g; },
+  sledge(p) { const g = new THREE.Group(), w = M('#b89a6a'); for (const sx of [-1, 1]) { box(.06, .08, 3.2, w, sx * .35, .08, 0, g); const tip = box(.06, .08, .5, w, sx * .35, .2, 1.75, g); tip.rotation.x = -.6; }
+    box(.8, .05, 2.6, w, 0, .32, 0, g); for (const z of [-1, 0, 1]) for (const sx of [-1, 1]) box(.05, .25, .05, w, sx * .35, .2, z, g);
+    if (p.load !== false) { box(.7, .35, 1.6, M('#5e6a46'), 0, .55, -.2, g); box(.5, .3, .5, M('#9a8a6a'), 0, .5, .9, g); } return g; },
+  crate_stack(p) { const g = new THREE.Group(), r = seeded(p.seed || 3); for (let i = 0; i < (p.n || 6); i++) { const b = box(.7, .5, .5, M(['#a08458', '#8a7048', '#b0946a'][i % 3]), (i % 3) * .75 - .75, .25 + Math.floor(i / 3) * .5, (r() - .5) * .2, g); b.rotation.y = (r() - .5) * .2; } return g; },
+  emperor_penguin(p) { const g = new THREE.Group(), blk = M('#1a1c22', {flatShading: false}), wh = M('#f4f2ea', {flatShading: false}), s = p.s || .8;   // Adélie-sized with s .55
+    const body = new THREE.Mesh(new THREE.SphereGeometry(.3, 16, 12), blk); body.scale.set(1, 1.7, .9); body.position.y = .5; add(body, g);
+    const belly = new THREE.Mesh(new THREE.SphereGeometry(.28, 16, 12), wh); belly.scale.set(.95, 1.6, .7); belly.position.set(0, .47, .09); add(belly, g);
+    const head = new THREE.Mesh(new THREE.SphereGeometry(.16, 14, 10), blk); head.position.set(0, 1.02, .03); add(head, g);
+    for (const sx of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(.025, 6, 4), wh); e.position.set(sx * .07, 1.06, .14); g.add(e); const fl = box(.05, .38, .14, blk, sx * .29, .55, 0, g); fl.rotation.z = sx * .2; const ft = box(.09, .03, .14, M('#d08a30'), sx * .09, .02, .08, g); }
+    const beak = new THREE.Mesh(new THREE.ConeGeometry(.04, .16, 6), M('#2a2420')); beak.rotation.x = F; beak.position.set(0, 1.0, .2); add(beak, g);
+    g.scale.setScalar(s); if (p.waddle) updaters.push(t => { g.rotation.z = Math.sin(t * 8) * .08; }); return g; },
+  seal(p) { const g = new THREE.Group(), m = M('#5e5a56', {flatShading: false}); const b = new THREE.Mesh(new THREE.CapsuleGeometry(.35, 1.5, 6, 12), m); b.rotation.x = F; b.position.y = .3; b.scale.set(1, 1, .85); add(b, g);
+    const h = new THREE.Mesh(new THREE.SphereGeometry(.26, 12, 10), m); h.position.set(0, .45, 1.05); add(h, g); for (const sx of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(.04, 6, 4), MB('#0a0a0a')); e.position.set(sx * .1, .55, 1.27); g.add(e); }
+    const tail = box(.5, .06, .3, m, 0, .12, -1.2, g); return g; },
+  iceberg(p) { const g = new THREE.Group(), r = seeded(p.seed || 4), s = p.s || 10; for (let i = 0; i < 5; i++) { const b = new THREE.Mesh(new THREE.DodecahedronGeometry(s * (.5 + r() * .4), 0), i % 2 ? ICE() : ICE2()); b.position.set((r() - .5) * s, s * .25 * r(), (r() - .5) * s); b.scale.y = .7 + r() * .5; add(b, g, false); } return g; },
+});
+Object.assign(SETS, {
+  // pack_ice — the frozen Weddell Sea: white floe x,z∈[-25,25] (y=0), pressure ridges of ice blocks, dark open-water leads, icebergs far away.
+  // Options: "camp": true (Ocean/Patience Camp: 5 tents at z -8…-14, 3 boats, sledges, crates around x -6…8), "leads": false (no open water), seed.
+  pack_ice() { ground('#e6eef4'); const r = seeded(spec.seed || 47), water = M('#1e3442', {roughness: .2, metalness: .1});
+    for (let i = 0; i < 40; i++) { const pl = new THREE.Mesh(new THREE.CircleGeometry(3 + r() * 7, 6), M(r() < .5 ? '#f2f6fa' : '#dde8f0')); pl.rotation.x = -F; pl.position.set((r() - .5) * 160, .02 + i * .0004, (r() - .5) * 160); if (Math.hypot(pl.position.x, pl.position.z) > 14) { pl.receiveShadow = true; scene.add(pl); } }
+    if (spec.leads !== false) for (let i = 0; i < 6; i++) { const w = new THREE.Mesh(new THREE.PlaneGeometry(2 + r() * 3, 30 + r() * 40), water); w.rotation.x = -F; w.rotation.z = r() * Math.PI; const a = r() * Math.PI * 2, d = 32 + r() * 40; w.position.set(Math.cos(a) * d, .03, Math.sin(a) * d); scene.add(w); }
+    for (let k = 0; k < 4; k++) { const a = k * 1.6 + r(), d = 20 + r() * 8; for (let i = 0; i < 14; i++) { const t = (i - 7) * 1.3, b = box(1 + r() * 1.6, .5 + r() * 1.3, 1 + r() * 1.4, r() < .5 ? ICE() : ICE2(), Math.cos(a) * d - Math.sin(a) * t, .3 + r() * .5, Math.sin(a) * d + Math.cos(a) * t); b.rotation.set((r() - .5) * .9, r() * 3, (r() - .5) * .9); } }   // pressure ridges
+    for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2 + r(), d = 120 + r() * 80, ib = PROPS.iceberg({s: 10 + r() * 14, seed: i + 7}); ib.position.set(Math.cos(a) * d, 0, Math.sin(a) * d); scene.add(ib); }
+    if (spec.camp) { for (let i = 0; i < 5; i++) { const t = PROPS.polar_tent({color: i % 2 ? '#e4dccb' : '#d4ccb8'}); t.position.set(-6 + i * 3.2, 0, -11 - (i % 2) * 2.5); t.rotation.y = r(); scene.add(t); solids.push(['tent' + i, t]); }
+      for (let i = 0; i < 3; i++) { const b = PROPS.lifeboat({}); b.position.set(9 + i * 2.6, 0, -4 - i * .5); b.rotation.y = .1; scene.add(b); solids.push(['boat' + i, b]); }
+      const sl = PROPS.sledge({}); sl.position.set(-8, 0, -3); sl.rotation.y = .8; scene.add(sl); solids.push(['sledge', sl]); const cr = PROPS.crate_stack({}); cr.position.set(5, 0, -12); scene.add(cr); solids.push(['crates', cr]); }
+  },
+  // elephant_beach — Elephant Island's narrow stony spit (Point Wild): dark shingle x∈[-15,15], z∈[-12,8], sea beyond z>8 (y=-.3), black cliffs + a glacier behind (z≈-25).
+  elephant_beach() { ground('#4a4846'); const r = seeded(spec.seed || 29), sea = new THREE.Mesh(new THREE.PlaneGeometry(400, 200), M('#2e4a58', {roughness: .3})); sea.rotation.x = -F; sea.position.set(0, -.3, 108); scene.add(sea);
+    const sh = box(400, 1, 30, M('#4a4846'), 0, -.48, 0); sh.receiveShadow = true;
+    for (let i = 0; i < 70; i++) { const k = PROPS.rock({s: .15 + r() * .35, color: ['#5a5652', '#3e3c3a', '#6a6560'][i % 3]}); const x = (r() - .5) * 34, z = -12 + r() * 20; if (Math.abs(x) < 6 && z > -8 && z < 4) continue; k.position.set(x, 0, z); scene.add(k); }
+    for (let i = 0; i < 9; i++) { const h = 22 + r() * 18, c = new THREE.Mesh(new THREE.ConeGeometry(14 + r() * 8, h, 5), M(['#5a5652', '#4e4a47', '#66615c'][i % 3])); c.position.set(-80 + i * 20, h / 2 - 2, -70 - r() * 12); c.rotation.y = r() * 3; add(c, null, false); }
+    const gl = new THREE.Mesh(new THREE.BoxGeometry(30, 24, 40), M('#dce8f0')); gl.position.set(30, 10, -40); gl.rotation.set(-.3, -.4, 0); add(gl, null, false);
+    for (let i = 0; i < 12; i++) { const f = new THREE.Mesh(new THREE.CircleGeometry(.8 + r() * 1.5, 6), MB('#e8eef2')); f.rotation.x = -F; f.position.set((r() - .5) * 40, -.25, 8.5 + r() * 2); scene.add(f); }
+  },
+  // southern_ocean — open grey sea with big moving swells (the James Caird voyage, the boats to Elephant Island). Sea level y=0. Use time "storm" or "polar".
+  southern_ocean() { const geo = new THREE.PlaneGeometry(400, 400, 120, 120), pos = geo.attributes.position, base = Float32Array.from(pos.array);
+    const sea = new THREE.Mesh(geo, M(spec.time === 'storm' ? '#2e4450' : '#335a6c', {roughness: .35, metalness: .15, flatShading: true})); sea.rotation.x = -F; sea.receiveShadow = true; scene.add(sea);
+    const calm = (x, y) => { const d = Math.hypot(x, y); return .25 + .75 * Math.min(1, Math.max(0, (d - 5) / 14)); };   // flatter near the origin so boats + crews sit right
+    const wave = (x, y, t) => calm(x, y) * (1.3 * Math.sin(x * .09 + t * 1.1) + .8 * Math.sin(y * .13 - t * 1.4) + .35 * Math.sin((x + y) * .31 + t * 2.3));
+    const upd = t => { for (let i = 0; i < pos.count; i++) { const x = base[i * 3], y = base[i * 3 + 1]; pos.setZ(i, wave(x, y, t) * (spec.swell ?? 1)); } pos.needsUpdate = true; geo.computeVertexNormals(); };
+    upd(0); updaters.push(upd);
+    const r = seeded(spec.seed || 19); for (let i = 0; i < 40; i++) { const f = new THREE.Mesh(new THREE.CircleGeometry(.6 + r() * 1.4, 6), MB('#e8eef2', {transparent: true, opacity: .7})); f.rotation.x = -F; f.position.set((r() - .5) * 90, 1.6, (r() - .5) * 90); scene.add(f); updaters.push(t => { f.position.y = wave(f.position.x, -f.position.z, t) * (spec.swell ?? 1) + .05; }); }   // foam caps
+    if (spec.island) { const isl = new THREE.Mesh(new THREE.ConeGeometry(60, 50, 7), M('#4a4a4e')); isl.position.set(...spec.island, 0); isl.position.set(spec.island[0], 18, spec.island[1]); add(isl, null, false); const cap = new THREE.Mesh(new THREE.ConeGeometry(28, 24, 7), M('#eef2f6')); cap.position.set(spec.island[0], 35.5, spec.island[1]); add(cap, null, false); }
+  },
+});
 // ---------------- setup / render ----------------
 window.setup = (s) => {
   spec = Object.assign({set: 'rooftop', time: 'sunset', cast: [], props: [], cam: {}}, s);

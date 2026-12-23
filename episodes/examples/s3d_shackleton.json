@@ -1,0 +1,393 @@
+{
+ "note": "True Story #4 Shackleton (Scout 23/12/2026): tested shots. Sets pack_ice (camp), southern_ocean, elephant_beach; props endurance, lifeboat (caird/bob/upturned/hut), polar_tent, sledge, crate_stack, emperor_penguin, seal, iceberg; kind explorer_v2; times polar, storm. See SCENES3D.md.",
+ "ship_beset": {
+  "set": "pack_ice",
+  "time": "polar",
+  "props": [
+   {
+    "type": "endurance",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 30,
+    "name": true
+   }
+  ],
+  "cam": {
+   "from": [
+    38,
+    9,
+    40
+   ],
+   "to": [
+    34,
+    8,
+    36
+   ],
+   "look": [
+    0,
+    10,
+    0
+   ],
+   "fov": 42
+  }
+ },
+ "ship_bow": {
+  "set": "pack_ice",
+  "time": "polar",
+  "props": [
+   {
+    "type": "endurance",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 0
+   }
+  ],
+  "cam": {
+   "from": [
+    22,
+    7,
+    40
+   ],
+   "to": [
+    21,
+    7,
+    39
+   ],
+   "look": [
+    0,
+    8,
+    5
+   ],
+   "fov": 46
+  }
+ },
+ "ship_crushed": {
+  "set": "pack_ice",
+  "time": "storm",
+  "props": [
+   {
+    "type": "endurance",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": -20,
+    "tilt": 12,
+    "crushed": true,
+    "groan": 1
+   }
+  ],
+  "cam": {
+   "from": [
+    30,
+    4,
+    26
+   ],
+   "to": [
+    27,
+    5,
+    24
+   ],
+   "look": [
+    0,
+    7,
+    0
+   ],
+   "fov": 44
+  }
+ },
+ "ship_stern": {
+  "set": "pack_ice",
+  "time": "polar",
+  "props": [
+   {
+    "type": "endurance",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 0,
+    "name": true,
+    "sink": 0.25
+   }
+  ],
+  "cam": {
+   "from": [
+    -7,
+    3,
+    -29
+   ],
+   "to": [
+    -6.5,
+    3,
+    -28.5
+   ],
+   "look": [
+    0,
+    2.6,
+    -18
+   ],
+   "fov": 40
+  }
+ },
+ "shackleton_close": {
+  "set": "pack_ice",
+  "time": "polar",
+  "v2": true,
+  "props": [
+   {
+    "type": "endurance",
+    "at": [
+     -6,
+     0,
+     -40
+    ],
+    "face": 60,
+    "tilt": 6
+   }
+  ],
+  "cast": [
+   {
+    "kind": "explorer_v2",
+    "id": "shack",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 20,
+    "act": "look",
+    "turn": -0.4,
+    "look": {
+     "beard": "#4a3626"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "shack",
+   "angle": 10,
+   "dist": 3.2,
+   "move": "push"
+  }
+ },
+ "ocean_camp": {
+  "set": "pack_ice",
+  "time": "polar",
+  "camp": true,
+  "v2": true,
+  "cast": [
+   {
+    "kind": "explorer_v2",
+    "id": "a",
+    "at": [
+     0,
+     0,
+     -4
+    ],
+    "face": 160,
+    "act": "walk",
+    "to": [
+     2,
+     0,
+     -7
+    ]
+   },
+   {
+    "kind": "explorer_v2",
+    "id": "b",
+    "at": [
+     3,
+     0,
+     -6
+    ],
+    "face": -60,
+    "act": "idle",
+    "look": {
+     "hat": "balaclava",
+     "beard": "#6a4a30"
+    }
+   },
+   {
+    "kind": "explorer_v2",
+    "id": "c",
+    "at": [
+     -3,
+     0,
+     -6
+    ],
+    "face": 40,
+    "act": "look_down",
+    "look": {
+     "coat": "#7a6a4a",
+     "beard": "#2a1e16"
+    }
+   }
+  ],
+  "props": [
+   {
+    "type": "emperor_penguin",
+    "at": [
+     4,
+     0,
+     1
+    ],
+    "face": -30,
+    "s": 0.55
+   },
+   {
+    "type": "seal",
+    "at": [
+     -5,
+     0,
+     2
+    ],
+    "face": 70
+   }
+  ],
+  "cam": {
+   "from": [
+    4,
+    4.5,
+    9
+   ],
+   "to": [
+    3,
+    4,
+    8
+   ],
+   "look": [
+    1,
+    1.2,
+    -7
+   ],
+   "fov": 46
+  }
+ },
+ "caird_storm": {
+  "set": "southern_ocean",
+  "time": "storm",
+  "v2": true,
+  "props": [
+   {
+    "type": "lifeboat",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "caird": true,
+    "bob": true,
+    "solid": false
+   }
+  ],
+  "cast": [
+   {
+    "kind": "explorer_v2",
+    "id": "w",
+    "at": [
+     0.3,
+     0.62,
+     -1.9
+    ],
+    "face": 0,
+    "act": "sit",
+    "look": {
+     "hat": "balaclava",
+     "beard": "#4a3626"
+    }
+   }
+  ],
+  "cam": {
+   "from": [
+    7,
+    2.2,
+    6
+   ],
+   "to": [
+    6.5,
+    2.0,
+    5.5
+   ],
+   "look": [
+    0,
+    1.2,
+    0
+   ],
+   "fov": 44
+  }
+ },
+ "hut_elephant": {
+  "set": "elephant_beach",
+  "time": "storm",
+  "v2": true,
+  "props": [
+   {
+    "type": "lifeboat",
+    "at": [
+     0,
+     0,
+     -2
+    ],
+    "upturned": true,
+    "hut": true,
+    "face": 90
+   },
+   {
+    "type": "lifeboat",
+    "at": [
+     0,
+     0,
+     1.2
+    ],
+    "upturned": true,
+    "face": 90,
+    "solid": false
+   }
+  ],
+  "cast": [
+   {
+    "kind": "explorer_v2",
+    "id": "wild",
+    "at": [
+     1.5,
+     0,
+     4.5
+    ],
+    "face": 20,
+    "act": "look",
+    "turn": -0.3,
+    "look": {
+     "hat": "balaclava",
+     "beard": "#8a6a48"
+    }
+   }
+  ],
+  "cam": {
+   "from": [
+    7,
+    2.2,
+    10
+   ],
+   "to": [
+    6.5,
+    2.1,
+    9.4
+   ],
+   "look": [
+    0,
+    1.2,
+    0
+   ],
+   "fov": 46
+  }
+ }
+}

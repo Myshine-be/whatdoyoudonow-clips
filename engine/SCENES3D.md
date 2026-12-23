@@ -120,5 +120,22 @@ swinging tail, knees/hocks; acts `idle`, `run` (gallop, `"speed"`), `rear`. Use 
 the tail, per pale: horse's right = first colour). Compact warhorse, not a draft horse (Exeter warhorse project). Examples: `*_hv2` keys incl. `richard_rear_hv2`.
 Tested examples: `episodes/examples/s3d_william_marshal.json` (11 shots), `episodes/examples/s3d_otzi.json` → `iceman_v2_close`, `iceman_v2_climb`.
 
+## TRUE STORY #4 Shackleton's Endurance — polar assets (Scout 23/12/2026)
+Times: `polar` (low pale Antarctic sun), `storm` (grey sky, Southern Ocean).
+Kind `explorer_v2` (Endurance men: green Burberry gabardine smock with the hood rolled down, wool trousers, mitts, knitted beanie). Look keys:
+`hat`: `woolcap` | `balaclava` (open face) | `none`; `beard` (they grow beards on the ice), `coat` (e.g. `#7a6a4a` khaki), `hatColor`, `mitts`.
+Shackleton = `explorer_v2` (+ `"beard"` later in the story; clean-shaven at the start).
+Sets: `pack_ice` (frozen Weddell Sea: floe y=0, pressure ridges at r≈20–28, dark leads + icebergs far away; `"camp": true` = Ocean/Patience Camp:
+5 tents at x -6…7, z -11…-14, 3 boats at x 9…14, sledge (-8,·,-3), crates (5,·,-12); `"leads": false`), `southern_ocean` (animated swells, calmer near the
+origin so a boat at 0,0,0 + its crew sit right; `"swell"` multiplier; `"island": [x, z]` = snowy island cone on the horizon), `elephant_beach` (Point Wild: dark
+shingle x∈[-15,15], z∈[-12,8], sea beyond z>8, grey cliffs + glacier far behind).
+Props: `endurance` (barquentine, bow +z, 44 m; deck y=4.4 → give `"solid": false` when people stand on it; `tilt` degrees, `crushed: true` (ice piled on both
+sides, broken yard), `sink` 0..1, `groan` (tiny shudder), `name: true` = brass ENDURANCE above a star on the stern, `sails: true`),
+`lifeboat` (whaler 6.9 m, bow +z; `caird: true` canvas deck + mast + sail; `bob: true` gentle rocking; `upturned: true` (+ `hut: true` stone walls + canvas = the
+Elephant Island hut — use two upturned boats side by side); crew: sit at y≈.62 inside, z between -2 and 2), `polar_tent`, `sledge` (`load`), `crate_stack`,
+`emperor_penguin` (`s` .55 = Adélie-sized, `waddle`), `seal`, `iceberg` (`s`, `seed`).
+Never show the dogs or the cat being killed (research.md). Tested examples: `episodes/examples/s3d_shackleton.json` (8 shots, qc3d clean).
+Still missing (next Scout run): South Georgia mountains + glacier crossing, Stromness whaling station, steam tug Yelcho, sextant/camera props.
+
 ## Exploded-view explainer beats
 See EXPLODE3D.md — separate page `render3d/explode3d.html`, render with `page="explode3d.html"`.

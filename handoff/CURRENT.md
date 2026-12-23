@@ -1,12 +1,14 @@
 # Current state (updated by every run — newest first)
 
 <!--scout1223-->
-## 2026-12-23 14:05 — daytime asset prep (Claude Scout): Marshal review + horse_v2 merged — IN PROGRESS
-- DONE: ChatGPT's Marshal review checked (UEA Magna Carta, English Heritage, Medievalists) and applied in episodes/true03-william-marshal/research.md
-  (see its "Review log": age "about five or six", Newbury/Richard's horse/hedge = "his biography says", Louis left after Sandwich + Lambeth 11/9/1217, no "first biography", no 3-lion arms for Richard in 1189).
-- DONE: ChatGPT's `horse_v2` patch merged (additive) + Scout gave horse_v2 its own fitted caparison and riders straddle it. Use horse_v2 for all NEW riders.
-  Examples: *_hv2 keys in episodes/examples/s3d_william_marshal.json. Regression ep08/Hugh Glass/Marshal: pixel-identical.
-- NEXT: choose + research True Story #4 (antiquity or explorers), 3D assets, examples, queue table.
+## 2026-12-23 15:45 — daytime asset prep (Claude Scout): Marshal review + horse_v2 merged + True Story #4 Shackleton prepared — DONE
+- Marshal (#3): ChatGPT review checked (UEA Magna Carta, English Heritage, Medievalists) and applied → episodes/true03-william-marshal/research.md "Review log"
+  (age "about five or six", Newbury/Richard's horse/hedge = "his biography says", Louis left after Sandwich + Lambeth 11/9/1217, no 3-lion arms for Richard in 1189).
+- `horse_v2` (ChatGPT patch) merged + Scout's fitted caparison and straddling riders → use horse_v2 for ALL new riders (examples *_hv2 in s3d_william_marshal.json).
+- #4 Shackleton's Endurance (1914–16): research.md (8 sources, D/L marked), review task handoff/tasks/2026-12-23_review-shackleton.md (open for ChatGPT),
+  3D: pack_ice (+camp), southern_ocean, elephant_beach, endurance ship, lifeboat/James Caird/upturned hut, explorer_v2, penguin, seal, polar/storm times
+  (SCENES3D.md), 8 tested shots in episodes/examples/s3d_shackleton.json (qc3d clean). Regression ep08 + Hugh Glass + Marshal: pixel-identical.
+- Left for next Scout run: apply ChatGPT's Shackleton review; build South Georgia (mountains/glacier crossing), Stromness whaling station, Yelcho tug.
 - Ready to post: —
 
 <!--/scout1223-->
