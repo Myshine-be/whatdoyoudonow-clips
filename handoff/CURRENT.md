@@ -1,5 +1,15 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1223-->
+## 2026-12-23 14:05 — daytime asset prep (Claude Scout): Marshal review + horse_v2 merged — IN PROGRESS
+- DONE: ChatGPT's Marshal review checked (UEA Magna Carta, English Heritage, Medievalists) and applied in episodes/true03-william-marshal/research.md
+  (see its "Review log": age "about five or six", Newbury/Richard's horse/hedge = "his biography says", Louis left after Sandwich + Lambeth 11/9/1217, no "first biography", no 3-lion arms for Richard in 1189).
+- DONE: ChatGPT's `horse_v2` patch merged (additive) + Scout gave horse_v2 its own fitted caparison and riders straddle it. Use horse_v2 for all NEW riders.
+  Examples: *_hv2 keys in episodes/examples/s3d_william_marshal.json. Regression ep08/Hugh Glass/Marshal: pixel-identical.
+- NEXT: choose + research True Story #4 (antiquity or explorers), 3D assets, examples, queue table.
+- Ready to post: —
+
+<!--/scout1223-->
 <!--story005-->
 ## 2026-12-23 05:05 — nightly STORIES run (Claude): Story 005 "The Viking Compass" — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 24/12 01:00 (Metricool post 481712123). Next story: 006, series could-you-survive (real event, every fact WebSearch-checked).

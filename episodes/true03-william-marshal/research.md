@@ -2,7 +2,7 @@
 
 Why this story: a knight (new era after frontier 1823 and Copper Age), clear protagonist, a hook nobody forgets (a 5-year-old hostage
 nearly thrown by a siege engine), a 70-year-old who rides into battle to save a child king. Ends with a real place viewers can visit
-(his effigy in the Temple Church, London). Nothing gory needed. Hook: "It's 1152. You are five years old. Your father just gave you
+(his effigy in the Temple Church, London). Nothing gory needed. Hook: "It's 1152. You're a little boy. Your father just gave you
 to the enemy — and they're loading you into a siege engine."
 **D** = documented (several sources agree), **H** = from the *History of William Marshal* only (verse biography written c. 1225–1229
 for his son, based on William's own stories — historians think it is largely true but embellished) → say "the story goes…", "according
@@ -19,59 +19,76 @@ to his biography…". **?** = sources disagree.
 - [W8] DrawShield gallery (heraldry), William Marshal arms — https://drawshield.net/gallery/0060/gallery-006041.html (weak source: only for the 3D colours, never in narration)
 - To check before writing: Battle of Lincoln Wikipedia/Britannica for the 1216 & 1217 Magna Carta reissues (W3 only says "reissued in the name of the new king").
 
-## Timeline
+## Timeline (ChatGPT review applied 23/12 — only points Scout checked at the source; see "Review log" below)
 | When | What | Tag | Src |
 |---|---|---|---|
 | c. 1146 (exact year unknown: "1146?") | Born, a younger son of **John Marshal** (John FitzGilbert) and his second wife **Sybil** | D | W1, W6 |
-| 1152 | Civil war ("the Anarchy"): **King Stephen** besieges John Marshal's castle at **Newbury**. John hands little William over as a hostage for a truce — then uses the truce to restock the castle | D (hostage, siege) | W1, W2 |
-| 1152 | Age **"four or five"** (W2) / about six (W1) → say "five or six"? Use **"five"** only with "about" | ? | W1, W2 |
-| 1152 | Stephen threatens to execute the boy. John answers he doesn't care: he still has "the hammer and the anvil" to make better sons | H (quote from the History — paraphrase, never as an exact quote) | W1, W2 |
-| 1152 | Stephen's men put the boy in a **trebuchet-type siege engine** to throw him over the wall; Stephen stops it | H | W1, W2 |
-| 1152 | Stephen spares him, keeps him in his tent; they play "knights" with flowers (plantain stalks) and the boy wins | H (flowers: W2; "plantain" not confirmed) | W2 |
-| 1152 → | Historians: no other source records the Newbury story; most think it's largely true but embellished | — | W2 |
-| c. age 12 | Sent to Normandy to train as a squire with **William de Tancarville** (his mother's cousin), ~7 years. Nickname *gaste-viande* ("glutton") | D | W1, W5 |
-| 1166 | Knighted, about 20. First fight at **Neufchâtel-en-Bray**: loses his horse | D | W1 |
-| 1167 | First tournament (Le Mans): captures knights, ends with "four and a half horses" | H | W1 |
-| 27 Mar 1168 | Escorting **Queen Eleanor of Aquitaine** in Poitou with his uncle **Patrick, Earl of Salisbury**. Ambush by the **Lusignan** brothers. Patrick, unarmoured, is struck down from behind and dies in front of William. William (about 21) fights on | D | W1, W7 |
-| 1168 | His horse is cut down; he fights with his back to a hedge; a knight jumps the hedge and lances his **thigh** from behind; captured, wound untreated | H (details) / D (wounded, captured) | W7 |
-| 1168 | **Eleanor pays his ransom**, gives him horses, arms and money, and makes him tutor-in-arms of her son **Henry the Young King** | D | W1, W7 |
-| 1170s–1183 | Tournament champion with the Young King's team; undefeated for about 16 years; on his deathbed he claimed **500** knights beaten | D (champion) / H (500 = his own claim) | W1, W5 |
-| 1183 | The Young King dies (June); legend: asked William to take the crusade for him (gave him his cloak) | H (legend) | W1 |
-| 1184–1186 | In the Holy Land — almost nothing is known | D (trip) | W1 |
-| 1189 | Fighting for old King Henry II against his son **Richard** (the Lionheart). William has Richard at his mercy and **kills Richard's horse instead of Richard** | D (sources agree; details vary — W5: "unhorsed") | W1, W5 |
-| 1189 | Richard becomes king — and rewards William instead of punishing him: marriage to **Isabel de Clare** (about 17), heiress of Pembroke and Striguil | D | W1, W6 |
-| 1199–1216 | Serves King John; one of the men behind **Magna Carta** (1215) | D | W1 |
-| Oct 1216 | John dies. William becomes regent ("Protector") for the **nine-year-old Henry III**. French prince Louis holds much of England | D | W1, W3 |
-| 20 May 1217 | **Battle of Lincoln**: William, **about 70**, leads the charge into the town. Lincoln Castle was held for the king by **Nicola de la Haye**. French commander **Thomas, Count of Perche**, refuses to surrender and is killed. Rebels surrender; called "the Lincoln Fair" | D | W1, W3, W4, W5 |
-| 1217 | Victory → Louis leaves England. William reissues Magna Carta in the boy king's name | D | W3 |
-| May 1219 | Dies (14 May W1 / 15 May W6 → say "May 1219"). On his deathbed becomes a **Knight Templar**; buried in the **Temple Church, London** — his stone effigy is still there | D | W1, W5, W6 |
-| | Served **five kings**: Henry II, Henry the Young King, Richard I, John, Henry III | D | W4 |
-| 1225–1229 | His son has his life written as a 19,000-line poem — the first biography of a medieval knight who wasn't a king | D | W1, W5 |
+| 1152 | Civil war ("the Anarchy"): **King Stephen** besieges John Marshal's castle at **Newbury**. Little William is handed over as a hostage for a truce | D (setting) — tell the hostage sequence as a whole with "his biography says…" | W1, W2 |
+| 1152 | Age: W1 about six, W2 "four or five" → say **"a little boy"** or **"about five or six"**, never one exact age | ? | W1, W2 |
+| 1152 | John uses the truce to restock the castle; Stephen threatens the boy; John answers he still has "the hammer and the anvil" to make better sons | H (paraphrase only) | W1, W2 |
+| 1152 | Stephen's men prepare to throw the boy from a siege engine; Stephen stops it | H. Engine design, ropes = illustration only (beam + sling) | W1, W2 |
+| 1152 | Stephen keeps him in his tent; they play "knights" with flower stalks and the boy wins | H (just "flowers" — no plant species) | W2 |
+| 1152 → | No other source records the Newbury story; historians think it is largely true but embellished | — | W2 |
+| boyhood–c. 1166 | Trained as a squire in Normandy with **William de Tancarville** (a kinsman of his mother). Mocked as *gaste-viande* = "waste of food" | D (Tancarville) / biography detail (age 12, 7 years, nickname) | W1, W5 |
+| c. 1166 | Knighted; first fight at **Neufchâtel-en-Bray** | D | W1 |
+| c. 1166–67 | Loses his horse in that first fight; his first tournaments (Le Mans): captures knights and horses | H — no precise first-tournament date | W1 |
+| 1168 | In **Poitou**, escorting **Queen Eleanor of Aquitaine** with his maternal uncle **Patrick, Earl of Salisbury**. **Lusignan** ambush; Patrick is killed; William fights on, is wounded and captured | D (core). W7 gives 27 March 1168; DIB (per ChatGPT, not fetched) 1167 → say "in 1168", no day | W1, W7 |
+| 1168 | Patrick struck from behind, the hedge, the lance in the thigh, the untreated wound, Eleanor's gifts | H (narrative details) | W7 |
+| 1168 | **Eleanor pays his ransom** | D (widely reported) | W1, W7 |
+| c. 1170 | Later joins the household of **Henry the Young King** as his tutor-in-arms (a separate step, not "the same day") | D | W1 |
+| 1170s–1183 | Tournament champion with the Young King's team. "Undefeated for 16 years" = NOT proven → don't say it. On his deathbed he spoke of **500** knights captured = his own reported boast | D (champion) / H (500) | W1, W5 |
+| June 1183 | The Young King dies; the cloak and the request to take his crusade vow to Jerusalem | D (death) / H (cloak, request) | W1 |
+| after 1183 | Journey to the Holy Land; almost nothing known → no invented exploits, no departure date | D (trip) | W1 |
+| 1189 | Fighting for old **King Henry II** against his son **Richard**: Marshal has Richard at his mercy and **kills Richard's horse instead** | H (the biography; widely retold) — "the story goes" | W1, W5 |
+| 1189 | Richard becomes king and keeps Marshal in service; Marshal marries **Isabel de Clare**, heiress of Pembroke and Striguil. Don't imply the sparing "earned" the marriage; no exact age for Isabel | D | W1, W6 |
+| 1199–1216 | Loyal to **King John**; one of John's negotiators/advisers named in **Magna Carta 1215** (not a "signatory") | D | W1 |
+| Oct 1216 | John dies. **Henry III is nine.** Marshal heads the minority government (regent) with papal support; Prince **Louis** of France and the rebel barons hold a large part of England (no literal "half") | D | W1, W3 |
+| Nov 1216 | **Magna Carta reissued** in Henry III's name; a copy was sealed by the legate **Guala** and the regent **William Marshal** | D | UEA |
+| 20 May 1217 | **Battle of Lincoln**: Marshal, **about 70**, commands the royalist army. Lincoln Castle held for the king by **Nicola (Nicholaa) de la Haye**. French commander **Thomas, Count of Perche**, is killed. The plunder afterwards is mocked as "the Lincoln Fair" | D | W1, W3, W4, W5 |
+| 20 May 1217 | Marshal "first through", the forgotten-helmet incident, Perche's refusal dialogue | H — attribute or leave out | W4 |
+| Aug 1217 | Louis' reinforcement fleet (Eustace the Monk) destroyed **at sea off Sandwich** (fleet assembled by Hubert de Burgh) | D | EH |
+| 11 Sep 1217 | **Treaty of Lambeth**; Louis returns to France. (Louis did NOT leave right after Lincoln.) Magna Carta reissued again in 1217 | D | EH, W3 |
+| May 1219 | Dies (14 May: W1 + M24; 15 May: W6 → say **"May 1219"**). Received into the **Knights Templar** on his deathbed; buried in the **Temple Church, London** — a stone effigy there is traditionally his (not a verified portrait) | D | W1, W6, M24 |
+| | Served **five kings**: Henry II, Henry the Young King (crowned but never ruled alone), Richard I, John, Henry III. (Stephen is not one of the five) | D | W4 |
+| 1220s | His son commissions a ~19,000-line verse life → "one of the earliest biographies of a medieval knight" (no "the first") | D | W1, W5 |
+
+Extra sources (23/12):
+- [UEA] The Magna Carta Project (Univ. of East Anglia), "Magna Carta 1216" — https://magnacarta.cmp.uea.ac.uk/read/magna_carta_copies/Magna_Carta_1216
+- [EH] English Heritage, "The sieges of Dover" — https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/the-sieges-of-dover/
+- [M24] Medievalists.net, "The death of William Marshal" (2024) — https://www.medievalists.net/2024/05/death-willam-marshal/
+- [EX] Univ. of Exeter, "The size of a warhorse" — https://medievalwarhorse.exeter.ac.uk/2022/07/09/the-size-of-a-warhorse/ (visual only: compact, athletic horses; not checked by Scout, low risk)
+
+### Review log (ChatGPT review handoff/tasks/2026-12-22_review-william-marshal.result.md, checked by Scout 23/12)
+- Applied after checking: 1216 reissue sealed by Guala + Marshal (UEA); Lincoln → Sandwich (Aug) → Lambeth 11 Sep 1217 (EH); death 14 May (M24) vs 15 May (W6);
+  H-attribution of the Newbury sequence, Le Mans, hedge/thigh, Richard's horse, 500, cloak; no "undefeated 16 years"; no "first biography";
+  Magna Carta = adviser, not signatory; age "about five or six"; Louis left only after Sandwich + Lambeth.
+- Not verified myself (pages could not be fetched this run): DIB (1167 capture, "fourth son"), Cambridge chapter, Temple Church burial date 20 May → not used.
+- Costume points adopted (Met overview = a gradual transition, no fixed dates): see "What they wore".
 
 ## People
-- **William Marshal** — tall ("six foot", W5), dark hair (not confirmed → keep neutral brown), clean-shaven or short beard: unknown → keep short beard optional.
+- **William Marshal** — no reliable description: height, hair and beard are visual guesses (keep neutral brown hair, optional short beard). The Temple effigy is not a portrait.
 - **King Stephen** (reigned 1135–1154) — crown, older, beard (visual only).
 - **John Marshal** — father, on the castle wall.
 - **Patrick of Salisbury** — uncle, killed 1168 (show: he falls, off-screen, no wound).
 - **Eleanor of Aquitaine** — queen, pays the ransom (crown, long dress, veil).
-- **Richard (the Lionheart)** — young prince in 1189, red-gold royal colours (3 lions on red: the royal arms — fine as a visual hint).
+- **Richard (the Lionheart)** — prince in 1189: plain red clothes, NO three-lion arms (that royal design is later). Royal three lions are fine for Henry III's side in 1217.
 - **Henry III** — a 9-year-old king (small crown).
 - **Nicola de la Haye** — holds Lincoln Castle (optional figure on the wall).
 
 ## What they wore / used (for 3D) — 12th century
-- Knights: **mail hauberk** (to the knees, long sleeves, mail mittens) + **mail coif**, **conical/round "nasal" helmet** (1150s–1180s), later flat-topped **great helm** (c. 1200–1217); long **surcoat** over the mail from c. 1200 (not in 1168!).
-- **Kite / heater shield** (kite in 1150–1170, heater by 1200). Marshal arms: **per pale gold and green, a red lion rampant** [W8].
+- Knights 1152/1168: long **mail hauberk** + **mail coif**, **nasal helmet**, long **kite shield**; no mail mittens needed, no heraldic coats, no surcoat. 1189: shorter flat-topped kite, nasal helm. 1217: mail, optional **surcoat**, early flat-topped enclosed helm next to open helmets, shorter triangular shield; no plate. (Met: a gradual transition, not fixed dates.)
+- Marshal arms: **per pale gold (viewer's left) and green, a red lion rampant** (castlewales.com Marshal PDF p.22, per ChatGPT; W8) — a good later identifier, NOT proof he wore them in 1168.
 - Weapons: long straight **sword**, **lance** (wooden, no coronel for war), tournaments in the 1170s = mock battles ("mêlée") over open country, NOT jousting at a barrier.
-- **Horses**: large warhorses; tournament = capturing horses for ransom.
+- **Horses**: compact, athletic warhorses — not giant draft horses [EX] → use `horse_v2`. Tournament = open mounted mêlée with captures, no tilt rail.
 - **Siege engine** at Newbury 1152: the History calls it a trebuchet-type engine → show a simple **traction trebuchet** (wooden frame, long beam, sling) — no counterweight box needed.
 - Castles 1150s: **motte-and-bailey**, timber or early stone; Lincoln 1217: stone walls, gatehouse, cathedral nearby.
 - Civilians: long tunics, cloaks with a brooch; queen: long dress, veil, crown.
 
 ## Key dramatic moments (hooks)
-1. You're five. They tie you to a siege engine aimed at your father's castle. Your father says: "I have the hammer and anvil to make more sons." (H — "the story goes")
-2. 1168: your uncle falls in front of you. You fight alone with your back to a hedge — then a lance from behind.
-3. 1189: the future king Richard rides at you, unarmoured. You could kill him. You kill his horse instead. Now he's king. What do you do now?
-4. 1217: you're 70. The king is nine. The French hold half of England. You charge first. (A "forgot his helmet" anecdote circulates but was NOT found in these sources → don't use.) End: buried as a Templar; his stone effigy still lies in London's Temple Church.
+1. You're a little boy (about five or six). According to his biography, they carry you to a siege engine aimed at your father's castle. Your father says: "I have the hammer and anvil to make more sons." (H — "the story goes")
+2. 1168: your uncle is killed in an ambush. The biography says you fought on with your back to a hedge — then a lance from behind. Visual: riderless horse + hedge → cut to tournament captives.
+3. 1189: the story goes that you had Prince Richard at your mercy — and killed his horse instead. Weeks later he is king. What do you do now?
+4. 1217: you're about 70. The king is nine. A French prince holds much of England. You lead the army at Lincoln ("first through" only with "his biography says"). Then Sandwich and peace in September. End: two seals under the parchment (Magna Carta reissued), received as a Templar, the stone knight in the Round Church — traditionally his.
 
 ## Sensitive
 - The child is never hurt: show the engine and the boy's face, the king's hand stopping it. No hanging shown.

@@ -114,6 +114,10 @@ Props: `sword` (grip at origin, blade along +z like `knife`), `lance` (3.6 m), `
 Sets: `castle` (stone curtain wall: outer face z=-10.75, gate x∈[-1.3,1.3], towers, keep; `"timber": true` = wooden palisade on a motte (Newbury 1152),
 wall-walk: stand at y=3.43, z=-12.8 behind the palisade; `"camp": true` = pavilions + royal banner in the field at z 14–20), `tourney` (green field, pavilions
 in an arc behind z≈-14…-24, banners at z=-12, rail at z=-9, church far away), `church_inside` (Temple Church "Round": columns at radius 5, use with `effigy` at 0,0,0).
+**`horse_v2`** (ChatGPT patch, reviewed + merged by Scout 23/12/2026): courser with long head, jaw, lidded eyes, nostrils, mane locks, forelock,
+swinging tail, knees/hocks; acts `idle`, `run` (gallop, `"speed"`), `rear`. Use it for ALL new riders (old `horse` stays for old episodes). Works with
+`"rides"` (riders straddle it with legs outside the cloth) and `"caparison"` (horse_v2 gets its own fitted cloth: back + skirt to above the knees, split at
+the tail, per pale: horse's right = first colour). Compact warhorse, not a draft horse (Exeter warhorse project). Examples: `*_hv2` keys incl. `richard_rear_hv2`.
 Tested examples: `episodes/examples/s3d_william_marshal.json` (11 shots), `episodes/examples/s3d_otzi.json` → `iceman_v2_close`, `iceman_v2_climb`.
 
 ## Exploded-view explainer beats

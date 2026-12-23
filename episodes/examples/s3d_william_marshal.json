@@ -1,5 +1,5 @@
 {
- "note": "Tested 3D shots for TRUE STORY #3 William Marshal (c. 1146-1219), asset-prep 22/12/2026 (v2 historical people). Sets: castle (timber for Newbury 1152, stone for Lincoln 1217, camp), tourney, church_inside. Kinds: marshal_v2, knight_v2, soldier_v2, king_v2, lord_v2, queen_v2, boy_v2. Props: trebuchet, shield, sword, lance, banner, pavilion, hedge, effigy. Riders: 'rides' + horse 'caparison'.",
+ "note": "Tested 3D shots for TRUE STORY #3 William Marshal (c. 1146-1219), asset-prep 22/12/2026 (v2 historical people). Sets: castle (timber for Newbury 1152, stone for Lincoln 1217, camp), tourney, church_inside. Kinds: marshal_v2, knight_v2, soldier_v2, king_v2, lord_v2, queen_v2, boy_v2. Props: trebuchet, shield, sword, lance, banner, pavilion, hedge, effigy. Riders: 'rides' + horse 'caparison'. | 23/12 Scout: *_hv2 = same shots with horse_v2 (ChatGPT horse, merged; caparison for horse_v2 by Scout). Use horse_v2 for all new riders.",
  "newbury_boy": {
   "set": "castle",
   "timber": true,
@@ -526,6 +526,200 @@
     0
    ],
    "fov": 44
+  }
+ },
+ "tourney_charge_hv2": {
+  "set": "tourney",
+  "time": "day",
+  "cast": [
+   {
+    "kind": "horse_v2",
+    "id": "horse",
+    "at": [
+     -6,
+     0,
+     2
+    ],
+    "to": [
+     4,
+     0,
+     2
+    ],
+    "face": 90,
+    "act": "run",
+    "caparison": [
+     "#d9a521",
+     "#2e7a3a"
+    ]
+   },
+   {
+    "kind": "marshal_v2",
+    "id": "william",
+    "rides": "horse",
+    "act": "charge",
+    "holds": "lance",
+    "shield": "marshal",
+    "look": {
+     "surcoat": null,
+     "hat": "nasal"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "wide",
+   "on": "william",
+   "angle": -65,
+   "dist": 8.5,
+   "h": 0,
+   "move": "static"
+  }
+ },
+ "spare_richard_hv2": {
+  "set": "prairie",
+  "time": "sunset",
+  "v2": true,
+  "cast": [
+   {
+    "kind": "horse_v2",
+    "id": "h2",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": -40,
+    "act": "idle"
+   },
+   {
+    "kind": "lord_v2",
+    "id": "richard",
+    "rides": "h2",
+    "act": "look",
+    "turn": 0.4,
+    "look": {
+     "coat": "#b3201e",
+     "tunic": "#b3201e",
+     "cloak": null,
+     "hair": "#b0703a",
+     "beard": "#b0703a"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "richard",
+   "angle": 35,
+   "dist": 5.2,
+   "h": -0.3,
+   "move": "push"
+  }
+ },
+ "lincoln_old_marshal_hv2": {
+  "set": "castle",
+  "time": "sunrise",
+  "cast": [
+   {
+    "kind": "horse_v2",
+    "id": "horse",
+    "at": [
+     0,
+     0,
+     6
+    ],
+    "face": 180,
+    "act": "idle",
+    "caparison": "marshal"
+   },
+   {
+    "kind": "marshal_v2",
+    "id": "william",
+    "rides": "horse",
+    "act": "raise",
+    "holds": "sword",
+    "shield": "marshal",
+    "look": {
+     "hair": "#d4d0c8",
+     "beard": "#d4d0c8"
+    }
+   },
+   {
+    "kind": "knight_v2",
+    "at": [
+     -2.5,
+     0,
+     8
+    ],
+    "face": 180,
+    "act": "idle",
+    "holds": "sword",
+    "shield": "royal"
+   },
+   {
+    "kind": "soldier_v2",
+    "at": [
+     2.4,
+     0,
+     8.6
+    ],
+    "face": 190,
+    "act": "idle"
+   }
+  ],
+  "props": [
+   {
+    "type": "banner",
+    "at": [
+     -1.6,
+     0,
+     9.5
+    ],
+    "arms": "royal"
+   }
+  ],
+  "cam": {
+   "shot": "medium",
+   "on": "william",
+   "angle": 65,
+   "dist": 6,
+   "move": "push"
+  }
+ },
+ "richard_rear_hv2": {
+  "set": "prairie",
+  "time": "sunset",
+  "v2": true,
+  "cast": [
+   {
+    "kind": "horse_v2",
+    "id": "h2",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "face": 70,
+    "act": "rear"
+   },
+   {
+    "kind": "lord_v2",
+    "id": "richard",
+    "rides": "h2",
+    "act": "look",
+    "look": {
+     "coat": "#b3201e",
+     "tunic": "#b3201e",
+     "cloak": null,
+     "hair": "#b0703a",
+     "beard": "#b0703a"
+    }
+   }
+  ],
+  "cam": {
+   "shot": "wide",
+   "on": "richard",
+   "angle": -20,
+   "dist": 7,
+   "move": "static"
   }
  }
 }
