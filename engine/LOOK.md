@@ -44,10 +44,19 @@ Code: `engine/render3d/look.js`, hooked into scene3d.html at the end of setup() 
 | Walk Cycle | proper stepping animation | ◐ exists, polish todo |
 | Tracking Shot | camera follows the subject | ◐ camera moves exist |
 | Procedural Modeling | buildings/objects built piece by piece in code | ✅ (how the engine works) |
+| **Look 2 (23/12, Claude's extra keywords)** | | |
+| Depth of Field | subject sharp, foreground/background soft (focus = camera target) | ✅ quarter-res depth pass + blur |
+| Motion Blur | smooth fast action | ✅ frame blend (only between consecutive frames of a render) |
+| Rim Light | light edge around the cast + back light opposite the camera | ✅ fresnel rim on cast + back light |
+| Subsurface Skin | warm light bleeding through skin | ✅ skin-coloured cast materials |
+| Cloud Layers | two drifting cloud layers, fade at the horizon | ✅ (thinner at night) |
+| Footprints / Decals | paw prints, boot prints, drag marks, blood — `spec.decals` | ✅ only when the story says so (no blood unless sourced, never close-up) |
 
 ## Overrides
 `"look": {"grass": false, "fur": false, "rays": false, "particles": "snow"|"dust"|"fireflies"|"embers"|null,
-"bloom": 0.6, "grain": 0.03, "vignette": 0.3, "grassCount": 26000, "grassR": 13, "post": false}`
+"bloom": 0.6, "grain": 0.03, "vignette": 0.3, "grassCount": 26000, "grassR": 13, "post": false,
+"dof": 1, "motionBlur": 0.35, "rim": 0.32, "clouds": false}`
+Decals: `"decals": [{"type": "paw"|"boot"|"drag"|"blood", "from": [x,0,z], "to": [x,0,z], "step": 0.7, "size": 0.3}]` (note: tall grass hides prints — use on bare ground, snow, mud).
 
 ## Rules
 - Every new 3D shot uses `"look": true` once Mo has approved the look (see handoff/LOOK_APPROVED.md when it exists).

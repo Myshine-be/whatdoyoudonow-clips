@@ -1260,7 +1260,8 @@ window.setup = (s) => {
   sunL.target.position.copy(targetOf(spec.cam?.on)); sunL.position.copy(sunL.target.position.clone().add(A(T.sunPos).normalize().multiplyScalar(80)));
   setupCam(spec.cam);
   window.__look = !!(spec.look ?? (Q.get('look') === '1'));
-  if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast);
+  if (window.__look) { camFn(0, spec.dur || 3); }   // camera pose known before the look (rim light side)
+  if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast, cam);
   return true;
 };
 window.renderAt = (t, dur) => {
