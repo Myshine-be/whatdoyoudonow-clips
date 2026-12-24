@@ -15,10 +15,12 @@ pip install --break-system-packages -q edge-tts
 Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`. TTS needs `/root/.ccr/ca-bundle.crt` (handled in build_episode.py).
 
 > ## ⚠️ ONE SCHEDULE FOR ALL CHANNELS (Mo, 24/12/2026 — overrides every older rule in this file)
-> - From True Story #2 (Ötzi) on: TikTok, Instagram and Facebook get the **same video (the full `_V.mp4` part), the same part, at the same time**.
+> - From True Story #2 (Ötzi) on: TikTok, Instagram, Facebook and YouTube Shorts get the **same video (the full `_V.mp4` part), the same part, at the same time**.
 >   Slots 02:00, 15:00, 22:00 Europe/Brussels, max 3 parts per day. No network runs ahead or behind; "FACEBOOK RUNS AHEAD" is cancelled.
 > - **No separate TikTok cut any more**: skip `tt2` and `_TTV.mp4` (no writing, no rendering). Captions stay per platform (PLATFORMS.md).
-> - **YouTube gets only the long video of every story.** No Shorts, never a part.
+> - **YouTube (Mo, 24/12 12:19): the same part also goes up as a YouTube Short, at the same time** (`youtubeData.type "short"`, same `_V.mp4`, must be
+>   under 3 minutes, title = hook + "– <Name>, Part N #shorts", own description), plus the long video of every story. No other Shorts
+>   (nothing cut from the long YouTube stories).
 > - If one network fails or misses a post, repair that post first; do not let the others move on alone.
 
 ## 1. Check the queue (Metricool, brand 8832947, timezone Europe/Brussels)

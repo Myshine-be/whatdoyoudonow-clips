@@ -61,5 +61,5 @@ Numbers below come from those sources; treat them as guidance, our own analytics
 
 ## Decision 24/12/2026 (Mo) — newest, overrides the above
 - From True Story #2 (Ötzi) on, TikTok, Instagram and Facebook get the same full video at the same time (02:00, 15:00, 22:00). No separate TikTok cut.
-- YouTube: only the long video of every story. No Shorts.
+- YouTube: the same part as a Short at the same time (Mo, 24/12 12:19), plus the long video of every story. No other Shorts.
 - Captions: never say "Part N is on my page" for a part that is not online yet; write "Part N is coming next".

@@ -1,4 +1,4 @@
-> **STOPPED (Mo, 24/12/2026): YouTube gets only long videos. Do not build or schedule Shorts. The scheduled task is paused; the 5 waiting Shorts are drafts.**
+> **STOPPED (Mo, 24/12/2026): the only Shorts are the story parts that also go to TikTok/Instagram/Facebook (see NIGHTLY.md). Do not cut Shorts from the long stories. The scheduled task is paused; the 5 waiting Shorts are drafts.**
 
 # Daily SHORTS run — YouTube Shorts cut from the long story videos (agent `knipper`)
 
