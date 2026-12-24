@@ -61,7 +61,8 @@ def build(epjson, part, out, mode="short"):
 
     vid = os.path.join(work, f"p{part}_{mode}_3d.mp4")
     sig = json.dumps([{"s3d": b["s3d"], "dur": round(b["dur"], 3)} for b in rb], sort_keys=True) + open(os.path.join(HERE, "render3d", "scene3d.html")).read()
-    if not (os.path.exists(vid) and os.path.exists(vid + ".sig") and open(vid + ".sig").read() == sig):
+    if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(vid) and   # shots from the laptop: always join again (the sig does not see changed .js files)
+            os.path.exists(vid + ".sig") and open(vid + ".sig").read() == sig):
         # the end-card hold continues the last beat's camera instead of restarting it
         last = rb[-2]; rb_r = rb[:-2] + [{"s3d": last["s3d"], "dur": last["dur"] + END}]
         shots = os.environ.get("WDYDN_SHOTS")   # folder with 00.mp4, 01.mp4, ... from the Renderstudio (laptop GPU); without them: write job.json and stop
@@ -74,8 +75,10 @@ def build(epjson, part, out, mode="short"):
                 os.makedirs(shots, exist_ok=True)
                 json.dump({"name": os.path.basename(out), "n": 1, "kind": "video", "fps": FPS, "w": 1080, "h": 1920, "state": "todo", "items": [{"s3d": b["s3d"], "dur": round(b["dur"], 4)} for b in rb_r]}, open(os.path.join(shots, "job.json"), "w"))
                 print(json.dumps({"job": os.path.join(shots, "job.json"), "seconds": round(total, 1), "shots": len(rb_r)})); return
-            ls = os.path.join(shots, "list.txt"); open(ls, "w").write("".join(f"file '{f}'\n" for f in files))
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", ls, "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", vid], check=True)
+            # concat filter, not the demuxer: shots from the laptop (hevc) and from the cloud (h264) may be mixed
+            subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-y", *[x for f in files for x in ("-threads", "1", "-i", f)], "-filter_complex",
+                            "".join(f"[{i}:v]fps={FPS},setsar=1,format=yuv420p[s{i}];" for i in range(len(files))) + "".join(f"[s{i}]" for i in range(len(files))) + f"concat=n={len(files)}:v=1:a=0[v]",
+                            "-map", "[v]", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", vid], check=True)
         else: render3d.render_beats([{"s3d": b["s3d"], "dur": b["dur"]} for b in rb_r], vid, fps=FPS)
         open(vid + ".sig", "w").write(sig)
 

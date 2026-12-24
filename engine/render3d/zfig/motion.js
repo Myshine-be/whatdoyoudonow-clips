@@ -140,6 +140,7 @@ export function moveZ(h, c, X) {
     if (['idle', 'look', 'look_down'].includes(act)) for (const [k, s] of [['r', -1], ['l', 1]]) {
       j[k + 'Sh'].rotation.set(-.05 + .03 * Math.sin(T * .62 + s), 0, s * (.12 + .01 * br), 'YXZ'); j[k + 'El'].rotation.set(-.3 - .04 * Math.sin(T * .7 + s), 0, 0); j[k + 'Wr'].rotation.set(-.08, -s * 1.2, 0, 'YXZ');
       if (held && k === 'r') { hand(j, 'r', 'grip'); const bow = held === 'bow'; j.rSh.rotation.set(bow ? -.32 : -.5, bow ? 0 : .15, bow ? -.3 : -.22, 'YXZ'); j.rEl.rotation.set(bow ? -.5 : -1.25, 0, 0); j.rWr.rotation.set(bow ? .82 : .1, 0, 0, 'YXZ'); }   // something in the right hand: hold it up, do not wave it
+      else if (loose && X.c && X.c.show) { if (X.c.show === k) { const u = .5 + .5 * Math.sin(T * .8); j[k + 'Sh'].rotation.set(-.62 - .05 * u, -s * .5, s * .06, 'YXZ'); j[k + 'El'].rotation.set(-1.45 - .07 * u, 0, 0); j[k + 'Wr'].rotation.set(-.15, -s * (.5 + .25 * u), 0, 'YXZ'); } }   // show:'r' = this hand held up in front of the chest, the other one hangs
       else if (loose && s === (held ? 1 : sd % 2 ? 1 : -1)) { const u = .5 + .5 * Math.tanh(3 * Math.sin(T * .38 + 1 + sd * 1.7)); j[k + 'Sh'].rotation.x -= .22 * u; j[k + 'Sh'].rotation.y = -s * .85 * u; j[k + 'Sh'].rotation.z += s * .1 * u; j[k + 'El'].rotation.x -= .85 * u; } }   // hand to the belt and back
   } else {
     if (act === 'sit') j.pelvis.position.y += .06;
