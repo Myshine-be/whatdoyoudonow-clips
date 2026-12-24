@@ -36,7 +36,7 @@ shots = [
  S("wilderness", "day", [G([0, 0, 0], 180, "aim", pitch=.16, **R), dict(kind="grizzly", id="bear", at=[.25, 0, -2.9], face=0, act="rear")], C([7.6, 1.7, -.6], [.1, 1.55, -1.45], to=[6.9, 1.65, -.8], fov=46, on="bear"), [P("pine", [-6, 0, -5], s=1.3), P("pine", [-5.4, 0, -9], s=1.5)], sun=[60, 60, 30]),
  S("wilderness", "sunset", [G([0, 0, -.8], 0, "crawl", to=[0, 0, .6])], C([1.35, .8, 3.0], [0, .42, .35], to=[1.3, .75, 3.55], lookTo=[-.05, .42, 1.0], fov=48), [P("pine", [-3.5, 0, -7], s=1.3), P("pine", [3, 0, -10], s=1.5), P("rock", [-2.2, 0, -1.8], s=.8)]),
  S("fort", "moonlit", [G([3.0, 0, -16.9], 0, "idle")], C([3.35, 2.0, -13.6], [3.0, 1.85, -16.9], to=[3.2, 2.0, -14.1], fov=34, on="glass"), **NY),
- S("wilderness", "sunset", [G([0, 0, 0], 180, "walk", to=[0, 0, -5], **R)], C([1.35, 1.9, 3.7], [0, 1.45, -1.5], to=[1.35, 2.5, 3.2], lookTo=[0, 1.5, -6], fov=44, on="glass"), [P("pine", [-3.4, 0, -6], s=1.3), P("pine", [3.4, 0, -9], s=1.5)]),
+ S("wilderness", "sunset", [G([0, 0, 0], 180, "walk", to=[0, 0, -5], **R)], C([1.35, 1.9, 3.7], [0, 1.45, -1.5], to=[1.35, 2.5, 3.2], lookTo=[0, 1.5, -6], fov=44, on="glass"), [P("pine", [-4.4, 0, -7], s=1.3), P("pine", [4.6, 0, -10], s=1.5)]),
 ]
 ep = json.load(open(os.path.join(HERE, "episode.json"))); p = ep["parts"][3]; assert len(shots) == len(p["beats"])
 for b, s in zip(p["beats"], shots): b["s3d"] = s
