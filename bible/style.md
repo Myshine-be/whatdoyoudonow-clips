@@ -19,8 +19,8 @@
 - **YouTube long-form** (Mo's goal: monetisation needs 1,000 subs + 4,000 watch hours from long videos): every episode also becomes one 16:9 1920x1080 video, full episode in one piece, title card + end card "EPISODE N+1 IS COMING / SUBSCRIBE", own thumbnail. Same quality as the Shorts (rendered natively in HD, not upscaled).
 
 ## Posting (Metricool, brand 8832947, Europe/Brussels)
-- TikTok @whatdoyoudonoww: 3 per day at 07:00, 20:30, 23:30 (07:00 = people scrolling in bed before work/school; 23:30 = 17:30 US East Coast — test from 17/12/2026 to reach the US, compare per slot after ~2 weeks).
-- Instagram @whatdoyoudonowshorts (Reels): 3 per day at 07:00, 15:00, 20:30.
+- TikTok, Instagram, Facebook, YouTube Shorts: the same part at the same time, max 2 per day, 15:00 and 22:00 Europe/Brussels (Mo, 24/12/2026).
+- Accounts: TikTok @whatdoyoudonoww, Instagram @whatdoyoudonowshorts.
 - YouTube (channel UCpvcOeWqT2blDvbyWajV3vg): the long episode video at 21:00 on the day the episode's last part goes out.
 - Each network posts the parts in order, continuing from the last part scheduled on that network.
 - Instagram caption format:
@@ -38,3 +38,8 @@
   #zombie #survival #animation #storytime #thesilentcity
   ```
 - TikTok text: `<hook line> <emoji> Ep X · Part N 👇 #zombie #survival #apocalypse #animation #storytime #fyp #thesilentcity`, title `The Silent City – Ep X · Part N`, privacy PUBLIC_TO_EVERYONE.
+
+## Hook rule (24/12/2026, from our own numbers: TikTok viewers leave after 4–5 s on average)
+- What the voice says in the first sentence must be VISIBLE in the first second. "An arrow hits you" = the arrow hits before second 1, not at second 3.
+- Never open on somebody standing or sitting still. First 6 seconds: at least 3 different shots, each with movement.
+- Check it: frames at 0.0, 0.5, 1.0, 2.0 and 3.0 s must each show something new.

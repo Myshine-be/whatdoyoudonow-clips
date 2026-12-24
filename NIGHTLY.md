@@ -31,7 +31,7 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 
 ## 2. Decide what to do
 - Parts that are **built but not yet scheduled** on a network → schedule them (step 5), no new episode needed for that network.
-- **Build a new episode only if** TikTok (the fastest network, 3/day) has fewer than **4 future posts** after scheduling everything already built. Otherwise: just schedule + log + stop. This saves credits.
+- **Build a new episode only if** fewer than **3 future parts** are queued after scheduling everything already built. Otherwise: just schedule + log + stop. This saves credits.
 - Never build more than one episode per night.
 
 ## 3. Write the next episode
@@ -79,8 +79,8 @@ Media URLs (from Ep 8): Instagram + Facebook `https://raw.githubusercontent.com/
 Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)
-- **[CANCELLED 24/12/2026, see the box at the top] FACEBOOK RUNS AHEAD (Mo, 20/12/2026 — overrides the sync rule for Facebook):** Facebook has the best chance of views, so it skips the rest of the 2D episodes and gets every NEW (3D) episode as early as possible. Facebook Ep 8 Part 2–4 were set to draft on purpose (never publish them). For each new episode schedule the Facebook parts on the **first free Facebook slots** (02:00, 15:00, 22:00, max 3 per day) that are at least 1 hour after your build finishes, independent of TikTok/Instagram. TikTok and Instagram keep the sync rule below between them. Ep 9 (finale, built the night of 20→21/12) goes on Facebook from Mon 21/12 15:00; TRUE STORY #1 Hugh Glass follows on Facebook right after Ep 9 Part 4. Also build the next episode when **Facebook has fewer than 2 future parts** (in addition to the TikTok threshold), max one episode per night.
-- **SYNC RULE (Mo, 18/12/2026) — overrides the slot rules below:** TikTok and Instagram always get the SAME part at the SAME time. Slots per day: **02:00, 15:00, 22:00** Europe/Brussels — **max 3 parts per day per network** (Mo, 20/12/2026; was 5), spread over the day. Applies to The Silent City and TRUE STORIES alike. Continue after the latest scheduled part across these three networks (see state.json `scheduled`). TikTok uses the _TT file, Instagram/Facebook the normal file. YouTube long video at 21:00 on the day part 4 goes out. Build threshold stays "TikTok has fewer than 4 future posts". **Never leave a network without posts for a whole day** (lesson 19/12: TikTok was idle while Instagram/Facebook caught up). If one network is ahead, fill its empty slots with new-style re-cuts (`build_vertical.py ... short`, add a `tt2` block) of the parts the other networks post at that time.
+- (Old rule "Facebook runs ahead" is cancelled. Facebook Ep 8 Part 2–4 were set to draft on purpose: never publish them.)
+- **SYNC RULE:** the same part goes to TikTok, Instagram, Facebook and YouTube Shorts at the same time, **max 2 parts per day: 15:00 and 22:00** Europe/Brussels (box at the top of this file). The long YouTube video goes out at 21:00 on the day of the last part.
 - Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
 - Parts in order per network, continuing after the last scheduled part on that network.
 - **CAPTIONS (Mo, 20/12/2026): write every caption, hashtag set and title with the per-platform templates in `PLATFORMS.md`** — they override the older caption/hashtag notes in this file (e.g. Facebook gets its own SHORT caption with max 3 hashtags, not the Instagram text).

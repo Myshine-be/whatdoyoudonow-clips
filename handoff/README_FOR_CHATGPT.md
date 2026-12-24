@@ -20,6 +20,6 @@ shows the latest state, even if a run stops suddenly.
 - Never invent facts or numbers (TRUE STORIES: every fact needs a source in `sources.md`/`research.md`).
 - Posting is done by Claude via Metricool (brand 8832947). If you cannot post, leave the finished clips in `clips/` and write in
   `handoff/CURRENT.md` under "Ready to post" what is ready; Claude schedules it on the next run. Never post the same part twice.
-- Max 3 parts per network per day (02:00, 15:00, 22:00 Brussels). Facebook runs ahead (see NIGHTLY.md).
+- Max 2 parts per day, the same part on TikTok, Instagram, Facebook and YouTube Shorts at the same time (15:00 and 22:00 Brussels).
 - This repo is public: no passwords, tokens or personal data.
 - When you stop, update `handoff/CURRENT.md` (what you did, what is left) so Claude can continue.
