@@ -14,6 +14,13 @@ pip install --break-system-packages -q edge-tts
 ```
 Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`. TTS needs `/root/.ccr/ca-bundle.crt` (handled in build_episode.py).
 
+> ## ⚠️ ONE SCHEDULE FOR ALL CHANNELS (Mo, 24/12/2026 — overrides every older rule in this file)
+> - From True Story #2 (Ötzi) on: TikTok, Instagram and Facebook get the **same video (the full `_V.mp4` part), the same part, at the same time**.
+>   Slots 02:00, 15:00, 22:00 Europe/Brussels, max 3 parts per day. No network runs ahead or behind; "FACEBOOK RUNS AHEAD" is cancelled.
+> - **No separate TikTok cut any more**: skip `tt2` and `_TTV.mp4` (no writing, no rendering). Captions stay per platform (PLATFORMS.md).
+> - **YouTube gets only the long video of every story.** No Shorts, never a part.
+> - If one network fails or misses a post, repair that post first; do not let the others move on alone.
+
 ## 1. Check the queue (Metricool, brand 8832947, timezone Europe/Brussels)
 - `getScheduledPosts` from now until +4 days. For each network (tiktok, instagram) find the **last scheduled post** (date/time + which "Ep X · Part N" from the text / TikTok title).
 - Also look at the last 24h: any provider status ERROR/FAILED → note it for the log (and push-notify Mo if an account needs re-connecting: https://app.metricool.com/brands/connections?blogId=8832947).
@@ -69,7 +76,7 @@ Media URLs (from Ep 8): Instagram + Facebook `https://raw.githubusercontent.com/
 Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)
-- **FACEBOOK RUNS AHEAD (Mo, 20/12/2026 — overrides the sync rule for Facebook):** Facebook has the best chance of views, so it skips the rest of the 2D episodes and gets every NEW (3D) episode as early as possible. Facebook Ep 8 Part 2–4 were set to draft on purpose (never publish them). For each new episode schedule the Facebook parts on the **first free Facebook slots** (02:00, 15:00, 22:00, max 3 per day) that are at least 1 hour after your build finishes, independent of TikTok/Instagram. TikTok and Instagram keep the sync rule below between them. Ep 9 (finale, built the night of 20→21/12) goes on Facebook from Mon 21/12 15:00; TRUE STORY #1 Hugh Glass follows on Facebook right after Ep 9 Part 4. Also build the next episode when **Facebook has fewer than 2 future parts** (in addition to the TikTok threshold), max one episode per night.
+- **[CANCELLED 24/12/2026, see the box at the top] FACEBOOK RUNS AHEAD (Mo, 20/12/2026 — overrides the sync rule for Facebook):** Facebook has the best chance of views, so it skips the rest of the 2D episodes and gets every NEW (3D) episode as early as possible. Facebook Ep 8 Part 2–4 were set to draft on purpose (never publish them). For each new episode schedule the Facebook parts on the **first free Facebook slots** (02:00, 15:00, 22:00, max 3 per day) that are at least 1 hour after your build finishes, independent of TikTok/Instagram. TikTok and Instagram keep the sync rule below between them. Ep 9 (finale, built the night of 20→21/12) goes on Facebook from Mon 21/12 15:00; TRUE STORY #1 Hugh Glass follows on Facebook right after Ep 9 Part 4. Also build the next episode when **Facebook has fewer than 2 future parts** (in addition to the TikTok threshold), max one episode per night.
 - **SYNC RULE (Mo, 18/12/2026) — overrides the slot rules below:** TikTok and Instagram always get the SAME part at the SAME time. Slots per day: **02:00, 15:00, 22:00** Europe/Brussels — **max 3 parts per day per network** (Mo, 20/12/2026; was 5), spread over the day. Applies to The Silent City and TRUE STORIES alike. Continue after the latest scheduled part across these three networks (see state.json `scheduled`). TikTok uses the _TT file, Instagram/Facebook the normal file. YouTube long video at 21:00 on the day part 4 goes out. Build threshold stays "TikTok has fewer than 4 future posts". **Never leave a network without posts for a whole day** (lesson 19/12: TikTok was idle while Instagram/Facebook caught up). If one network is ahead, fill its empty slots with new-style re-cuts (`build_vertical.py ... short`, add a `tt2` block) of the parts the other networks post at that time.
 - Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
 - Parts in order per network, continuing after the last scheduled part on that network.

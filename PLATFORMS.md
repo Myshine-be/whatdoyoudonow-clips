@@ -21,7 +21,7 @@ Numbers below come from those sources; treat them as guidance, our own analytics
   Silent City: `#zombieapocalypse #animatedstory #horrorstory #storytime #thesilentcity`
   True stories: `#truestory #history #survivalstory #storytime #<storytag>` (e.g. #hughglass, #mountainman)
   Title: "<Series> – Ep N · Part M" / "True Story #N – <Name> · Part M". No #fyp (too broad to help matching).
-- Length: the short cut (30–45 s) for now. Creator Rewards only pays for videos ≥ 1 minute — once the account has 10,000 followers, switch TikTok to 61–90 s cuts.
+- Length: the same full part as Instagram and Facebook (Mo, 24/12/2026). Creator Rewards only pays for videos ≥ 1 minute, so this fits too.
 
 ## Instagram (Reels)
 - Top signals (Mosseri): **watch time**, **sends per reach** (DM shares — the strongest signal for reaching non-followers), likes per reach.
@@ -58,3 +58,8 @@ Numbers below come from those sources; treat them as guidance, our own analytics
 ## Decision 20/12/2026 (Mo)
 - No extra 30-45 s short cuts on Facebook/Instagram and no YouTube Shorts copies. Keep the current setup as is.
 - Ana videos: Claude's Ana publisher posts on TikTok only. Instagram and Ana's Facebook page are done by Muse (direct Meta link). No other platforms.
+
+## Decision 24/12/2026 (Mo) — newest, overrides the above
+- From True Story #2 (Ötzi) on, TikTok, Instagram and Facebook get the same full video at the same time (02:00, 15:00, 22:00). No separate TikTok cut.
+- YouTube: only the long video of every story. No Shorts.
+- Captions: never say "Part N is on my page" for a part that is not online yet; write "Part N is coming next".

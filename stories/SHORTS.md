@@ -1,3 +1,5 @@
+> **STOPPED (Mo, 24/12/2026): YouTube gets only long videos. Do not build or schedule Shorts. The scheduled task is paused; the 5 waiting Shorts are drafts.**
+
 # Daily SHORTS run — YouTube Shorts cut from the long story videos (agent `knipper`)
 
 Mo (21/12/2026): "We kunnen best 1 keer een lange video plaatsen op YouTube en dan 2 of 3 shorts per dag op YouTube.
