@@ -315,4 +315,6 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.bloom ?? G[1], sat: G[2], con: G[3], sh: G[4], hi: G[5], tint: G[6], vig: L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(center)}, noPost: L.post === false};
 }
 
+// single hairs are far thinner than a shadow texel: the skin below them casts the shadow (much faster)
+export function lightHair(scene) { scene.traverse(o => { if (o.isMesh && o.material && o.material.userData && o.material.userData.noRim && o.geometry.index && o.geometry.attributes.color && o.geometry.index.count > 9000) o.castShadow = false; }); }
 export function lookRender(renderer, scene, cam, t) { time.value = t; if (S.noPost) { renderer.setRenderTarget(null); renderer.render(scene, cam); } else S.render(scene, cam, t, S.look); }

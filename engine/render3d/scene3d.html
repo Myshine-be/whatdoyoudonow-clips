@@ -7,7 +7,7 @@
 // The Silent City — 3D beat renderer (low-poly). Driven by one "s3d" spec per beat; see engine/SCENES3D.md.
 // window.setup(spec) builds the beat's world, window.renderAt(t) renders local time t (s) and returns a JPEG data URL.
 import * as THREE from 'three';
-import {applyLook, lookRender} from './look.js';
+import {applyLook, lookRender, lightHair} from './look.js';
 import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
 import {moveZ} from './zfig/motion.js';
 import {sculptBear} from './zfig/bear.js';
@@ -1299,7 +1299,7 @@ window.setup = (s) => {
   sunL.target.position.copy(targetOf(spec.cam?.on)); sunL.position.copy(sunL.target.position.clone().add(A(T.sunPos).normalize().multiplyScalar(80)));
   setupCam(spec.cam);
   if (window.__look) { camFn(0, spec.dur || 3); NAT.thin(scene, cam.position); }   // camera pose known before the look (rim light side)
-  if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast, cam);
+  if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast, cam); if (window.__look) lightHair(scene);
   return true;
 };
 window.renderAt = (t, dur) => {
