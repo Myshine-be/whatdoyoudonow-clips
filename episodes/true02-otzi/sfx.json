@@ -1,3 +1,382 @@
-{"1":{"0":{"sfx":[["arrow",0.75],["boom",0.78],["bodyfall",1.42]],"nosteps":true},"1":{"sfx":[["heartbeat",0.3],["heartbeat",1.5],["heartbeat",2.7],["heartbeat",4.0]]},"13":{"sfx":[["boom",2.4]]},"14":{"amb":["river"]},"16":{"sfx":[["heartbeat",1.0],["heartbeat",2.2]]},"17":{"sfx":[["boom",3.9]]},"22":{"sfx":[["boom",0.05],["heartbeat",1.6]]}},
-"2":{"0":{"sfx":[["whoosh",0.65],["whoosh",1.85],["boom",2.2],["heartbeat",2.6]],"nosteps":true},"1":{"sfx":[["boom",4.6]]},"3":{"amb":["river"]},"10":{"sfx":[["heartbeat",0.6],["heartbeat",1.8]]},"14":{"nosteps":true},"17":{"sfx":[["boom",0.1]]},"21":{"sfx":[["heartbeat",0.6],["heartbeat",1.7]]},"22":{"sfx":[["boom",0.05],["heartbeat",1.6],["heartbeat",2.7]]}},
-"3":{"0":{"sfx":[["whoosh",0.78],["boom",1.13],["whoosh",1.9],["heartbeat",2.3]]},"1":{"sfx":[["heartbeat",2.4],["heartbeat",3.6],["heartbeat",4.8]]},"3":{"sfx":[["arrow",3.05],["boom",3.08]]},"4":{"sfx":[["bodyfall",0.7]]},"5":{"sfx":[["heartbeat",0.4],["heartbeat",1.8],["heartbeat",3.4]]},"8":{"sfx":[["boom",2.6]]},"18":{"sfx":[["boom",1.3]]},"20":{"sfx":[["boom",1.2]]}}}
+{
+ "1": {
+  "0": {
+   "sfx": [
+    [
+     "arrow",
+     0.75
+    ],
+    [
+     "boom",
+     0.78
+    ],
+    [
+     "bodyfall",
+     1.42
+    ]
+   ],
+   "nosteps": true
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ],
+    [
+     "heartbeat",
+     1.5
+    ],
+    [
+     "heartbeat",
+     2.7
+    ],
+    [
+     "heartbeat",
+     4.0
+    ]
+   ]
+  },
+  "13": {
+   "sfx": [
+    [
+     "boom",
+     2.4
+    ]
+   ]
+  },
+  "14": {
+   "amb": [
+    "river"
+   ]
+  },
+  "16": {
+   "sfx": [
+    [
+     "heartbeat",
+     1.0
+    ],
+    [
+     "heartbeat",
+     2.2
+    ]
+   ]
+  },
+  "17": {
+   "sfx": [
+    [
+     "boom",
+     3.9
+    ]
+   ]
+  },
+  "22": {
+   "sfx": [
+    [
+     "boom",
+     0.05
+    ],
+    [
+     "heartbeat",
+     1.6
+    ]
+   ]
+  }
+ },
+ "2": {
+  "0": {
+   "sfx": [
+    [
+     "whoosh",
+     0.65
+    ],
+    [
+     "whoosh",
+     1.85
+    ],
+    [
+     "boom",
+     2.2
+    ],
+    [
+     "heartbeat",
+     2.6
+    ]
+   ],
+   "nosteps": true
+  },
+  "1": {
+   "sfx": [
+    [
+     "boom",
+     4.6
+    ]
+   ]
+  },
+  "3": {
+   "amb": [
+    "river"
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.6
+    ],
+    [
+     "heartbeat",
+     1.8
+    ]
+   ]
+  },
+  "14": {
+   "nosteps": true
+  },
+  "17": {
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  },
+  "21": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.6
+    ],
+    [
+     "heartbeat",
+     1.7
+    ]
+   ]
+  },
+  "22": {
+   "sfx": [
+    [
+     "boom",
+     0.05
+    ],
+    [
+     "heartbeat",
+     1.6
+    ],
+    [
+     "heartbeat",
+     2.7
+    ]
+   ]
+  }
+ },
+ "3": {
+  "0": {
+   "sfx": [
+    [
+     "whoosh",
+     0.78
+    ],
+    [
+     "boom",
+     1.13
+    ],
+    [
+     "whoosh",
+     1.9
+    ],
+    [
+     "heartbeat",
+     2.3
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     2.4
+    ],
+    [
+     "heartbeat",
+     3.6
+    ],
+    [
+     "heartbeat",
+     4.8
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "arrow",
+     3.05
+    ],
+    [
+     "boom",
+     3.08
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "bodyfall",
+     0.7
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.4
+    ],
+    [
+     "heartbeat",
+     1.8
+    ],
+    [
+     "heartbeat",
+     3.4
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "boom",
+     2.6
+    ]
+   ]
+  },
+  "18": {
+   "sfx": [
+    [
+     "boom",
+     1.3
+    ]
+   ]
+  },
+  "20": {
+   "sfx": [
+    [
+     "boom",
+     1.2
+    ]
+   ]
+  }
+ },
+ "4": {
+  "0": {
+   "sfx": [
+    [
+     "arrow",
+     0.75
+    ],
+    [
+     "boom",
+     0.78
+    ],
+    [
+     "whoosh",
+     1.55
+    ],
+    [
+     "heartbeat",
+     1.9
+    ]
+   ],
+   "nosteps": true
+  },
+  "3": {
+   "sfx": [
+    [
+     "whoosh",
+     1.2
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.6
+    ],
+    [
+     "heartbeat",
+     1.8
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "whoosh",
+     2.7
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ],
+    [
+     "heartbeat",
+     1.3
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "boom",
+     1.35
+    ]
+   ]
+  },
+  "12": {
+   "sfx": [
+    [
+     "boom",
+     2.2
+    ]
+   ]
+  },
+  "17": {
+   "sfx": [
+    [
+     "boom",
+     2.7
+    ]
+   ]
+  },
+  "19": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.5
+    ],
+    [
+     "heartbeat",
+     1.8
+    ],
+    [
+     "heartbeat",
+     3.1
+    ]
+   ]
+  },
+  "20": {
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  }
+ }
+}

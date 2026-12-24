@@ -8,4 +8,4 @@ It is too heavy for the cloud (5–6 s per frame), so it renders on Mo's laptop:
   zfig (see `alps`, `gallery`, `iceman_z`, `hiker_z`), not in the old low-poly style.
 - Parts already online stay online (Mo, 24/12 03:03). Hugh Glass Part 4 (new look) is online since 24/12 09:30 on Instagram, TikTok, Facebook.
 - Ötzi (#2): parts 1–3 are scheduled on Instagram + TikTok + Facebook + YouTube Shorts, same full video, same time: 24/12 15:00, 25/12 15:00, 25/12 22:00.
-  Part 4 (planned 26/12 15:00) is not finished yet; Claude schedules it in chat. New rule for all stories: see the box at the top of NIGHTLY.md.
+  Part 4 (planned 26/12 15:00) is built and waits for Mo's yes; Claude schedules it in chat. New rule for all stories: see the box at the top of NIGHTLY.md.
