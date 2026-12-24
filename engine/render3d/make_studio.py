@@ -58,9 +58,10 @@ async function reel(j, id, db, assets, fps) {
   while (i < j.items.length) { const from = i, target = new Mp4Muxer.ArrayBufferTarget(), t0 = performance.now(); let err = null, bytes = 0, fr = 0;
     const base = {width: W, height: H, bitrate: j.rate || 6e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'}, hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
     const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'}), enc = new VideoEncoder({output: (c, m) => { bytes += c.byteLength; mux.addVideoChunk(c, m); }, error: e => { err = e; }}); enc.configure(hevc ? hv : {...base, codec: 'avc1.640033', bitrate: 9e6});
-    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 12e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); setup(it.s3d);
+    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 12e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); setup(it.s3d); await new Promise(r => setTimeout(r, 300));
       for (let k = 0; k < n; k++) { renderAt(k / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(fr * 1e6 / fps), duration: Math.round(1e6 / fps)}); enc.encode(f, {keyFrame: k % 60 === 0}); f.close(); fr++; while (enc.encodeQueueSize > 4) { await tick(); if (err) throw err; } if (err) throw err; HB.at = `${id} shot ${i + 1}/${j.items.length} beeld ${k}/${n}`; HB.t = performance.now(); if (k % 10 === 0) { $('pr').value = (i + k / n) / j.items.length; $('log').textContent = `beeld ${k} van ${n}`; } await tick(); } i++; }
-    HB.t = performance.now(); await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; HB.t = performance.now(); }
+    HB.t = performance.now(); await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; HB.t = performance.now(); HB.done = (HB.done || 0) + 1;
+    if (HB.done >= 2 && i < j.items.length) { say('Even verversen, daarna gaat hij verder…'); renderer.dispose(); renderer.forceContextLoss(); await new Promise(r => setTimeout(r, 1500)); location.reload(); await new Promise(() => {}); } }   // a fresh page every 2 pieces keeps the graphics card memory low (the Claude app froze after ~10 pieces, 24/12/2026)
 }
 async function sheet(it, fracs) {
   setup(it.s3d); const w = 540, h = Math.round(w * H / W), c = document.createElement('canvas'); c.width = w * fracs.length; c.height = h; const g = c.getContext('2d');
@@ -75,7 +76,7 @@ async function sheet(it, fracs) {
   // sign of life every 20 s (db state/now) so a stop can be explained from a distance; no progress for 45 s = reload, the job goes on at the last finished reel
   const born = Date.now(); let wl = null; const wake = async () => { try { wl = await navigator.wakeLock.request('screen'); } catch (e) {} };
   document.addEventListener('visibilitychange', () => { if (!document.hidden && busy) wake(); });
-  renderer.domElement.addEventListener('webglcontextlost', () => { HB.lost = true; });
+  renderer.domElement.addEventListener('webglcontextlost', () => { if (!(HB.done >= 2)) HB.lost = true; });
   const beat = new Worker(URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 20000)'], {type: 'text/javascript'})));
   beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { await db.doc('state/now').set({at: HB.at, idle, busy, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); } catch (e) {} if (busy && (HB.lost || idle > 45)) location.reload(); };
   async function run() {
