@@ -1,5 +1,7 @@
 # Nightly run — WhatDoYouDoNow engine
 
+**⛔ FIRST CHECK: if `handoff/FIGURES_HOLD.md` exists, obey it before anything else (no new True Story episode, no empty-queue alert).**
+
 This file is the runbook for the scheduled nightly task. Follow it top to bottom. No one is watching: decide, don't ask.
 Mo wants zero involvement. He gets ONE overview per day (the 20:40 report reads `logs/<date>.md`).
 Only send a push notification from the night run if something failed that needs him (account disconnected, build broke twice).
