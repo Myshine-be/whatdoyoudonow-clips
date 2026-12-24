@@ -96,6 +96,35 @@ function strands(mesh, mat, { n = 600, len = [0.008, 0.016], rad = 0.0022, droop
   im.castShadow = true; im.receiveShadow = true; im.frustumCulled = false; return im;
 }
 
+// cloth folds: push vertices in/out with soft noise so sleeves, legs and shirts are not perfect tubes
+function wrinkle(geo, amp = 0.006, seed = 1, freqY = 28, freqA = 5, drape = false) {
+  const p = geo.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i); const a = Math.atan2(v.x, v.z), rr = Math.hypot(v.x, v.z); if (rr < 1e-4) continue;
+    const w = drape ? Math.sin(a * freqA * 2 + Math.sin(v.y * 9 + seed) * 1.2 + seed) * 0.6 + (vnoise(a * 3, v.y * 14, 0, seed) - 0.5) * 0.8
+      : Math.sin(v.y * freqY + Math.sin(a * freqA + seed) * 2.2 + seed) * 0.6 + Math.sin(v.y * freqY * 2.3 + a * 3 + seed * 1.7) * 0.4;
+    const k = 1 + (w * amp) / rr; p.setX(i, v.x * k); p.setZ(i, v.z * k);
+  }
+  geo.computeVertexNormals(); return geo;
+}
+
+function vhash(x, y, z, s) { const h = Math.sin(x * 127.1 + y * 311.7 + z * 74.7 + s * 19.3) * 43758.5453; return h - Math.floor(h); }
+function vnoise(x, y, z, s) { const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z), xf = x - xi, yf = y - yi, zf = z - zi;
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf), w = zf * zf * (3 - 2 * zf), L = (a, b, t) => a + (b - a) * t;
+  return L(L(L(vhash(xi, yi, zi, s), vhash(xi + 1, yi, zi, s), u), L(vhash(xi, yi + 1, zi, s), vhash(xi + 1, yi + 1, zi, s), u), v),
+           L(L(vhash(xi, yi, zi + 1, s), vhash(xi + 1, yi, zi + 1, s), u), L(vhash(xi, yi + 1, zi + 1, s), vhash(xi + 1, yi + 1, zi + 1, s), u), v), w); }
+// lumpy hair/beard/fur volumes: clumps along the normal instead of spiky strands
+function lumpy(geo, amp = 0.006, freq = 90, seed = 1, streak = 3) {
+  geo.computeVertexNormals(); const p = geo.attributes.position, n = geo.attributes.normal, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    // value noise, stretched downwards (streak) so clumps hang like hair; two octaves
+    const w = (vnoise(v.x * freq, v.y * freq / streak * 2, v.z * freq, seed) - 0.5) * 1.4 + (vnoise(v.x * freq * 2.7, v.y * freq * 2.7 / streak * 2, v.z * freq * 2.7, seed + 9) - 0.5) * 0.6;
+    p.setXYZ(i, v.x + n.getX(i) * w * amp, v.y + n.getY(i) * w * amp, v.z + n.getZ(i) * w * amp);
+  }
+  geo.computeVertexNormals(); return geo;
+}
+
 function shadowAll(o) { o.traverse(c => { if (c.isMesh) { c.castShadow = true; c.receiveShadow = true; } }); }
 
 // ---------- head ----------
@@ -126,10 +155,11 @@ function buildHead(M, { helmet = false, hood = false, beard = 'goatee', hairStyl
   const chin = sph(0.05, M.skin, [0, -0.04, 0.06], [1.0, 0.9, 0.85], 32); jaw.add(chin);
   const jawM = sph(0.07, M.skin, [0, -0.02, 0.02], [1.08, 0.75, 1.0], 32); jaw.add(jawM);
   // nose
-  head.add(sph(0.018, M.skin, [0, 0.083, 0.104], [0.85, 2.0, 1.15]));
-  head.add(sph(0.019, M.skin, [0, 0.064, 0.111], [1.25, 0.95, 1.1]));
-  head.add(sph(0.009, M.skin, [-0.012, 0.064, 0.1], [1, 0.8, 1]));
-  head.add(sph(0.009, M.skin, [0.012, 0.064, 0.1], [1, 0.8, 1]));
+  head.add(sph(0.0135, M.skin, [0, 0.084, 0.1], [0.8, 2.1, 1.1]));
+  head.add(sph(0.0135, M.skin, [0, 0.066, 0.104], [1.2, 0.95, 1.05]));
+  head.add(sph(0.0075, M.skin, [-0.011, 0.064, 0.097], [1, 0.8, 1]));
+  head.add(sph(0.0075, M.skin, [0.011, 0.064, 0.097], [1, 0.8, 1]));
+  for (const s of [-1, 1]) head.add(sph(0.0028, M.mouth, [s * 0.0062, 0.0605, 0.1035], [1.3, 0.7, 1]));   // nostrils
   // eyes
   for (const s of [-1, 1]) {
     head.add(sph(0.0158, M.eyeWhite, [s * 0.035, 0.11, 0.079]));
@@ -155,21 +185,21 @@ function buildHead(M, { helmet = false, hood = false, beard = 'goatee', hairStyl
     head.add(sph(0.024, M.skin, [s * 0.087, 0.098, -0.005], [0.38, 1, 0.7]));
   }
   // hair (cap) + sideburns
-  const hairG = new THREE.SphereGeometry(0.106, 48, 24, 0, Math.PI * 2, 0, 1.45);
+  const hairG = lumpy(new THREE.SphereGeometry(0.106, 80, 40, 0, Math.PI * 2, 0, 1.45), 0.0028, 170, 2, 6);
   const hair = new THREE.Mesh(hairG, M.hair);
   hair.scale.set(0.9, 1.1, 1.02); hair.position.set(0, 0.103, -0.006); hair.rotation.x = -0.42;
   if (hairStyle !== 'bald') head.add(hair);
   if (hairStyle === 'quiff') { const quiff = sph(0.07, M.hair, [0.01, 0.19, 0.035], [1.1, 0.55, 0.9]); quiff.rotation.z = -0.2; head.add(quiff); }
   if (hairStyle === 'long') { const back = sph(0.1, M.hair, [0, 0.07, -0.03], [0.95, 1.15, 0.9]); head.add(back); }
   if (hairStyle !== 'bald') { for (const s of [-1, 1]) head.add(sph(0.02, M.hair, [s * 0.083, 0.118, -0.002], [0.32, 1.3, 0.9]));
-    const hs = strands(hair, M.hair, {n: hairStyle === 'messy' || hairStyle === 'long' ? 2200 : 900, len: hairStyle === 'long' ? [0.008, 0.02] : [0.003, 0.009], rad: 0.003, droop: hairStyle === 'long' ? 1.2 : 0.5, seed: 21, comb: [0, 0, -0.4]}); hs && head.add(hs); }
+    const hs = strands(hair, M.hair, {n: hairStyle === 'messy' || hairStyle === 'long' ? 700 : 300, len: hairStyle === 'long' ? [0.006, 0.014] : [0.002, 0.006], rad: 0.0024, droop: hairStyle === 'long' ? 1.2 : 0.5, seed: 21, comb: [0, 0, -0.4]}); hs && head.add(hs); }
   // beard: goatee (original) / full / stubble / none
   if (beard === 'goatee') jaw.add(sph(0.02, M.beard, [0, -0.055, 0.088], [1.0, 1.1, 0.45]));
   if (beard === 'full') {
-    const bG = new THREE.SphereGeometry(0.074, 40, 20, -0.35, Math.PI + 0.7, Math.PI * 0.42, Math.PI * 0.5);
+    const bG = lumpy(new THREE.SphereGeometry(0.074, 72, 40, -0.35, Math.PI + 0.7, Math.PI * 0.42, Math.PI * 0.5), 0.0045, 150, 3, 5);
     const bm = new THREE.Mesh(bG, M.beard); bm.scale.set(1.2, 1.08, 1.18); bm.position.set(0, -0.016, 0.026); jaw.add(bm);
-    const bs = strands(bm, M.beard, {n: 3500, len: [0.003, 0.009], rad: 0.003, droop: 1.6, seed: 33}); bs && jaw.add(bs);
-    for (const s of [-1, 1]) { const sb = sph(0.026, M.beard, [s * 0.07, 0.06, 0.03], [0.45, 1.25, 0.8]); head.add(sb); const ss = strands(sb, M.beard, {n: 500, len: [0.003, 0.007], rad: 0.003, droop: 1.2, seed: 40 + s}); ss && head.add(ss); }
+    const bs = strands(bm, M.beard, {n: 900, len: [0.002, 0.005], rad: 0.002, droop: 2, seed: 33}); bs && jaw.add(bs);
+    for (const s of [-1, 1]) { const sb = new THREE.Mesh(lumpy(new THREE.SphereGeometry(0.026, 32, 24), 0.003, 220, s, 5), M.beard); sb.position.set(s * 0.07, 0.06, 0.03); sb.scale.set(0.45, 1.25, 0.8); head.add(sb); }
   }
   const mst = new THREE.Mesh(new THREE.CapsuleGeometry(beard === 'full' ? 0.009 : 0.0055, beard === 'full' ? 0.05 : 0.042, 4, 8), M.beard);
   mst.scale.z = 0.6; mst.rotation.z = Math.PI / 2; mst.position.set(0, 0.043, 0.104); if (beard !== 'none' && beard !== 'stubble') head.add(mst);
@@ -185,8 +215,8 @@ function buildHead(M, { helmet = false, hood = false, beard = 'goatee', hairStyl
   const lipL = sph(0.019, M.lip, [0, 0.019, 0.096], [1.0, 0.2, 0.42]); jaw.add(lipL); lipL.position.y -= 0.06;
   const teeth = sph(0.016, M.teeth, [0, 0.03, 0.093], [1.2, 0.3, 0.4]); head.add(teeth);
   if (hat === 'fur') {   // fur cap with strands
-    const cap = new THREE.Mesh(new THREE.SphereGeometry(0.118, 40, 20, 0, Math.PI * 2, 0, 1.5), M.fur); cap.scale.set(0.95, 1.05, 1.02); cap.position.set(0, 0.125, -0.008); head.add(cap);
-    const fs = strands(cap, M.fur, {n: 5000, len: [0.003, 0.008], rad: 0.0035, droop: 1.3, seed: 77, comb: [0, 0, -0.5]}); fs && head.add(fs);
+    const cap = new THREE.Mesh(lumpy(new THREE.SphereGeometry(0.118, 96, 48, 0, Math.PI * 2, 0, 1.5), 0.005, 120, 7, 4), M.fur); cap.scale.set(0.95, 1.05, 1.02); cap.position.set(0, 0.125, -0.008); head.add(cap);
+    const fs = strands(cap, M.fur, {n: 1500, len: [0.002, 0.005], rad: 0.0022, droop: 1.4, seed: 77, comb: [0, 0, -0.5]}); fs && head.add(fs);
   }
   if (hat === 'brim') {
     const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.088, 0.1, 0.09, 40), M.felt); crown.position.set(0, 0.215, -0.005); head.add(crown);
@@ -364,17 +394,43 @@ export function makeHuman(outfit = 'plate', opts = {}) {
     }
   }
   if (frontier) {   // 1820s fur trapper: buckskin hunting shirt with fringe, belt + knife, shot-pouch strap, leggings, moccasins
-    const lo = torsoShell(-0.3, 0.2, (y) => 0.018 + Math.max(0, -y) * 0.12, { ridge: 0.004 }); spine.add(new THREE.Mesh(lo, M.buckskin));
-    const upG = torsoShell(0.18, 0.5, 0.018); upG.translate(0, -0.2, 0); chest.add(new THREE.Mesh(upG, M.buckskin));
+    const lo = wrinkle(torsoShell(-0.3, 0.2, (y) => 0.022 + Math.max(0, -y) * 0.12, { ridge: 0.004, segs: 96, rows: 50 }), 0.003, 3, 22, 7, true); spine.add(new THREE.Mesh(lo, M.buckskin));
+    const upG = wrinkle(torsoShell(0.18, 0.5, 0.022, { segs: 96, rows: 40 }), 0.0018, 5, 26, 6, true); upG.translate(0, -0.2, 0); chest.add(new THREE.Mesh(upG, M.buckskin));
+    // V-neck opening with criss-cross lacing
+    const vn = new THREE.Mesh(new THREE.PlaneGeometry(0.034, 0.085), M.skinShade); vn.position.set(0, 0.29, torsoR(0.49) * TORSO_SZ + 0.0235); vn.rotation.x = -0.35; chest.add(vn);
+    for (let i = 0; i < 5; i++) for (const sx of [-1, 1]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.0028, 0.003), M.leather); l.position.set(0, 0.255 + i * 0.016, torsoR(0.455 + i * 0.016) * TORSO_SZ + 0.025); l.scale.x = 0.8; l.rotation.set(-0.35, 0, sx * 0.45); chest.add(l); }
+    // kerchief at the neck
+    const ker = new THREE.Mesh(new THREE.TorusGeometry(0.062, 0.018, 8, 28), M.kerchief); ker.rotation.x = Math.PI / 2; ker.position.set(0, 0.35, 0.005); ker.scale.set(1, 0.85, 1); chest.add(ker);
+    const knot = sph(0.016, M.kerchief, [0.02, 0.33, 0.065], [1.2, 0.9, 0.8]); chest.add(knot);
+    const tail = new THREE.Mesh(new THREE.ConeGeometry(0.02, 0.06, 4), M.kerchief); tail.position.set(0.025, 0.295, 0.07); tail.rotation.set(0.3, 0, Math.PI + 0.3); chest.add(tail);
+    // side seams with stitches
+    for (const sx of [-1, 1]) for (let i = 0; i < 16; i++) { const y = -0.26 + i * 0.045; const st = new THREE.Mesh(new THREE.BoxGeometry(0.0026, 0.01, 0.0026), M.stitch);
+      const rr = torsoR(y) + 0.023 + Math.max(0, -y) * 0.12; st.position.set(sx * rr * TORSO_SX, y < 0.2 ? y : y - 0.2, 0); (y < 0.2 ? spine : chest).add(st); }
+    // powder horn on a strap (right hip) — the trapper's signature kit
+    const hornG = new THREE.Group(); hornG.position.set(-0.17, -0.12, 0.06); hornG.rotation.set(0.2, 0.3, 1.2); spine.add(hornG);
+    const hc = new THREE.CatmullRomCurve3([new THREE.Vector3(0, 0, 0), new THREE.Vector3(0.05, 0.03, 0), new THREE.Vector3(0.11, 0.025, 0.01), new THREE.Vector3(0.16, -0.01, 0.015)]);
+    const hornGeo = new THREE.TubeGeometry(hc, 24, 0.028, 16, false); const hp = hornGeo.attributes.position;
+    for (let i = 0; i < hp.count; i++) { const u = Math.floor(i / 17) / 24, k = 1 - u * 0.82; const c = hc.getPoint(u); hp.setXYZ(i, c.x + (hp.getX(i) - c.x) * k, c.y + (hp.getY(i) - c.y) * k, c.z + (hp.getZ(i) - c.z) * k); }
+    hornGeo.computeVertexNormals(); hornG.add(new THREE.Mesh(hornGeo, M.horn));
+    const plug = new THREE.Mesh(new THREE.CylinderGeometry(0.029, 0.029, 0.012, 20), M.woodDark); plug.rotation.z = Math.PI / 2; plug.position.x = -0.004; hornG.add(plug);
+    const spout = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.006, 0.02, 10), M.brass); spout.rotation.z = Math.PI / 2; spout.position.set(0.168, -0.012, 0.016); hornG.add(spout);
+    for (const bx of [0.03, 0.1]) { const bnd = new THREE.Mesh(new THREE.TorusGeometry(0.026 - bx * 0.12, 0.002, 6, 20), M.brass); bnd.rotation.y = Math.PI / 2; bnd.position.set(bx, 0.02, 0.003); hornG.add(bnd); }
+    const hstrap = new THREE.Mesh(new THREE.TorusGeometry(0.21, 0.006, 6, 40, Math.PI * 0.75), M.leather); hstrap.position.set(0, 0.12, 0.0); hstrap.rotation.set(0, 0, 0.75 + Math.PI); hstrap.scale.z = 0.62; chest.add(hstrap);
+    // possibles bag (left hip) with flap, fringe and a brass button
+    const bag = new THREE.Group(); bag.position.set(0.18, -0.1, 0.05); bag.rotation.y = -0.5; spine.add(bag);
+    const bb = new THREE.Mesh(wrinkle(new THREE.BoxGeometry(0.11, 0.1, 0.035, 6, 6, 2), 0.0015, 2, 60, 3), M.buckskin); bag.add(bb);
+    const flap = new THREE.Mesh(new THREE.BoxGeometry(0.115, 0.055, 0.006), M.leather); flap.position.set(0, 0.025, 0.021); bag.add(flap);
+    bag.add(sph(0.006, M.brass, [0, 0.0, 0.026]));
+    for (let i = 0; i < 9; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.004, 0.035, 0.003), M.buckskin); f.position.set(-0.048 + i * 0.012, -0.065, 0.0); bag.add(f); }
     const fringeM = M.buckskin.clone(); fringeM.color.multiplyScalar(0.85);
     for (let i = 0; i < 26; i++) {   // fringe hem
       const a = (i / 26) * Math.PI * 2, rr = torsoR(-0.3) + 0.018 + 0.036;
       const f = new THREE.Mesh(new THREE.BoxGeometry(0.008, 0.06, 0.003), fringeM);
       f.position.set(Math.sin(a) * rr * TORSO_SX, -0.33, Math.cos(a) * rr * TORSO_SZ); f.rotation.y = a; spine.add(f);
     }
-    for (let i = 0; i < 18; i++) {   // fringe across the chest yoke
-      const x = -0.15 + i * 0.0176, y = 0.4 - Math.abs(x) * 0.25;
-      const f = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.045, 0.003), fringeM); f.position.set(x, y - 0.2 - 0.02, torsoR(y) * TORSO_SZ + 0.022); chest.add(f);
+    for (let i = 0; i < 22; i++) {   // stitched yoke seam
+      const x = -0.15 + i * 0.0143, y = 0.42 - Math.abs(x) * 0.25;
+      const st = new THREE.Mesh(new THREE.BoxGeometry(0.007, 0.0025, 0.0025), M.stitch); st.position.set(x, y - 0.2, torsoR(y) * TORSO_SZ * (1 - (x / 0.2) ** 2 * 0.25) + 0.024); chest.add(st);
     }
     const yoke = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.004, 4, 30, Math.PI * 0.9), M.leather); yoke.position.set(0, 0.24, 0.1); yoke.rotation.set(0.35, 0, Math.PI * 1.05); chest.add(yoke);
     for (const s of [1, -1]) {   // sleeve fringe + seam
@@ -383,10 +439,14 @@ export function makeHuman(outfit = 'plate', opts = {}) {
       for (let i = 0; i < 7; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.035, 0.008), fringeM); f.position.set(s * 0.05, -0.03 - i * 0.025, 0); f.rotation.z = s * 0.4; j[k + 'El'].add(f); }
       const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.03, 24), M.leather); cuff.position.y = -0.24; j[k + 'El'].add(cuff);
       // loose sleeves and leggings with cloth folds, so limbs are not bare tubes
-      const tube = (par, r0, r1, len, y, mat, folds) => { const tb = new THREE.Mesh(new THREE.CylinderGeometry(r0, r1, len, 28, 1, true), mat); tb.material = mat; tb.position.y = y; par.add(tb);
-        const dk = mat.clone(); dk.color.multiplyScalar(.9); for (let f = 0; f < folds; f++) { const fy = y + len / 2 - (f + .7) * len / (folds + .4); const rr = r0 + (r1 - r0) * ((y + len / 2 - fy) / len); const tr = new THREE.Mesh(new THREE.TorusGeometry(rr - .001, .0032, 6, 24), dk); tr.scale.set(1, 1, .7); tr.rotation.set(Math.PI / 2 + (f % 2 ? .25 : -.2), 0, 0); tr.position.y = fy; par.add(tr); } };
-      tube(j[k + 'Sh'], 0.066, 0.06, 0.25, -0.13, M.buckskin, 3); tube(j[k + 'El'], 0.058, 0.052, 0.2, -0.11, M.buckskin, 3);
-      tube(j[k + 'Hip'], 0.09, 0.075, 0.36, -0.19, M.leatherDark, 3); tube(j[k + 'Kn'], 0.07, 0.06, 0.36, -0.2, M.leatherDark, 3);
+      const tube = (par, r0, r1, len, y, mat, folds) => { const tb = new THREE.Mesh(wrinkle(new THREE.CylinderGeometry(r0, r1, len, 40, 30, true), 0.0055, folds * 1.7 + s, 34, 4), mat); tb.material = mat; tb.position.y = y; par.add(tb); return tb; };
+      tube(j[k + 'Sh'], 0.072, 0.064, 0.27, -0.12, M.buckskin, 3); tube(j[k + 'El'], 0.064, 0.058, 0.21, -0.11, M.buckskin, 4);
+      // quillwork band on the upper sleeve (red/white/blue-black stripes), stitched shoulder seam
+      [0xb83a2a, 0xe8e0cc, 0x22304a, 0xe8e0cc, 0xb83a2a].forEach((cHex, qi) => { const qm = M.bead.clone(); qm.color = new THREE.Color(cHex); const q = new THREE.Mesh(new THREE.CylinderGeometry(0.0735, 0.0735, 0.007, 32, 1, true), qm); q.position.y = -0.03 - qi * 0.007; j[k + 'Sh'].add(q); });
+      for (let i = 0; i < 12; i++) { const st = new THREE.Mesh(new THREE.BoxGeometry(0.0025, 0.008, 0.0025), M.stitch); st.position.set(0, -0.05 - i * 0.016, -0.072); j[k + 'Sh'].add(st); }
+      // knee patch with stitches
+      const patch = new THREE.Mesh(new THREE.SphereGeometry(0.074, 20, 10, -0.7, 1.4, 1.2, 0.75), M.leather); patch.position.y = 0.0; j[k + 'Kn'].add(patch);
+      tube(j[k + 'Hip'], 0.092, 0.078, 0.37, -0.19, M.leatherDark, 3); tube(j[k + 'Kn'], 0.073, 0.062, 0.37, -0.2, M.leatherDark, 4);
       const gart = new THREE.Mesh(new THREE.TorusGeometry(0.062, 0.006, 6, 20), M.leather); gart.rotation.x = Math.PI / 2; gart.position.y = -0.05; j[k + 'Kn'].add(gart);
       for (let i = 0; i < 6; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.05, 0.008), fringeM); f.position.set(s * 0.075, -0.06 - i * 0.045, 0); j[k + 'Hip'].add(f); }   // legging fringe
       const moc = new THREE.Mesh(new THREE.CylinderGeometry(0.052, 0.05, 0.06, 20), M.leather); moc.position.y = 0.01; j[k + 'An'].add(moc);
@@ -420,6 +480,33 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   human.setPose({});
   H.setMouth(0);
   return human;
+}
+
+// Kentucky/Hawken-style flintlock long rifle, built along +z (muzzle) like scene3d PROPS.rifle (metres)
+export function makeLongRifle() {
+  const M = materials(), g = new THREE.Group();
+  const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.0125, 0.0135, 1.02, 8), M.iron); barrel.rotation.x = Math.PI / 2; barrel.position.set(0, 0.012, 0.36); g.add(barrel);
+  const bore = new THREE.Mesh(new THREE.CylinderGeometry(0.005, 0.005, 0.004, 12), M.mouth); bore.rotation.x = Math.PI / 2; bore.position.set(0, 0.012, 0.871); g.add(bore);
+  const fore = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.026, 0.86), M.wood); fore.position.set(0, -0.006, 0.3); g.add(fore);
+  const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.84, 8), M.woodDark); rod.rotation.x = Math.PI / 2; rod.position.set(0, -0.024, 0.34); g.add(rod);
+  const nose = new THREE.Mesh(new THREE.BoxGeometry(0.031, 0.027, 0.02), M.brass); nose.position.set(0, -0.006, 0.735); g.add(nose);
+  const fs = new THREE.Mesh(new THREE.BoxGeometry(0.002, 0.008, 0.012), M.brass); fs.position.set(0, 0.029, 0.84); g.add(fs);
+  const rs = new THREE.Mesh(new THREE.BoxGeometry(0.014, 0.007, 0.005), M.iron); rs.position.set(0, 0.027, 0.06); g.add(rs);
+  // butt stock: drop at the comb, crescent butt plate
+  const sh = new THREE.Shape(); sh.moveTo(0, 0.01); sh.lineTo(-0.16, 0.0); sh.quadraticCurveTo(-0.33, -0.03, -0.42, -0.04); sh.lineTo(-0.43, -0.16); sh.quadraticCurveTo(-0.3, -0.1, -0.16, -0.06); sh.lineTo(0, -0.03); sh.closePath();
+  const sg = new THREE.ExtrudeGeometry(sh, { depth: 0.036, bevelEnabled: true, bevelThickness: 0.006, bevelSize: 0.006, bevelSegments: 3, curveSegments: 16 }); sg.translate(0, 0, -0.018); sg.rotateY(Math.PI / 2);
+  const stock = new THREE.Mesh(sg, M.wood); stock.position.set(0, 0, -0.12); g.add(stock);
+  const bp = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.13, 0.008), M.brass); bp.position.set(0, -0.098, -0.552); bp.rotation.x = 0.08; g.add(bp);
+  const patch = new THREE.Mesh(new THREE.BoxGeometry(0.004, 0.05, 0.12), M.brass); patch.position.set(0.026, -0.07, -0.43); g.add(patch);
+  // lock: plate, cock with flint, frizzen, pan
+  const lock = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.026, 0.12), M.iron); lock.position.set(0.02, 0.0, -0.08); g.add(lock);
+  const cock = new THREE.Mesh(new THREE.TorusGeometry(0.014, 0.004, 6, 12, Math.PI * 1.2), M.iron); cock.position.set(0.024, 0.02, -0.11); cock.rotation.y = Math.PI / 2; g.add(cock);
+  const flint = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.006, 0.012), M.clothGrey); flint.position.set(0.024, 0.032, -0.098); g.add(flint);
+  const friz = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.024, 0.008), M.iron); friz.position.set(0.024, 0.02, -0.07); friz.rotation.x = -0.25; g.add(friz);
+  // trigger + brass guard
+  const trig = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.022, 0.004), M.iron); trig.position.set(0, -0.042, -0.1); trig.rotation.x = 0.3; g.add(trig);
+  const guard = new THREE.Mesh(new THREE.TorusGeometry(0.024, 0.003, 6, 20, Math.PI), M.brass); guard.position.set(0, -0.032, -0.1); guard.rotation.set(Math.PI, Math.PI / 2, 0); g.add(guard);
+  shadowAll(g); return g;
 }
 
 // blend two pose objects

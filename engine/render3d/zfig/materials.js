@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { steelTextures, chainmailTextures, woodTexture, fabricTexture, skinTexture } from './textures.js';
+import { steelTextures, chainmailTextures, woodTexture, fabricTexture, skinTexture, leatherTextures } from './textures.js';
 
 let M = null;
 export function materials() {
@@ -8,6 +8,7 @@ export function materials() {
   const steel2 = steelTextures(9);
   const fab = fabricTexture();
   const skinN = skinTexture();
+  const lea = leatherTextures(13), lea2 = leatherTextures(29, [4, 4]);
   M = {
     skin: new THREE.MeshPhysicalMaterial({ color: 0xd99b7a, roughness: 0.52, sheen: 0.6, sheenColor: new THREE.Color(0xffc8b0), sheenRoughness: 0.5, bumpMap: skinN, bumpScale: 0.6, clearcoat: 0.08 }),
     lip: new THREE.MeshStandardMaterial({ color: 0xa85e52, roughness: 0.45 }),
@@ -19,7 +20,7 @@ export function materials() {
     teeth: new THREE.MeshStandardMaterial({ color: 0xf0ece0, roughness: 0.4 }),
     cloth: new THREE.MeshStandardMaterial({ color: 0x1d1d20, roughness: 0.92, bumpMap: fab, bumpScale: 1.2 }),
     clothGrey: new THREE.MeshStandardMaterial({ color: 0x3e4044, roughness: 0.9, bumpMap: fab, bumpScale: 1.2 }),
-    leather: new THREE.MeshStandardMaterial({ color: 0x3a2618, roughness: 0.6 }),
+    leather: new THREE.MeshStandardMaterial({ color: 0x3a2618, roughness: 0.6, map: null }),
     steel: new THREE.MeshPhysicalMaterial({ color: 0xc4c6ca, map: steel.color, metalness: 1, roughness: 0.42, roughnessMap: steel.rough, clearcoat: 0.25, clearcoatRoughness: 0.4 }),
     steelDark: new THREE.MeshPhysicalMaterial({ color: 0x4a4c50, map: steel2.color, metalness: 1, roughness: 0.28, roughnessMap: steel2.rough }),
     steelBright: new THREE.MeshPhysicalMaterial({ color: 0xd0d2d6, metalness: 1, roughness: 0.22, roughnessMap: steel2.rough }),
@@ -36,8 +37,14 @@ export function materials() {
     skinShade: new THREE.MeshStandardMaterial({ color: 0xb87860, roughness: 0.6 }),
     fur: new THREE.MeshStandardMaterial({ color: 0x5a3e26, roughness: 0.95, bumpMap: fab, bumpScale: 6 }),
     felt: new THREE.MeshStandardMaterial({ color: 0x3a2c1e, roughness: 0.95, bumpMap: fab, bumpScale: 1.5 }),
-    buckskin: new THREE.MeshStandardMaterial({ color: 0xa3794c, roughness: 0.9, bumpMap: fab, bumpScale: 1.6 }),
-    leatherDark: new THREE.MeshStandardMaterial({ color: 0x3e2c1c, roughness: 0.75, bumpMap: fab, bumpScale: 1 }),
+    buckskin: new THREE.MeshStandardMaterial({ color: 0xb08458, map: lea.color, roughness: 0.88, bumpMap: lea.bump, bumpScale: 2.2 }),
+    leatherDark: new THREE.MeshStandardMaterial({ color: 0x4a3524, map: lea2.color, roughness: 0.7, bumpMap: lea2.bump, bumpScale: 2 }),
+    brass: new THREE.MeshPhysicalMaterial({ color: 0xc9a24a, metalness: 1, roughness: 0.32, clearcoat: 0.3 }),
+    iron: new THREE.MeshPhysicalMaterial({ color: 0x3a3a3e, map: steel2.color, metalness: 0.9, roughness: 0.45 }),
+    horn: new THREE.MeshPhysicalMaterial({ color: 0xe6d8b4, roughness: 0.35, clearcoat: 0.6 }),
+    kerchief: new THREE.MeshStandardMaterial({ color: 0x8a2a22, roughness: 0.9, bumpMap: fab, bumpScale: 1.2 }),
+    stitch: new THREE.MeshStandardMaterial({ color: 0x2a1c12, roughness: 0.9 }),
+    bead: new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.35 }),
     linen: new THREE.MeshStandardMaterial({ color: 0xcfc2a4, roughness: 0.92, bumpMap: fab, bumpScale: 1.2 }),
   };
   const cm = chainmailTextures([14, 9]);

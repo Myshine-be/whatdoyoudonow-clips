@@ -148,3 +148,25 @@ export function glowTexture(inner = 'rgba(255,255,255,1)', outer = 'rgba(255,255
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
   return t;
 }
+
+// ---- added for WhatDoYouDoNow: worn leather / buckskin (colour map stays light so material colour tints it) ----
+export function leatherTextures(seed = 13, repeat = [3, 3]) {
+  const r = rng(seed), S = 512;
+  const [c, g] = canvas(S), [b, h] = canvas(S);
+  g.fillStyle = '#f2f0ec'; g.fillRect(0, 0, S, S); h.fillStyle = '#808080'; h.fillRect(0, 0, S, S);
+  for (let i = 0; i < 180; i++) {   // mottling: darker worn patches, lighter rubbed spots
+    const x = r() * S, y = r() * S, rad = 15 + r() * 90, dark = r() < 0.6;
+    const gr = g.createRadialGradient(x, y, 0, x, y, rad); const a = 0.03 + r() * 0.07;
+    gr.addColorStop(0, dark ? `rgba(70,55,40,${a})` : `rgba(255,250,240,${a})`); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2);
+  }
+  for (let i = 0; i < 9000; i++) { const v = r() < 0.5 ? 60 : 200; h.fillStyle = `rgba(${v},${v},${v},0.35)`; h.fillRect(r() * S, r() * S, 1 + r() * 1.5, 1 + r() * 1.5); }   // grain
+  for (let i = 0; i < 60; i++) {   // creases
+    let x = r() * S, y = r() * S, a = r() * Math.PI; const n = 6 + r() * 10;
+    g.strokeStyle = `rgba(60,45,30,${0.12 + r() * 0.15})`; h.strokeStyle = 'rgba(30,30,30,0.6)'; g.lineWidth = h.lineWidth = 1 + r() * 1.5;
+    g.beginPath(); h.beginPath(); g.moveTo(x, y); h.moveTo(x, y);
+    for (let k = 0; k < n; k++) { a += (r() - 0.5) * 0.6; x += Math.cos(a) * 6; y += Math.sin(a) * 6; g.lineTo(x, y); h.lineTo(x, y); }
+    g.stroke(); h.stroke();
+  }
+  return { color: tex(c, { repeat, srgb: true }), bump: tex(b, { repeat }) };
+}

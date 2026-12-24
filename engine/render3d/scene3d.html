@@ -8,7 +8,7 @@
 // window.setup(spec) builds the beat's world, window.renderAt(t) renders local time t (s) and returns a JPEG data URL.
 import * as THREE from 'three';
 import {applyLook, lookRender} from './look.js';
-import {makeHuman as makeZ} from './zfig/human.js';   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
+import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
 renderer.setSize(W, H); renderer.setPixelRatio(1);
@@ -78,7 +78,7 @@ const KINDS = {
   person:    {skin: '#e8c9a8', coat: '#5a6a8a', limb: '#2a2a33', scale: 1},
   // TRUE STORIES — historical people. Options: hat (cap|fur|brim|helmet|hood|none), beard (hex), coat/limb colours, belt
   trapper:   {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', hat: 'fur', beard: '#6a4428', belt: '#3a2614', scale: 1},   // Hugh Glass (1823)
-  trapper_z: {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', scale: 1, z: {outfit: 'frontier', skin: '#d9a07c', hair: '#4a2e1a', beard: '#5a3a22', beardStyle: 'full', hairStyle: 'messy', hat: 'fur', fur: '#5a3e26', shirt: '#a3794c', legs: '#4a3524', age: .5, brow: .2}},   // Hugh Glass, detailed
+  trapper_z: {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', scale: 1, z: {outfit: 'frontier', skin: '#d9a07c', hair: '#4a2e1a', beard: '#5a3a22', beardStyle: 'full', hairStyle: 'messy', hat: 'fur', fur: '#5a3e26', shirt: '#b88a5a', legs: '#4a3524', age: .5, brow: .2}},   // Hugh Glass, detailed
   frontiersman_z: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', scale: 1, z: {outfit: 'frontier', skin: '#e0a883', hair: '#2e2016', beard: '#3a2a1a', beardStyle: 'stubble', hairStyle: 'long', hat: 'brim', felt: '#3a2c1e', shirt: '#7a6446', legs: '#3e3020', age: .25, brow: .05}},
   frontiersman: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', hat: 'brim', beard: '#3a2a1a', belt: '#2a1c10', scale: 1},
   knight:    {skin: '#e8c9a8', coat: '#9aa0a8', limb: '#7a8088', hat: 'helmet', belt: '#5a3a22', scale: 1},
@@ -341,7 +341,8 @@ function attachZ(g, K) {
   u.zsync = (t, c) => {
     const j = h.j;
     if (!moved) { moved = true;   // props held by the rig go to the figure's wrists
-      for (const [i, a] of u.arms.entries()) for (const ch of [...a.hand.children]) { if (ch.isMesh && !ch.visible) continue; const wr = i ? j.lWr : j.rWr; ch.position.multiplyScalar(1 / s); ch.position.y -= .06; ch.scale.multiplyScalar(1 / s); wr.add(ch); } }
+      for (const [i, a] of u.arms.entries()) for (const ch of [...a.hand.children]) { if (ch.isMesh && !ch.visible) continue; const wr = i ? j.lWr : j.rWr; ch.position.multiplyScalar(1 / s); ch.position.y -= .06; ch.scale.multiplyScalar(1 / s); wr.add(ch);
+        if (c.holds === 'rifle' && i === 0) { ch.traverse(m => { if (m.isMesh) m.visible = false; }); ch.add(makeLongRifle()); } } }   // real flintlock instead of the block rifle
     j.pelvis.position.set(u.hip.position.x / s, u.hip.position.y * .95 / 1.05, u.hip.position.z / s); j.pelvis.rotation.copy(u.hip.rotation);
     j.chest.rotation.copy(u.chest.rotation); j.neck.rotation.copy(u.neck.rotation);
     j.rSh.rotation.copy(u.arms[0].sh.rotation); j.rEl.rotation.copy(u.arms[0].el.rotation);
