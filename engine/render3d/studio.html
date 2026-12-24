@@ -1080,6 +1080,18 @@ Object.assign(KINDS, {
   boy_v2:     {hist: true, skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', shoe: '#3a2616', tunic: '#4a6a3a', hair: '#5a3a22', belt: '#3a2616', child: true, scale: .58},
   peasant_v2: {hist: true, skin: '#d4a080', coat: '#8a7a5a', limb: '#5a4a34', shoe: '#3a2616', tunic: true, hat: 'hood', hatColor: '#6a5a40', beard: '#4a3a28', belt: '#3a2a1a', scale: 1},
 });
+// TRUE STORY #3 in the new look (zfig `medieval`, Scout 24/12/2026). Marshal arms = later identifier only (research.md).
+const MARSHAL_ARMS = {surcoat: ['#d1a227', '#2c6636'], lion: '#b3261e'};
+Object.assign(KINDS, {
+  marshal_z:      {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1.04, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true, ...MARSHAL_ARMS}, skin: '#d9a07c', hair: '#4a3020', beard: '#4a3020', beardStyle: 'stubble', age: .35, eyes: '#5a6a72'}},
+  marshal_helm_z: {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1.04, z: {outfit: 'frontier', medieval: {mail: true, head: 'helm', sword: true, ...MARSHAL_ARMS}, skin: '#d9a07c', hair: '#4a3020', beard: '#4a3020', beardStyle: 'stubble', age: .35, eyes: '#5a6a72'}},
+  marshal_old_z:  {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1.02, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true, ...MARSHAL_ARMS}, skin: '#d49c7c', hair: '#b8b2a8', beard: '#c4beb4', beardStyle: 'full', age: 1, gaunt: .4, eyes: '#5a6a72'}},   // the regent at about 70 (1217)
+  knight_z:       {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1, z: {outfit: 'frontier', medieval: {mail: true, head: 'helm', sword: true}, skin: '#dca484', hair: '#3a2a1a', beard: '#3a2a1a', beardStyle: 'full', age: .45, eyes: '#4a3a2a'}},
+  knight_coif_z:  {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true}, skin: '#e0ab8a', hair: '#6a4a2a', beard: '#6a4a2a', beardStyle: 'stubble', age: .25, eyes: '#5a7080'}},
+  king_z:         {skin: '#d6a084', coat: '#7a1a26', limb: '#5a1a20', scale: 1.02, z: {outfit: 'frontier', medieval: {tunic: '#7a1a26', hose: '#3a2a20', long: 'ankle', cloak: '#1f3a7a', head: 'crown'}, skin: '#d4a080', hair: '#6a5a4a', beard: '#7a6a5a', beardStyle: 'full', hairStyle: 'long', age: .75, eyes: '#5a5040'}},   // King Stephen (1152)
+  lord_z:         {skin: '#d9a282', coat: '#3a5a7a', limb: '#4a3a2a', scale: 1, z: {outfit: 'frontier', medieval: {tunic: '#3a5a7a', hose: '#4a3a2a', cloak: '#6a2a2a', sword: true}, skin: '#dca484', hair: '#3a2a1a', beard: '#3a2a1a', beardStyle: 'full', hairStyle: 'messy', age: .5, eyes: '#4a3a2a'}},   // John Marshal / nobles
+  boy_z:          {skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', scale: .6, z: {outfit: 'frontier', medieval: {tunic: '#4a6a3a', hose: '#5a4a34', long: 'short', child: true}, skin: '#e8b494', hair: '#6a4426', beardStyle: 'none', hairStyle: 'messy', age: 0, eyes: '#5a7a8a', nose: .85, width: 1.04}},   // William at about five or six
+});
 // props
 Object.assign(PROPS, {
   sword(p) { const g = new THREE.Group(), st = M('#d4d8de', {metalness: .85, roughness: .25, flatShading: false});   // grip at origin, blade along +z (like knife)
@@ -1349,6 +1361,7 @@ window.renderAt = (t, dur) => {
 };
 window.ready = true;
 // ---- job runner ----
+const HB = {at: '', t: performance.now()};
 const $ = i => document.getElementById(i), say = (s, l) => { $('st').textContent = s; if (l !== undefined) $('log').textContent = l; };
 const tick = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); });   // not slowed down in a hidden tab
 const size = (w, h) => { if (w === W && h === H) return; W = w; H = h; renderer.setSize(W, H); };
@@ -1379,9 +1392,9 @@ async function reel(j, id, db, assets, fps) {
   while (i < j.items.length) { const from = i, target = new Mp4Muxer.ArrayBufferTarget(), t0 = performance.now(); let err = null, bytes = 0, fr = 0;
     const base = {width: W, height: H, bitrate: j.rate || 6e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'}, hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
     const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'}), enc = new VideoEncoder({output: (c, m) => { bytes += c.byteLength; mux.addVideoChunk(c, m); }, error: e => { err = e; }}); enc.configure(hevc ? hv : {...base, codec: 'avc1.640033', bitrate: 9e6});
-    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 28e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); setup(it.s3d);
-      for (let k = 0; k < n; k++) { renderAt(k / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(fr * 1e6 / fps), duration: Math.round(1e6 / fps)}); enc.encode(f, {keyFrame: k % 60 === 0}); f.close(); fr++; while (enc.encodeQueueSize > 4) await tick(); if (err) throw err; if (k % 10 === 0) { $('pr').value = (i + k / n) / j.items.length; $('log').textContent = `beeld ${k} van ${n}`; } await tick(); } i++; }
-    await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; }
+    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 12e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); setup(it.s3d);
+      for (let k = 0; k < n; k++) { renderAt(k / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(fr * 1e6 / fps), duration: Math.round(1e6 / fps)}); enc.encode(f, {keyFrame: k % 60 === 0}); f.close(); fr++; while (enc.encodeQueueSize > 4) { await tick(); if (err) throw err; } if (err) throw err; HB.at = `${id} shot ${i + 1}/${j.items.length} beeld ${k}/${n}`; HB.t = performance.now(); if (k % 10 === 0) { $('pr').value = (i + k / n) / j.items.length; $('log').textContent = `beeld ${k} van ${n}`; } await tick(); } i++; }
+    HB.t = performance.now(); await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; HB.t = performance.now(); }
 }
 async function sheet(it, fracs) {
   setup(it.s3d); const w = 540, h = Math.round(w * H / W), c = document.createElement('canvas'); c.width = w * fracs.length; c.height = h; const g = c.getContext('2d');
@@ -1393,8 +1406,14 @@ async function sheet(it, fracs) {
   const db = await claude.use('db'), assets = await claude.use('assets');
   if (!db || !assets) return say('Geen verbinding. Open deze pagina terwijl je bent aangemeld bij Claude.');
   let busy = false, again = false; const failed = {};
+  // sign of life every 20 s (db state/now) so a stop can be explained from a distance; no progress for 45 s = reload, the job goes on at the last finished reel
+  const born = Date.now(); let wl = null; const wake = async () => { try { wl = await navigator.wakeLock.request('screen'); } catch (e) {} };
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && busy) wake(); });
+  renderer.domElement.addEventListener('webglcontextlost', () => { HB.lost = true; });
+  const beat = new Worker(URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 20000)'], {type: 'text/javascript'})));
+  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { await db.doc('state/now').set({at: HB.at, idle, busy, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); } catch (e) {} if (busy && (HB.lost || idle > 45)) location.reload(); };
   async function run() {
-    if (busy) { again = true; return; } busy = true;
+    if (busy) { again = true; return; } busy = true; HB.t = performance.now(); wake();
     try {
       do { again = false;
         const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo').sort((a, b) => a.data().n - b.data().n);
