@@ -1,5 +1,11 @@
 # Current state (updated by every run — newest first)
 
+<!--story006-->
+## 2026-12-24 05:30 — nightly STORIES run (Claude): Story 006 "The Last Two Hours of the Titanic" — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 26/12 01:00 (Metricool post 483644607). Next story: 007, series the-neighbor (new premise, never repeat 003).
+- Ready to post: —
+
+<!--/story006-->
 <!--scout1223-->
 ## 2026-12-23 15:45 — daytime asset prep (Claude Scout): Marshal review + horse_v2 merged + True Story #4 Shackleton prepared — DONE
 - Marshal (#3): ChatGPT review checked (UEA Magna Carta, English Heritage, Medievalists) and applied → episodes/true03-william-marshal/research.md "Review log"

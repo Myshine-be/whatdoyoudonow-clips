@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "could-you-survive",
-  "next_n": 6,
+  "next_series": "the-neighbor",
+  "next_n": 7,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -58,6 +58,16 @@
       "file": "Story_005_The_Viking_Compass",
       "scheduled": "2026-12-24 01:00 Europe/Brussels",
       "post_id": 481712123
+    },
+    {
+      "n": 6,
+      "series": "could-you-survive",
+      "slug": "006-the-last-two-hours-of-the-titanic",
+      "title": "The Last Two Hours of the Titanic",
+      "premise": "Fictional 19-year-old third-class passenger on the Titanic (14–15 Apr 1912), minute by minute: Fleet's warning, steward with lifejackets, Andrews' two hours, 20 boats for 1,178, lifeboat 7 leaves with 28 of 65, rockets + Californian, chief baker Charles Joughin's deck chairs and advice (stay out of the water, go to the back), break-up 2:15, upturned Collapsible B with Lightoller, Carpathia; fact: Joughin said ~2 hours in the water, died 1956 in Paterson NJ.",
+      "file": "Story_006_The_Last_Two_Hours_of_the_Titanic",
+      "scheduled": "2026-12-26 01:00 Europe/Brussels",
+      "post_id": 483644607
     }
   ]
 }
