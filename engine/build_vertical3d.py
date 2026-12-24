@@ -112,7 +112,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     fc = (f"[0:v]drawbox=x=0:y=0:w=1080:h=1920:color=black@0.45:t=fill:enable='gte(t,{total - END:.2f})',ass={ass}:fontsdir={fonts},format=yuv420p[v]")
     tmp = out + ".part.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", wav, "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS),
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "7M", "-bufsize", "14M", "-r", str(FPS),   # stays under GitHub's 100 MB per file
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", f"{total:.3f}", tmp], check=True)
     os.replace(tmp, out)
     print(json.dumps({"out": out, "seconds": round(total, 1)}))

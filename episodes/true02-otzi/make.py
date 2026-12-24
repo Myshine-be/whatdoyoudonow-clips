@@ -129,6 +129,7 @@ part("IT WAS MURDER.", [
  ("So what do *you* think happened up there?", A("sunset", [O([0, 0, 0], 8, "idle")], C([.5, 2.0, 2.2], [0, 1.75, 0], to=[.4, 2.0, 1.8], fov=36, on="otzi"))),
  ("This was a true *story*. Follow for the next *one*.", A("sunset", [O([0, 0, 2], 180, "walk", to=[0, 0, -3])], C([1.5, 2.2, 5.8], [0, 1.8, 0], to=[1.5, 2.6, 4.8], lookTo=[0, 2.0, -6], fov=48, on="otzi"))),
 ], dict(hook="IT WAS MURDER.", tag=TAG, beats=[{"from": 10, "text": "There's an arrowhead inside your *body*. And for ten years, nobody *noticed*."}, {"from": 1, "text": "You're a real man, who died fifty-three hundred years *ago*. They found you in the *ice*."}, 8, 9, 12, 19, 20, 21]))
+for q in parts[:3]: q["end_card"] = "FOLLOW FOR\\NTHE NEXT EPISODE"
 parts[3]["end_card"] = "FOLLOW FOR\\NTHE NEXT TRUE STORY"
 
 ig = lambda hook, body, send, q, nxt, n: f"{hook}\n\n{body}\n\nSend this to {send} 👀\n\n{q} 👇\n\n{nxt}\n\n🎬 True Story #2 · Part {n}\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #otzi #animatedstory #whatwouldyoudo"

@@ -131,7 +131,7 @@ export function moveZ(h, c, X) {
     if (bearer) { j.chest.rotation.x += .1; h.root.updateWorldMatrix(true, true); for (const [k, s] of [['r', -1], ['l', 1]]) grip(j, k, h.root.localToWorld(V(s * .258, .815, bearer * .03)), FWD.clone().transformDirection(h.root.matrixWorld), V(s * .5, -.2, -.8)); }
   } else if (STAND.has(act)) {
     const sw = Math.sin(T * .62) + .35 * Math.sin(T * 1.13 + 1), aim = act === 'aim';
-    const held = X.c && X.c.holds && !['rifle', 'crutch'].includes(X.c.holds) ? X.c.holds : null, loose = ['idle', 'look', 'look_down'].includes(act) && !X.rifle, wt = loose ? Math.tanh(2.6 * Math.sin(T * .55 + seed)) : 0;   // which leg carries the weight
+    const held = X.c && X.c.holds && !['rifle', 'crutch'].includes(X.c.holds) ? X.c.holds : null, loose = ['idle', 'look', 'look_down'].includes(act) && !X.rifle, sd = [...String((X.c && X.c.id) || 'a')].reduce((a, q) => (a * 31 + q.charCodeAt(0)) % 997, 7), wt = loose ? Math.tanh(2.6 * Math.sin(T * .55 + seed + sd)) : 0;   // which leg carries the weight
     j.pelvis.position.set(.02 * sw + .034 * wt, .95 + .06 - .022 - .008 * Math.abs(wt) + .003 * br, aim ? -.03 : .006 * Math.sin(T * .8)); j.pelvis.rotation.set(0, (aim ? -.35 : .05 * Math.sin(T * .45) - .1 * wt), -.03 * sw - .055 * wt, 'YXZ');
     const cr = j.chest.rotation, nr = j.neck.rotation;   // keep what the act asked for, add life on top
     cr.set(cr.x + .012 * br * scared, cr.y - .04 * Math.sin(T * .45 - .4), cr.z + .038 * sw + .075 * wt, 'YXZ');
@@ -140,7 +140,7 @@ export function moveZ(h, c, X) {
     if (['idle', 'look', 'look_down'].includes(act)) for (const [k, s] of [['r', -1], ['l', 1]]) {
       j[k + 'Sh'].rotation.set(-.05 + .03 * Math.sin(T * .62 + s), 0, s * (.12 + .01 * br), 'YXZ'); j[k + 'El'].rotation.set(-.3 - .04 * Math.sin(T * .7 + s), 0, 0); j[k + 'Wr'].rotation.set(-.08, -s * 1.2, 0, 'YXZ');
       if (held && k === 'r') { hand(j, 'r', 'grip'); const bow = held === 'bow'; j.rSh.rotation.set(bow ? -.32 : -.5, bow ? 0 : .15, bow ? -.3 : -.22, 'YXZ'); j.rEl.rotation.set(bow ? -.5 : -1.25, 0, 0); j.rWr.rotation.set(bow ? .82 : .1, 0, 0, 'YXZ'); }   // something in the right hand: hold it up, do not wave it
-      else if (loose && s === (held ? 1 : (seed * 7 | 0) % 2 ? 1 : -1)) { const u = .5 + .5 * Math.tanh(3 * Math.sin(T * .38 + 1)); j[k + 'Sh'].rotation.x -= .22 * u; j[k + 'Sh'].rotation.y = -s * .85 * u; j[k + 'Sh'].rotation.z += s * .1 * u; j[k + 'El'].rotation.x -= .85 * u; } }   // hand to the belt and back
+      else if (loose && s === (held ? 1 : sd % 2 ? 1 : -1)) { const u = .5 + .5 * Math.tanh(3 * Math.sin(T * .38 + 1 + sd * 1.7)); j[k + 'Sh'].rotation.x -= .22 * u; j[k + 'Sh'].rotation.y = -s * .85 * u; j[k + 'Sh'].rotation.z += s * .1 * u; j[k + 'El'].rotation.x -= .85 * u; } }   // hand to the belt and back
   } else {
     if (act === 'sit') j.pelvis.position.y += .06;
     j.chest.rotation.x += .014 * br; j.neck.rotation.x -= .008 * br; j.neck.rotation.y += .05 * Math.sin(T * .53 + 2);
@@ -165,7 +165,7 @@ export function moveZ(h, c, X) {
 // shirt hem: pushed outward by the thighs instead of legs poking through
 function drape(h) {
   const S = h.skirt, P = S.mesh.geometry.attributes.position, j = h.j; S.base ||= P.array.slice(); S.fb ||= S.fringe.map(f => f.position.clone());
-  h.root.updateWorldMatrix(true, true); const R = .104;
+  h.root.updateWorldMatrix(true, true); const R = .121;
   const legs = ['r', 'l'].map(k => { const a = j.spine.worldToLocal(j[k + 'Hip'].getWorldPosition(V())), b = j.spine.worldToLocal(j[k + 'Kn'].getWorldPosition(V())); return {a, d: b.sub(a)}; }).filter(l => l.d.y < -.15);
   const grow = (x, y, z) => { const r = Math.hypot(x, z) || 1e-4, nx = x / r, nz = z / r; let o = r;
     for (const {a, d} of legs) { const u = cl((y - a.y) / d.y, 0, 1), cx = a.x + d.x * u, cz = a.z + d.z * u, m = nx * cx + nz * cz, q = R * R - cx * cx - cz * cz + m * m; if (q > 0 && m > 0) o = Math.max(o, m + Math.sqrt(q)); }
