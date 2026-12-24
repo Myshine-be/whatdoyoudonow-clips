@@ -1,9 +1,9 @@
-# HOLD — no new 3D True Story episodes (Mo, 24/12/2026 02:06)
-Mo wants the new detailed figures (`_z` kinds, zfig) finished first. Until this file is DELETED (only Claude does that
-in chat, after Mo approves):
-- Studio (02:37): do NOT build, render or schedule True Story #2 (Ötzi) or any other True Story. An empty TikTok /
-  Instagram / Facebook queue is expected: no push notification for it. Just write the log and stop.
-- Do not schedule or un-draft the long Hugh Glass YouTube video (Metricool draft, was 24/12 21:00); it is being remade.
-- Not affected: Verteller (2D stories), Knipper, Scout (research and sets; no new people in the old style), Analist, Ana.
-- Hugh Glass Part 4 for Instagram and TikTok (was 24/12 15:00) is a Metricool DRAFT on purpose: Mo wants the next parts in the
-  new look. Do not publish, un-draft or replace it. Parts already online stay online, never delete or replace them (Mo, 24/12 03:03).
+# TRUE STORIES ARE BUILT IN CHAT FOR NOW (Mo approved the new look 24/12/2026 09:16)
+The new look (`look` + `_z` people) is the standard for every True Story. The old kinds (`trapper`, `person_v2`, …) are not used any more.
+It is too heavy for the cloud (5–6 s per frame), so it renders on Mo's laptop: engine/RENDERSTUDIO.md. Until Claude deletes this file in chat:
+- Studio (02:37): do NOT build, render, schedule or un-draft any True Story. Ötzi (#2) is being rendered and scheduled in chat.
+  An empty TikTok / Instagram / Facebook queue is no reason for an alert. Write the log and stop.
+- Do not un-draft the long Hugh Glass YouTube video (old look); it is being remade.
+- Not affected: Verteller, Knipper, Scout, Analist, Ana. Scout: new sets and people for look shots go in engine/render3d/nature.js and
+  zfig (see `alps`, `gallery`, `iceman_z`, `hiker_z`), not in the old low-poly style.
+- Parts already online stay online (Mo, 24/12 03:03). Hugh Glass Part 4 (new look) is online since 24/12 09:30 on Instagram, TikTok, Facebook.

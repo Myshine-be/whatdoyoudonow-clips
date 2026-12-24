@@ -9,3 +9,7 @@ It only works while Mo has the page open on his laptop, signed in to Claude.
 5. Afterwards delete the shots from the artifact (storage) — only assets that this job made.
 Per shot extras for look shots: `"snow": true` (fort, wilderness), `"sun": [x,y,z]` (light on the faces), `"nofire": true` (fort).
 People: `z.wool` (blanket coat), `z.uniform` + `hat: "shako"` (US infantry 1824).
+Faster: job `kind: "board"` = one contact sheet of all shots (1 minute per part, `fracs`, `cols`, items with `id`) → check and fix first.
+Job `kind: "reel"` = all shots in files of ~27 MB (`out/<id>-r<k>`); split them with `python3 -I engine/studio_reel.py` (lossless, checks frames and sha256).
+Append the extra TikTok shots to the full job and write a map.json (order of the short cut). After an engine change use NEW job ids, never continue a half-finished reel.
+Sets for look shots: `alps` (`snow`, `pool`), `gallery` (`nocase`), props `ice`, `xray` (`mark`), `copper_axe` (`flat`), people `iceman_z`, `hiker_z`.
