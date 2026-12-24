@@ -59,6 +59,12 @@ def build(epjson, part, out, mode="short"):
     fl.append("".join(f"[a{k}]" for k in range(len(audio))) + f"concat=n={len(audio)}:v=0:a=1,apad,atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=9[o]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[o]", "-ac", "2", wav], check=True)
 
+    sfx = os.path.join(os.path.dirname(os.path.abspath(epjson)), "sfx.json")   # {"<part>": {"<beat>": {"sfx": [["arrow", .75]], "amb": ["river"]}}} -> ambience, effects and music (engine/sound.py)
+    if mode == "full" and os.path.exists(sfx):
+        import sound
+        fx = json.load(open(sfx)).get(str(part), {}); bed, mixed = wav[:-4] + "_bed.wav", wav[:-4] + "_mix.wav"
+        sound.make_bed([{**b, **fx.get(str(i), {})} for i, b in enumerate(rb)], total, bed); sound.mix(wav, bed, mixed, total); wav = mixed
+
     vid = os.path.join(work, f"p{part}_{mode}_3d.mp4")
     sig = json.dumps([{"s3d": b["s3d"], "dur": round(b["dur"], 3)} for b in rb], sort_keys=True) + open(os.path.join(HERE, "render3d", "scene3d.html")).read()
     if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(vid) and   # shots from the laptop: always join again (the sig does not see changed .js files)

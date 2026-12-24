@@ -43,3 +43,7 @@
 - What the voice says in the first sentence must be VISIBLE in the first second. "An arrow hits you" = the arrow hits before second 1, not at second 3.
 - Never open on somebody standing or sitting still. First 6 seconds: at least 3 different shots, each with movement.
 - Check it: frames at 0.0, 0.5, 1.0, 2.0 and 3.0 s must each show something new.
+
+## Sound rule (Mo, 24/12/2026: "heel goed")
+- Every story video has ambience, effects and music: write `episodes/<slug>/sfx.json` (format in engine/build_vertical3d.py); the build then mixes it in (engine/sound.py, all synthesised, no licences).
+- The first second must have a sound effect. Mo approved the level BACK_DB = -2: do not make the background louder.
