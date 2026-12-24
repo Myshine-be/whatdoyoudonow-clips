@@ -1073,6 +1073,18 @@ Object.assign(KINDS, {
   boy_v2:     {hist: true, skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', shoe: '#3a2616', tunic: '#4a6a3a', hair: '#5a3a22', belt: '#3a2616', child: true, scale: .58},
   peasant_v2: {hist: true, skin: '#d4a080', coat: '#8a7a5a', limb: '#5a4a34', shoe: '#3a2616', tunic: true, hat: 'hood', hatColor: '#6a5a40', beard: '#4a3a28', belt: '#3a2a1a', scale: 1},
 });
+// TRUE STORY #3 in the new look (zfig `medieval`, Scout 24/12/2026). Marshal arms = later identifier only (research.md).
+const MARSHAL_ARMS = {surcoat: ['#d1a227', '#2c6636'], lion: '#b3261e'};
+Object.assign(KINDS, {
+  marshal_z:      {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1.04, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true, ...MARSHAL_ARMS}, skin: '#d9a07c', hair: '#4a3020', beard: '#4a3020', beardStyle: 'stubble', age: .35, eyes: '#5a6a72'}},
+  marshal_helm_z: {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1.04, z: {outfit: 'frontier', medieval: {mail: true, head: 'helm', sword: true, ...MARSHAL_ARMS}, skin: '#d9a07c', hair: '#4a3020', beard: '#4a3020', beardStyle: 'stubble', age: .35, eyes: '#5a6a72'}},
+  marshal_old_z:  {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1.02, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true, ...MARSHAL_ARMS}, skin: '#d49c7c', hair: '#b8b2a8', beard: '#c4beb4', beardStyle: 'full', age: 1, gaunt: .4, eyes: '#5a6a72'}},   // the regent at about 70 (1217)
+  knight_z:       {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1, z: {outfit: 'frontier', medieval: {mail: true, head: 'helm', sword: true}, skin: '#dca484', hair: '#3a2a1a', beard: '#3a2a1a', beardStyle: 'full', age: .45, eyes: '#4a3a2a'}},
+  knight_coif_z:  {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true}, skin: '#e0ab8a', hair: '#6a4a2a', beard: '#6a4a2a', beardStyle: 'stubble', age: .25, eyes: '#5a7080'}},
+  king_z:         {skin: '#d6a084', coat: '#7a1a26', limb: '#5a1a20', scale: 1.02, z: {outfit: 'frontier', medieval: {tunic: '#7a1a26', hose: '#3a2a20', long: 'ankle', cloak: '#1f3a7a', head: 'crown'}, skin: '#d4a080', hair: '#6a5a4a', beard: '#7a6a5a', beardStyle: 'full', hairStyle: 'long', age: .75, eyes: '#5a5040'}},   // King Stephen (1152)
+  lord_z:         {skin: '#d9a282', coat: '#3a5a7a', limb: '#4a3a2a', scale: 1, z: {outfit: 'frontier', medieval: {tunic: '#3a5a7a', hose: '#4a3a2a', cloak: '#6a2a2a', sword: true}, skin: '#dca484', hair: '#3a2a1a', beard: '#3a2a1a', beardStyle: 'full', hairStyle: 'messy', age: .5, eyes: '#4a3a2a'}},   // John Marshal / nobles
+  boy_z:          {skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', scale: .6, z: {outfit: 'frontier', medieval: {tunic: '#4a6a3a', hose: '#5a4a34', long: 'short', child: true}, skin: '#e8b494', hair: '#6a4426', beardStyle: 'none', hairStyle: 'messy', age: 0, eyes: '#5a7a8a', nose: .85, width: 1.04}},   // William at about five or six
+});
 // props
 Object.assign(PROPS, {
   sword(p) { const g = new THREE.Group(), st = M('#d4d8de', {metalness: .85, roughness: .25, flatShading: false});   // grip at origin, blade along +z (like knife)

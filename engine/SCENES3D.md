@@ -171,3 +171,20 @@ Everything below needs `"look": true` and `_z` people. Example with all of it: e
   litter z + 1.85, back bearer z = litter z - 1.85. All four move the same distance. Nothing else may stand in for a litter.
 - **nature.js**: pines, berry bushes (pine with s <= .7), rocks, logs, campfire. **zfig/bear.js**: sculpted grizzly.
 - Camera: `look` + `lookTo` = tracking shot; `on` = who is in focus (depth of field), also with a `from` camera.
+
+### TRUE STORY #3 in the new look: 12th-century people (Scout, 24/12/2026)
+zfig option `medieval` on the `frontier` outfit (zfig/human.js `medievalHead` / `medievalBody`, additive: old kinds unchanged,
+regression ep08 + Hugh Glass + Ötzi look shots pixel-identical). Use with `"look": true`.
+- Kinds: `marshal_z` (mail hauberk + coif, surcoat with the Marshal arms: per pale gold/green, red lion rampant facing dexter, sword),
+  `marshal_helm_z` (+ conical nasal helmet), `marshal_old_z` (the regent at ~70, grey full beard, 1217), `knight_z` (mail, nasal helmet,
+  no surcoat = 1150s–1180s), `knight_coif_z` (mail + coif, young), `king_z` (King Stephen: ankle-length red robe, blue cloak, crown),
+  `lord_z` (tunic, red cloak, sword: John Marshal / nobles / Richard with a per-cast `z` override), `boy_z` (William at five or six: green tunic, bigger head).
+- `z.medieval` = {mail, head: 'coif'|'helm'|'crown'|'hair', surcoat: [dexter, sinister] or one colour, lion, tunic, hose,
+  long: 'short'|'knee'|'ankle', cloak, sword, child}. Override per person: `"z": {"medieval": {...}, "hair": ...}` in the cast entry.
+  Example Richard (1189, plain red, NO three lions): `{"kind": "lord_z", "z": {"outfit": "frontier", "medieval": {"tunic": "#b3201e", "hose": "#4a3a2a"}, "hair": "#b0703a", "beard": "#b0703a", "beardStyle": "full"}}`.
+- Sizes: _z people are ~2.2 units tall (head at y ≈ 2.1–2.2), boy_z head at ≈ 1.3 → aim the camera there.
+- Tested acts: idle, look, stop, guard (+ holds sword + shield), child_play, raise. NOT ready with zfig: **riding** (`rides`: legs do not
+  straddle, sits on the old block saddle) and **kneel** (legs break) → task handoff/tasks/2026-12-24_other-zfig-riding.md. Until then use
+  standing shots, or the old v2 riders.
+- An ankle-length robe (king_z) is for standing shots; walking legs can poke through the hem.
+- Examples: episodes/examples/s3d_william_marshal.json keys `*_z` (8 shots, qc3d clean).

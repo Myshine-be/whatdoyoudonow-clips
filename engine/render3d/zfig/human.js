@@ -278,6 +278,8 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   if (opts.hide) { const f = furStripes(opts.hide[0], opts.hide[1]); M.buckskin = f.coat; M.furSleeve = f.sleeve; M.leatherDark = f.legs; }   // Copper Age: coat of light and dark goat/sheep hide strips, fur side out
   if (opts.modern) M.leatherDark = M.cloth;
   if (opts.wool) M.buckskin = M.cloth;   // blanket coat (capote) instead of buckskin
+  const MD = opts.medieval;   // 12th-century people (True Story #3, Scout 24/12/2026): mail or a wool tunic instead of buckskin
+  if (MD) { if (MD.mail) { M.buckskin = mailMat(M, 1); M.leatherDark = mailMat(M, 1); } else { M.buckskin = M.cloth.clone(); M.buckskin.color = new THREE.Color(MD.tunic || '#4a6a3a'); M.leatherDark = M.cloth.clone(); M.leatherDark.color = new THREE.Color(MD.hose || '#4a3a2a'); } }
   tint('buckskin', opts.shirt); tint('leatherDark', opts.legs); tint('cloth', opts.cloth);
   if (opts.skin != null) { M.skinShade = M.skinShade.clone(); M.skinShade.color = new THREE.Color(opts.skin).multiplyScalar(0.78); }
   const knight = outfit === 'knight', frontier = outfit === 'frontier';
@@ -302,9 +304,10 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   const neck = new THREE.Group(); neck.position.y = 0.36; chest.add(neck);
   const neckM = new THREE.Mesh(new THREE.CylinderGeometry(0.048, 0.055, 0.12, 24), knight ? M.steelDark : M.skin);
   neckM.position.y = 0.04; neck.add(neckM);
-  const SH = frontier ? sculptHead({ skin: opts.skin, hair: opts.hair, beard: opts.beard ?? opts.hair, beardStyle: opts.beardStyle || 'none', hairStyle: opts.hairStyle || 'messy', hat: opts.hat || 'none', fur: opts.fur, age: opts.age || 0, eyes: opts.eyes, width: opts.width, nose: opts.nose, gaunt: opts.gaunt, dirt: opts.dirt }, M) : null;
+  const SH = frontier ? sculptHead({ skin: opts.skin, hair: opts.hair, beard: opts.beard ?? opts.hair, beardStyle: opts.beardStyle || 'none', hairStyle: MD && (MD.head === 'coif' || MD.head === 'helm') ? 'bald' : opts.hairStyle || 'messy', hat: opts.hat || 'none', fur: opts.fur, age: opts.age || 0, eyes: opts.eyes, width: opts.width, nose: opts.nose, gaunt: opts.gaunt, dirt: opts.dirt }, M) : null;
   const H = SH ? { head: SH.head, setMouth: v => SH.set({ jaw: v }), setBlink: b => SH.set({ blink: b }) } : buildHead(M, { helmet: knight, hood: outfit === 'archer', beard: opts.beardStyle || 'goatee', hairStyle: opts.hairStyle || 'quiff', hat: opts.hat || 'none', age: opts.age || 0, brow: opts.brow ?? 0.12 });
   H.head.position.y = 0.085; neck.add(H.head);
+  if (MD) medievalHead(H.head, MD, M);
   j.neck = neck; j.head = H.head;
 
   // arms
@@ -525,6 +528,7 @@ export function makeHuman(outfit = 'plate', opts = {}) {
         const kn2 = new THREE.Mesh(new THREE.SphereGeometry(0.0785, 28, 20), M.leatherDark); kn2.scale.set(1, 1.25, 1); j[k + 'Kn'].add(kn2); const t2 = new THREE.Mesh(wrinkle(new THREE.CylinderGeometry(0.079, 0.07, 0.42, 40, 30, true), 0.0035, 5, 30, 4), M.leatherDark); t2.position.y = -0.205; j[k + 'Kn'].add(t2);
         const c = new THREE.Mesh(new THREE.CylinderGeometry(0.0645, 0.0635, 0.045, 32), M.buckskin); c.position.y = -0.19; j[k + 'El'].add(c); for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.005, 10, 8), met); b.position.set((k === 'l' ? 1 : -1) * 0.063, -0.175 - i * 0.014, 0); j[k + 'El'].add(b); } }
     }
+    if (MD) medievalBody(MD, M, j, spine, chest, skirt, root, shirt, [hornG, bag, knot, ker, tail, vn, sheath, hilt, strap, hstrap, pouch, yoke, buckle, ...skirt.fringe], fringeM);
   }
   if (outfit === 'archer') {
     const g = torsoShell(-0.3, 0.5, (y) => 0.025 + Math.max(0, -y) * 0.15);
@@ -549,6 +553,89 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   human.setPose({});
   H.setMouth(0);
   return human;
+}
+
+// ---------- 12th-century people (True Story #3 William Marshal; Scout 24/12/2026) ----------
+// opts.medieval = { mail, head: 'coif'|'helm'|'crown'|'hair', surcoat: [dexter, sinister] | colour, lion: colour,
+//                   tunic, hose, long: 'knee'|'ankle', cloak: colour, child }
+function mailMat(M, k) {   // chain mail with its own (finer) ring repeat
+  const m = M.chainmail.clone(); m.map = M._cmTex.color.clone(); m.bumpMap = M._cmTex.bump.clone(); m.metalnessMap = m.bumpMap;
+  for (const t of [m.map, m.bumpMap]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(14 * k, 9 * k); t.needsUpdate = true; }
+  m.color = new THREE.Color(0x76787e); m.metalness = .3; m.roughness = .55; m.userData.zfig = true; return m;
+}
+function setRepeat(m, x, y, up) { for (const t of [m.map, m.bumpMap]) if (t) t.repeat.set(x, y); if (up) m.color.multiplyScalar(.62); return m; }   // up: faces the sky (coif, mantle) -> darker so it matches the body mail
+function lathe(pts, mat, a = 0) { if (pts[0][1] > pts[pts.length - 1][1]) pts = [...pts].reverse();   // bottom-up profile = normals point outward (look.js rim light needs that)
+  const g = new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 64, a, Math.PI * 2 - 2 * a); const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true; return m; }
+function medievalHead(head, MD, M) {
+  if (MD.child) head.scale.setScalar(1.2);   // children: bigger head for the body
+  if (MD.head === 'coif' || MD.head === 'helm') {   // mail hood: closed over the skull, open from the brows to under the chin
+    const cm = setRepeat(mailMat(M, 1), 12, 5, 1), g = new THREE.Group(); g.position.z = -.012; g.scale.set(1, 1, 1.18); head.add(g);
+    g.add(lathe([[0, .226], [.05, .22], [.084, .203], [.1, .175], [.107, .14], [.108, .128]], cm));
+    g.add(lathe([[.108, .13], [.104, .09], [.097, .05], [.09, .012], [.086, -.03]], setRepeat(mailMat(M, 1), 10, 3), .56));
+    g.add(lathe([[.086, -.03], [.088, -.06], [.096, -.1]], setRepeat(mailMat(M, 1), 10, 1, 1)));   // closed under the chin
+    const edge = new THREE.MeshStandardMaterial({ color: '#5a5c60', metalness: .8, roughness: .45 }); edge.userData.zfig = true;
+    for (const s of [-1, 1]) { const c = new THREE.CatmullRomCurve3([[.108, .13], [.104, .09], [.097, .05], [.09, .012], [.086, -.03]].map(([r, y]) => new THREE.Vector3(s * r * Math.sin(.56), y, r * Math.cos(.56))));
+      const t = new THREE.Mesh(new THREE.TubeGeometry(c, 30, .003, 6), edge); g.add(t); }
+    const ch = new THREE.Mesh(new THREE.TorusGeometry(.086, .003, 6, 40, 2 * .56), edge); ch.rotation.set(Math.PI / 2, 0, Math.PI / 2 - .56); ch.position.y = -.03; g.add(ch);
+    const br = new THREE.Mesh(new THREE.TorusGeometry(.108, .003, 6, 40, 2 * .56), edge); br.rotation.set(Math.PI / 2, 0, Math.PI / 2 - .56); br.position.y = .13; g.add(br);
+  }
+  if (MD.head === 'helm') {   // conical nasal helmet over the coif
+    const st = M.steel.clone(), g = new THREE.Group(); st.color = new THREE.Color(0xb0b4ba); st.roughness = .5; st.metalness = .75; g.position.z = -.012; g.scale.set(1, 1, 1.18); head.add(g);
+    g.add(lathe([[.117, .132], [.116, .16], [.106, .195], [.084, .228], [.05, .255], [.015, .27], [0, .272]], st));
+    const band = new THREE.Mesh(new THREE.TorusGeometry(.118, .006, 8, 56), M.steelDark); band.rotation.x = Math.PI / 2; band.position.y = .138; g.add(band);
+    const ridge = new THREE.Mesh(new THREE.TorusGeometry(.12, .0035, 6, 40, Math.PI * .62), M.steelDark); ridge.rotation.set(0, Math.PI / 2, Math.PI * .19); ridge.position.y = .135; g.add(ridge);
+    const nasal = new THREE.Mesh(new THREE.BoxGeometry(.02, .085, .007), st); nasal.position.set(0, .1, .116); nasal.rotation.x = .12; nasal.scale.z = 1 / 1.18; g.add(nasal);
+  }
+  if (MD.head === 'crown') {   // gold circlet with small leaves
+    const gold = M.brass, g = new THREE.Group(); g.position.set(0, .168, -.012); g.rotation.x = -.08; head.add(g);
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(.094, .092, .022, 48, 1, true), gold); c.scale.z = 1.17; c.material = gold.clone(); c.material.side = THREE.DoubleSide; g.add(c);
+    for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, f = new THREE.Mesh(new THREE.ConeGeometry(.01, .016, 3), gold); f.scale.z = .5; f.position.set(Math.sin(a) * .094, .024, Math.cos(a) * .094 * 1.17); g.add(f); }
+    for (let i = 0; i < 4; i++) { const a = (i / 4 + .125) * Math.PI * 2, gem = new THREE.Mesh(new THREE.SphereGeometry(.007, 10, 8), new THREE.MeshStandardMaterial({ color: i % 2 ? '#2a5ad0' : '#c02a2a', roughness: .2 })); gem.position.set(Math.sin(a) * .097, 0, Math.cos(a) * .097 * 1.17); g.add(gem); }
+  }
+}
+function heraldry(MD, lion) {   // per pale (dexter = wearer's right = -x = left half of the texture), optional red lion rampant facing dexter
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const x = c.getContext('2d'), [d, s] = Array.isArray(MD.surcoat) ? MD.surcoat : [MD.surcoat, MD.surcoat];
+  x.fillStyle = d; x.fillRect(0, 0, 512, 512); x.fillStyle = s; x.fillRect(512, 0, 512, 512);
+  for (let i = 0; i < 4000; i++) { x.fillStyle = `rgba(0,0,0,${Math.random() * .05})`; x.fillRect(Math.random() * 1024, Math.random() * 512, 2, 6); }   // weave
+  if (lion) { x.save(); x.translate(512, 290); x.scale(.62 * 1.25, 1.25); const red = MD.lion || '#b3261e'; x.fillStyle = x.strokeStyle = red; x.lineCap = x.lineJoin = 'round';   // canvas x is stretched ~1.6x on the body
+    const P = pts => { x.beginPath(); x.moveTo(...pts[0]); for (const p of pts.slice(1)) x.lineTo(...p); x.closePath(); x.fill(); };
+    const S = (w, a, b, c) => { x.lineWidth = w; x.beginPath(); x.moveTo(...a); x.quadraticCurveTo(...b, ...c); x.stroke(); };
+    P([[-28, -55], [10, -62], [38, -20], [42, 35], [20, 55], [-8, 45], [-14, 5], [-34, -25]]);                          // body, upright
+    const mane = []; for (let i = 0; i < 18; i++) { const a = i / 18 * Math.PI * 2, r = i % 2 ? 30 : 40; mane.push([-30 + Math.cos(a) * r, -80 + Math.sin(a) * r]); } P(mane);   // ragged mane
+    P([[-52, -92], [-92, -88], [-94, -74], [-60, -68]]); P([[-84, -70], [-96, -56], [-70, -64]]);                       // muzzle + open jaw, facing dexter
+    x.fillStyle = '#f3e2a8'; x.beginPath(); x.arc(-44, -88, 4, 0, 7); x.fill(); x.fillStyle = red;                      // eye
+    S(16, [-20, -45], [-60, -62], [-84, -96]); S(15, [-12, -18], [-58, -26], [-86, -44]);                               // forelegs raised
+    for (const [cx, cy, a] of [[-84, -96, -2.2], [-86, -44, -2.8]]) for (let k = -1; k <= 1; k++) S(5, [cx, cy], [cx + Math.cos(a + k * .5) * 10, cy + Math.sin(a + k * .5) * 10], [cx + Math.cos(a + k * .5) * 18, cy + Math.sin(a + k * .5) * 18]);   // claws
+    S(18, [22, 40], [-12, 70], [-36, 96]); S(18, [34, 40], [38, 80], [14, 118]); S(10, [-36, 96], [-46, 100], [-56, 98]); S(10, [14, 118], [4, 124], [-8, 122]);   // hind legs + paws
+    S(9, [40, 30], [100, 20], [82, -50]); x.lineWidth = 9; x.beginPath(); x.moveTo(82, -50); x.quadraticCurveTo(70, -80, 96, -88); x.stroke(); P([[96, -88], [84, -106], [110, -100], [104, -80]]);   // tail curled up, tuft
+    x.restore(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+function medievalBody(MD, M, j, spine, chest, skirt, root, shirt, kit, fringeM) {
+  for (const o of kit) if (o) o.visible = false; skirt.fringe.length = 0;
+  root.traverse(o => { if (o.isMesh && (o.userData.deco || o.material === fringeM || o.material === M.stitch || (o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height === 0.007))) o.visible = false; });
+  if (MD.mail) { const limbMail = setRepeat(mailMat(M, 1), 5, 3); for (const k of ['lSh', 'lEl', 'rSh', 'rEl', 'lHip', 'lKn', 'rHip', 'rKn']) for (const o of j[k].children) if (o.isMesh && o.material === M.buckskin || o.material === M.leatherDark) o.material = limbMail; }   // rings at the same size as on the body
+  const longY = MD.long === 'ankle' ? -.86 : MD.long === 'short' ? -.36 : -.5;
+  const fab = M.cloth, coat = MD.surcoat ? (() => { const m = fab.clone(); m.color = new THREE.Color('#ffffff'); m.map = heraldry(MD, false); return m; })() : M.buckskin;
+  // long skirt (hauberk/tunic/surcoat) that the thighs push out (motion.js drape uses skirt.mesh)
+  const off = MD.surcoat ? .046 : .032, lo = wrinkle(torsoShell(longY, .14, y => off + Math.max(0, -y) * (MD.long === 'ankle' ? .17 : .2), { segs: 96, rows: 60 }), .0035, 4, 18, 6, true);
+  if (skirt.mesh) skirt.mesh.visible = false; skirt.mesh = new THREE.Mesh(lo, coat); skirt.mesh.frustumCulled = false; spine.add(skirt.mesh); skirt.base = null;
+  if (MD.mail && MD.surcoat) {   // mail hem showing below the surcoat? no: the hauberk is shorter. Mail mantle from the coif + sleeveless surcoat on the chest
+    const up = torsoShell(.1, .515, .044, { segs: 96, rows: 40 }); up.translate(0, -.2, 0); const um = fab.clone(); um.color = new THREE.Color('#ffffff'); um.map = heraldry(MD, true); const u = new THREE.Mesh(up, um); chest.add(u); shirt.push(u);
+  }
+  if (MD.head === 'coif' || MD.head === 'helm') { const cm = setRepeat(mailMat(M, 1), 16, 3, 1);
+    const m = lathe([[.07, .47], [.082, .43], [.11, .385], [.2, .345], [.25, .315], [.262, .28], [.258, .262]], cm); m.scale.set(1, 1, .72); chest.add(m); }
+  // belt over the outer layer, sword on the left hip
+  spine.add(rim(-0.02, off + .012, .011, M.leather));
+  if (MD.sword) { const sc = new THREE.Group(); sc.position.set(.2, -.08, .02); sc.rotation.set(.25, 0, -.18); spine.add(sc);
+    const sh = new THREE.Mesh(new THREE.BoxGeometry(.05, .72, .022), M.leather); sh.position.y = -.38; sc.add(sh);
+    const gd = new THREE.Mesh(new THREE.BoxGeometry(.2, .022, .028), M.steelDark); sc.add(gd); const gr = new THREE.Mesh(new THREE.CylinderGeometry(.015, .015, .1, 10), M.leather); gr.position.y = .06; sc.add(gr);
+    const pm = new THREE.Mesh(new THREE.SphereGeometry(.026, 14, 10), M.brass); pm.scale.set(1, 1, .55); pm.position.y = .125; sc.add(pm); }
+  if (MD.cloak) {   // cloak over the back, fastened at the right shoulder
+    const cl = M.cloth.clone(); cl.color = new THREE.Color(MD.cloak); cl.side = THREE.DoubleSide;
+    const g = new THREE.LatheGeometry([[.12, .44], [.2, .4], [.265, .33], [.27, .2], [.25, 0], [.25, -.4], [.27, (MD.long === 'ankle' ? -.95 : -.75)]].map(([r, y]) => new THREE.Vector2(r, y)), 72, Math.PI * .62, Math.PI * .76);
+    wrinkle(g, .006, 7, 6, 7, true); const m = new THREE.Mesh(g, cl); m.scale.set(1.12, 1, .78); m.position.z = -.012; m.castShadow = m.receiveShadow = true; chest.add(m);
+    const br = new THREE.Mesh(new THREE.SphereGeometry(.018, 16, 12), M.brass); br.scale.z = .5; br.position.set(-.13, .37, .085); chest.add(br); }
 }
 
 // Kentucky/Hawken-style flintlock long rifle, built along +z (muzzle) like scene3d PROPS.rifle (metres)

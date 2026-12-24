@@ -1,5 +1,19 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1224-->
+## 2026-12-24 14:45 — daytime asset prep (Claude Scout): Shackleton review applied + William Marshal people in the NEW LOOK — DONE
+- Shackleton (#4): ChatGPT review checked at the sources and applied (episodes/true04-shackleton/research.md "Review log"): no "only four sights",
+  steam whistle at 7 a.m. documented (South ch. X), screws from the James Caird in the boots (ch. IX), 36 h WITH brief rests, Yelcho = Luis Pardo
+  Villalón, Wild + 21, wreck 3,008 m about four miles south, born 15 Feb 1874.
+- Marshal (#3) in the new look (FIGURES_HOLD: zfig, not low-poly): zfig `medieval` option + 8 kinds (marshal_z, marshal_helm_z, marshal_old_z,
+  knight_z, knight_coif_z, king_z, lord_z, boy_z): mail hauberk/coif/mantle, nasal helmet, surcoat with the Marshal arms (lion rampant), robes, cloaks,
+  crown, sword. 8 tested shots = keys *_z in episodes/examples/s3d_william_marshal.json (qc3d clean). Regression ep08 + Hugh Glass + Ötzi: pixel-identical.
+  Engine changed (zfig/human.js, scene3d.html) → republish the Renderstudio (make_studio.py) before rendering Marshal on the laptop.
+- Left: riding + kneeling with zfig (task for ChatGPT: handoff/tasks/2026-12-24_other-zfig-riding.md); Shackleton in the new look (explorers_z, South Georgia, Stromness, Yelcho).
+- Ready to post: —
+
+<!--/scout1224-->
+
 <!--story006-->
 ## 2026-12-24 05:30 — nightly STORIES run (Claude): Story 006 "The Last Two Hours of the Titanic" — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 26/12 01:00 (Metricool post 483644607). Next story: 007, series the-neighbor (new premise, never repeat 003).
