@@ -5,6 +5,7 @@ It only works while Mo has the page open on his laptop, signed in to Claude.
 2. `WDYDN_SHOTS=<dir> python3 engine/build_vertical3d.py <episode.json> <part> <out.mp4> full|short` writes `<dir>/job.json`.
 3. Put it in the artifact database as `jobs/<id>`. The page renders every item and writes `out/<id>-<i>` = {asset, bytes, sha}. Errors: `err/<id>-<i>`.
 4. `read_asset` per shot (parts of 4 MB), check the sha256, save as `<dir>/00.mp4`, `01.mp4`, ... Run step 2 again: it now builds the video.
+   `engine/studio_join.py` joins the saved parts and checks the sha256 (24/12: works; the page picks up new jobs by itself while it is open).
 5. Afterwards delete the shots from the artifact (storage) — only assets that this job made.
 Per shot extras for look shots: `"snow": true` (fort, wilderness), `"sun": [x,y,z]` (light on the faces), `"nofire": true` (fort).
 People: `z.wool` (blanket coat), `z.uniform` + `hat: "shako"` (US infantry 1824).
