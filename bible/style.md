@@ -31,7 +31,7 @@
 
   <question to viewers>? 👇
 
-  Part N+1 is on my page. Follow so you don't miss it.      (part 4: "Episode X is coming. Follow so you don't miss it.")
+  Part N+1 is coming next. Follow so you don't miss it.      (part 4: "Episode X is coming. Follow so you don't miss it.")
 
   🎬 The Silent City – Ep X · Part N
 

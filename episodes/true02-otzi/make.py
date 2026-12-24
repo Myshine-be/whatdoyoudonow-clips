@@ -134,7 +134,7 @@ parts[3]["end_card"] = "FOLLOW FOR\\NTHE NEXT TRUE STORY"
 
 ig = lambda hook, body, send, q, nxt, n: f"{hook}\n\n{body}\n\nSend this to {send} 👀\n\n{q} 👇\n\n{nxt}\n\n🎬 True Story #2 · Part {n}\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #otzi #animatedstory #whatwouldyoudo"
 fb = lambda t, n: f"{t}\n\nFollow for {n} 👉\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #mystery"
-nx = lambda k: f"Part {k} is on my page. Follow so you don't miss it."
+nx = lambda k: f"Part {k} is coming next. Follow so you don't miss it."
 ep = dict(episode=2, title="Ötzi the Iceman", days="3300 BC",
  series=dict(name="TRUE STORY", label="ÖTZI · 3300 BC", file="True_Story_02_Otzi", end="A NEW TRUE STORY IS COMING", end2="SUBSCRIBE SO YOU DON'T MISS IT", badge="TRUE STORY"),
  youtube=dict(title="Shot in the Back 5,300 Years Ago. Nobody Knows Who Did It | True Story: Ötzi the Iceman",
