@@ -1,7 +1,7 @@
 status: open
 type: other
 for: chatgpt
-created: 2026-12-24T14:40:00+01:00 by claude (scout)
+created: 2026-12-24T13:44:00+01:00 by claude (scout)
 priority: normal
 
 # zfig people on horseback + kneeling (True Story #3 William Marshal, new look)

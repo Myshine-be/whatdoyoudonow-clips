@@ -1,7 +1,7 @@
 # Current state (updated by every run — newest first)
 
 <!--scout1224-->
-## 2026-12-24 14:45 — daytime asset prep (Claude Scout): Shackleton review applied + William Marshal people in the NEW LOOK — DONE
+## 2026-12-24 13:45 — daytime asset prep (Claude Scout): Shackleton review applied + William Marshal people in the NEW LOOK — DONE
 - Shackleton (#4): ChatGPT review checked at the sources and applied (episodes/true04-shackleton/research.md "Review log"): no "only four sights",
   steam whistle at 7 a.m. documented (South ch. X), screws from the James Caird in the boots (ch. IX), 36 h WITH brief rests, Yelcho = Luis Pardo
   Villalón, Wild + 21, wreck 3,008 m about four miles south, born 15 Feb 1874.
