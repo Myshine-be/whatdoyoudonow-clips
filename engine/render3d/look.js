@@ -283,7 +283,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
     for (const m of ms) { if (!m || !m.isMeshStandardMaterial || m.transparent) continue;
       const hex = m.color.getHexString(), water = WATERC.includes(hex) && m.roughness <= .25, big = o.geometry?.parameters?.width >= 100;
       const who = onCast.has(m); m.color.getHSL(hsl); const skin = m.userData.zfig ? !!m.userData.skin : who && hsl.h > .02 && hsl.h < .11 && hsl.s > .2 && hsl.s < .75 && hsl.l > .3 && hsl.l < .85;
-      surfacePass(m, {water, fine: big ? 1.6 : who ? 9 : 5.5, amp: big ? .22 : .14, groundY, env: inside ? .25 : .5, rim: who ? (L.rim ?? .32) : 0, sss: skin ? .07 : 0}); } });
+      surfacePass(m, {water, fine: big ? 1.6 : who ? 9 : 5.5, amp: big ? .22 : .14, groundY, env: inside ? .25 : .5, rim: who && !m.userData.noRim ? (L.rim ?? .32) : 0, sss: skin ? .07 : 0}); } });
   rimCol.value.set(T.sun[1] > .8 ? T.sun[0] : '#a8c0ff');
   // Rim Light: a back light opposite the camera so the cast separates from the background
   if (cam && L.rim !== 0) { const bl = new THREE.DirectionalLight(T.sun[1] > .8 ? T.sun[0] : '#b0c4ff', 1.4); const d = center.clone().sub(cam.position).setY(0).normalize();

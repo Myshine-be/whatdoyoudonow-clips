@@ -8,7 +8,8 @@
 // window.setup(spec) builds the beat's world, window.renderAt(t) renders local time t (s) and returns a JPEG data URL.
 import * as THREE from 'three';
 import {applyLook, lookRender} from './look.js';
-import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
+import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
+import {moveZ} from './zfig/motion.js';   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
 renderer.setSize(W, H); renderer.setPixelRatio(1);
@@ -342,7 +343,10 @@ function attachZ(g, K) {
     const j = h.j;
     if (!moved) { moved = true;   // props held by the rig go to the figure's wrists
       for (const [i, a] of u.arms.entries()) for (const ch of [...a.hand.children]) { if (ch.isMesh && !ch.visible) continue; const wr = i ? j.lWr : j.rWr; ch.position.multiplyScalar(1 / s); ch.position.y -= .06; ch.scale.multiplyScalar(1 / s); wr.add(ch);
-        if (c.holds === 'rifle' && i === 0) { ch.traverse(m => { if (m.isMesh) m.visible = false; }); ch.add(makeLongRifle()); } } }   // real flintlock instead of the block rifle
+        if (c.holds === 'rifle' && i === 0) { ch.traverse(m => { if (m.isMesh) m.visible = false; }); u.zr = makeLongRifle(); ch.add(u.zr); } }
+      if (c.act === 'sit' && c.seat !== false) {   // something to sit on: a log
+        const lg = new THREE.Group(), r = .2; g.add(lg); const lm = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.05, 1.15, 18, 6), M('#4e3826')); lm.rotation.z = Math.PI / 2; lm.castShadow = lm.receiveShadow = true; lm.position.set(0, .2, -.06); lg.add(lm);
+        for (const sx of [-1, 1]) { const e = new THREE.Mesh(new THREE.CylinderGeometry(r * .93, r * .93, .02, 18), M('#b08a5c')); e.rotation.z = Math.PI / 2; e.position.set(sx * .58, .2, -.06); lg.add(e); } } }   // real flintlock instead of the block rifle
     j.pelvis.position.set(u.hip.position.x / s, u.hip.position.y * .95 / 1.05, u.hip.position.z / s); j.pelvis.rotation.copy(u.hip.rotation);
     j.chest.rotation.copy(u.chest.rotation); j.neck.rotation.copy(u.neck.rotation);
     j.rSh.rotation.copy(u.arms[0].sh.rotation); j.rEl.rotation.copy(u.arms[0].el.rotation);
@@ -350,7 +354,11 @@ function attachZ(g, K) {
     j.rHip.rotation.copy(u.legs[0].hp.rotation); j.rKn.rotation.copy(u.legs[0].kn.rotation);
     j.lHip.rotation.copy(u.legs[1].hp.rotation); j.lKn.rotation.copy(u.legs[1].kn.rotation);
     const act = c.act || 'idle';
+    let dist = null, speed = 0;   // distance really travelled drives the steps, so feet stay planted
+    if (u.path) { dist = u.length * Math.min(1, t / curDur); speed = u.length / curDur; }
+    else if (u.to) { dist = u.from.distanceTo(g.position); speed = u.from.distanceTo(u.to) * (c.dist_frac || 1) / curDur; }
     h.setMouth(act === 'scream' ? .9 + Math.sin(t * 18) * .1 : act === 'aim' ? .12 : c.talk ? Math.max(0, Math.sin(t * 11)) * .5 : (c.mouth || 0));
+    moveZ(h, c, {t, act, seed: u.ph || 0, dist, speed, scale: s * (K.scale || 1), rifle: u.zr, pitch: c.pitch});
   };
 }
 function resetPose(u) {

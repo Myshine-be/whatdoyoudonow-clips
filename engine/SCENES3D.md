@@ -148,3 +148,12 @@ New `_z` kind = a KINDS entry with a `z` block: {outfit:'frontier'|'vest'|'chain
 skin, hair, beard, beardStyle:'full'|'goatee'|'stubble'|'none', hairStyle:'quiff'|'messy'|'long'|'bald',
 hat:'fur'|'brim'|'none', shirt, legs, fur, felt, age:0..1, brow}. Cast option `"talk": true` moves the mouth.
 Use with `"look": true` (LOOK.md). Pending Mo's approval before the night run uses them by default.
+
+### Natural motion for `_z` kinds (render3d/zfig/motion.js, 24/12/2026)
+- Steps are driven by the distance travelled (`to` / path) with leg IK: feet stay planted. For a natural walk give
+  a `to` about 1-1.5 m per second away (run 3-4). Any standing act + `to` (e.g. `carry_rifle`) also walks.
+- Standing acts breathe, shift weight, move the head and blink. `sit` rests the forearms on the knees and adds a
+  log to sit on (`"seat": false` to leave it out).
+- `"holds": "rifle"`: both hands hold it. `carry_rifle` = across the chest, `aim` = butt in the shoulder;
+  `"pitch": 0.12` aims up (radians).
+- Not covered yet (old stiff poses): crawl, climb, fall, lie, hang.
