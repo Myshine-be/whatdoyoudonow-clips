@@ -16,7 +16,8 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 
 > ## ⚠️ ONE SCHEDULE FOR ALL CHANNELS (Mo, 24/12/2026 — overrides every older rule in this file)
 > - From True Story #2 (Ötzi) on: TikTok, Instagram, Facebook and YouTube Shorts get the **same video (the full `_V.mp4` part), the same part, at the same time**.
->   Slots 02:00, 15:00, 22:00 Europe/Brussels, max 3 parts per day. No network runs ahead or behind; "FACEBOOK RUNS AHEAD" is cancelled.
+>   **MAX 2 PARTS PER DAY per channel (Mo, 24/12 12:55: more posts pull the views down). Slots 15:00 and 22:00 Europe/Brussels.** (No 02:00 any more.)
+>   Build a new episode only when fewer than 3 future parts are queued. No network runs ahead or behind; "FACEBOOK RUNS AHEAD" is cancelled.
 > - **No separate TikTok cut any more**: skip `tt2` and `_TTV.mp4` (no writing, no rendering). Captions stay per platform (PLATFORMS.md).
 > - **YouTube (Mo, 24/12 12:19): the same part also goes up as a YouTube Short, at the same time** (`youtubeData.type "short"`, same `_V.mp4`, must be
 >   under 3 minutes, title = hook + "– <Name>, Part N #shorts", own description), plus the long video of every story. No other Shorts
