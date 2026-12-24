@@ -10,3 +10,4 @@ Used by scene3d.html for any kind with a `z` block (e.g. `trapper_z`): our own r
 `zsync` copies its joint rotations onto this figure every frame. Props held in the rig's hands move to its wrists.
 
 motion.js is our own code: walking with planted feet, breathing, weight shift, blinking, two-handed rifle.
+sculpt.js (heads, hands) and bear.js (grizzly) are our own code too.

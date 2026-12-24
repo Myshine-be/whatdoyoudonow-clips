@@ -50,7 +50,8 @@ function surfacePass(m, opt) {
     vec3 wn = normalize(vec3((h0-hx)*2.2, 1., (h0-hz)*2.2));
     normal = normalize((viewMatrix * vec4(wn, 0.)).xyz); }`);
   };
-  m.customProgramCacheKey = () => 'lk' + (water ? 'w' : '') + opt.fine + opt.amp + '_' + opt.rim + '_' + opt.sss;
+  if (m.userData.foliage) { const o = m.onBeforeCompile; m.onBeforeCompile = sh => { o(sh); sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n#ifdef DOUBLE_SIDED\n normal *= faceDirection;\n#endif'); }; }   // leaves: soft crown shading from both sides
+  m.customProgramCacheKey = () => 'lk' + (water ? 'w' : '') + (m.userData.foliage ? 'f' : '') + opt.fine + opt.amp + '_' + opt.rim + '_' + opt.sss;
   if (water) { m.roughness = .06; m.metalness = .15; m.envMapIntensity = 1.4; }
   else m.envMapIntensity = opt.env;
   m.needsUpdate = true;
@@ -132,11 +133,13 @@ function decals(scene, list, groundY) {
 // ---------- foliage ----------
 function grass(scene, center, opt) {
   const blade = new THREE.BufferGeometry();
-  blade.setAttribute('position', new THREE.Float32BufferAttribute([-.022, 0, 0, .022, 0, 0, 0, 1, 0, .015, 0, 0, -.015, 0, 0, 0, 1, .001], 3));
-  blade.setAttribute('normal', new THREE.Float32BufferAttribute([0, .3, 1, 0, .3, 1, 0, .6, .8, 0, .3, -1, 0, .3, -1, 0, .6, -.8], 3));
-  const mat = new THREE.MeshStandardMaterial({color: '#ffffff', roughness: .85, side: THREE.DoubleSide});
+  { const q = [], c = [], w = [.013, .012, .008, 0], z = [0, .05, .17, .38], y = [0, .36, .72, 1], sh = [.55, .8, 1, 1.15], V = (i, e) => { q.push(w[i] * e, y[i], z[i]); c.push(sh[i], sh[i], sh[i]); };   // slim, curved blade: dark at the root, light at the tip
+    for (let i = 0; i < 3; i++) { V(i, -1); V(i, 1); V(i + 1, 1); if (i < 2) { V(i, -1); V(i + 1, 1); V(i + 1, -1); } } blade.setAttribute('position', new THREE.Float32BufferAttribute(q, 3)); blade.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); }
+  blade.setAttribute('normal', new THREE.Float32BufferAttribute(Array.from({length: blade.attributes.position.count * 3}, (_, i) => [0, .92, .38][i % 3]), 3));
+  const mat = new THREE.MeshStandardMaterial({color: '#ffffff', roughness: .85, vertexColors: true, side: THREE.DoubleSide});
   mat.onBeforeCompile = sh => {   // Instanced Foliage + wind (secondary motion)
     sh.uniforms.lkTime = time;
+    sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n#ifdef DOUBLE_SIDED\n normal *= faceDirection;\n#endif');
     sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nuniform float lkTime;')
       .replace('#include <begin_vertex>', `#include <begin_vertex>
   { vec3 ip = vec3(instanceMatrix[3][0], 0., instanceMatrix[3][2]);
@@ -148,12 +151,14 @@ function grass(scene, center, opt) {
   let n = 0;
   for (let i = 0; i < N * 3 && n < N; i++) {
     const a = r() * Math.PI * 2, d = Math.sqrt(r()) * opt.radius, x = center.x + Math.cos(a) * d, z = center.z + Math.sin(a) * d;
-    if (opt.skip && opt.skip(x, z)) continue;
+    if (opt.skip && opt.skip(x, z)) continue; if (opt.bare.some(b => Math.hypot(x - b[0], z - b[1]) < b[2])) continue;
     const h = opt.h[0] + r() * (opt.h[1] - opt.h[0]);
     q.setFromEuler(new THREE.Euler((r() - .5) * .5, r() * 6.28, (r() - .5) * .5));
-    m4.compose(new THREE.Vector3(x, opt.y, z), q, new THREE.Vector3(.7 + r() * .8, h, 1)); im.setMatrixAt(n, m4);
+    if (opt.eye && Math.hypot(x - opt.eye.x, z - opt.eye.z) < 1.1 && opt.eye.y < 1.6) continue;   // no blades in front of the lens
+    m4.compose(new THREE.Vector3(x, opt.y, z), q, new THREE.Vector3(.8 + r() * .9, h * (.7 + .6 * Math.abs(Math.sin(x * 1.3 + Math.sin(z * 1.1) * 2))), .5 + r() * .7)); im.setMatrixAt(n, m4);
     c.copy(base).lerp(tip, r()).multiplyScalar(.75 + r() * .45); im.setColorAt(n, c); n++;
   }
+  mat.customProgramCacheKey = () => 'lkgrass';
   im.count = n; im.receiveShadow = true; im.castShadow = false; im.frustumCulled = false; scene.add(im);
 }
 
@@ -201,10 +206,10 @@ function post(renderer, W, H) {
   const P = {main: mk(W, H, 4), a: mk(W >> 2, H >> 2), b: mk(W >> 2, H >> 2), c: mk(W >> 3, H >> 3), d: mk(W >> 3, H >> 3), e: mk(W >> 2, H >> 2), f: mk(W >> 2, H >> 2)};
   const dRT = new THREE.WebGLRenderTarget(W >> 2, H >> 2); dRT.depthTexture = new THREE.DepthTexture(W >> 2, H >> 2); dRT.depthTexture.type = THREE.FloatType;   // depth for Depth of Field
   const out = [0, 1].map(() => new THREE.WebGLRenderTarget(W, H)); let cur = 0, lastT = -1;   // previous frame for Motion Blur
-  const copy = new THREE.ShaderMaterial({uniforms: {src: {value: null}}, vertexShader: FSV, toneMapped: false, fragmentShader: 'uniform sampler2D src; varying vec2 vUv; void main(){ gl_FragColor = texture2D(src, vUv); }'});
+  const copy = new THREE.ShaderMaterial({uniforms: {src: {value: null}}, vertexShader: FSV, toneMapped: false, fragmentShader: 'uniform sampler2D src; varying vec2 vUv; void main(){ vec4 c = texture2D(src, vUv); float s = c.r + c.g + c.b; gl_FragColor = (s >= 0. && s < 1000.) ? c : vec4(0.,0.,0.,1.); }'});
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)), qs = new THREE.Scene(); qs.add(quad); const qc = new THREE.Camera();
   const bright = new THREE.ShaderMaterial({uniforms: {src: {value: null}, th: {value: 1}}, vertexShader: FSV, toneMapped: false,
-    fragmentShader: 'uniform sampler2D src; uniform float th; varying vec2 vUv; void main(){ vec3 c = texture2D(src, vUv).rgb; float l = dot(c, vec3(.2126,.7152,.0722)); gl_FragColor = vec4(c * smoothstep(th, th*2., l), 1.); }'});
+    fragmentShader: 'uniform sampler2D src; uniform float th; varying vec2 vUv; void main(){ vec3 c = texture2D(src, vUv).rgb; if (!(c.r + c.g + c.b >= 0. && c.r + c.g + c.b < 400.)) c = vec3(0.); float l = dot(c, vec3(.2126,.7152,.0722)); gl_FragColor = vec4(c * smoothstep(th, th*2., l), 1.); }'});
   const blur = new THREE.ShaderMaterial({uniforms: {src: {value: null}, dir: {value: new THREE.Vector2()}}, vertexShader: FSV, toneMapped: false,
     fragmentShader: 'uniform sampler2D src; uniform vec2 dir; varying vec2 vUv; void main(){ vec3 s = texture2D(src, vUv).rgb * .227; float w[4]; w[0]=.194; w[1]=.121; w[2]=.054; w[3]=.016; for(int i=1;i<5;i++){ s += (texture2D(src, vUv + dir*float(i)).rgb + texture2D(src, vUv - dir*float(i)).rgb) * w[i-1]; } gl_FragColor = vec4(s, 1.); }'});
   const comp = new THREE.ShaderMaterial({toneMapped: false, vertexShader: FSV,
@@ -219,6 +224,7 @@ function post(renderer, W, H) {
         float z = -perspectiveDepthToViewZ(texture2D(dep, vUv).x, near, far);
         float coc = dof * smoothstep(0., 1., abs(z - focus) / frange);                                     // Depth of Field
         vec3 c = mix(texture2D(src, vUv).rgb, texture2D(soft, vUv).rgb, coc);
+        if (!(c.r + c.g + c.b >= 0. && c.r + c.g + c.b < 1000.)) c = texture2D(src, vUv + vec2(2. / res.x, 0.)).rgb;     // a broken pixel must not bloom into a rainbow spot
         c += (texture2D(b1, vUv).rgb + texture2D(b2, vUv).rgb * 1.4) * bloom;                               // Bloom
         c = aces(c); c = mix(c * 12.92, 1.055 * pow(c, vec3(1./2.4)) - .055, step(.0031308, c));          // to sRGB, then grade in display space
         float l = dot(c, vec3(.2126,.7152,.0722));
@@ -236,8 +242,8 @@ function post(renderer, W, H) {
     renderer.setRenderTarget(P.main); renderer.render(scene, cam);
     if (look.dof > 0) { renderer.setRenderTarget(dRT); renderer.render(scene, cam);                       // small depth pass
       copy.uniforms.src.value = P.main.texture; pass(copy, P.e);
-      for (let k = 0; k < 2; k++) { blur.uniforms.src.value = P.e.texture; blur.uniforms.dir.value.set(2 / P.e.width, 0); pass(blur, P.f);
-        blur.uniforms.src.value = P.f.texture; blur.uniforms.dir.value.set(0, 2 / P.e.height); pass(blur, P.e); } }
+      for (const w of [1, 1.6, 1.3]) { blur.uniforms.src.value = P.e.texture; blur.uniforms.dir.value.set(w / P.e.width, 0); pass(blur, P.f);
+        blur.uniforms.src.value = P.f.texture; blur.uniforms.dir.value.set(0, w / P.e.height); pass(blur, P.e); } }
     bright.uniforms.src.value = P.main.texture; bright.uniforms.th.value = look.th; pass(bright, P.a);
     for (const [x, y] of [[P.a, P.b], [P.c, P.d]]) {
       if (x === P.c) { blur.uniforms.src.value = P.a.texture; blur.uniforms.dir.value.set(0, 0); pass(blur, P.c); }
@@ -251,7 +257,7 @@ function post(renderer, W, H) {
     U.bloom.value = look.bloom; U.sat.value = look.sat; U.con.value = look.con; U.sh.value.set(look.sh); U.hi.value.set(look.hi); U.tint.value = look.tint; U.vig.value = look.vig; U.grain.value = look.grain;
     const dt = t - lastT; U.prev.value = out[1 - cur].texture; U.mb.value = (dt > 0 && dt < .06) ? look.mb : 0; lastT = t;
     U.soft.value = P.e.texture; U.dep.value = dRT.depthTexture; U.near.value = cam.near; U.far.value = cam.far; U.dof.value = look.dof;
-    const f = look.focusOf ? look.focusOf(cam) : 5; U.focus.value = f; U.frange.value = Math.max(1.8, f * .7);
+    const f = look.focusOf ? look.focusOf(cam) : 5; U.focus.value = f; U.frange.value = Math.max(2.6, f * 1.15);
     pass(comp, out[cur]); copy.uniforms.src.value = out[cur].texture; pass(copy, null); cur = 1 - cur;
     renderer.toneMapping = tm;
   };
@@ -289,11 +295,11 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   if (cam && L.rim !== 0) { const bl = new THREE.DirectionalLight(T.sun[1] > .8 ? T.sun[0] : '#b0c4ff', 1.4); const d = center.clone().sub(cam.position).setY(0).normalize();
     bl.position.copy(center).add(d.multiplyScalar(10)).add(new THREE.Vector3(0, 5, 0)); bl.target.position.copy(center); scene.add(bl); scene.add(bl.target); }
   // Fur Shading: real strands on furry animals
-  if (L.fur !== false) for (const o of Object.values(cast)) { const k = String(o.userData.c?.kind || ''); if (/grizzly|bear|wolf/.test(k)) furOn(o, {density: 9000, max: 4200, len: [.035, .08], rad: .014, tip: k.includes('grizzly') ? '#c8a878' : '#d8d2c8', seed: 7}); }
+  if (L.fur !== false) for (const o of Object.values(cast)) { const k = String(o.userData.c?.kind || ''); if (!o.userData.sculpt && /grizzly|bear|wolf/.test(k)) furOn(o, {density: 9000, max: 4200, len: [.035, .08], rad: .014, tip: k.includes('grizzly') ? '#c8a878' : '#d8d2c8', seed: 7}); }
   // Instanced Foliage
   if (!inside && GRASSY[spec.set] && L.grass !== false) {
     const g = time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk' ? ['#3a4a2a', '#6a7a44'] : spec.set === 'prairie' ? ['#7a7a3a', '#d0c47a'] : ['#4a6a2a', '#a8b45a'];
-    grass(scene, center, {count: L.grassCount || 26000, radius: L.grassR || 13, h: [.18, .5], y: groundY, color: g[0], tip: g[1],
+    grass(scene, center, {eye: cam && cam.position, bare: (spec.props || []).filter(p => ['campfire', 'rock', 'log'].includes(p.type)).map(p => [p.at[0], p.at[2], p.type === 'campfire' ? .95 : .4]).concat(L.bare || []), count: L.grassCount ? L.grassCount * 1.5 : 46000, radius: L.grassR || 13, h: [.18, .5], y: groundY, color: g[0], tip: g[1],
       skip: spec.set === 'wilderness' ? (x => x > 10.8 && x < 25.2) : spec.set === 'fort' ? ((x, z) => x > 22.5 || (z < -4 && z > -36 && Math.abs(x) < 16)) : null});
   }
   // Particle System
@@ -306,7 +312,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   // Volumetric Light
   if (!inside && ['day', 'sunset', 'sunrise'].includes(time_) && L.rays !== false) godRays(scene, center, new THREE.Vector3(...T.sunPos), T.sun[0]);
   const G = GRADE[time_] || GRADE.sunset;
-  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.bloom ?? G[1], sat: G[2], con: G[3], sh: G[4], hi: G[5], tint: G[6], vig: L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? 1, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(center)}, noPost: L.post === false};
+  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.bloom ?? G[1], sat: G[2], con: G[3], sh: G[4], hi: G[5], tint: G[6], vig: L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(center)}, noPost: L.post === false};
 }
 
 export function lookRender(renderer, scene, cam, t) { time.value = t; if (S.noPost) { renderer.setRenderTarget(null); renderer.render(scene, cam); } else S.render(scene, cam, t, S.look); }

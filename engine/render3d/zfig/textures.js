@@ -107,7 +107,7 @@ export function woodTexture(seed = 7) {
   g.fillStyle = '#9a6b3f'; g.fillRect(0, 0, 256, 1024);
   for (let i = 0; i < 90; i++) {
     const x = r() * 256;
-    g.strokeStyle = `rgba(${r() < .5 ? 70 : 170},${r() < .5 ? 45 : 120},${r() < .5 ? 20 : 70},${0.15 + r() * 0.3})`;
+    g.strokeStyle = r() < .6 ? `rgba(62,36,16,${0.12 + r() * 0.25})` : `rgba(178,124,72,${0.12 + r() * 0.25})`;   // one tone per line (separate random channels gave rainbow stripes)
     g.lineWidth = 1 + r() * 4;
     g.beginPath(); g.moveTo(x, 0);
     for (let y = 0; y <= 1024; y += 64) g.lineTo(x + Math.sin(y * 0.01 + i) * 6, y);

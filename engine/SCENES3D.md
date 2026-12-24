@@ -156,4 +156,18 @@ Use with `"look": true` (LOOK.md). Pending Mo's approval before the night run us
   log to sit on (`"seat": false` to leave it out).
 - `"holds": "rifle"`: both hands hold it. `carry_rifle` = across the chest, `aim` = butt in the shoulder;
   `"pitch": 0.12` aims up (radians).
-- Not covered yet (old stiff poses): crawl, climb, fall, lie, hang.
+- Still old stiff poses: climb, hang, slide.
+
+### Round 4 (24/12/2026): sculpted faces and hands, floor acts, litter, landscape, grizzly
+Everything below needs `"look": true` and `_z` people. Example with all of it: episodes/true01-hugh-glass/proof_v3.py.
+- **zfig/sculpt.js**: head = one sculpted surface (SDF -> surface nets) with jaw, wince and frown morphs, real eyes and
+  lids, combed hair/beard/fur. Hands with fingers (relax, grip, fist, flat, claw). Test bench: render3d/facelab.html.
+- **Per person**: `"z": {...}` in the cast entry overrides the kind: skin, hair, beard, beardStyle, hairStyle, hat, fur, felt,
+  shirt, legs, eyes, age, width, nose, gaunt. Give every named person his own look and keep it the whole episode.
+- **mood**: pain | hurt | fear | angry | sad | scream | sleep | dead | calm (default follows the act). `talk: true` moves the mouth.
+- **Acts**: crawl (hands dig in, wounded right leg trails), lie, lie_face, fall, crouch, limp + `"holds": "crutch"`,
+  carried + bearer_front / bearer_back (litter).
+- **Litter**: prop `litter` at y 1.06 with `to`; the man on it = act `carried`, y 1.13, z = litter z + .22; front bearer z =
+  litter z + 1.85, back bearer z = litter z - 1.85. All four move the same distance. Nothing else may stand in for a litter.
+- **nature.js**: pines, berry bushes (pine with s <= .7), rocks, logs, campfire. **zfig/bear.js**: sculpted grizzly.
+- Camera: `look` + `lookTo` = tracking shot; `on` = who is in focus (depth of field), also with a `from` camera.

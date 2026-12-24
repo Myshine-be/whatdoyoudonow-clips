@@ -9,7 +9,10 @@
 import * as THREE from 'three';
 import {applyLook, lookRender} from './look.js';
 import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
-import {moveZ} from './zfig/motion.js';   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
+import {moveZ} from './zfig/motion.js';
+import {sculptBear} from './zfig/bear.js';
+import * as NAT from './nature.js';   // detailed props for look shots only
+const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
 renderer.setSize(W, H); renderer.setPixelRatio(1);
@@ -79,8 +82,8 @@ const KINDS = {
   person:    {skin: '#e8c9a8', coat: '#5a6a8a', limb: '#2a2a33', scale: 1},
   // TRUE STORIES — historical people. Options: hat (cap|fur|brim|helmet|hood|none), beard (hex), coat/limb colours, belt
   trapper:   {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', hat: 'fur', beard: '#6a4428', belt: '#3a2614', scale: 1},   // Hugh Glass (1823)
-  trapper_z: {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', scale: 1, z: {outfit: 'frontier', skin: '#d9a07c', hair: '#4a2e1a', beard: '#5a3a22', beardStyle: 'full', hairStyle: 'messy', hat: 'fur', fur: '#5a3e26', shirt: '#b88a5a', legs: '#4a3524', age: .5, brow: .2}},   // Hugh Glass, detailed
-  frontiersman_z: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', scale: 1, z: {outfit: 'frontier', skin: '#e0a883', hair: '#2e2016', beard: '#3a2a1a', beardStyle: 'stubble', hairStyle: 'long', hat: 'brim', felt: '#3a2c1e', shirt: '#7a6446', legs: '#3e3020', age: .25, brow: .05}},
+  trapper_z: {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', scale: 1, z: {outfit: 'frontier', skin: '#d9a07c', hair: '#4a2e1a', beard: '#5a3a22', beardStyle: 'full', hairStyle: 'messy', hat: 'fur', fur: '#5a3e26', shirt: '#b88a5a', legs: '#4a3524', age: .6, gaunt: .35, eyes: '#5f7686'}},   // Hugh Glass, detailed
+  frontiersman_z: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', scale: 1, z: {outfit: 'frontier', skin: '#e0a883', hair: '#2e2016', beard: '#3a2a1a', beardStyle: 'stubble', hairStyle: 'long', hat: 'brim', felt: '#5a4734', shirt: '#7a6446', legs: '#3e3020', age: .3, eyes: '#5a4632', nose: .92}},
   frontiersman: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', hat: 'brim', beard: '#3a2a1a', belt: '#2a1c10', scale: 1},
   knight:    {skin: '#e8c9a8', coat: '#9aa0a8', limb: '#7a8088', hat: 'helmet', belt: '#5a3a22', scale: 1},
   peasant:   {skin: '#e3bf98', coat: '#8a7a5a', limb: '#5a4a34', hat: 'hood', belt: '#3a2a1a', scale: 1},
@@ -343,9 +346,10 @@ function attachZ(g, K) {
     const j = h.j;
     if (!moved) { moved = true;   // props held by the rig go to the figure's wrists
       for (const [i, a] of u.arms.entries()) for (const ch of [...a.hand.children]) { if (ch.isMesh && !ch.visible) continue; const wr = i ? j.lWr : j.rWr; ch.position.multiplyScalar(1 / s); ch.position.y -= .06; ch.scale.multiplyScalar(1 / s); wr.add(ch);
-        if (c.holds === 'rifle' && i === 0) { ch.traverse(m => { if (m.isMesh) m.visible = false; }); u.zr = makeLongRifle(); ch.add(u.zr); } }
+        if (c.holds === 'rifle' && i === 0) { ch.traverse(m => { if (m.isMesh) m.visible = false; }); u.zr = makeLongRifle(); ch.add(u.zr); }
+        if (c.holds === 'crutch' && i === 0) { u.zstaff = ch; } }
       if (c.act === 'sit' && c.seat !== false) {   // something to sit on: a log
-        const lg = new THREE.Group(), r = .2; g.add(lg); const lm = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.05, 1.15, 18, 6), M('#4e3826')); lm.rotation.z = Math.PI / 2; lm.castShadow = lm.receiveShadow = true; lm.position.set(0, .2, -.06); lg.add(lm);
+        const lg = new THREE.Group(), r = .2; g.add(lg); const lm = NAT.log({l: 1.15}); lm.position.set(0, 0, -.06); lg.add(lm); if (0)
         for (const sx of [-1, 1]) { const e = new THREE.Mesh(new THREE.CylinderGeometry(r * .93, r * .93, .02, 18), M('#b08a5c')); e.rotation.z = Math.PI / 2; e.position.set(sx * .58, .2, -.06); lg.add(e); } } }   // real flintlock instead of the block rifle
     j.pelvis.position.set(u.hip.position.x / s, u.hip.position.y * .95 / 1.05, u.hip.position.z / s); j.pelvis.rotation.copy(u.hip.rotation);
     j.chest.rotation.copy(u.chest.rotation); j.neck.rotation.copy(u.neck.rotation);
@@ -358,7 +362,7 @@ function attachZ(g, K) {
     if (u.path) { dist = u.length * Math.min(1, t / curDur); speed = u.length / curDur; }
     else if (u.to) { dist = u.from.distanceTo(g.position); speed = u.from.distanceTo(u.to) * (c.dist_frac || 1) / curDur; }
     h.setMouth(act === 'scream' ? .9 + Math.sin(t * 18) * .1 : act === 'aim' ? .12 : c.talk ? Math.max(0, Math.sin(t * 11)) * .5 : (c.mouth || 0));
-    moveZ(h, c, {t, act, seed: u.ph || 0, dist, speed, scale: s * (K.scale || 1), rifle: u.zr, pitch: c.pitch});
+    moveZ(h, c, {t, act, seed: u.ph || 0, dist, speed, scale: s * (K.scale || 1), rifle: u.zr, staff: u.zstaff, pitch: c.pitch, g, y0: u.to ? lerp(u.from.y, u.to.y, u.from.distanceTo(u.to) ? u.from.distanceTo(g.position) / u.from.distanceTo(u.to) : 0) : u.from.y, c});
   };
 }
 function resetPose(u) {
@@ -534,7 +538,7 @@ function makeQuad(kind) {
     if (!Q.neck) { const paw = new THREE.Mesh(new THREE.SphereGeometry(Q.legR * 1.25, 8, 6), dark); paw.position.set(0, -Q.leg * .55, Q.legR * .4); paw.scale.y = .6; kn.add(paw); }
     legs.push({hp, kn, front: sz > 0});
   }
-  g.scale.setScalar(Q.scale); g.userData = {quad: true, Q, body, neck, head, jaw, legs}; scene.add(g); return g;
+  g.scale.setScalar(Q.scale); g.userData = {quad: true, Q, body, neck, head, jaw, legs}; if (DET() && kind === 'grizzly') sculptBear(g); scene.add(g); return g;
 }
 function resetQuad(u) { u.body.position.y = u.Q.h; u.body.rotation.set(0, 0, 0); u.neck.rotation.set(0, 0, 0); u.head.rotation.set(0, 0, 0); u.jaw.rotation.x = 0; for (const l of u.legs) { l.hp.rotation.set(0, 0, 0); l.kn.rotation.set(0, 0, 0); } }
 function quadGait(u, p, a) { u.legs.forEach((l, i) => { const ph = p + (i === 0 || i === 3 ? 0 : Math.PI); l.hp.rotation.x = Math.sin(ph) * a; l.kn.rotation.x = Math.max(0, Math.sin(ph + 1)) * a * (l.front ? -1 : 1) * .8; });
@@ -660,15 +664,16 @@ const PROPS = {
   notebook(p) { const g = new THREE.Group(); box(.3, .04, .4, M('#3a2a5a'), 0, .02, 0, g); return g; },
   bed(p) { const g = new THREE.Group(); box(1.6, .45, 2.2, M('#5a3e2a'), 0, .22, 0, g); box(1.5, .2, 2.1, M('#e8e4dc'), 0, .55, 0, g); box(1.52, .1, 1.4, M('#3e5a8a'), 0, .7, .35, g); box(.8, .15, .4, M('#f4f2ee'), 0, .72, -.8, g); return g; },
   rifle(p) { const g = new THREE.Group(); box(.04, .04, 1.25, M('#3a3a3e', {metalness: .6, roughness: .4}), 0, 0, .25, g); box(.07, .12, .55, M('#6a4426'), 0, -.03, -.45, g); return g; },
-  campfire(p) { const g = new THREE.Group(); for (let i = 0; i < 5; i++) { const l = cyl(.06, .07, .9, M('#4a3020'), 0, .12, 0, 6, g); l.rotation.set(Math.PI / 2, i * 1.25, 0); }
+  litter(p) { return NAT.litter(p); }, crutch() { return NAT.crutch(); },
+  campfire(p) { if (DET()) return NAT.campfire(p, updaters); const g = new THREE.Group(); for (let i = 0; i < 5; i++) { const l = cyl(.06, .07, .9, M('#4a3020'), 0, .12, 0, 6, g); l.rotation.set(Math.PI / 2, i * 1.25, 0); }
     for (let i = 0; i < 8; i++) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(.13, 0), M('#6a6a66')); r.position.set(Math.cos(i * .8) * .6, .08, Math.sin(i * .8) * .6); add(r, g); }
     const fl = []; for (let i = 0; i < 4; i++) { const f = new THREE.Mesh(new THREE.ConeGeometry(.16 - i * .025, .6 - i * .08, 6), MB(['#ff7a1a', '#ffb02e', '#ffd860', '#fff0a0'][i], {transparent: true, opacity: .9})); f.position.y = .35; g.add(f); fl.push(f); }
     const L = new THREE.PointLight('#ff8a3a', p.power || 9, 16, 1.6); L.position.y = .7; L.castShadow = true; g.add(L);
     updaters.push(t => { fl.forEach((f, i) => { f.scale.set(1 + Math.sin(t * 13 + i) * .12, 1 + Math.sin(t * 17 + i * 2) * .22, 1); f.rotation.y = t * (1 + i); }); L.intensity = (p.power || 9) * (.85 + .15 * Math.sin(t * 23) * Math.sin(t * 7)); }); return g; },
   tent(p) { const g = new THREE.Group(); const t = new THREE.Mesh(new THREE.ConeGeometry(1.4, 2.2, 4), M(p.color || '#cbb894')); t.position.y = 1.1; t.rotation.y = Math.PI / 4; add(t, g); return g; },
-  log(p) { const g = new THREE.Group(); const l = cyl(.22, .25, p.l || 3, M('#5a3e26'), 0, .22, 0, 8, g); l.rotation.z = Math.PI / 2; return g; },
-  rock(p) { const g = new THREE.Group(); const r = new THREE.Mesh(new THREE.DodecahedronGeometry(p.s || 1, 0), M(p.color || '#7a766e')); r.position.y = (p.s || 1) * .5; r.scale.y = .7; add(r, g); return g; },
-  pine(p) { const g = new THREE.Group(), s = p.s || 1; cyl(.12 * s, .18 * s, 1.6 * s, M('#4a3222'), 0, .8 * s, 0, 6, g); for (let i = 0; i < 3; i++) { const c = new THREE.Mesh(new THREE.ConeGeometry((1.5 - i * .38) * s, 1.8 * s, 7), M(p.color || '#2f4a32')); c.position.y = (1.7 + i * 1.05) * s; add(c, g); } return g; },
+  log(p) { if (DET()) return NAT.log(p); const g = new THREE.Group(); const l = cyl(.22, .25, p.l || 3, M('#5a3e26'), 0, .22, 0, 8, g); l.rotation.z = Math.PI / 2; return g; },
+  rock(p) { if (DET()) return NAT.rock(p); const g = new THREE.Group(); const r = new THREE.Mesh(new THREE.DodecahedronGeometry(p.s || 1, 0), M(p.color || '#7a766e')); r.position.y = (p.s || 1) * .5; r.scale.y = .7; add(r, g); return g; },
+  pine(p) { if (DET()) return NAT.pine(p); const g = new THREE.Group(), s = p.s || 1; cyl(.12 * s, .18 * s, 1.6 * s, M('#4a3222'), 0, .8 * s, 0, 6, g); for (let i = 0; i < 3; i++) { const c = new THREE.Mesh(new THREE.ConeGeometry((1.5 - i * .38) * s, 1.8 * s, 7), M(p.color || '#2f4a32')); c.position.y = (1.7 + i * 1.05) * s; add(c, g); } return g; },
   canoe(p) { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CapsuleGeometry(.4, 3.4, 4, 8), M('#8a5a32')); c.rotation.x = Math.PI / 2; c.scale.set(1, 1, .5); c.position.y = .2; add(c, g); return g; },
   blood(p) { const g = new THREE.Group(); for (let i = 0; i < 6; i++) { const d = new THREE.Mesh(new THREE.CircleGeometry(.08 + (i % 3) * .05, 8), MB('#5a0a0a')); d.rotation.x = -Math.PI / 2; d.position.set((i * .37) % 1 - .5, .02, (i * .61) % 1.2 - .6); g.add(d); } return g; },
   // Ötzi (c. 3300 BC): bow (1.82 m yew stave, along y), arrow (along z, flint tip at +z), copper axe (haft along z), quiver, birch-bark box
@@ -858,7 +863,7 @@ function setupCam(c) {
     if (c.from) pos = A(c.from).clone().lerp(c.to ? A(c.to) : A(c.from), k);
     cam.position.copy(pos);
     const look = tgt.clone(); if (c.shot === 'top') { cam.position.set(tgt.x, tgt.y + (c.dist || 9) * lerp(1.1, .85, k), tgt.z + .01); }
-    if (c.look) look.copy(A(c.look));
+    if (c.look) look.copy(A(c.look)); if (c.lookTo) look.lerp(A(c.lookTo), k);   // lookTo: tracking shot
     cam.lookAt(look); cam.fov = fov; cam.updateProjectionMatrix();
     if (c.shake) { cam.position.x += Math.sin(t * 37) * .03 * c.shake; cam.position.y += Math.sin(t * 29) * .03 * c.shake; }
   };
@@ -1257,6 +1262,7 @@ window.setup = (s) => {
   if (new URLSearchParams(location.search).get('v2') === '1') spec.cast = spec.cast.map(c => KINDS[(c.kind || 'hero') + '_v2'] ? Object.assign({}, c, {kind: (c.kind || 'hero') + '_v2'}) : c);  // re-render old episodes in v2 (WDYDN_V2=1)
   window.__v2 = !!(spec.v2 ?? spec.cast.some(c => String(c.kind || '').endsWith('_v2')));  // v2 shots get the detailed props
   scene = new THREE.Scene(); cast = {}; updaters = []; flashlightFor = null;
+  window.__look = !!(spec.look ?? (Q.get('look') === '1')); NAT.resetNature();
   const T = TIMES[spec.time] || TIMES.sunset;
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || 60, spec.fogFar || 260);
@@ -1273,12 +1279,12 @@ window.setup = (s) => {
   }
   (SETS[spec.set] || SETS.void)();
   for (const p of spec.props || []) { const o = (PROPS[p.type] || PROPS.crate)(p); o.position.copy(A(p.at || [0, 0, 0])); o.rotation.y = (p.face || 0) * Math.PI / 180; if (p.rot) o.rotation.set(...p.rot.map(x => x * Math.PI / 180)); if (p.scale) o.scale.setScalar(p.scale); scene.add(o);
-    if(p.solid??!['arrow','knife','rifle','bow','blood','paper','flashlight'].includes(p.type))solids.push([p.id||p.type+'-'+solids.length,o]);
+    if(p.solid??!['arrow','knife','rifle','bow','blood','paper','flashlight','litter'].includes(p.type))solids.push([p.id||p.type+'-'+solids.length,o]);
     if (p.to) { const a0 = o.position.clone(), a1 = A(p.to); updaters.push(t => o.position.copy(a0).lerp(a1, Math.min(1, t / curDur))); } }   // moving prop (e.g. a flying arrow)
   for (const c of spec.cast || []) {
     const n = c.n || 1;
     for (let i = 0; i < n; i++) {
-      const o = QUADS[c.kind] ? makeQuad(c.kind) : makePerson(c.kind || 'hero', c.look || {}); const id = n > 1 ? `${c.id || c.kind}${i}` : (c.id || c.kind || 'hero');
+      const o = QUADS[c.kind] ? makeQuad(c.kind) : makePerson(c.kind || 'hero', c.z && KINDS[c.kind]?.z ? {...(c.look || {}), z: {...KINDS[c.kind].z, ...c.z}} : c.look || {}); const id = n > 1 ? `${c.id || c.kind}${i}` : (c.id || c.kind || 'hero');
       const off = n > 1 ? V(((i * 7919) % 13) / 13 * (c.spread || 6) - (c.spread || 6) / 2, 0, ((i * 104729) % 17) / 17 * (c.spread || 6) - (c.spread || 6) / 2) : V();
       const from = A(c.at || [0, 0, 0]).clone().add(off), to = c.to ? A(c.to).clone().add(off) : null;
       if (c.scale) o.scale.multiplyScalar(c.scale);   // e.g. grizzly cubs (True Story #1)
@@ -1292,8 +1298,7 @@ window.setup = (s) => {
   histSetup(cast);
   sunL.target.position.copy(targetOf(spec.cam?.on)); sunL.position.copy(sunL.target.position.clone().add(A(T.sunPos).normalize().multiplyScalar(80)));
   setupCam(spec.cam);
-  window.__look = !!(spec.look ?? (Q.get('look') === '1'));
-  if (window.__look) { camFn(0, spec.dur || 3); }   // camera pose known before the look (rim light side)
+  if (window.__look) { camFn(0, spec.dur || 3); NAT.thin(scene, cam.position); }   // camera pose known before the look (rim light side)
   if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast, cam);
   return true;
 };
@@ -1302,9 +1307,10 @@ window.renderAt = (t, dur) => {
   for (const o of Object.values(cast)) {
     const c = o.userData.c, u = o.userData; u.quad ? resetQuad(u) : resetPose(u); o.rotation.x = 0;
     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
-    if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall'].includes(c.act) ? Math.min(1, t / dur) : k);
-    const AC = u.quad ? QACTS : ACTS; (AC[c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall', 'carried', 'bearer_front', 'bearer_back'].includes(c.act) || (u.zh && ['crawl', 'limp'].includes(c.act)) ? Math.min(1, t / dur) : k);
+    const AC = u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
     if(u.courser)courserPose(u,t+u.ph);
+    if (u.sculpt) { if (['rear', 'swipe'].includes(c.act)) { u.body.position.y -= .15 * ease(t / .7); if (c.act === 'rear') for (const l of u.legs) if (l.front) { const e = ease(t / .7); l.hp.rotation.x = (.12 + .16 * Math.sin(t * 5 + l.hp.position.x * 4)) * e; l.kn.rotation.x = (.5 + .22 * Math.sin(t * 5 + 1 + l.hp.position.x * 4)) * e; } } else if (c.act !== 'lie') u.body.position.y -= .02; }
     poseV2(o,t,dur);
     if (u.zsync) u.zsync(t, c);
   }

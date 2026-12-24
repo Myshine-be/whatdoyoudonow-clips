@@ -11,7 +11,7 @@ export const STAND = new Set(['idle', 'look', 'look_down', 'aim', 'carry_rifle',
 export const GAIT = new Set(['walk', 'run', 'limp', 'sneak']);
 
 // ankle target (x, y, z) in root space -> hip, knee, ankle; pitch = foot pitch (+ = toes down), out = toe-out
-function leg(j, k, x, y, z, pitch = 0, out = 0) {
+function leg(j, k, x, y, z, pitch = 0, out = 0, splay = 0) {   // splay: knee swings outward around the hip-ankle line
   const s = k === 'l' ? 1 : -1, P = j.pelvis; P.updateMatrix();
   const hipW = V(s * HIPX, HIPY, 0).applyMatrix4(P.matrix), d = V(x, y, z).sub(hipW).applyQuaternion(P.quaternion.clone().invert());
   const L = cl(d.length(), .3, THIGH + SHIN - .003), roll = Math.atan2(d.x, -d.y), dn = Math.hypot(d.x, d.y);
@@ -19,6 +19,67 @@ function leg(j, k, x, y, z, pitch = 0, out = 0) {
   const th = -(Math.atan2(d.z, dn) + a);
   j[k + 'Hip'].rotation.set(th, 0, roll, 'ZXY'); j[k + 'Kn'].rotation.set(kn, 0, 0);
   j[k + 'An'].rotation.set(-(th + kn) - P.rotation.x + pitch, s * out, -roll - P.rotation.z, 'YXZ');
+  if (splay) j[k + 'Hip'].quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(d.normalize(), s * splay));
+}
+const WR = .27, PALM = V(0, -.066, .021);
+const hand = (j, k, pose) => { const f = j[k + 'Wr'].userData.hand; f && f(pose); };
+// wrist to a chest-space point with elbow pole; returns the forearm direction (chest space)
+function reach(j, k, T, pole) {
+  const sh = j[k + 'Sh'], d = T.clone().sub(sh.position), L = cl(d.length(), .1, UP + WR - .003); d.normalize(); const p = pole.clone().addScaledVector(d, -pole.dot(d)).normalize();
+  const ca = cl((UP * UP + L * L - WR * WR) / (2 * UP * L), -1, 1), u = d.clone().multiplyScalar(ca).addScaledVector(p, Math.sqrt(1 - ca * ca)).normalize(), f = d.clone().multiplyScalar(L).addScaledVector(u, -UP).normalize();
+  const y = u.clone().negate(), z = f.clone().addScaledVector(u, -f.dot(u)).normalize(), x = y.clone().cross(z);
+  sh.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(x, y, z)); j[k + 'El'].rotation.set(-Math.acos(cl(u.dot(f), -1, 1)), 0, 0); return f;
+}
+const basis = (x, y, z) => new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(x, y, z));
+// place the hand: obj = world point that lies in the palm, q(forearm) -> hand orientation in chest space
+function place(j, k, obj, orient, pole, off = PALM) {
+  const T = j.chest.worldToLocal(obj.clone()), o = off.clone(); let W = T.clone().add(V(0, .05, -.03)), q, f;
+  for (let i = 0; i < 4; i++) { f = reach(j, k, W, pole); q = orient(f); W = T.clone().sub(o.clone().applyQuaternion(q)); }
+  reach(j, k, W, pole); const e = j[k + 'Sh'].quaternion.clone().multiply(j[k + 'El'].quaternion); j[k + 'Wr'].quaternion.copy(e.invert().multiply(q));
+}
+// close the fingers around a bar (world direction ax pointing to the thumb side)
+function grip(j, k, obj, ax, pole, pose = 'grip') {
+  const A = ax.clone().transformDirection(j.chest.matrixWorld.clone().invert()), sx = k === 'r' ? -1 : 1;
+  place(j, k, obj, f => { const x = A.clone().multiplyScalar(sx), y = f.clone().addScaledVector(A, -f.dot(A)).normalize().negate(); return basis(x, y, x.clone().cross(y)); }, pole); hand(j, k, pose);
+}
+// flat hand on a surface: fingers to dir, palm to nrm (root directions)
+function flat(j, k, obj, dir, nrm, pole, pose = 'flat') {
+  const inv = j.chest.matrixWorld.clone().invert(), m = j.root.matrixWorld, D = dir.clone().transformDirection(m).transformDirection(inv), N = nrm.clone().transformDirection(m).transformDirection(inv);
+  place(j, k, obj, () => { const y = D.clone().negate(), z = N.clone().addScaledVector(y, -N.dot(y)).normalize(); return basis(y.clone().cross(z), y, z); }, pole, V(0, -.05, .012)); hand(j, k, pose);
+}
+const JN = ['spine', 'chest', 'neck', 'head', 'lSh', 'lEl', 'lWr', 'rSh', 'rEl', 'rWr', 'lHip', 'lKn', 'lAn', 'rHip', 'rKn', 'rAn', 'pelvis'];
+const grab = j => ({ p: j.pelvis.position.clone(), q: JN.map(n => j[n].quaternion.clone()) }), blend = (j, a, b, k) => { j.pelvis.position.lerpVectors(a.p, b.p, k); JN.forEach((n, i) => j[n].quaternion.slerpQuaternions(a.q[i], b.q[i], k)); };
+const DOWN = V(0, -1, 0), FWD = V(0, 0, 1);
+
+function liePose(h, T, br, X) {   // on the back, head to -z; hurt: one knee up, a hand pressed on the ribs, heavy breathing
+  const j = h.j, flatOut = X.act === 'carried', c = X.c || {};
+  j.pelvis.position.set(0, .128, -.25); j.pelvis.rotation.set(-Math.PI / 2, 0, 0, 'XYZ'); j.chest.rotation.set(-.03 + .03 * br, 0, .03 * Math.sin(T * .4), 'YXZ');
+  j.neck.rotation.set((flatOut ? .22 : .12) + .015 * br, .28 * Math.sin(T * .33 + 1) + (c.turn || 0), .1 * Math.sin(T * .27), 'YXZ');
+  leg(j, 'r', -.13, .075, .685, -1.25, .35); flatOut ? leg(j, 'l', .12, .075, .68, -1.3, .3) : leg(j, 'l', .15, .07, .34 + .012 * Math.sin(T * .7), 0, .15);
+  h.root.updateWorldMatrix(true, true); const W = (x, y, z) => h.root.localToWorld(V(x, y, z));
+  flat(j, 'l', W(.05, .262 + .008 * br, -.52), V(-.85, -.1, -.45), DOWN, V(.8, -.2, .3), 'relax');
+  flatOut ? flat(j, 'r', W(-.06, .262 + .008 * br, -.42), V(.9, -.1, -.3), DOWN, V(-.8, -.2, .3), 'relax') : flat(j, 'r', W(-.45, .03, -.33), V(-.35, 0, .93), DOWN, V(-.9, 0, .2), 'claw');
+}
+function prone(h, T, br) {
+  const j = h.j; j.pelvis.position.set(0, .125, .2); j.pelvis.rotation.set(Math.PI / 2, 0, 0, 'XYZ'); j.chest.rotation.set(-.08 + .02 * br, 0, .05, 'YXZ'); j.neck.rotation.set(-.12, 1.05, 0, 'YXZ');
+  leg(j, 'r', -.12, .05, -.62, 1.35, .2); leg(j, 'l', .2, .05, -.5, 1.3, .3, 1.2); h.root.updateWorldMatrix(true, true); const W = (x, y, z) => h.root.localToWorld(V(x, y, z));
+  flat(j, 'r', W(-.3, .028, 1.08), V(.3, 0, .95), DOWN, V(-1, 0, 0), 'claw'); flat(j, 'l', W(.36, .028, .62), V(-.3, 0, .95), DOWN, V(1, -.2, 0), 'claw');
+}
+// belly crawl: the hands dig in and stay put while the body is dragged past them; the wounded right leg just trails
+function crawlPose(h, T, br, X) {
+  const j = h.j, stride = .52, ph = (X.dist == null ? X.t * .32 : X.dist / X.scale) / stride + X.seed * .37, w = ph * Math.PI * 2, st = .66;
+  j.pelvis.position.set(.018 * Math.sin(w), .148 + .008 * Math.sin(2 * w), 0); j.pelvis.rotation.set(Math.PI / 2 - .03, .1 * Math.sin(w), .11 * Math.sin(w), 'XYZ');
+  j.chest.rotation.set(-.36 + .03 * Math.sin(2 * w + .5) + .015 * br, -.12 * Math.sin(w), .14 * Math.sin(w), 'YXZ'); j.neck.rotation.set(-.62 + .16 * Math.sin(w * 1 + .8) * .6, .12 * Math.sin(w * .5), -.06 * Math.sin(w), 'YXZ');
+  leg(j, 'r', -.13 + .02 * Math.sin(w), .052, -.86, 1.38, .15);
+  const lq = ((ph + .15) % 1 + 1) % 1, lz = lq < .55 ? mix(-.52, -.52 - stride * .55 * .95, lq / .55) : mix(-.8, -.52, sm((lq - .55) / .45)); leg(j, 'l', .24, .055 + (lq > .55 ? .03 * Math.sin(Math.PI * (lq - .55) / .45) : 0), lz, 1.2, .45, 1.35);
+  h.root.updateWorldMatrix(true, true); const W = (x, y, z) => h.root.localToWorld(V(x, y, z));
+  for (const [k, off, s] of [['r', 0, -1], ['l', .5, 1]]) { const q = ((ph + off) % 1 + 1) % 1, z0 = .92, z1 = z0 - stride * st; let z, y = .026, x = .24; if (q < st) z = mix(z0, z1, q / st); else { const v = (q - st) / (1 - st); z = mix(z1, z0, sm(v)); y += .1 * Math.sin(Math.PI * v); x += .07 * Math.sin(Math.PI * v); }
+    flat(j, k, W(s * x, y, z), V(-s * .18, q > st ? -.25 : 0, 1), DOWN, V(s * 1, -.25, -.35), 'claw'); }
+}
+function crouchPose(h, T, br) {
+  const j = h.j; j.pelvis.position.set(.012 * Math.sin(T * .6), .44 + .004 * br, -.1); j.pelvis.rotation.set(.25, 0, 0, 'YXZ'); j.chest.rotation.set(.3 + .012 * br, .06 * Math.sin(T * .4), 0, 'YXZ'); j.neck.rotation.set(-.12 + .03 * Math.sin(T * .9), .1 * Math.sin(T * .5), 0, 'YXZ');
+  leg(j, 'l', .15, ANK, .2, 0, .25); leg(j, 'r', -.14, ANK + .05, -.32, .85, .1, .15); h.root.updateWorldMatrix(true, true);
+  flat(j, 'l', j.lKn.localToWorld(V(-.01, .05, .085)), V(-.3, -.3, .9), DOWN, V(1, -.4, -.3), 'relax'); flat(j, 'r', h.root.localToWorld(V(-.2, .42, .3)), V(.2, -.6, .75), DOWN, V(-1, -.3, -.4), 'relax');
 }
 // palm to a world point; pole = elbow direction in chest space
 function arm(j, k, world, pole) {
@@ -46,18 +107,28 @@ function gaitPose(j, act, ph, stride, t) {   // ph in cycles, stride in figure u
   j.neck.rotation.set(-(run ? .22 : sneak ? .3 : .05), -.1 * A * c + .04 * Math.sin(t * .7), 0, 'YXZ');
   for (const [k, sg, s] of [['r', 1, -1], ['l', -1, 1]]) {
     j[k + 'Sh'].rotation.set(sg * amp * c + (run ? .15 : .04), 0, s * (run ? .2 : .13), 'YXZ');
-    j[k + 'El'].rotation.set(run ? -1.45 + sg * .25 * cL : -.32 + sg * .2 * cL * A, 0, 0); j[k + 'Wr'].rotation.set(sg * .12 * cL, 0, 0);
+    j[k + 'El'].rotation.set(run ? -1.45 + sg * .25 * cL : -.32 + sg * .2 * cL * A, 0, 0); j[k + 'Wr'].rotation.set(sg * .12 * cL, -s * 1.25, 0, 'YXZ');
   }
 }
 // ctx: {t, act, seed, dist (world units travelled, or null), speed (world units/s), scale, rifle}
 export function moveZ(h, c, X) {
-  const j = h.j, {t, act, seed, scale} = X, moving = X.speed > .15 && !['crawl', 'slide', 'climb', 'fall', 'lie', 'lie_face', 'hang', 'sit'].includes(act);
+  const j = h.j, {t, act, seed, scale} = X, moving = X.speed > .15 && !['crawl', 'slide', 'climb', 'fall', 'lie', 'lie_face', 'hang', 'sit', 'carried', 'crouch', 'bearer_front', 'bearer_back'].includes(act);
   const T = t + seed * 3.7, br = Math.sin(T * 1.75) + .22 * Math.sin(T * 3.5 + .6), scared = act === 'scream' ? 2.2 : act === 'aim' ? 1.5 : 1;
-  for (const k of ['rWr', 'lWr', 'rAn', 'lAn']) j[k].rotation.set(0, 0, 0);
-  if (GAIT.has(act) || moving) {
+  for (const k of ['rAn', 'lAn']) j[k].rotation.set(0, 0, 0); j.rWr.rotation.set(0, 1.25, 0, 'YXZ'); j.lWr.rotation.set(0, -1.25, 0, 'YXZ'); hand(j, 'r', act === 'run' ? 'fist' : 'relax'); hand(j, 'l', act === 'run' ? 'fist' : 'relax');
+  const FLOOR = { lie: 1, lie_face: 1, crawl: 1, fall: 1, crouch: 1, carried: 1 }[act]; if (FLOOR && X.g) { X.g.rotation.x = 0; X.g.position.y = X.y0; }
+  const bearer = act === 'bearer_front' ? -1 : act === 'bearer_back' ? 1 : 0;
+  if (FLOOR) { const pant = Math.sin(T * 2.6) + .25 * Math.sin(T * 5.2);
+    if (act === 'crawl') crawlPose(h, T, pant, X); else if (act === 'crouch') crouchPose(h, T, br); else if (act === 'lie_face') prone(h, T, pant);
+    else if (act === 'fall') {   // knocked over: arms fly up, the hips drop, the back hits the ground and the body settles
+      const k = cl(t / .72, 0, 1), st = Math.sin(Math.PI * k); j.pelvis.position.set(0, .95, 0); j.pelvis.rotation.set(0, 0, 0); leg(j, 'l', .12, ANK, .06); leg(j, 'r', -.12, ANK, -.04); const a = grab(j); liePose(h, T, pant, X); const b = grab(j);
+      blend(j, a, b, k * k * (1.6 - .6 * k)); j.pelvis.position.y += .1 * st * (1 - k) + .035 * Math.max(0, Math.sin((t - .72) * 13)) * Math.exp(-Math.max(0, t - .72) * 7) * (t > .72);
+      const fl = Math.min(1, 1.6 * st); for (const [n, s] of [['r', -1], ['l', 1]]) { const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(-2.1 - .3 * s, 0, s * .9)); j[n + 'Sh'].quaternion.slerp(q, fl); j[n + 'El'].rotation.x = mix(j[n + 'El'].rotation.x, -.5, fl); j[n + 'Hip'].rotation.x -= .5 * st * (s > 0 ? 1 : .6); } j.neck.rotation.x += .5 * st; if (st > .2) { hand(j, 'r', 'flat'); hand(j, 'l', 'flat'); }
+    } else liePose(h, T, pant, X);
+  } else if (GAIT.has(act) || moving || bearer) {
     const g = GAIT.has(act) ? act : 'walk', v = (X.dist == null ? (g === 'run' ? 3.6 : g === 'walk' ? 1.45 : .8) * (c.speed || 1) : X.speed) / scale;
     const stride = cl(v * (g === 'run' ? .68 : 1.08), .3, g === 'run' ? 2.3 : 1.28);
     gaitPose(j, g, (X.dist == null ? t * v : X.dist / scale) / stride + seed * .37, stride, T);
+    if (bearer) { j.chest.rotation.x += .1; h.root.updateWorldMatrix(true, true); for (const [k, s] of [['r', -1], ['l', 1]]) grip(j, k, h.root.localToWorld(V(s * .258, .815, bearer * .03)), FWD.clone().transformDirection(h.root.matrixWorld), V(s * .5, -.2, -.8)); }
   } else if (STAND.has(act)) {
     const sw = Math.sin(T * .62) + .35 * Math.sin(T * 1.13 + 1), aim = act === 'aim';
     j.pelvis.position.set(.02 * sw, .95 + .06 - .022 + .003 * br, aim ? -.03 : .006 * Math.sin(T * .8)); j.pelvis.rotation.set(0, (aim ? -.35 : .05 * Math.sin(T * .45)), -.03 * sw, 'YXZ');
@@ -66,7 +137,7 @@ export function moveZ(h, c, X) {
     nr.set(nr.x - .01 * br + .025 * Math.sin(T * .9), nr.y + .05 * Math.sin(T * .53 + 2), nr.z - .012 * sw + .02 * Math.sin(T * .37), 'YXZ');
     if (aim) { leg(j, 'l', .1, ANK, .2, 0, .1); leg(j, 'r', -.13, ANK, -.2, 0, .6); } else { leg(j, 'l', .115, ANK, .045, 0, .28); leg(j, 'r', -.115, ANK, -.03, 0, .3); }
     if (['idle', 'look', 'look_down'].includes(act)) for (const [k, s] of [['r', -1], ['l', 1]]) {
-      j[k + 'Sh'].rotation.set(-.05 + .03 * Math.sin(T * .62 + s), 0, s * (.12 + .01 * br), 'YXZ'); j[k + 'El'].rotation.set(-.3 - .04 * Math.sin(T * .7 + s), 0, 0); j[k + 'Wr'].rotation.set(-.08, s * -.2, 0); }
+      j[k + 'Sh'].rotation.set(-.05 + .03 * Math.sin(T * .62 + s), 0, s * (.12 + .01 * br), 'YXZ'); j[k + 'El'].rotation.set(-.3 - .04 * Math.sin(T * .7 + s), 0, 0); j[k + 'Wr'].rotation.set(-.08, -s * 1.2, 0, 'YXZ'); }
   } else {
     if (act === 'sit') j.pelvis.position.y += .06;
     j.chest.rotation.x += .014 * br; j.neck.rotation.x -= .008 * br; j.neck.rotation.y += .05 * Math.sin(T * .53 + 2);
@@ -76,9 +147,17 @@ export function moveZ(h, c, X) {
     j.chest.rotation.x += .3; j.neck.rotation.x -= .15; h.root.updateWorldMatrix(true, true);
     for (const [k, s] of [['r', -1], ['l', 1]]) arm(j, k, j[k + 'Kn'].localToWorld(V(s * -.03, .085, .1 + .006 * Math.sin(T * .8 + s))), V(s * .8, -.3, -.5));
   }
+  if (X.staff) staff(h, X);
   if (h.skirt && h.skirt.mesh && act !== 'sit') drape(h);
   if (X.rifle) rifle(h, X, T, br, moving);
   const bt = (T + seed) % 3.4, blink = bt < .16 ? Math.sin(Math.PI * bt / .16) : 0; h.setBlink && h.setBlink(blink);
+  if (h.face) {   // expression: from the act, or c.mood = pain | fear | angry | sad | dead | sleep
+    const m = (X.c && X.c.mood) || ({ scream: 'scream', fall: 'scream', crawl: 'pain', lie: 'hurt', carried: 'hurt', limp: 'pain', aim: 'aim', run: 'fear' }[act] || 'calm'), pant = .5 + .5 * Math.sin(T * 2.6), n = Math.floor(T * .9), rnd = a => { const q = Math.sin(a * 91.7 + seed * 7) * 4375.5; return q - Math.floor(q); };
+    const F = { calm: { brow: .05 * Math.sin(T * .4), pain: 0, squint: .05, grim: 0, wide: 0 }, pain: { brow: -.35, pain: .75, squint: .35 + .2 * pant, grim: .8, wide: 0, jaw: .1 + .22 * pant }, hurt: { brow: -.1, pain: .5, squint: .3, grim: .4, wide: 0, jaw: .06 + .14 * pant }, scream: { brow: .3, pain: 1, squint: .1, grim: 0, wide: 1, jaw: .95 },
+      fear: { brow: .8, pain: .7, squint: 0, grim: .3, wide: 1, jaw: .16 + .1 * pant }, angry: { brow: -1, pain: 0, squint: .4, grim: .9, wide: 0 }, aim: { brow: -.8, pain: 0, squint: .5, grim: .5, wide: 0, jaw: 0 }, sad: { brow: -.1, pain: .8, squint: .1, grim: .7, wide: 0 }, sleep: { blink: 1, brow: 0, pain: .15, squint: 0, grim: .1, wide: 0, jaw: .08 }, dead: { blink: .8, brow: 0, pain: 0, squint: 0, grim: 0, wide: 0, jaw: .2 } }[m] || {};
+    const e = act === 'fall' && t > 1.1 ? { ...F, jaw: .25 + .2 * pant, wide: 0, squint: .6, grim: .6 } : F, tk = X.c && X.c.talk; if (tk) delete e.jaw;
+    h.face.set({ ...e, gx: act === 'aim' ? 0 : .3 * (rnd(n) - .5), gy: act === 'crawl' ? -.12 : .12 * (rnd(n + 5) - .4) });
+  }
 }
 // shirt hem: pushed outward by the thighs instead of legs poking through
 function drape(h) {
@@ -105,5 +184,12 @@ function rifle(h, X, T, br, moving) {
   const pitch = (X.pitch || 0) + .006 * br, q1 = new THREE.Quaternion().setFromEuler(new THREE.Euler(-pitch, .004 * Math.sin(T * 1.3), 0, 'YXZ'));
   const butt = toRoot(j.chest.localToWorld(V(-.135, .3, .085))), p1 = butt.clone().sub(V(0, -.098, -.552).applyQuaternion(q1));
   R.position.lerpVectors(p0, p1, k); R.quaternion.slerpQuaternions(q0, q1, k); R.scale.setScalar(1); R.updateWorldMatrix(true, true);
-  arm(j, 'r', R.localToWorld(V(-.012, -.045, -.17)), V(-.75, -.6, -.1)); arm(j, 'l', R.localToWorld(V(.0, -.035, mix(.2, .16, k))), V(.45, -.9, 0));
+  const ax = V(0, 0, 1).transformDirection(R.matrixWorld); if (X.act === 'crouch' || !['lie', 'fall', 'crawl', 'lie_face'].includes(X.act)) { grip(j, 'r', R.localToWorld(V(0, -.03, -.17)), ax, V(-.75, -.6, -.1)); grip(j, 'l', R.localToWorld(V(0, -.012, mix(.2, .16, k))), ax, V(.45, -.9, 0)); }
+}
+
+// walking stick: planted like a foot, together with the bad leg
+function staff(h, X) {
+  const j = h.j, S = X.staff; if (S.parent !== h.root) h.root.add(S); const v = X.speed / X.scale, stride = cl((v || .6) * 1.08, .3, 1.28), ph = (X.dist == null ? X.t * .6 : X.dist / X.scale) / stride + X.seed * .37, q = ((ph + .5) % 1 + 1) % 1, half = stride * .31;
+  const z = q < .62 ? mix(half, -half, q / .62) : mix(-half, half, sm((q - .62) / .38)), y = q < .62 ? 0 : .06 * Math.sin(Math.PI * (q - .62) / .38), a = V(-.33, y, z + .14), b = V(-.27, .98, .2 + z * .25), d = b.clone().sub(a).normalize();
+  S.position.copy(a); S.quaternion.setFromUnitVectors(V(0, 1, 0), d); S.scale.setScalar(1); h.root.updateWorldMatrix(true, true); grip(j, 'r', S.localToWorld(V(0, .94, 0)), V(0, 1, 0).transformDirection(S.matrixWorld), V(-.8, -.4, -.4));
 }

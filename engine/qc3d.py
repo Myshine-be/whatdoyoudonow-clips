@@ -27,7 +27,24 @@ def check_collisions(page, scene, duration, fps, label):
         raise SystemExit(f"{label} frame {failure[0]}: overlap {failure[1]} (3 consecutive frames)")
 
 
-ep = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+
+MOVING = ("walk", "run", "limp", "crawl", "sneak", "carry_rifle", "gallop", "trot", "bearer_front", "bearer_back")
+def check_facing(scene, label):
+    """Nobody walks backwards or sideways (Mo, 24/12/2026: the litter bearers of True Story #1 walked backwards)."""
+    import math
+    bad = []
+    for c in scene.get("cast", []):
+        if not c.get("to") or c.get("act") not in MOVING or c.get("backwards") or "face" not in c: continue
+        dx, dz = c["to"][0] - c.get("at", [0, 0, 0])[0], c["to"][2] - c.get("at", [0, 0, 0])[2]
+        if math.hypot(dx, dz) < .05: continue
+        off = (math.degrees(math.atan2(dx, dz)) - c["face"] + 180) % 360 - 180
+        if abs(off) > 50: bad.append(f"{label}: {c.get('id') or c.get('kind')} ({c['act']}) faces {c['face']} but moves towards {math.degrees(math.atan2(dx, dz)):.0f}")
+    return bad
+
+ep = json.load(open(sys.argv[1]));
+_bad = [x for pi, part in enumerate(ep["parts"], 1) for i, b in enumerate(part["beats"]) if "s3d" in b for x in check_facing(b["s3d"], f"part {pi} beat {i}")]
+if _bad: raise SystemExit("WALKING THE WRONG WAY — fix `face` (or drop it: it then follows `to`):\n  " + "\n  ".join(_bad))
+ep = ep; out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 for pi, part in enumerate(ep["parts"], 1):
     beats = [b for b in part["beats"]]
     missing = [i for i, b in enumerate(beats) if "s3d" not in b]

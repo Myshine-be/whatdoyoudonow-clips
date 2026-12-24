@@ -1,0 +1,411 @@
+{
+ "episode": 1,
+ "title": "Hugh Glass",
+ "days": "1823",
+ "series": {
+  "name": "TRUE STORY",
+  "label": "HUGH GLASS · 1823",
+  "file": "True_Story_01_PROOF",
+  "end": "A NEW TRUE STORY IS COMING",
+  "end2": "SUBSCRIBE SO YOU DON'T MISS IT",
+  "badge": "TRUE STORY"
+ },
+ "parts": [
+  {
+   "tt_hook": "A GRIZZLY ATTACK.",
+   "tt2": {
+    "hook": "A GRIZZLY ATTACK.",
+    "tag": "BASED ON A TRUE STORY",
+    "beats": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "text": "A grizzly bear rises up in front of you. Taller than a *man*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "aim",
+        "holds": "rifle",
+        "pitch": 0.16
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0.35,
+         0,
+         -3.6
+        ],
+        "face": 0,
+        "act": "rear"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.5,
+        1.75,
+        2.5
+       ],
+       "to": [
+        1.15,
+        1.7,
+        1.9
+       ],
+       "look": [
+        0.15,
+        1.75,
+        -2.6
+       ],
+       "on": "bear",
+       "fov": 52
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -3.4,
+         0,
+         -8
+        ],
+        "s": 1.2
+       },
+       {
+        "type": "pine",
+        "at": [
+         3.6,
+         0,
+         -9.5
+        ],
+        "s": 1.4
+       },
+       {
+        "type": "pine",
+        "at": [
+         -1.9,
+         0,
+         -5.4
+        ],
+        "s": 0.6
+       },
+       {
+        "type": "pine",
+        "at": [
+         2.6,
+         0,
+         -5.2
+        ],
+        "s": 0.55
+       }
+      ]
+     }
+    },
+    {
+     "text": "It's August, eighteen twenty-three. You are Hugh Glass. A fur trapper on the American *frontier*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 18,
+        "act": "carry_rifle",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.0,
+        2.1,
+        2.5
+       ],
+       "to": [
+        0.62,
+        2.05,
+        1.75
+       ],
+       "look": [
+        0.03,
+        1.9,
+        0
+       ],
+       "fov": 40
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -2.6,
+         0,
+         -5.5
+        ],
+        "s": 1.3
+       },
+       {
+        "type": "pine",
+        "at": [
+         2.4,
+         0,
+         -8
+        ],
+        "s": 1.1
+       }
+      ]
+     }
+    },
+    {
+     "text": "A grizzly nearly killed you. And for days, the men carry you on a stretcher made of *branches*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         1.13,
+         -2.38
+        ],
+        "face": 0,
+        "act": "carried",
+        "to": [
+         0,
+         1.13,
+         1.62
+        ]
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "r2",
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "face": 0,
+        "act": "bearer_back",
+        "z": {
+         "shirt": "#5f4e3c",
+         "legs": "#33291f",
+         "hair": "#3a2a1c",
+         "beard": "#4a3524",
+         "beardStyle": "full",
+         "hat": "fur",
+         "fur": "#4a3a2c",
+         "eyes": "#4a3a2a",
+         "width": 1.05
+        },
+        "to": [
+         0,
+         0,
+         -0.45
+        ]
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "r1",
+        "at": [
+         0,
+         0,
+         -0.75
+        ],
+        "face": 0,
+        "act": "bearer_front",
+        "to": [
+         0,
+         0,
+         3.25
+        ]
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "henry",
+        "at": [
+         -1.7,
+         0,
+         -3.4
+        ],
+        "face": 0,
+        "act": "carry_rifle",
+        "z": {
+         "shirt": "#6a5f52",
+         "legs": "#3a332c",
+         "hair": "#6a625a",
+         "beard": "#7a7268",
+         "beardStyle": "full",
+         "hat": "brim",
+         "felt": "#3c3630",
+         "age": 0.7
+        },
+        "holds": "rifle",
+        "to": [
+         -1.7,
+         0,
+         0.6
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        3.3,
+        2.15,
+        1.9
+       ],
+       "to": [
+        3.0,
+        1.95,
+        5.7
+       ],
+       "look": [
+        -0.15,
+        1.3,
+        -1.9
+       ],
+       "lookTo": [
+        -0.15,
+        1.3,
+        2.1
+       ],
+       "fov": 54
+      },
+      "props": [
+       {
+        "type": "litter",
+        "at": [
+         0,
+         1.06,
+         -2.6
+        ],
+        "to": [
+         0,
+         1.06,
+         1.4
+        ]
+       },
+       {
+        "type": "pine",
+        "at": [
+         -7,
+         0,
+         -4.5
+        ],
+        "s": 1.4
+       },
+       {
+        "type": "pine",
+        "at": [
+         -7.5,
+         0,
+         2.5
+        ],
+        "s": 1.2
+       }
+      ]
+     }
+    },
+    {
+     "text": "Then they leave you behind. So you drag yourself through the grass. One arm. Then the *other*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         -0.8
+        ],
+        "face": 0,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         0.3
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        1.35,
+        0.8,
+        3.0
+       ],
+       "to": [
+        1.3,
+        0.75,
+        3.35
+       ],
+       "look": [
+        0,
+        0.42,
+        0.35
+       ],
+       "lookTo": [
+        -0.05,
+        0.42,
+        0.75
+       ],
+       "fov": 48
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -3.5,
+         0,
+         -7
+        ],
+        "s": 1.3
+       },
+       {
+        "type": "pine",
+        "at": [
+         3,
+         0,
+         -10
+        ],
+        "s": 1.5
+       },
+       {
+        "type": "rock",
+        "at": [
+         -2.2,
+         0,
+         -1.8
+        ],
+        "s": 0.8
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

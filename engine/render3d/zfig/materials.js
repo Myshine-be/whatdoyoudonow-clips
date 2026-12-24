@@ -36,7 +36,7 @@ export function materials() {
     catch: new THREE.MeshBasicMaterial({ color: 0xffffff }),
     skinShade: new THREE.MeshStandardMaterial({ color: 0xb87860, roughness: 0.6 }),
     fur: new THREE.MeshStandardMaterial({ color: 0x5a3e26, roughness: 0.95, bumpMap: fab, bumpScale: 6 }),
-    felt: new THREE.MeshStandardMaterial({ color: 0x3a2c1e, roughness: 0.95, bumpMap: fab, bumpScale: 1.5 }),
+    felt: new THREE.MeshStandardMaterial({ color: 0x4a3a2a, roughness: 0.95, bumpMap: fab, bumpScale: 1.5 }),
     buckskin: new THREE.MeshStandardMaterial({ color: 0xb08458, map: lea.color, roughness: 0.88, bumpMap: lea.bump, bumpScale: 2.2 }),
     leatherDark: new THREE.MeshStandardMaterial({ color: 0x4a3524, map: lea2.color, roughness: 0.7, bumpMap: lea2.bump, bumpScale: 2 }),
     brass: new THREE.MeshPhysicalMaterial({ color: 0xc9a24a, metalness: 1, roughness: 0.32, clearcoat: 0.3 }),

@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { materials } from './materials.js';
+import { sculptHead, sculptHand } from './sculpt.js';
 
 // ---------- torso profile (radius by height in spine space) ----------
 const KEYS = [
@@ -288,7 +289,8 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   const neck = new THREE.Group(); neck.position.y = 0.36; chest.add(neck);
   const neckM = new THREE.Mesh(new THREE.CylinderGeometry(0.048, 0.055, 0.12, 24), knight ? M.steelDark : M.skin);
   neckM.position.y = 0.04; neck.add(neckM);
-  const H = buildHead(M, { helmet: knight, hood: outfit === 'archer', beard: opts.beardStyle || 'goatee', hairStyle: opts.hairStyle || 'quiff', hat: opts.hat || 'none', age: opts.age || 0, brow: opts.brow ?? 0.12 });
+  const SH = frontier ? sculptHead({ skin: opts.skin, hair: opts.hair, beard: opts.beard ?? opts.hair, beardStyle: opts.beardStyle || 'none', hairStyle: opts.hairStyle || 'messy', hat: opts.hat || 'none', fur: opts.fur, age: opts.age || 0, eyes: opts.eyes, width: opts.width, nose: opts.nose, gaunt: opts.gaunt, dirt: opts.dirt }, M) : null;
+  const H = SH ? { head: SH.head, setMouth: v => SH.set({ jaw: v }), setBlink: b => SH.set({ blink: b }) } : buildHead(M, { helmet: knight, hood: outfit === 'archer', beard: opts.beardStyle || 'goatee', hairStyle: opts.hairStyle || 'quiff', hat: opts.hat || 'none', age: opts.age || 0, brow: opts.brow ?? 0.12 });
   H.head.position.y = 0.085; neck.add(H.head);
   j.neck = neck; j.head = H.head;
 
@@ -302,7 +304,8 @@ export function makeHuman(outfit = 'plate', opts = {}) {
     el.add(sph(0.046 + thick, limbMat));
     el.add(cap(0.043 + thick, 0.21, limbMat));
     const wr = new THREE.Group(); wr.position.y = -0.27; el.add(wr);
-    wr.add(fist(M, handMat, s));
+    if (frontier) { const hs = {}; wr.userData.hand = (pose) => { for (const q in hs) hs[q].visible = q === pose; if (!hs[pose]) { hs[pose] = sculptHand(pose, s, opts.skin ?? '#d9a07c'); wr.add(hs[pose]); } }; wr.userData.hand('relax'); }
+    else wr.add(fist(M, handMat, s));
     j[k + 'Sh'] = sh; j[k + 'El'] = el; j[k + 'Wr'] = wr;
     // legs
     const hip = new THREE.Group(); hip.position.set(s * 0.095, -0.06, 0); pelvis.add(hip);
@@ -440,7 +443,7 @@ export function makeHuman(outfit = 'plate', opts = {}) {
       const k = s > 0 ? 'l' : 'r';
       for (let i = 0; i < 9; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.04, 0.008), fringeM); f.position.set(s * 0.058, -0.03 - i * 0.025, 0); f.rotation.z = s * 0.4; j[k + 'Sh'].add(f); }
       for (let i = 0; i < 7; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.035, 0.008), fringeM); f.position.set(s * 0.05, -0.03 - i * 0.025, 0); f.rotation.z = s * 0.4; j[k + 'El'].add(f); }
-      const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.03, 24), M.leather); cuff.position.y = -0.24; j[k + 'El'].add(cuff);
+      const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.0625, 0.0615, 0.034, 32), M.leather); cuff.position.y = -0.215; j[k + 'El'].add(cuff);
       // loose sleeves and leggings with cloth folds, so limbs are not bare tubes
       const tube = (par, r0, r1, len, y, mat, folds) => { const tb = new THREE.Mesh(wrinkle(new THREE.CylinderGeometry(r0, r1, len, 40, 30, true), 0.0055, folds * 1.7 + s, 34, 4), mat); tb.material = mat; tb.position.y = y; par.add(tb); return tb; };
       const shc = new THREE.Mesh(wrinkle(new THREE.SphereGeometry(0.079, 32, 24), 0.0025, s + 4, 34, 4), M.buckskin); shc.position.set(-s * 0.008, -0.004, 0); shc.scale.set(1, 1, 0.98); j[k + 'Sh'].add(shc);
@@ -472,7 +475,7 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   shadowAll(root);
 
   const human = {
-    root, j, armor, skirt, setMouth: H.setMouth, setBlink: H.setBlink,
+    root, j, armor, skirt, face: SH, setMouth: H.setMouth, setBlink: H.setBlink,
     breathe(b) { upper.scale.set(1 + .008 * b, 1, 1 + .022 * b); for (const o of shirt) o.scale.set(1 + .008 * b, 1, 1 + .022 * b); },
     // pose: { joint: [x,y,z] }, all others reset to rest
     setPose(p = {}) {

@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><body style="margin:0;background:#333"><script type="importmap">{"imports":{"three":"./three.module.js"}}</script><script type="module">
+// test bench for zfig heads and hands (not used by episodes)
+import * as THREE from 'three'; import {sculptHead, sculptHand} from './zfig/sculpt.js'; import {materials} from './zfig/materials.js';
+window.shot = (views) => { const W = 480, H = 560, r = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); r.setSize(W, H); r.toneMapping = THREE.ACESFilmicToneMapping; r.shadowMap.enabled = true; const out = document.createElement('canvas'); out.width = W * 4; out.height = H * Math.ceil(views.length / 4); const g = out.getContext('2d');
+  views.forEach((v, i) => { const s = new THREE.Scene(); s.background = new THREE.Color('#7d8fa0'); s.add(new THREE.HemisphereLight('#dfe8ff', '#6a5a40', 1.1)); const k = new THREE.DirectionalLight('#fff0dc', 2.6); k.position.set(.6, .8, 1); k.castShadow = true; k.shadow.mapSize.set(2048, 2048); Object.assign(k.shadow.camera, {left: -.3, right: .3, top: .3, bottom: -.3}); k.shadow.normalBias = .002; s.add(k); const b = new THREE.DirectionalLight('#a8c0ff', 1); b.position.set(-1, .5, -1); s.add(b);
+    const cam = new THREE.PerspectiveCamera(26, W / H, .01, 10), a = (v.yaw || 0) * Math.PI / 180, d = v.d || .72; const c = v.hand ? [0, -.07, .02] : [0, .085, 0]; cam.position.set(Math.sin(a) * d, c[1] + (v.up || 0), Math.cos(a) * d); cam.lookAt(...c);
+    if (v.hand) s.add(sculptHand(v.hand, v.side || -1, '#d9a07c')); else { const h = sculptHead(v.o, materials()); s.add(h.head); h.set(v.set || {}); }
+    r.render(s, cam); g.drawImage(r.domElement, i % 4 * W, Math.floor(i / 4) * H); }); return out.toDataURL('image/jpeg', .93); }; window.ready = true;
+</script></body></html>
