@@ -42,16 +42,18 @@ Style: Ep,Anton,150,&H00FFFFFF,&H000000FF,&H00101010,&H90000000,0,0,0,0,100,100,
 Style: Sub,Anton,84,{Y},&H000000FF,&H00101010,&H90000000,0,0,0,0,100,100,2,0,1,5,5,5,0,0,0,1
 Style: End,Anton,130,{Y},&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,7,5,5,0,0,0,1
 Style: End2,Poppins ExtraBold,54,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,5,3,5,0,0,0,1
+Style: Mark,Poppins ExtraBold,30,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2.5,1,9,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    T = be.ass_time
+    T = be.ass_time; q = float(sr.get("title_at", 0.2))   # series.title_at: title after the opening action, not over it
     ev = [
-        f"Dialogue: 2,{T(0.2)},{T(4.2)},Series,,0,0,0,,{{\\pos(960,330)\\fad(250,400)}}{sr.get('name', 'THE SILENT CITY')}",
-        f"Dialogue: 2,{T(0.2)},{T(4.2)},Ep,,0,0,0,,{{\\pos(960,450)\\fad(250,400)}}{sr.get('label', f'EPISODE {ep}')}",
-        f"Dialogue: 2,{T(0.2)},{T(4.2)},Sub,,0,0,0,,{{\\pos(960,575)\\fad(250,400)}}{title.upper()}",
+        f"Dialogue: 2,{T(q)},{T(q + 4)},Series,,0,0,0,,{{\\pos(960,330)\\fad(250,400)}}{sr.get('name', 'THE SILENT CITY')}",
+        f"Dialogue: 2,{T(q)},{T(q + 4)},Ep,,0,0,0,,{{\\pos(960,450)\\fad(250,400)}}{sr.get('label', f'EPISODE {ep}')}",
+        f"Dialogue: 2,{T(q)},{T(q + 4)},Sub,,0,0,0,,{{\\pos(960,575)\\fad(250,400)}}{title.upper()}",
     ]
+    ev.append(f"Dialogue: 6,{T(0)},{T(total)},Mark,,0,0,0,,{{\\pos(1885,32)\\alpha&H50&}}WhatDoYouDoNow")
     for c in caps:
         ev.append(f"Dialogue: 3,{T(c['s'])},{T(c['e'])},Cap,,0,0,0,,{{\\pos(960,985)\\fad(40,0)}}{c['text']}")
     e0 = total - END_CARD
