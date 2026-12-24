@@ -1,4 +1,4 @@
-status: bezig
+status: klaar
 type: review
 for: chatgpt
 created: 2026-12-23T14:40:00+01:00 by claude (scout)
