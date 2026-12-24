@@ -462,6 +462,7 @@
     if (hat === 'astro') head += `<circle r="64" fill="${p.visor || '#bfe0f5'}" opacity=".28" stroke="${C.ink}" stroke-width="5"/><path d="M-40 -36 Q-10 -56 20 -52" stroke="#fff" stroke-width="7" opacity=".7" fill="none" stroke-linecap="round"/><path d="M-60 26 Q0 74 60 26" fill="none" stroke="${p.capColor || '#e8e4dc'}" stroke-width="12"/>`;
     if (hat === 'police') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/><path d="M-50 -14 Q-64 -62 0 -66 Q64 -62 50 -14 Z" fill="#26324e" stroke="${C.ink}" stroke-width="4"/><path d="M-48 -18 H50 L74 -4 Q30 -2 -46 -4 Z" fill="#141a2a" stroke="${C.ink}" stroke-width="3"/><circle cx="16" cy="-40" r="9" fill="#e3b93a" stroke="${C.ink}" stroke-width="2"/>`;
     if (hat === 'viking') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/><path d="M-50 -10 Q-50 -66 0 -68 Q50 -66 50 -10 Z" fill="#8a9098" stroke="${C.ink}" stroke-width="4"/><rect x="-52" y="-18" width="104" height="12" rx="5" fill="#6f757d" stroke="${C.ink}" stroke-width="3"/><rect x="36" y="-14" width="9" height="36" rx="3" fill="#8a9098" stroke="${C.ink}" stroke-width="3"/>`;
+    if (hat === 'officer') head += `<path d="M-46 -4 A46 46 0 0 1 46 -4 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/><path d="M-48 -16 Q-56 -58 0 -60 Q56 -58 48 -16 Z" fill="${p.capColor || '#1e2638'}" stroke="${C.ink}" stroke-width="4"/><path d="M-46 -18 H48 L72 -6 Q30 -4 -46 -6 Z" fill="#11141c" stroke="${C.ink}" stroke-width="3"/><circle cx="16" cy="-38" r="8" fill="#e3b93a" stroke="${C.ink}" stroke-width="2"/>`;
     if (hat === 'scarf') head += `<path d="M-52 24 Q-58 -60 2 -58 Q60 -56 54 6 L40 4 Q38 -36 0 -38 Q-36 -36 -38 24 Z" fill="${p.capColor || '#7a6a8a'}" stroke="${C.ink}" stroke-width="3"/>`;
     if (p.beard) head += `<path d="M-30 14 Q-26 62 10 64 Q40 60 44 14 Q20 30 -30 14 Z" fill="${p.beardColor || hair}" stroke="${C.ink}" stroke-width="3"/>`;
     const eyes = pose === 'scared' || p.shock ? `<circle cx="22" cy="2" r="7" fill="#fff" stroke="${C.ink}" stroke-width="2"/><circle cx="23" cy="2" r="3" fill="${C.ink}"/>` : (p.eyesClosed ? `<line x1="16" y1="6" x2="30" y2="6" stroke="${C.ink}" stroke-width="3"/>` : `<circle cx="24" cy="4" r="5" fill="${C.ink}"/>`);
@@ -476,7 +477,7 @@
         ${p.cape ? `<path d="M-24 -158 L-70 -10 L-10 -20 Z" fill="${p.cape}" stroke="${C.ink}" stroke-width="4"/>` : ''}
         ${p.suit ? `<rect x="-62" y="-170" width="40" height="120" rx="10" fill="${p.packColor || '#d8dcde'}" stroke="${C.ink}" stroke-width="4"/>` : ''}
         ${Math.abs(la) > 100 ? '' : `<g transform="translate(-4 -140)">${arm(la)}</g>`}
-        ${torso}${deco}${rope}
+        ${torso}${deco}${rope}${p.lifejacket ? `<rect x="-34" y="-158" width="68" height="96" rx="10" fill="#efe9dc" stroke="${C.ink}" stroke-width="4"/><line x1="-34" y1="-126" x2="34" y2="-126" stroke="#9a9488" stroke-width="3"/><line x1="-34" y1="-96" x2="34" y2="-96" stroke="#9a9488" stroke-width="3"/>` : ''}
         ${Math.abs(ra) > 100 ? '' : `<g transform="translate(4 -140)">${arm(ra)}${held}</g>`}
         <g transform="translate(0 -202)">${head}${eyes}${brow}${mouth}${spots}</g>
         ${Math.abs(la) > 100 ? `<g transform="translate(-4 -140)">${arm(la)}</g>` : ''}${Math.abs(ra) > 100 ? `<g transform="translate(4 -140)">${arm(ra)}${held}</g>` : ''}
@@ -1217,8 +1218,215 @@
       default: return '';
     }
   }
-  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins, home, lawn, suburb_road, plank_fence, dig_hole, camp_lamp, sandbags, beams, pickup, police_car, mailbox, note_paper, envelopes, binocs, peephole, fence_gap, bedroom_in, kitchen_in, tunnel_in, tunnel_wall, house_plan, phone_view, cutaway, sink_pit, dustcloud, van, yard_sign, living_in, armchair, tea_table, mars_ground, mars_sky, earth_dot, dome, solar_array, rover, capsule, lander, parachute, hab_in, greenhouse_in, airlock_in, dust_storm, gauge, console_screen, mars_map, oxy_machine, radio_set, helmet_view, fjord, knarr, deck, longhouse, longhouse_in, fog, compass_bowl, lodestone, raven, ice_coast, north_map, viking_gear };
-  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers', 'lawn', 'suburb_road', 'binocs', 'peephole', 'fence_gap', 'bedroom_in', 'kitchen_in', 'tunnel_in', 'tunnel_wall', 'phone_view', 'cutaway', 'living_in', 'mars_ground', 'mars_sky', 'hab_in', 'greenhouse_in', 'airlock_in', 'dust_storm', 'helmet_view', 'fjord', 'deck', 'longhouse_in', 'fog', 'ice_coast']);
+  // ===== Story 006 (Titanic, 1912) assets — added for the nightly STORIES run =====
+  // liner: 1912 four-funnel ocean liner, side view, bow to the right; origin = waterline centre. funnels (4), funnelColor, lit (portholes), night,
+  // smoke, tilt (deg, + = bow down; animProps ok), part 'whole'|'stern'|'bow' (broken at breakX), lights (deck lamps), masts:false
+  function liner(p, S) {
+    const nf = p.funnels ?? 4, fc = p.funnelColor || '#d9a441', night = !!p.night, hullC = night ? '#15171c' : '#1f2228', white = night ? '#b9bcc0' : '#f2efe6';
+    const lit = p.lit ?? night, win = lit ? '#ffd877' : (night ? '#3a3e46' : '#2a2e36');
+    let o = '';
+    if (p.masts !== false) o += `<line x1="-690" y1="-150" x2="-690" y2="-600" stroke="${C.ink}" stroke-width="8"/><line x1="640" y1="-160" x2="640" y2="-610" stroke="${C.ink}" stroke-width="8"/><path d="M-690 -590 L640 -600" stroke="${C.ink}" stroke-width="2.5" opacity=".7"/><path d="M640 -600 L790 -175 M-690 -590 L-800 -160" stroke="${C.ink}" stroke-width="2.5" opacity=".7"/>` + (p.nest !== false ? `<rect x="626" y="-470" width="28" height="22" fill="${hullC}" stroke="${C.ink}" stroke-width="3"/>` : '');
+    const fx = nf === 4 ? [-380, -130, 120, 370] : nf === 1 ? [40] : nf === 2 ? [-120, 160] : [-260, 0, 260];
+    fx.forEach((x, i) => {
+      o += `<g transform="translate(${x} -228) skewX(-8)"><rect x="-46" y="-270" width="92" height="270" fill="${fc}" stroke="${C.ink}" stroke-width="5"/><rect x="-46" y="-270" width="92" height="58" fill="#1a1a1e" stroke="${C.ink}" stroke-width="5"/><line x1="-46" y1="-200" x2="46" y2="-200" stroke="${shade(fc, -.25)}" stroke-width="3"/></g>`;
+      if (p.smoke && !(nf === 4 && i === 3)) for (let k = 0; k < 4; k++) { const q = ((S * .3 + k / 4 + i * .17) % 1); o += `<circle cx="${x - 40 - q * 260}" cy="${-510 - q * 120}" r="${26 + q * 50}" fill="${night ? '#4a4e56' : '#c9c6c0'}" opacity="${.55 * (1 - q)}"/>`; }
+    });
+    // superstructure
+    o += `<rect x="-600" y="-232" width="1170" height="84" fill="${white}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let x = -585; x < 560; x += 26) o += `<rect x="${x}" y="-216" width="14" height="16" fill="${win}"/><rect x="${x}" y="-186" width="14" height="16" fill="${win}"/>`;
+    o += `<rect x="-430" y="-262" width="140" height="32" fill="${white}" stroke="${C.ink}" stroke-width="4"/><rect x="460" y="-268" width="110" height="38" fill="${white}" stroke="${C.ink}" stroke-width="4"/><rect x="470" y="-260" width="90" height="12" fill="${win}"/>`;
+    if (p.boats !== false) for (const x of [-560, -500, -440, -250, -190, 230, 290, 350, 410]) o += `<rect x="${x - 22}" y="-248" width="44" height="16" rx="7" fill="${white}" stroke="${C.ink}" stroke-width="3"/>`;
+    // hull
+    const hull = `M-800 -150 Q-812 -60 -760 0 L-760 50 L770 50 L770 0 Q790 -80 808 -172 Z`;
+    o += `<path d="${hull}" fill="${hullC}" stroke="${C.ink}" stroke-width="6" stroke-linejoin="round"/><rect x="-760" y="2" width="1530" height="48" fill="#7a2a24"/><line x1="-770" y1="0" x2="790" y2="0" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<line x1="-790" y1="-140" x2="800" y2="-162" stroke="#d9a441" stroke-width="4"/>`;
+    for (let r = 0; r < 2; r++) for (let x = -740; x < 760; x += 22) o += `<circle cx="${x}" cy="${-110 + r * 42 - (x + 760) * 0.008}" r="4.5" fill="${win}"/>`;
+    if (lit) o += `<rect x="-800" y="-260" width="1600" height="260" fill="#ffd877" opacity=".05"/>`;
+    if (p.lights) o += `<circle cx="0" cy="-200" r="700" fill="#ffd877" opacity=".05"/>`;
+    // break
+    const part = p.part || 'whole', bx = p.breakX ?? 40;
+    if (part !== 'whole') {
+      const id = uid('ln'), jag = Array.from({ length: 9 }, (_, i) => `L${bx + (i % 2 ? 26 : -22)} ${-640 + i * 90}`).join(' ');
+      const clip = part === 'stern' ? `M-1000 -700 L${bx} -700 ${jag} L${bx} 100 L-1000 100 Z` : `M2000 -700 L${bx} -700 ${jag} L${bx} 100 L2000 100 Z`;
+      o = `<defs><clipPath id="${id}"><path d="${clip}"/></clipPath></defs><g clip-path="url(#${id})">${o}</g>`;
+    }
+    const tilt = p.tilt || 0;
+    return tilt ? g(`rotate(${tilt})`, o) : o;
+  }
+  // iceberg: jagged ice mountain; origin = waterline centre. w, h, seed, night, under (pale submerged part)
+  function iceberg(p) {
+    const w = p.w || 700, h = p.h || 420, r = rng(p.seed || 7), night = !!p.night;
+    const c1 = night ? '#9fb2c4' : '#eef6fb', c2 = night ? '#6f8396' : '#bcd6e6', c3 = night ? '#4f6476' : '#8fb6cf';
+    const pts = []; const n = 11; for (let i = 0; i <= n; i++) { const k = i / n, x = -w / 2 + k * w; const env = Math.sin(k * Math.PI); const y = -(h * (.25 + .75 * env) * (.65 + r() * .5)); pts.push([x, i === 0 || i === n ? 0 : y]); }
+    let path = `M${pts[0][0]} 0 ` + pts.map(q => `L${q[0].toFixed(0)} ${q[1].toFixed(0)}`).join(' ') + ' Z';
+    let o = p.under !== false ? `<path d="M${-w * .62} 0 Q0 ${h * .9} ${w * .62} 0 Z" fill="${c2}" opacity=".22"/>` : '';
+    o += `<path d="${path}" fill="${c1}" stroke="${C.ink}" stroke-width="5" stroke-linejoin="round"/>`;
+    for (let i = 1; i < n; i += 2) o += `<path d="M${pts[i][0]} ${pts[i][1]} L${pts[i][0] + w * .05} 0 L${pts[i + 1][0]} ${pts[i + 1][1]} Z" fill="${c2}" opacity=".85"/>`;
+    o += `<path d="M${-w * .3} ${-h * .3} l${w * .1} ${-h * .1} l${w * .06} ${h * .14}" stroke="${c3}" stroke-width="4" fill="none"/>`;
+    return o;
+  }
+  // crows_nest: lookout basket on the foremast (foreground, seen from behind); feet of lookouts at y; bell:true
+  function crows_nest(p, S) {
+    let o = `<rect x="-26" y="0" width="52" height="400" fill="#2a2420" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<path d="M-300 -10 L300 -10 L280 140 L-280 140 Z" fill="#3a3430" stroke="${C.ink}" stroke-width="5"/><rect x="-310" y="-24" width="620" height="22" rx="8" fill="#4a423c" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let x = -250; x <= 250; x += 70) o += `<line x1="${x}" y1="0" x2="${x * .93}" y2="140" stroke="#2a2420" stroke-width="5"/>`;
+    if (p.bell !== false) { const sw = p.ring ? Math.sin(S * 14) * 22 : 0; o += `<line x1="220" y1="-24" x2="220" y2="-110" stroke="${C.ink}" stroke-width="6"/>` + g(`translate(220 -110) rotate(${sw})`, `<path d="M-26 50 Q-26 6 0 4 Q26 6 26 50 Z" fill="#c9a03a" stroke="${C.ink}" stroke-width="4"/><circle cy="56" r="6" fill="${C.ink}"/>`); }
+    return o;
+  }
+  // boat_deck: full frame, on the liner's boat deck looking out to sea (draw sky + sea first). rail (y), davits [x…], boats [x…] (boat hanging), tilt (deg list),
+  // wall:true (white deckhouse on the left), lamps, ice (chunks on deck), night
+  function boat_deck(p, S) {
+    const ry = p.rail ?? 700, night = p.night !== false, wood = night ? '#6a5a48' : '#b39a78';
+    let o = '';
+    o += `<rect x="-400" y="${ry + 60}" width="${W + 800}" height="${H}" fill="${wood}"/>`;
+    for (let i = 0; i < 9; i++) { const y = ry + 70 + i * i * 9 + i * 18; o += `<line x1="-400" y1="${y}" x2="${W + 400}" y2="${y}" stroke="${shade(wood, -.2)}" stroke-width="3"/>`; }
+    o += `<rect x="-400" y="${ry}" width="${W + 800}" height="12" fill="#e8e2d4" stroke="${C.ink}" stroke-width="3"/><rect x="-400" y="${ry + 52}" width="${W + 800}" height="10" fill="#e8e2d4" stroke="${C.ink}" stroke-width="3"/>`;
+    for (let x = -380; x < W + 400; x += 60) o += `<line x1="${x}" y1="${ry + 12}" x2="${x}" y2="${ry + 52}" stroke="#e8e2d4" stroke-width="5"/>`;
+    for (const x of (p.davits || [])) o += `<path d="M${x} ${ry + 60} L${x} ${ry - 260} Q${x} ${ry - 330} ${x + 70} ${ry - 330}" stroke="#d8d2c4" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M${x} ${ry + 60} L${x} ${ry - 260} Q${x} ${ry - 330} ${x + 70} ${ry - 330}" stroke="${C.ink}" stroke-width="3" fill="none" opacity=".6"/>${(p.ropes ?? true) ? `<line x1="${x + 70}" y1="${ry - 330}" x2="${x + 70}" y2="${H + 100}" stroke="#c9b48a" stroke-width="4"/>` : ''}`;
+    for (const x of (p.boats || [])) o += g(`translate(${x} ${ry - 110})`, `<line x1="-200" y1="-230" x2="-200" y2="-40" stroke="#c9b48a" stroke-width="4"/><line x1="200" y1="-230" x2="200" y2="-40" stroke="#c9b48a" stroke-width="4"/><path d="M-260 -60 L260 -60 Q240 10 160 30 L-160 30 Q-240 10 -260 -60 Z" fill="#f2efe6" stroke="${C.ink}" stroke-width="5"/><line x1="-250" y1="-40" x2="250" y2="-40" stroke="#8a6a45" stroke-width="6"/>`);
+    if (p.wall) o += `<rect x="-400" y="${ry - 520}" width="${560}" height="${580}" fill="${night ? '#b9b6ae' : '#f2efe6'}" stroke="${C.ink}" stroke-width="5"/>${[-300, -160, 0].map(x => `<rect x="${x}" y="${ry - 400}" width="80" height="110" rx="8" fill="${p.lit !== false ? '#ffd877' : '#3a3e46'}" stroke="${C.ink}" stroke-width="4"/>`).join('')}<rect x="60" y="${ry - 260}" width="90" height="320" fill="#8a6a45" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.lamps) for (const x of p.lamps) o += `<circle cx="${x}" cy="${ry - 300}" r="14" fill="#ffd877" stroke="${C.ink}" stroke-width="3"/><circle cx="${x}" cy="${ry - 300}" r="55" fill="#ffd877" opacity=".18"/>`;
+    if (p.ice) { const r = rng(p.iceSeed || 3); for (let i = 0; i < 14; i++) { const x = 200 + r() * 1500, y = ry + 120 + r() * 300, s = 14 + r() * 40; o += `<path d="M${x - s} ${y} L${x - s * .5} ${y - s * .8} L${x + s * .6} ${y - s * .7} L${x + s} ${y} Z" fill="#e6f2f8" stroke="${C.ink}" stroke-width="3"/>`; } }
+    const tilt = p.tilt || 0;
+    return tilt ? g(`rotate(${tilt} 960 ${ry})`, o) : o;
+  }
+  // lifeboat: wooden lifeboat on the water, origin = waterline centre. w, people (count of seated passengers), seed, capsized (keel up), oars, num, lamp, ropes (being lowered), night
+  function lifeboat(p, S) {
+    const w = p.w || 560, night = !!p.night, r = rng(p.seed || 9), bob = Math.sin(S * 1.4 + (p.phase || 0)) * 5;
+    const wc = night ? '#c9c4b8' : '#f2efe6';
+    let o = '';
+    if (p.ropes) o += `<line x1="${-w * .36}" y1="-60" x2="${-w * .36}" y2="-1400" stroke="#c9b48a" stroke-width="5"/><line x1="${w * .36}" y1="-60" x2="${w * .36}" y2="-1400" stroke="#c9b48a" stroke-width="5"/>`;
+    if (p.capsized) {
+      o += `<path d="M${-w / 2} 0 Q${-w / 2 + 20} -78 0 -88 Q${w / 2 - 20} -78 ${w / 2} 0 Z" fill="${night ? '#8a8478' : '#d8d2c4'}" stroke="${C.ink}" stroke-width="5"/>`;
+      for (let i = 1; i < 4; i++) o += `<path d="M${-w / 2 + i * 14} ${-i * 4} Q0 ${-88 + i * 22} ${w / 2 - i * 14} ${-i * 4}" stroke="${C.ink}" stroke-width="2.5" fill="none" opacity=".45"/>`;
+      o += `<rect x="${-w / 2 + 30}" y="-96" width="${w - 60}" height="10" rx="5" fill="#6b4f39" stroke="${C.ink}" stroke-width="3"/>`;
+      return g(`translate(0 ${bob})`, o);
+    }
+    if (p.people) { const n = p.people; for (let i = 0; i < n; i++) { const x = -w / 2 + 60 + (i + .5) * ((w - 120) / n) + (r() - .5) * 8, row = i % 2, y = -60 - row * 16; const sk = ['#f1d9bf', '#e6c2a0', '#d4a983', '#f4e1cc'][Math.floor(r() * 4)], hc = ['#4a3324', '#2a1d14', '#8a5a2a', '#b9a37a', '#3a2a20'][Math.floor(r() * 5)], coat = ['#3a3a48', '#5a4a3a', '#6a4a5a', '#2f3d5c', '#7a6a5a'][Math.floor(r() * 5)];
+      o += `<path d="M${x - 24} ${y + 40} Q${x - 24} ${y - 10} ${x} ${y - 12} Q${x + 24} ${y - 10} ${x + 24} ${y + 40} Z" fill="${coat}" stroke="${C.ink}" stroke-width="3"/>${p.belts !== false ? `<rect x="${x - 20}" y="${y - 4}" width="40" height="26" rx="4" fill="#efe9dc" stroke="${C.ink}" stroke-width="2"/>` : ''}<circle cx="${x}" cy="${y - 34}" r="20" fill="${night ? shade(sk, -.3) : sk}" stroke="${C.ink}" stroke-width="3"/><path d="M${x - 20} ${y - 36} A20 20 0 0 1 ${x + 20} ${y - 36} Z" fill="${hc}" stroke="${C.ink}" stroke-width="2"/>`; } }
+    o += `<path d="M${-w / 2 - 20} -70 L${w / 2 + 20} -70 Q${w / 2 - 10} 10 ${w / 2 - 80} 22 L${-w / 2 + 80} 22 Q${-w / 2 + 10} 10 ${-w / 2 - 20} -70 Z" fill="${wc}" stroke="${C.ink}" stroke-width="5" stroke-linejoin="round"/>`;
+    o += `<line x1="${-w / 2 - 10}" y1="-52" x2="${w / 2 + 10}" y2="-52" stroke="#8a6a45" stroke-width="7"/>`;
+    if (p.num) o += `<text x="${w / 2 - 70}" y="-14" font-family="Anton" font-size="34" fill="${C.ink}" text-anchor="middle">${esc(p.num)}</text>`;
+    if (p.oars) { const a = Math.sin(S * 2.6) * 12; for (const x of [-w * .25, w * .05]) o += `<line x1="${x}" y1="-60" x2="${x - 110 + a}" y2="40" stroke="#8a6a45" stroke-width="8" stroke-linecap="round"/>`; }
+    if (p.lamp) o += `<g transform="translate(${-w / 2 + 40} -70) scale(.7)">${lantern({ lit: true }, S)}</g>`;
+    return g(`translate(0 ${bob})`, o);
+  }
+  // cabin_in: full frame third-class cabin. bunks, porthole (windowSky), basin, lamp (lit), water (0..1 flood level, animProps ok), tilt (deg), dark (0..1), lifejackets (on hooks)
+  function cabin_in(p, S) {
+    const wall = p.wall || '#e4dccb', dk = typeof p.dark === 'number' ? p.dark : (p.dark ? .4 : 0);
+    let o = `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="${wall}"/>`;
+    for (let x = -300; x < W + 300; x += 240) o += `<line x1="${x}" y1="-300" x2="${x}" y2="880" stroke="${shade(wall, -.12)}" stroke-width="5"/>`;
+    for (let x = -280; x < W + 300; x += 240) for (let y = 60; y < 860; y += 160) o += `<circle cx="${x}" cy="${y}" r="5" fill="${shade(wall, -.2)}"/>`;
+    o += `<rect x="-400" y="880" width="${W + 800}" height="420" fill="#8a7458"/><rect x="-400" y="880" width="${W + 800}" height="14" fill="#5a4a38"/>`;
+    // bunks left
+    for (const [y, c] of [[400, '#c9c0ae'], [740, '#c9c0ae']]) o += `<rect x="60" y="${y - 30}" width="620" height="40" fill="#6b4f39" stroke="${C.ink}" stroke-width="4"/><rect x="70" y="${y - 70}" width="600" height="44" rx="12" fill="${c}" stroke="${C.ink}" stroke-width="3"/><rect x="80" y="${y - 90}" width="130" height="40" rx="14" fill="#f2efe6" stroke="${C.ink}" stroke-width="3"/><rect x="300" y="${y - 76}" width="360" height="40" rx="10" fill="#7a2f2f" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="50" y="300" width="22" height="580" fill="#5a4030" stroke="${C.ink}" stroke-width="3"/><rect x="668" y="300" width="22" height="580" fill="#5a4030" stroke="${C.ink}" stroke-width="3"/>`;
+    // porthole
+    const px = p.windowX ?? 1180, sky = p.windowSky || '#0e1420';
+    o += `<circle cx="${px}" cy="360" r="92" fill="#b08a3a" stroke="${C.ink}" stroke-width="5"/><circle cx="${px}" cy="360" r="70" fill="${sky}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.windowIce) o += `<path d="M${px - 40} 400 L${px - 10} 330 L${px + 20} 345 L${px + 48} 400 Z" fill="#cfe0ea" opacity=".9"/>`;
+    // basin + lamp + hooks
+    o += `<rect x="1460" y="560" width="260" height="34" fill="#f2efe6" stroke="${C.ink}" stroke-width="4"/><path d="M1480 594 L1700 594 L1660 680 L1520 680 Z" fill="#e8e2d4" stroke="${C.ink}" stroke-width="4"/><rect x="1560" y="440" width="60" height="100" rx="6" fill="#9fb4c0" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<line x1="960" y1="-300" x2="960" y2="60" stroke="${C.ink}" stroke-width="4"/><path d="M920 60 L1000 60 L980 100 L940 100 Z" fill="#c9a03a" stroke="${C.ink}" stroke-width="3"/>`;
+    if (p.lamp !== false) o += `<circle cx="960" cy="110" r="18" fill="#ffe7a0"/><circle cx="960" cy="110" r="180" fill="#ffe7a0" opacity=".14"/>`;
+    if (p.lifejackets) for (const x of [820, 900]) o += `<line x1="${x}" y1="520" x2="${x}" y2="540" stroke="${C.ink}" stroke-width="4"/><rect x="${x - 34}" y="540" width="68" height="110" rx="10" fill="#f2efe6" stroke="${C.ink}" stroke-width="4"/><line x1="${x - 34}" y1="575" x2="${x + 34}" y2="575" stroke="#9a9488" stroke-width="3"/><line x1="${x - 34}" y1="610" x2="${x + 34}" y2="610" stroke="#9a9488" stroke-width="3"/>`;
+    const tilt = p.tilt || 0;
+    let out = tilt ? g(`rotate(${tilt} 960 600)`, o) : o;
+    const wl = p.water || 0; if (wl > 0) { const y = 900 - wl * 900; out += `<rect x="-400" y="${y}" width="${W + 800}" height="${H + 400}" fill="#2f4a5e" opacity=".82"/>`; for (let i = 0; i < 10; i++) { const x = ((i * 211 + S * 40) % (W + 300)) - 150; out += `<path d="M${x} ${y + 6} q20 -8 40 0 q20 8 40 0" stroke="#8fb6cf" stroke-width="4" fill="none"/>`; } }
+    if (dk) out += `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="#05060c" opacity="${dk}"/>`;
+    return out;
+  }
+  // corridor_in: full frame long ship corridor in perspective. water (0..1), tilt (deg), dark, lamps (default true), wall
+  function corridor_in(p, S) {
+    const wall = p.wall || '#e8e0cc', vx = 960, vy = 470, dk = typeof p.dark === 'number' ? p.dark : (p.dark ? .4 : 0);
+    let o = `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="${shade(wall, -.08)}"/>`;
+    o += `<polygon points="-400,-300 ${vx - 90},${vy - 80} ${vx - 90},${vy + 90} -400,${H + 300}" fill="${wall}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<polygon points="${W + 400},-300 ${vx + 90},${vy - 80} ${vx + 90},${vy + 90} ${W + 400},${H + 300}" fill="${shade(wall, -.05)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<polygon points="-400,${H + 300} ${vx - 90},${vy + 90} ${vx + 90},${vy + 90} ${W + 400},${H + 300}" fill="#8a2f2a" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<polygon points="-400,-300 ${vx - 90},${vy - 80} ${vx + 90},${vy - 80} ${W + 400},-300" fill="${shade(wall, .1)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="${vx - 90}" y="${vy - 80}" width="180" height="170" fill="${shade(wall, -.3)}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (const k of [.18, .42, .62, .78]) {
+      for (const sgn of [-1, 1]) { const xo = sgn < 0 ? lerp(-400, vx - 90, k) : lerp(W + 400, vx + 90, k), top = lerp(80, vy - 60, k), bot = lerp(H + 100, vy + 90, k), dw = lerp(150, 24, k) * sgn;
+        o += `<polygon points="${xo},${top + 60 * (1 - k)} ${xo - dw},${top + 70 * (1 - k)} ${xo - dw},${bot - 30 * (1 - k)} ${xo},${bot - 10}" fill="#7a5a3a" stroke="${C.ink}" stroke-width="3"/>`; }
+      if (p.lamps !== false) { const ly = lerp(-60, vy - 70, k); o += `<circle cx="${vx}" cy="${ly}" r="${lerp(26, 6, k)}" fill="#ffe7a0" stroke="${C.ink}" stroke-width="2"/><circle cx="${vx}" cy="${ly}" r="${lerp(160, 30, k)}" fill="#ffe7a0" opacity=".12"/>`; }
+    }
+    const tilt = p.tilt || 0;
+    let out = tilt ? g(`rotate(${tilt} 960 600)`, o) : o;
+    const wl = p.water || 0; if (wl > 0) { const y = 1000 - wl * 900; out += `<rect x="-400" y="${y}" width="${W + 800}" height="${H + 400}" fill="#2f4a5e" opacity=".8"/>`; for (let i = 0; i < 10; i++) { const x = ((i * 197 + S * 50) % (W + 300)) - 150; out += `<path d="M${x} ${y + 6} q20 -8 40 0 q20 8 40 0" stroke="#8fb6cf" stroke-width="4" fill="none"/>`; } }
+    if (dk) out += `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="#05060c" opacity="${dk}"/>`;
+    return out;
+  }
+  // wireless_in: full frame 1912 wireless (radio) room. spark (blue flashes), dark, operator drawn separately
+  function wireless_in(p, S) {
+    const wall = p.wall || '#5a4a3a', dk = typeof p.dark === 'number' ? p.dark : 0;
+    let o = `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="${wall}"/>`;
+    for (let x = -300; x < W + 300; x += 180) o += `<rect x="${x}" y="40" width="160" height="560" rx="6" fill="${shade(wall, .06)}" stroke="${shade(wall, -.25)}" stroke-width="4"/>`;
+    o += `<rect x="-400" y="900" width="${W + 800}" height="400" fill="#3a2a20"/>`;
+    o += `<rect x="300" y="640" width="1320" height="44" fill="#7a5a3a" stroke="${C.ink}" stroke-width="5"/><rect x="340" y="684" width="40" height="216" fill="#5a4030" stroke="${C.ink}" stroke-width="3"/><rect x="1540" y="684" width="40" height="216" fill="#5a4030" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="420" y="300" width="460" height="340" rx="10" fill="#2a2a30" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let i = 0; i < 3; i++) o += `<circle cx="${510 + i * 140}" cy="400" r="44" fill="#d8d2c4" stroke="${C.ink}" stroke-width="4"/><line x1="${510 + i * 140}" y1="400" x2="${510 + i * 140 + 26}" y2="378" stroke="${C.ink}" stroke-width="5"/>`;
+    o += `<rect x="460" y="500" width="380" height="80" rx="8" fill="#8a6a3a" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="1020" y="380" width="420" height="260" rx="10" fill="#4a3a2a" stroke="${C.ink}" stroke-width="5"/><rect x="1060" y="420" width="140" height="180" fill="#c9a03a" stroke="${C.ink}" stroke-width="4"/><rect x="1240" y="420" width="160" height="70" fill="#2a2a30" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="900" y="610" width="130" height="30" rx="6" fill="#8a6a3a" stroke="${C.ink}" stroke-width="3"/><line x1="920" y1="606" x2="1010" y2="596" stroke="#c9a03a" stroke-width="8" stroke-linecap="round"/><circle cx="1012" cy="594" r="10" fill="${C.ink}"/>`;
+    o += `<path d="M1300 300 q-40 -60 0 -90 q40 30 0 90" fill="none" stroke="${C.ink}" stroke-width="6"/>`;
+    o += `<rect x="1260" y="520" width="40" height="40" fill="#efe9dc" stroke="${C.ink}" stroke-width="2"/><rect x="1310" y="520" width="80" height="40" fill="#efe9dc" stroke="${C.ink}" stroke-width="2"/>`;
+    if (p.spark) { const on = Math.sin(S * 22) > .2 && Math.sin(S * 3.1) > -.3; if (on) o += `<path d="M1240 450 l20 -30 l-12 0 l22 -32" stroke="#bfe6ff" stroke-width="6" fill="none"/><circle cx="1255" cy="430" r="80" fill="#8fd0ff" opacity=".22"/>`; }
+    o += `<circle cx="960" cy="140" r="16" fill="#ffe7a0"/><circle cx="960" cy="140" r="200" fill="#ffe7a0" opacity=".12"/>`;
+    if (dk) o += `<rect x="-400" y="-300" width="${W + 800}" height="${H + 600}" fill="#05060c" opacity="${dk}"/>`;
+    return o;
+  }
+  // rocket: white distress rocket, trail from below and a burst of stars at x/y. period (s), phase
+  function rocket(p, S) {
+    const per = p.period || 3.2, k = ((S + (p.phase || 0)) % per) / per;
+    if (k < .35) { const q = k / .35, y = 700 * (1 - q); return `<line x1="0" y1="${y + 120}" x2="0" y2="${y}" stroke="#fff6d8" stroke-width="6" opacity=".8"/><circle cy="${y}" r="10" fill="#ffffff"/>`; }
+    const q = (k - .35) / .65, rad = 40 + 240 * ease.out(q), op = 1 - q;
+    let o = `<circle r="${rad * .35}" fill="#fffbe8" opacity="${.1 * op}"/>`;
+    for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2, x = Math.cos(a) * rad, y = Math.sin(a) * rad + q * q * 120; o += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(9 * op + 2).toFixed(1)}" fill="#fffbe8" opacity="${op}"/>`; }
+    return o;
+  }
+  // atlantic_map: map card, centre. step 1 = route, 2 = + wreck X, 3 = + Carpathia; labels [{t,x,y,size,color}]
+  function atlantic_map(p) {
+    const w = 1500, h = 840, st = p.step || 1;
+    let o = `<rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="20" fill="#3f6b86" stroke="${C.ink}" stroke-width="8"/>`;
+    o += `<path d="M${-w / 2} ${-h / 2} L-420 ${-h / 2} Q-380 -260 -470 -160 Q-420 -60 -520 0 Q-470 60 -560 120 Q-520 240 -600 ${h / 2} L${-w / 2} ${h / 2} Z" fill="#b9a06a" stroke="${C.ink}" stroke-width="5"/>`;
+    o += `<path d="M560 -300 Q620 -340 650 -280 Q700 -230 660 -170 Q700 -120 640 -80 Q600 -110 570 -160 Q520 -200 560 -300 Z" fill="#b9a06a" stroke="${C.ink}" stroke-width="5"/><path d="M600 -60 Q660 -40 690 20 Q640 60 610 30 Z" fill="#b9a06a" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<path d="M680 -60 Q720 -20 740 40 L${w / 2} 60 L${w / 2} -120 Z" fill="#b9a06a" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<path d="M640 -20 Q300 -60 -60 -60 Q-330 -40 -500 40" stroke="#efe9dc" stroke-width="7" stroke-dasharray="22 16" fill="none"/>`;
+    o += `<circle cx="640" cy="-20" r="14" fill="#efe9dc" stroke="${C.ink}" stroke-width="4"/><circle cx="-500" cy="40" r="14" fill="#efe9dc" stroke="${C.ink}" stroke-width="4"/>`;
+    if (st >= 2) o += `<path d="M-200 -80 l50 50 M-150 -80 l-50 50" stroke="#c0262d" stroke-width="16" stroke-linecap="round"/>`;
+    if (st >= 3) o += `<circle cx="-110" cy="10" r="14" fill="#f5c842" stroke="${C.ink}" stroke-width="4"/><path d="M-120 0 L-160 -30" stroke="#f5c842" stroke-width="8" stroke-linecap="round"/><path d="M-170 -38 l-6 22 l22 -6 z" fill="#f5c842"/>`;
+    for (const l of (p.labels || [])) o += `<text x="${l.x}" y="${l.y}" font-family="Anton" font-size="${l.size || 44}" fill="${l.color || '#1d1f24'}" text-anchor="middle" letter-spacing="2">${esc(l.t)}</text>`;
+    return o;
+  }
+  // debris: full frame floating wreckage on the night sea surface (draw over sea). top (water line), count, seed, chairs:true
+  function debris(p, S) {
+    const r = rng(p.seed || 12), top = p.top ?? 700; let o = '';
+    for (let i = 0; i < (p.count || 14); i++) { const x = r() * W, y = top + 30 + r() * (H - top), s = .5 + (y - top) / (H - top) * .9, b = Math.sin(S * 1.5 + i) * 4, k = r();
+      if (k < .45) o += `<rect x="${x - 70 * s}" y="${y + b}" width="${140 * s}" height="${16 * s}" rx="4" fill="#7a5a3a" stroke="${C.ink}" stroke-width="3" transform="rotate(${(r() - .5) * 30} ${x} ${y})"/>`;
+      else if (k < .75 && p.chairs !== false) o += g(`translate(${x} ${y + b}) scale(${s}) rotate(${(r() - .5) * 40})`, `<path d="M-60 0 L60 0 L80 -40 M-40 0 L-70 -60" stroke="#8a6a45" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="-50" y="-16" width="100" height="14" fill="#c9b48a" stroke="${C.ink}" stroke-width="3"/>`);
+      else o += `<ellipse cx="${x}" cy="${y + b}" rx="${34 * s}" ry="${12 * s}" fill="none" stroke="#efe9dc" stroke-width="${10 * s}"/>`;
+    }
+    return o;
+  }
+  // floater: a person in the water (head + shoulders + cork lifejacket), origin = waterline. skin, hair, shock, facing, breath (cold puffs), belt:false, hat
+  function floater(p, S) {
+    const f = p.facing === 'left' ? -1 : 1, bob = Math.sin(S * 2 + (p.phase || 0)) * 6, skin = p.skin || '#e6c2a0', hair = p.hair || '#4a3324';
+    let o = `<rect x="-62" y="-70" width="124" height="80" rx="14" fill="${p.belt === false ? (p.tunic || '#3a3a48') : '#efe9dc'}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.belt !== false) o += `<line x1="-62" y1="-40" x2="62" y2="-40" stroke="#9a9488" stroke-width="4"/>`;
+    o += `<circle cy="-118" r="44" fill="${skin}" stroke="${C.ink}" stroke-width="4"/><path d="M-46 -122 A46 46 0 0 1 46 -122 L46 -128 Q30 -140 14 -136 Q-10 -128 -46 -116 Z" fill="${hair}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += p.shock ? `<circle cx="22" cy="-116" r="7" fill="#fff" stroke="${C.ink}" stroke-width="2"/><circle cx="23" cy="-116" r="3" fill="${C.ink}"/><ellipse cx="30" cy="-90" rx="7" ry="9" fill="${C.ink}"/>` : `<circle cx="24" cy="-114" r="5" fill="${C.ink}"/><line x1="18" y1="-90" x2="34" y2="-90" stroke="${C.ink}" stroke-width="3"/>`;
+    let b = '';
+    if (p.breath) { const q = (S * .8 + (p.phase || 0)) % 1; b = `<circle cx="${60 + q * 60}" cy="${-96 - q * 30}" r="${10 + q * 22}" fill="#eef4f8" opacity="${.55 * (1 - q)}"/>`; }
+    const ring = `<ellipse cx="0" cy="0" rx="${90 + Math.sin(S * 2) * 6}" ry="14" fill="none" stroke="#8fb6cf" stroke-width="4" opacity=".7"/>`;
+    return g(`translate(0 ${bob})`, g(`scale(${f} 1)`, o + b) + ring);
+  }
+  // deckchair: wooden deck chair, feet at y. folded:true
+  function deckchair(p) {
+    if (p.folded) return `<rect x="-20" y="-200" width="40" height="200" rx="6" fill="#8a6a45" stroke="${C.ink}" stroke-width="4"/>`;
+    return `<path d="M-80 0 L-20 -90 M60 0 L-40 -170" stroke="#8a6a45" stroke-width="12" stroke-linecap="round"/><path d="M-50 -60 L80 -60 L100 0" stroke="#8a6a45" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M-40 -170 L-10 -70 L90 -66" stroke="#c9b48a" stroke-width="22" fill="none" stroke-linejoin="round"/>`;
+  }
+  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins, home, lawn, suburb_road, plank_fence, dig_hole, camp_lamp, sandbags, beams, pickup, police_car, mailbox, note_paper, envelopes, binocs, peephole, fence_gap, bedroom_in, kitchen_in, tunnel_in, tunnel_wall, house_plan, phone_view, cutaway, sink_pit, dustcloud, van, yard_sign, living_in, armchair, tea_table, mars_ground, mars_sky, earth_dot, dome, solar_array, rover, capsule, lander, parachute, hab_in, greenhouse_in, airlock_in, dust_storm, gauge, console_screen, mars_map, oxy_machine, radio_set, helmet_view, fjord, knarr, deck, longhouse, longhouse_in, fog, compass_bowl, lodestone, raven, ice_coast, north_map, viking_gear, liner, iceberg, crows_nest, boat_deck, lifeboat, cabin_in, corridor_in, wireless_in, rocket, atlantic_map, debris, floater, deckchair };
+  const FULLFRAME = new Set(['sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers', 'lawn', 'suburb_road', 'binocs', 'peephole', 'fence_gap', 'bedroom_in', 'kitchen_in', 'tunnel_in', 'tunnel_wall', 'phone_view', 'cutaway', 'living_in', 'mars_ground', 'mars_sky', 'hab_in', 'greenhouse_in', 'airlock_in', 'dust_storm', 'helmet_view', 'fjord', 'deck', 'longhouse_in', 'fog', 'ice_coast', 'boat_deck', 'cabin_in', 'corridor_in', 'wireless_in', 'debris']);
 
   // ---------- animation ----------
   // element: {type, x, y, scale, rot, opacity, ...props, anim:[{prop,from,to,t0,t1,ease}], loop:{bob,shake,flicker,pulse}}

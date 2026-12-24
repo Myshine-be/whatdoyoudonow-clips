@@ -1,0 +1,5584 @@
+{
+ "episode": 6,
+ "title": "The Last Two Hours of the Titanic",
+ "series": {
+  "name": "COULD YOU SURVIVE",
+  "label": "THE TITANIC · 1912",
+  "file": "Story_006_The_Last_Two_Hours_of_the_Titanic",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "COULD YOU SURVIVE"
+ },
+ "youtube": {
+  "title": "You're on the Titanic. You Have 2 Hours and 40 Minutes | Could You Survive?",
+  "description": "It's 11:40 PM on April 14, 1912. The Titanic just hit an iceberg, and you have two hours and forty minutes to get off the ship. There are only 20 lifeboats for about 2,200 people. The first boat leaves with 28 people in a boat for 65. What do you do? An animated Titanic survival story, minute by minute, told by a fictional survivor. A fictional survivor in a real disaster: the events, times and numbers are real (sources checked).\n\nWould YOU have gotten into lifeboat 7 when nobody else wanted to? Tell me in the comments 👇\n\nCould You Survive: you, inside a real historical disaster, minute by minute. A new animated story every day. Subscribe so you don't miss the next one.\n\n#titanic #history #animatedstory",
+  "tags": [
+   "titanic",
+   "could you survive the titanic",
+   "titanic sinking",
+   "titanic story",
+   "1912",
+   "charles joughin",
+   "titanic baker",
+   "animated story",
+   "history",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 3,
+   "beat": 17,
+   "t": 0.6,
+   "text": "2 HOURS 40 MINUTES",
+   "scene": {
+    "elements": [
+     {
+      "sky": "darknight",
+      "type": "sky"
+     },
+     {
+      "seed": 91,
+      "count": 160,
+      "type": "stars"
+     },
+     {
+      "top": 700,
+      "color": "#162434",
+      "type": "sea"
+     },
+     {
+      "x": 260,
+      "y": 700,
+      "w": 460,
+      "h": 330,
+      "night": true,
+      "seed": 4,
+      "type": "iceberg"
+     },
+     {
+      "x": 980,
+      "y": 700,
+      "scale": 0.7,
+      "night": true,
+      "lit": true,
+      "tilt": 12,
+      "type": "liner"
+     },
+     {
+      "x0": -300,
+      "y0": 700,
+      "w": 2600,
+      "h": 600,
+      "color": "#162434",
+      "opacity": 0.93,
+      "type": "rect"
+     },
+     {
+      "x": 1640,
+      "y": 1500,
+      "scale": 2.7,
+      "tunic": "#5a6a7a",
+      "hat": "cap",
+      "capColor": "#4a4a52",
+      "hair": "#6b4226",
+      "legs": "#3a3a42",
+      "belt": "#2a2a30",
+      "skin": "#efd2b4",
+      "shock": true,
+      "lifejacket": true,
+      "facing": "left",
+      "pose": "scared",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.2
+   }
+  }
+ },
+ "summary": "Fictional 19-year-old third-class passenger on the Titanic. 11:40 PM 14 April 1912: lookout Fleet rings the bell three times, the ice scrapes the side, ice chunks on the deck. Steward: lifejacket, boat deck now. Andrews: not more than two hours. 20 lifeboats for 1,178 of ~2,200. Chief baker Charles Joughin brings bread to the boats. 12:40 lifeboat 7 leaves with 28 of 65 seats; women and children first; about eight rockets; the Californian sees them and does not come; the band plays. Last boat 2:05; Joughin throws ~50 deck chairs overboard and says: stay out of the water, go to the back. 28°F water. Ship breaks ~2:15, gone 2:20. You grab a deck chair and reach upturned Collapsible B (~30 men, Lightoller keeps it balanced; Joughin hangs on, a cook holds his hand). ~4 AM Carpathia (58 miles away); whistle, boats pick you up. ~700 survive, 1,500+ lost. Fact: Joughin said ~2 hours in the water, died 1956 in Paterson NJ.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "You feel the ship *shudder*. A long, low scrape under your feet. And then, nothing.",
+     "scene": {
+      "elements": [
+       {
+        "lifejackets": true,
+        "water": 0,
+        "tilt": 0,
+        "dark": 0.35,
+        "type": "cabin_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "It's eleven forty PM. You're on the *Titanic*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 3,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 790,
+        "scale": 0.95,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 790,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "11:40 PM"
+     }
+    },
+    {
+     "text": "In two hours and forty minutes, this ship will be at the bottom of the ocean. And you have to get *off* it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 3,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1050,
+        "y": 720,
+        "scale": 0.6,
+        "night": true,
+        "lit": true,
+        "tilt": 9,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "2 HOURS 40 MINUTES.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "This is the story of those two hours and forty minutes. Minute by *minute*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#05070c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "hour": 11,
+        "minute": 40,
+        "scale": 1.6,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "11:40 PM"
+     }
+    },
+    {
+     "text": "Four days ago, on April tenth, nineteen twelve, you walked on board in *Southampton*, England.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 420,
+        "opacity": 0.8,
+        "type": "cloud"
+       },
+       {
+        "top": 780,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 1150,
+        "y": 800,
+        "scale": 0.85,
+        "smoke": true,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 300,
+        "color": "#7a7068",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 14,
+        "color": "#5a524a",
+        "type": "rect"
+       },
+       {
+        "x": 420,
+        "y": 990,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 520,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "count": 5,
+        "y0": 985,
+        "y1": 1040,
+        "size": 0.8,
+        "x0": 700,
+        "x1": 1700,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "APRIL 10, 1912"
+     }
+    },
+    {
+     "text": "Her first trip ever. To New *York*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 1,
+        "labels": [
+         {
+          "t": "SOUTHAMPTON",
+          "x": 560,
+          "y": 60
+         },
+         {
+          "t": "NEW YORK",
+          "x": -500,
+          "y": 100
+         }
+        ],
+        "type": "atlantic_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You're nineteen. You spent almost everything you had on a third-class ticket, to start a new life in *America*.",
+     "scene": {
+      "elements": [
+       {
+        "lifejackets": false,
+        "water": 0,
+        "tilt": 0,
+        "dark": 0,
+        "type": "cabin_in"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "sit",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "kind": "backpack",
+        "x": 1300,
+        "y": 880,
+        "scale": 0.8,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Everyone says this ship is the safest in the *world*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0,
+        "tilt": 0,
+        "dark": 0,
+        "type": "corridor_in"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "hair": "#3a2a20",
+        "beard": true,
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 1000,
+        "scale": 1.15,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#6a4a5a",
+        "capColor": "#c9b48a",
+        "hair": "#8a5a2a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "She is nearly nine hundred feet long. Taller than a building. Brand *new*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 820,
+        "color": "#3a4e66",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 840,
+        "scale": 1.15,
+        "lit": true,
+        "smoke": true,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 840,
+        "w": 2600,
+        "h": 400,
+        "color": "#3a4e66",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.15
+       ],
+       "pan": [
+        [
+         200,
+         0
+        ],
+        [
+         -200,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "You fell asleep tonight thinking about New York. About the *skyline*.",
+     "scene": {
+      "elements": [
+       {
+        "lifejackets": false,
+        "water": 0,
+        "tilt": 0,
+        "dark": 0.45,
+        "type": "cabin_in"
+       },
+       {
+        "x": 1200,
+        "y": 880,
+        "sleeper": true,
+        "scale": 0.9,
+        "type": "bed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The night is freezing. And the sea is so flat, it shines like *glass*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 3,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1500,
+        "y": 660,
+        "scale": 0.45,
+        "night": true,
+        "lit": true,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 660,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "And that's the *problem*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 11,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "NO WAVES.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "With no waves breaking around it, an iceberg in the dark is almost *invisible*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "w": 520,
+        "h": 300,
+        "night": true,
+        "seed": 9,
+        "opacity": 0.55,
+        "type": "iceberg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "By seven thirty that evening, the Titanic had already received five warnings about ice from other *ships*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "ICE WARNINGS",
+         {
+          "t": "5 BY 7:30 PM",
+          "red": true
+         }
+        ],
+        "size": 92,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Up in the crow's nest, lookout Frederick Fleet sees something blacker than the sea, right in front of the *ship*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 8,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1150,
+        "y": 720,
+        "w": 380,
+        "h": 220,
+        "night": true,
+        "seed": 4,
+        "type": "iceberg"
+       },
+       {
+        "x": 720,
+        "y": 900,
+        "ring": true,
+        "type": "crows_nest"
+       },
+       {
+        "x": 640,
+        "y": 900,
+        "scale": 1.05,
+        "hat": "cap",
+        "capColor": "#22242a",
+        "tunic": "#2a2c34",
+        "legs": "#22222a",
+        "hair": "#4a3324",
+        "type": "person"
+       },
+       {
+        "x": 820,
+        "y": 900,
+        "scale": 1.05,
+        "hat": "cap",
+        "capColor": "#22242a",
+        "tunic": "#2a2c34",
+        "legs": "#22222a",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "He rings the bell three times. He grabs the phone. Iceberg, right *ahead*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 8,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1150,
+        "y": 720,
+        "w": 900,
+        "h": 520,
+        "night": true,
+        "seed": 4,
+        "type": "iceberg"
+       },
+       {
+        "x": 720,
+        "y": 900,
+        "ring": true,
+        "type": "crows_nest"
+       },
+       {
+        "x": 640,
+        "y": 900,
+        "scale": 1.05,
+        "hat": "cap",
+        "capColor": "#22242a",
+        "tunic": "#2a2c34",
+        "legs": "#22222a",
+        "hair": "#4a3324",
+        "shout": true,
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 820,
+        "y": 900,
+        "scale": 1.05,
+        "hat": "cap",
+        "capColor": "#22242a",
+        "tunic": "#2a2c34",
+        "legs": "#22222a",
+        "hair": "#4a3324",
+        "shock": true,
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        560
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "For more than thirty seconds, the men on the bridge can only hold their *breath*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#05070c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "hour": 11,
+        "minute": 39,
+        "scale": 1.4,
+        "type": "clockface"
+       },
+       {
+        "x": 560,
+        "y": 1460,
+        "scale": 2.6,
+        "hat": "officer",
+        "tunic": "#1e2638",
+        "legs": "#1e2638",
+        "belt": "#11141c",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "label": "11:39 PM"
+     }
+    },
+    {
+     "text": "The ship turns. Slowly. Too *slowly*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 14,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 720,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1500,
+        "y": 740,
+        "w": 700,
+        "h": 420,
+        "night": true,
+        "seed": 4,
+        "type": "iceberg"
+       },
+       {
+        "x": 700,
+        "y": 750,
+        "scale": 0.7,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 750,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1100,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "The ice scrapes along her side, below the *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 15,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 600,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 700,
+        "y": 620,
+        "scale": 1.6,
+        "night": true,
+        "lit": true,
+        "type": "liner"
+       },
+       {
+        "x": 1550,
+        "y": 620,
+        "w": 600,
+        "h": 500,
+        "night": true,
+        "seed": 6,
+        "type": "iceberg"
+       },
+       {
+        "x0": -300,
+        "y0": 620,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.8,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Chunks of ice fall onto the front deck. Some passengers laugh, and start playing *soccer* with them.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 16,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300
+        ],
+        "boats": [],
+        "wall": false,
+        "lamps": [
+         500,
+         1500
+        ],
+        "ice": true,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "hair": "#3a2a20",
+        "beard": true,
+        "smile": true,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 760,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody on board is *scared*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 17,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 720,
+        "scale": 0.75,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "NOBODY IS SCARED.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Most people just go back to their cabins. Back to bed. You almost do the *same*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0,
+        "tilt": 0,
+        "dark": 0,
+        "type": "corridor_in"
+       },
+       {
+        "count": 6,
+        "y0": 950,
+        "y1": 1010,
+        "size": 0.9,
+        "x0": 500,
+        "x1": 1400,
+        "pose": "walk",
+        "facing": "left",
+        "type": "crowd"
+       },
+       {
+        "x": 1250,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "But down in your cabin, at the front of the ship, the floor feels *wrong*.",
+     "scene": {
+      "elements": [
+       {
+        "lifejackets": true,
+        "water": 0,
+        "tilt": 2,
+        "dark": 0,
+        "type": "cabin_in"
+       },
+       {
+        "x": 900,
+        "y": 880,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You stand still and listen. The engines have *stopped*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0,
+        "tilt": 0,
+        "dark": 0.2,
+        "type": "corridor_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "SILENCE.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "It's leaning. Just a little. Toward the *front*.",
+     "scene": {
+      "elements": [
+       {
+        "lifejackets": true,
+        "water": 0,
+        "tilt": 4,
+        "dark": 0,
+        "type": "cabin_in"
+       },
+       {
+        "kind": "water",
+        "x": 1600,
+        "y": 540,
+        "scale": 0.6,
+        "rot": 4,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1500,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You open the door. And in the corridor, a steward is walking fast, carrying *lifejackets*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0,
+        "tilt": 2,
+        "dark": 0,
+        "type": "corridor_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#e8e2d4",
+        "legs": "#2a2a30",
+        "belt": "#2a2a30",
+        "hair": "#2a1d14",
+        "pose": "walk",
+        "lifejacket": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1200,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "He doesn't smile. He just says one *sentence*.",
+     "scene": {
+      "elements": [
+       {
+        "lifejackets": true,
+        "water": 0,
+        "tilt": 3,
+        "dark": 0,
+        "type": "cabin_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#e8e2d4",
+        "legs": "#2a2a30",
+        "belt": "#2a2a30",
+        "hair": "#2a1d14",
+        "lifejacket": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Put this on. And go up to the boat deck. *Now*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0,
+        "tilt": 3,
+        "dark": 0,
+        "type": "corridor_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "shock": true,
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 1060,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      },
+      "overlay": "GO UP. NOW.",
+      "overlayAt": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "You run up the stairs. And on every deck, you hear the same *word*.",
+     "scene": {
+      "elements": [
+       {
+        "floorNumber": "D",
+        "wall": "#e8e0cc",
+        "type": "stairwell"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "run",
+        "lifejacket": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "Unsinkable. They keep saying it. The ship is *unsinkable*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 19,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.8,
+        "night": true,
+        "lit": true,
+        "tilt": 2,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "UNSINKABLE?",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "But the man who designed her, Thomas Andrews, has just been down to see the *damage*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.12,
+        "tilt": 4,
+        "dark": 0,
+        "type": "corridor_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.15,
+        "hat": "none",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "beard": false,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 860,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "He tells the captain the ship will not stay afloat for more than two *hours*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "ANDREWS:",
+         {
+          "t": "NOT MORE THAN",
+          "red": true
+         },
+         {
+          "t": "2 HOURS",
+          "red": true
+         }
+        ],
+        "size": 92,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You step out onto the boat deck. The cold hits you like a *slap*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [
+         1440
+        ],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 860,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Twenty lifeboats. That's all there *is*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 22,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 740,
+        "scale": 1.15,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 740,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      },
+      "overlay": "20 LIFEBOATS.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "Enough for one thousand one hundred seventy-eight people. And there are about two thousand two hundred people on this *ship*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "LIFEBOAT SEATS: 1,178",
+         {
+          "t": "ON BOARD: ~2,200",
+          "red": true
+         }
+        ],
+        "size": 84,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Do the math. More than half of you are not getting a *seat*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [
+         1440
+        ],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You think about your mother, waving at the dock. You promised to write the second you *landed*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 800,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 1450,
+        "y": 820,
+        "scale": 0.5,
+        "smoke": true,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2600,
+        "h": 300,
+        "color": "#7a7068",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2600,
+        "h": 14,
+        "color": "#5a524a",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.1,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a4a5a",
+        "capColor": "#c9b48a",
+        "hair": "#8a5a2a",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#f2d29a",
+       0.12
+      ]
+     }
+    },
+    {
+     "text": "Near the boats, a man in white is carrying bread. Loaves and loaves of *bread*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 24,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [
+         1440
+        ],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 760,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "pose": "walk",
+        "item": "bowl",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 820,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "lifejacket": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's Charles Joughin, the chief *baker*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 25,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 1150,
+        "scale": 2.4,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 1150,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "label": "CHARLES JOUGHIN, CHIEF BAKER"
+     }
+    },
+    {
+     "text": "He sent his thirteen bakers up here with four loaves each. Food for the *lifeboats*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "13 BAKERS",
+         {
+          "t": "4 LOAVES EACH",
+          "red": true
+         }
+        ],
+        "size": 92,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "At twelve forty, the first lifeboat on your side goes down. Lifeboat number *seven*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 26,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.9,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 760,
+        "people": 7,
+        "ropes": true,
+        "num": "7",
+        "night": true,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 640,
+          "to": 800,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "12:40 AM"
+     }
+    },
+    {
+     "text": "It can carry sixty-five people. It leaves with only twenty-*eight*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "LIFEBOAT 7",
+         "SEATS: 65",
+         {
+          "t": "ON BOARD: 28",
+          "red": true
+         }
+        ],
+        "size": 92,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Because nobody wants to get in. The ship is warm. And bright. And it doesn't look like it's *sinking*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 27,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [
+         1440
+        ],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.15,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#6a4a5a",
+        "capColor": "#c9b48a",
+        "hair": "#8a5a2a",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 860,
+        "y": 1010,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "hair": "#3a2a20",
+        "beard": true,
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1010,
+        "scale": 1.15,
+        "hat": "officer",
+        "tunic": "#1e2638",
+        "legs": "#1e2638",
+        "belt": "#11141c",
+        "hair": "#4a3324",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The boats hang seventy feet above the black water. That *scares* people more than the ship does.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 28,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 1100,
+        "scale": 2.6,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 1100,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 300,
+        "people": 0,
+        "ropes": true,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "x0": -300,
+        "y0": 1000,
+        "w": 2600,
+        "h": 200,
+        "color": "#162434",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        700,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "An officer looks right at you. Women and children first, he says. You're not either *one*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 29,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [
+         1440
+        ],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "hat": "officer",
+        "tunic": "#1e2638",
+        "legs": "#1e2638",
+        "belt": "#11141c",
+        "hair": "#4a3324",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, a hiss. And a white light explodes over your *head*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 30,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 720,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 260,
+        "period": 3.0,
+        "phase": 1.0,
+        "type": "rocket"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.2,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "Distress rockets. About eight of them, fired one after *another*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 600,
+        "y": 240,
+        "period": 3.2,
+        "type": "rocket"
+       },
+       {
+        "x": 1400,
+        "y": 300,
+        "period": 3.2,
+        "phase": 1.6,
+        "type": "rocket"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.6,
+        "night": true,
+        "lit": true,
+        "tilt": 3,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "12:45 AM"
+     }
+    },
+    {
+     "text": "And far away on the horizon, you can see the lights of another *ship*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 32,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1500,
+        "y": 650,
+        "scale": 0.12,
+        "night": true,
+        "lit": true,
+        "funnels": 1,
+        "masts": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 650,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.4,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "right",
+        "lifejacket": true,
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1300,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's the Californian. Its crew sees the rockets. All eight of *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 33,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 0.55,
+        "night": true,
+        "lit": true,
+        "funnels": 1,
+        "masts": true,
+        "boats": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 700,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "SS CALIFORNIAN"
+     }
+    },
+    {
+     "text": "Its radio operator has already gone to bed. And the Californian does not *come*.",
+     "scene": {
+      "elements": [
+       {
+        "spark": true,
+        "type": "wireless_in"
+       },
+       {
+        "spark": false,
+        "dark": 0.6,
+        "type": "wireless_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "NOBODY COMES.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "A British inquiry later said, if she had come, she might have saved many, if not all, of the lives that were *lost*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "BRITISH INQUIRY:",
+         {
+          "t": "\"MANY IF NOT ALL\"",
+          "red": true
+         }
+        ],
+        "size": 86,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Meanwhile, the Titanic's own radio men keep calling for help. Over and *over*.",
+     "scene": {
+      "elements": [
+       {
+        "spark": true,
+        "type": "wireless_in"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.15,
+        "tunic": "#2a2c34",
+        "legs": "#2a2a30",
+        "belt": "#2a2a30",
+        "hair": "#2a1d14",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "And on deck, the band starts to play. Happy songs. As if nothing is *wrong*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 34,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         1500
+        ],
+        "boats": [],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 0,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 600,
+        "y": 1010,
+        "scale": 1.05,
+        "tunic": "#22262e",
+        "legs": "#2a2a30",
+        "belt": "#2a2a30",
+        "hair": "#2a1d14",
+        "item": "staff",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 820,
+        "y": 1010,
+        "scale": 1.05,
+        "tunic": "#22262e",
+        "legs": "#2a2a30",
+        "belt": "#2a2a30",
+        "hair": "#2a1d14",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 1040,
+        "y": 1010,
+        "scale": 1.05,
+        "tunic": "#22262e",
+        "legs": "#2a2a30",
+        "belt": "#2a2a30",
+        "hair": "#2a1d14",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You squeeze the cork blocks of your lifejacket. It will keep you floating. But it won't keep you *warm*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 36,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look down. The front of the ship is already lower than the *back*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 35,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.75,
+        "night": true,
+        "lit": true,
+        "tilt": 6,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner",
+        "anim": [
+         {
+          "prop": "tilt",
+          "from": 5,
+          "to": 7,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "tilt"
+        ]
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "And the water is starting to climb the *stairs*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.3,
+        "tilt": 6,
+        "dark": 0.15,
+        "type": "corridor_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 1
+      },
+      "overlay": "THE WATER IS CLIMBING.",
+      "overlayAt": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "The tilt is getting *worse*. Every minute, the deck leans a little more.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 41,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.75,
+        "night": true,
+        "lit": true,
+        "tilt": 9,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner",
+        "anim": [
+         {
+          "prop": "tilt",
+          "from": 8,
+          "to": 10,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "tilt"
+        ]
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Now the crowd understands. And everyone wants a *boat*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 42,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [
+         1440
+        ],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 5,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "count": 12,
+        "y0": 980,
+        "y1": 1060,
+        "size": 0.9,
+        "x0": 200,
+        "x1": 1700,
+        "pose": "run",
+        "facing": "right",
+        "shout": true,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "A woman grabs your arm. Have you seen my husband? You shake your head. You don't know what to *say*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.25,
+        "tilt": 6,
+        "dark": 0.15,
+        "type": "corridor_in"
+       },
+       {
+        "x": 820,
+        "y": 1000,
+        "scale": 1.15,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#6a4a5a",
+        "capColor": "#c9b48a",
+        "hair": "#8a5a2a",
+        "shock": true,
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Boat after boat drops into the dark. Some of them still have empty *seats*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 43,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 680,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 600,
+        "y": 820,
+        "people": 10,
+        "night": true,
+        "oars": true,
+        "type": "lifeboat"
+       },
+       {
+        "x": 1350,
+        "y": 760,
+        "people": 6,
+        "night": true,
+        "oars": true,
+        "phase": 2,
+        "scale": 0.7,
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "At two oh five, the last lifeboat is lowered. And you are still *standing* here.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 44,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 7,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "label": "2:05 AM"
+     }
+    },
+    {
+     "text": "Around you, more than a thousand people are still on *board*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 45,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.75,
+        "night": true,
+        "lit": true,
+        "tilt": 11,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "NO BOATS LEFT.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "You look for the baker. And you find him doing something *strange*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.35,
+        "tilt": 7,
+        "dark": 0.25,
+        "type": "corridor_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "He's throwing deck chairs over the rail. One after another. About fifty of *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 47,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         1500
+        ],
+        "boats": [],
+        "wall": false,
+        "lamps": [
+         400
+        ],
+        "ice": false,
+        "tilt": 7,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "pose": "raise",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 620,
+        "scale": 0.8,
+        "rot": 40,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 620,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "rot",
+          "from": 40,
+          "to": 140,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "deckchair"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 0.9,
+        "type": "deckchair"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Why? you ask. Something to hold on to, he says. Wood *floats*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 48,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 600,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then he gives you the best advice of your *life*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 49,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         1300
+        ],
+        "boats": [],
+        "wall": true,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 8,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "x": 780,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "facing": "right",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "lifejacket": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Stay out of the water as long as you can. Go to the back. The back goes *last*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "STAY OUT OF THE WATER.",
+         {
+          "t": "GO TO THE BACK.",
+          "red": true
+         }
+        ],
+        "size": 84,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Because the water is twenty-eight degrees Fahrenheit. Below *freezing*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0a1a2a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "text": "28°F",
+        "size": 320,
+        "color": "#bfe6ff",
+        "type": "bigtext"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "text": "(-2°C)",
+        "size": 110,
+        "color": "#8fb6cf",
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "WATER TEMPERATURE"
+     }
+    },
+    {
+     "text": "Most people who fall into water that cold don't last long. The cold *kills*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 52,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 560,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 590,
+        "count": 10,
+        "seed": 51,
+        "type": "debris"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "scale": 1.2,
+        "shock": true,
+        "breath": true,
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You stare at the black water, and you make a decision. You will not jump. Not *yet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 150,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 560,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 600,
+        "count": 5,
+        "seed": 4,
+        "type": "debris"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "facing": "right",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you climb. Up the leaning deck, toward the back of the ship. Hundreds of people are doing the *same*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 52,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [
+         300,
+         1300
+        ],
+        "boats": [],
+        "wall": false,
+        "lamps": [
+         700,
+         1700
+        ],
+        "ice": false,
+        "tilt": 12,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "count": 10,
+        "y0": 980,
+        "y1": 1050,
+        "size": 0.9,
+        "x0": 200,
+        "x1": 1700,
+        "pose": "walk",
+        "facing": "left",
+        "type": "crowd"
+       },
+       {
+        "x": 1100,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "walk",
+        "facing": "left",
+        "lifejacket": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your shoes slip on the wet wood. You grab a rail. Then a rope. Then the next *rail*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 152,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "x0": -300,
+        "y0": 700,
+        "w": 2800,
+        "h": 16,
+        "color": "#e8e2d4",
+        "rot": -14,
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 760,
+        "w": 2800,
+        "h": 600,
+        "color": "#6a5a48",
+        "rot": -14,
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1400,
+        "scale": 2.4,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "pose": "raise",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "The lights flicker. Then they go *out*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 53,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 720,
+        "scale": 0.8,
+        "night": true,
+        "lit": false,
+        "tilt": 15,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "tint": [
+       "#000000",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "The front of the ship is underwater now. And the back is rising into the *sky*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 54,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 720,
+        "scale": 0.8,
+        "night": true,
+        "lit": true,
+        "tilt": 22,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner",
+        "anim": [
+         {
+          "prop": "tilt",
+          "from": 18,
+          "to": 24,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "tilt"
+        ]
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "The deck is so steep now that people are sliding down it, toward the water at the *front*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 154,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "davits": [],
+        "boats": [],
+        "wall": false,
+        "lamps": [
+         1500
+        ],
+        "ice": false,
+        "tilt": 20,
+        "lit": true,
+        "type": "boat_deck"
+       },
+       {
+        "count": 7,
+        "y0": 980,
+        "y1": 1040,
+        "size": 0.9,
+        "x0": 300,
+        "x1": 1500,
+        "pose": "scared",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "You hear a sound like thunder from deep inside the ship. A crashing, ripping *roar*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 55,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 720,
+        "scale": 0.85,
+        "night": true,
+        "lit": false,
+        "tilt": 25,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "At about two fifteen, the Titanic snaps in *half*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 56,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 700,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 760,
+        "y": 720,
+        "scale": 0.75,
+        "night": true,
+        "lit": false,
+        "part": "stern",
+        "tilt": 12,
+        "anim": [
+         {
+          "prop": "tilt",
+          "from": 6,
+          "to": 20,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "tilt"
+        ],
+        "type": "liner"
+       },
+       {
+        "x": 900,
+        "y": 760,
+        "scale": 0.75,
+        "night": true,
+        "lit": false,
+        "part": "bow",
+        "tilt": 40,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 720,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.95,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 5
+      },
+      "label": "2:15 AM"
+     }
+    },
+    {
+     "text": "The back half rises higher and higher. Almost straight *up*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 57,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1060,
+        "y": 640,
+        "scale": 0.7,
+        "night": true,
+        "lit": false,
+        "part": "stern",
+        "tilt": 55,
+        "anim": [
+         {
+          "prop": "tilt",
+          "from": 30,
+          "to": 62,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "tilt"
+        ],
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 640,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.96,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You hold the rail with both hands. And you see the baker right next to you, calm, like he's waiting for a *train*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 58,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "x0": 500,
+        "y0": -300,
+        "w": 40,
+        "h": 1600,
+        "color": "#e8e2d4",
+        "rot": 0,
+        "type": "rect"
+       },
+       {
+        "x": 780,
+        "y": 1300,
+        "scale": 2.2,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "shock": true,
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 1300,
+        "scale": 2.2,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Later, he said he'd had a drink. And that he barely felt the *cold*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 59,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "left",
+        "item": "cup",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "The stern slides down. Faster. The sea comes up to meet *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 60,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 600,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1060,
+        "y": 620,
+        "scale": 0.9,
+        "night": true,
+        "lit": false,
+        "part": "stern",
+        "tilt": 60,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 620,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 620,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.97,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "It's two twenty AM. The Titanic is *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 61,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 620,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 650,
+        "count": 12,
+        "seed": 8,
+        "type": "debris"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "2:20 AM",
+      "overlay": "GONE.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "And you are in the *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 63,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 520,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 550,
+        "count": 12,
+        "seed": 62,
+        "type": "debris"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "scale": 1.5,
+        "shock": true,
+        "breath": true,
+        "skin": "#efd2b4",
+        "hair": "#6b4226",
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        560
+       ],
+       "shake": 2
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "The cold is not like cold. It's like being stabbed by a thousand *knives*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 72,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 480,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 510,
+        "count": 10,
+        "seed": 71,
+        "type": "debris"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 2.6,
+        "shock": true,
+        "breath": true,
+        "skin": "#efd2b4",
+        "hair": "#6b4226",
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        600
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "You can't breathe. Your chest locks. Your hands stop *working*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#04070c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1200,
+        "scale": 3.2,
+        "shock": true,
+        "breath": true,
+        "skin": "#efd2b4",
+        "hair": "#6b4226",
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "BREATHE.",
+      "overlayAt": 0.6,
+      "tint": [
+       "#0a1a2a",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "All around you, people are shouting for help. Hundreds of *voices*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 74,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 560,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 590,
+        "count": 12,
+        "seed": 73,
+        "type": "debris"
+       },
+       {
+        "x": 300,
+        "y": 760,
+        "scale": 0.8,
+        "shock": true,
+        "phase": 0,
+        "hair": "#2a1d14",
+        "type": "floater"
+       },
+       {
+        "x": 620,
+        "y": 820,
+        "scale": 0.9,
+        "shock": true,
+        "phase": 1,
+        "hair": "#8a5a2a",
+        "type": "floater"
+       },
+       {
+        "x": 1300,
+        "y": 780,
+        "scale": 0.8,
+        "shock": true,
+        "phase": 2,
+        "hair": "#b9a37a",
+        "type": "floater"
+       },
+       {
+        "x": 1600,
+        "y": 860,
+        "scale": 1.0,
+        "shock": true,
+        "phase": 3,
+        "hair": "#3a2a20",
+        "type": "floater"
+       },
+       {
+        "x": 980,
+        "y": 900,
+        "scale": 1.1,
+        "shock": true,
+        "phase": 4,
+        "hair": "#6b4226",
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The lifeboats are out there in the dark. But almost none of them come *back*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 74,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1400,
+        "y": 700,
+        "people": 12,
+        "night": true,
+        "scale": 0.5,
+        "type": "lifeboat"
+       },
+       {
+        "x": 500,
+        "y": 720,
+        "people": 9,
+        "night": true,
+        "scale": 0.4,
+        "phase": 1,
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your lifejacket keeps you up. But the baker was right. Out here, you have *minutes*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 76,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 520,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 550,
+        "count": 14,
+        "seed": 75,
+        "type": "debris"
+       },
+       {
+        "x": 800,
+        "y": 880,
+        "scale": 1.4,
+        "breath": true,
+        "skin": "#efd2b4",
+        "hair": "#6b4226",
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You can't feel your feet anymore. You can barely feel your *face*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#05070c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "hour": 2,
+        "minute": 30,
+        "scale": 1.4,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "2:30 AM",
+      "tint": [
+       "#0a1a2a",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "You grab a deck chair. One of his. And you kick toward a dark *shape*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 77,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 540,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 570,
+        "count": 8,
+        "seed": 76,
+        "type": "debris"
+       },
+       {
+        "x": 860,
+        "y": 880,
+        "scale": 1.1,
+        "rot": -10,
+        "type": "deckchair"
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "scale": 1.3,
+        "breath": true,
+        "skin": "#efd2b4",
+        "hair": "#6b4226",
+        "type": "floater"
+       },
+       {
+        "x": 1500,
+        "y": 700,
+        "capsized": true,
+        "w": 520,
+        "night": true,
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's a lifeboat. Upside *down*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 77,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 600,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "capsized": true,
+        "w": 900,
+        "night": true,
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "COLLAPSIBLE B"
+     }
+    },
+    {
+     "text": "It's called Collapsible B. It landed upside down when the ship went under. And about thirty men are standing on top of *it*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 78,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 600,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "capsized": true,
+        "w": 1100,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "count": 14,
+        "y0": 700,
+        "y1": 712,
+        "size": 0.55,
+        "x0": 500,
+        "x1": 1420,
+        "pose": "stand",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Two hands pull you up. You're on. Soaking. Shaking. But out of the *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 79,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "capsized": true,
+        "w": 1500,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "x": 820,
+        "y": 820,
+        "scale": 1.3,
+        "tunic": "#5a6a7a",
+        "hat": "cap",
+        "capColor": "#4a4a52",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "lifejacket": true,
+        "pose": "crouch",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1080,
+        "y": 820,
+        "scale": 1.3,
+        "hat": "cap",
+        "capColor": "#22242a",
+        "tunic": "#2a2c34",
+        "legs": "#22222a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "An officer takes charge. Charles Lightoller. Lean left. Lean right. Keep her *balanced*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 80,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 920,
+        "capsized": true,
+        "w": 1500,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "x": 960,
+        "y": 830,
+        "scale": 1.35,
+        "hat": "officer",
+        "tunic": "#1e2638",
+        "legs": "#1e2638",
+        "belt": "#11141c",
+        "hair": "#4a3324",
+        "pose": "point",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "label": "2ND OFFICER LIGHTOLLER"
+     }
+    },
+    {
+     "text": "If the boat tips, everyone goes back into the sea. So for hours, you stand perfectly *still*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 81,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "capsized": true,
+        "w": 1500,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "count": 10,
+        "y0": 820,
+        "y1": 832,
+        "size": 0.75,
+        "x0": 380,
+        "x1": 1540,
+        "pose": "stand",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "In the water beside the boat, a man is holding on. His legs still in the sea. Another cook holds his *hand*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 83,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 560,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 590,
+        "count": 6,
+        "seed": 82,
+        "type": "debris"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "capsized": true,
+        "w": 1300,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "x": 1300,
+        "y": 860,
+        "scale": 1.2,
+        "belt": false,
+        "tunic": "#efe9dc",
+        "hair": "#3a2a20",
+        "breath": true,
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1200,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's the *baker*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 84,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 560,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "top": 590,
+        "count": 4,
+        "seed": 83,
+        "type": "debris"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 2.6,
+        "belt": false,
+        "tunic": "#efe9dc",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "breath": true,
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "The men on the boat pray out loud. Over and over. Hour after *hour*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 84,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "capsized": true,
+        "w": 1500,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "count": 10,
+        "y0": 820,
+        "y1": 832,
+        "size": 0.75,
+        "x0": 380,
+        "x1": 1540,
+        "pose": "kneel",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Some of them don't make it until *morning*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 85,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "NOT EVERYONE.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Then, around four AM, a light appears on the *horizon*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "color": "#2a3a4e",
+        "type": "sea"
+       },
+       {
+        "x": 1500,
+        "y": 650,
+        "scale": 0.18,
+        "night": true,
+        "lit": true,
+        "funnels": 1,
+        "masts": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 650,
+        "w": 2600,
+        "h": 600,
+        "color": "#2a3a4e",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1400,
+        600
+       ]
+      },
+      "label": "4:00 AM"
+     }
+    },
+    {
+     "text": "It's the Carpathia. She heard the radio calls, fifty-eight miles away, and raced through the *night*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 680,
+        "color": "#3a4e66",
+        "type": "sea"
+       },
+       {
+        "x": 380,
+        "y": 700,
+        "w": 420,
+        "h": 240,
+        "seed": 3,
+        "type": "iceberg"
+       },
+       {
+        "x": 1250,
+        "y": 700,
+        "scale": 0.6,
+        "lit": true,
+        "funnels": 1,
+        "funnelColor": "#c9502a",
+        "smoke": true,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 700,
+        "w": 2600,
+        "h": 600,
+        "color": "#3a4e66",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "RMS CARPATHIA"
+     }
+    },
+    {
+     "text": "Her captain, Arthur Rostron, was later given a Congressional Gold Medal for this *rescue*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "CAPT. ARTHUR ROSTRON",
+         {
+          "t": "CONGRESSIONAL GOLD MEDAL",
+          "red": true
+         }
+        ],
+        "size": 80,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Lightoller blows a whistle. Two lifeboats row over. And you are pulled into one of *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 88,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 1300,
+        "y": 820,
+        "capsized": true,
+        "w": 900,
+        "night": true,
+        "type": "lifeboat"
+       },
+       {
+        "x": 600,
+        "y": 860,
+        "people": 8,
+        "night": true,
+        "oars": true,
+        "num": "12",
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "By morning, the Carpathia has picked up about seven hundred survivors. More than fifteen hundred people did not *survive*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "SURVIVORS: ~700",
+         {
+          "t": "LOST: MORE THAN 1,500",
+          "red": true
+         }
+        ],
+        "size": 84,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You survived because you stayed out of the water until the very last *second*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 720,
+        "color": "#5a7a94",
+        "type": "sea"
+       },
+       {
+        "x": 1350,
+        "y": 740,
+        "scale": 0.55,
+        "funnels": 1,
+        "funnelColor": "#c9502a",
+        "lit": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 740,
+        "w": 2600,
+        "h": 600,
+        "color": "#5a7a94",
+        "opacity": 0.93,
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 960,
+        "w": 900,
+        "people": 9,
+        "oars": true,
+        "num": "12",
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "And here's the part that still sounds *impossible*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "color": "#3a4e66",
+        "type": "sea"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "The baker, Charles Joughin, said he was in that freezing water for about two *hours*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "CHARLES JOUGHIN",
+         {
+          "t": "~2 HOURS IN THE WATER",
+          "red": true
+         },
+         "(HIS OWN WORDS)"
+        ],
+        "size": 80,
+        "lh": 130,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Historians doubt it was really that long. But he lived. With badly swollen *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 620,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "night": false,
+        "davits": [
+         300
+        ],
+        "boats": [],
+        "wall": true,
+        "lit": false,
+        "rail": 700,
+        "type": "boat_deck"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#efe9dc",
+        "legs": "#d8d2c4",
+        "belt": "#c9c0ae",
+        "hair": "#3a2a20",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 820,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "ON BOARD THE CARPATHIA"
+     }
+    },
+    {
+     "text": "He died in Paterson, New Jersey, in nineteen fifty-six. At seventy-*eight*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#0e1218",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "CHARLES JOUGHIN",
+         "DIED 1956",
+         {
+          "t": "PATERSON, NEW JERSEY",
+          "red": true
+         }
+        ],
+        "size": 84,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "So tell me. When that first lifeboat left with thirty-seven empty seats, would you have gotten *in*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 90,
+        "count": 160,
+        "type": "stars"
+       },
+       {
+        "top": 640,
+        "color": "#162434",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.9,
+        "night": true,
+        "lit": true,
+        "tilt": 0,
+        "part": "whole",
+        "smoke": false,
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 600,
+        "color": "#162434",
+        "opacity": 0.93,
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 780,
+        "people": 7,
+        "ropes": true,
+        "num": "7",
+        "night": true,
+        "type": "lifeboat"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "WOULD YOU GET IN?",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 640,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "top": 720,
+        "color": "#5a7a94",
+        "type": "sea"
+       },
+       {
+        "x": 960,
+        "y": 740,
+        "scale": 0.5,
+        "funnels": 1,
+        "funnelColor": "#c9502a",
+        "smoke": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 800,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "liner"
+       },
+       {
+        "x0": -300,
+        "y0": 740,
+        "w": 2600,
+        "h": 600,
+        "color": "#5a7a94",
+        "opacity": 0.93,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

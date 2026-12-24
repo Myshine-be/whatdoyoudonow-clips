@@ -1,0 +1,24 @@
+# Story 006 — The Last Two Hours of the Titanic: fact check
+Could You Survive: the "you" character (a 19-year-old third-class passenger), the woman looking for her husband and the mother on the dock are fictional.
+Real people named: lookout Frederick Fleet, Thomas Andrews, chief baker Charles Joughin, Second Officer Charles Lightoller, Captain Arthur Rostron.
+Every date, time and number in the narration was checked (24/12/2026, WebSearch + page reads). Where sources differ, the narration uses the safe/rounded value.
+
+| Claim in the narration | Source |
+|---|---|
+| Left Southampton 10 April 1912 for New York (maiden voyage) | https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts |
+| Struck the iceberg 11:40 PM, 14 April 1912; gone 2:20 AM, 15 April — 2 hours 40 minutes | https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts · https://www.history.com/articles/how-long-titanic-took-to-sink-hours |
+| Length overall 882.75 ft ("nearly nine hundred feet") | https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts |
+| About 2,200 people on board; about 1,500 died ("more than fifteen hundred"); about 700 survived / picked up by Carpathia | https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts · https://www.history.com/articles/titanic-final-hours-passengers-lifeboats · https://www.yahoo.com/news/photos-show-700-titanics-2-165543724.html |
+| 20 lifeboats with room for 1,178 people | https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts · https://www.history.com/articles/how-long-titanic-took-to-sink-hours |
+| Sea "shone like glass", making icebergs hard to spot; five ice warnings by 7:30 PM; Fleet saw "something blacker than sea", rang the bell three times, phoned the bridge: "Iceberg, right ahead"; "for more than 30 seconds, they held their breath"; ice chunks fell on the well deck | https://www.nationalgeographic.com/history/history-magazine/article/despite-the-warning-iceberg-right-ahead-the-titanic-was-doomed |
+| Steerage passengers played soccer with the ice on deck | https://www.foliosociety.com/uk/blog/titanic-a-night-to-remember (Walter Lord, A Night to Remember) |
+| Thomas Andrews told Captain Smith he did not expect her to stay afloat more than two hours | https://encyclopedia-titanica.org/titanic-biography/thomas-andrews.html |
+| Lifeboat 7, first boat lowered on the starboard side, about 12:40 AM, capacity 65, only 28 aboard; passengers reluctant (felt safer on the ship, frightened of the 70 ft drop) | https://timmaltin.com/2019/04/17/titanic-passengers-reluctant-lifeboats/ · https://encyclopedia-titanica.org/titanic-lifeboat-7 · https://www.encyclopedia-titanica.org/lifeboats-launch-times-list-and-trim-1.html |
+| Rockets fired from 12:45 AM; the band played cheerful tunes almost to the end; last boat lowered 2:05 AM; ship broke in half ~2:15 and was under by 2:20 | https://www.history.com/articles/titanic-final-hours-passengers-lifeboats · https://www.history.com/articles/how-long-titanic-took-to-sink-hours |
+| Titanic sent up about eight rockets, the Californian saw eight; her wireless operator had turned in at 11:30 PM; British inquiry: "she might have saved many if not all of the lives that were lost" | https://www.titanicinquiry.org/BOTInq/BOTReport/botRepCalifornian.php |
+| Water 28°F (about -2°C); most deaths from hypothermia | https://www.history.com/articles/how-long-titanic-took-to-sink-hours · https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts |
+| Charles Joughin, chief baker: sent his 13 bakers to the boats with four loaves each; threw about fifty deck chairs overboard; had a drink; rode the stern down; said he was in the water about two hours and hardly felt the cold (historians doubt the full time); reached upturned Collapsible B, a cook (Isaac Maynard) held his hand while his legs were in the water; swollen feet; died 9 Dec 1956 in Paterson, New Jersey, aged 78 | https://en.wikipedia.org/wiki/Charles_Joughin · https://encyclopedia-titanica.org/titanic-biography/charles-john-joughin.html |
+| Collapsible B landed upside down; about 30 men on it; Lightoller told them how to balance; they recited the Lord's Prayer; some died of exposure; Lightoller's whistle brought boats 4 and 12 (~4:30 AM) | https://www.wikiwand.com/en/articles/Titanic_Collapsible_Boat_B |
+| Carpathia ~58 miles away, arrived around 4 AM (first boat 4:10 AM); Captain Arthur Rostron received a Congressional Gold Medal; docked New York 18 April | https://www.yahoo.com/news/photos-show-700-titanics-2-165543724.html · https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts |
+| "37 empty seats" in lifeboat 7 = 65 − 28 | arithmetic from the row above |
+Not used (could not confirm cleanly): exact number of passengers per class, "no moon", lights coming back on, the stern "settling back" before rising.
