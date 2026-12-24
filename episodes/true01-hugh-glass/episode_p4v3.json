@@ -1,0 +1,5516 @@
+{
+ "episode": 1,
+ "title": "Hugh Glass",
+ "days": "1823",
+ "series": {
+  "name": "TRUE STORY",
+  "label": "HUGH GLASS · 1823",
+  "file": "True_Story_01_Hugh_Glass",
+  "end": "A NEW TRUE STORY IS COMING",
+  "end2": "SUBSCRIBE SO YOU DON'T MISS IT",
+  "badge": "TRUE STORY"
+ },
+ "youtube": {
+  "title": "Mauled by a Grizzly, Left for Dead, He Crawled Back | True Story: Hugh Glass (1823)",
+  "description": "In 1823, fur trapper Hugh Glass walks ahead of his group to hunt, and runs into a mother grizzly with her cubs. The men paid to stay with him until he dies take his rifle and leave. What he does next became a frontier legend.\n\nWould you have forgiven the men who left you? Tell me in the comments 👇\n\nTRUE STORIES on WhatDoYouDoNow: every episode a different real story from the past, told in the second person. You are the one it happens to.\n\nA new true story is coming. Subscribe so you don't miss it.\n\nBased on a true story. Some scenes are dramatised. Most of what we know about Hugh Glass comes from accounts written down years later.\n\n#truestory #history #animatedstory",
+  "tags": [
+   "hugh glass",
+   "hugh glass true story",
+   "the revenant true story",
+   "grizzly bear attack",
+   "true survival story",
+   "mountain man",
+   "frontier history",
+   "animated history",
+   "true story",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 0,
+   "t": 0.6,
+   "text": "LEFT FOR DEAD"
+  }
+ },
+ "summary": "TRUE STORY #1. August 1823: trapper Hugh Glass is mauled by a mother grizzly while hunting ahead of Andrew Henry's group. Two paid men (John Fitzgerald and a young man most accounts name Jim Bridger) leave him for dead and take his rifle. He crawls/limps to Fort Kiowa (October), finds Henry's men at the Bighorn/Yellowstone post and forgives Bridger, then finds Fitzgerald in the Army at Fort Atkinson and gets his rifle back (accounts). Killed on the Yellowstone in the winter of 1833. Story became The Revenant.",
+ "parts": [
+  {
+   "tt_hook": "A GRIZZLY ATTACK.",
+   "tt2": {
+    "hook": "A GRIZZLY ATTACK.",
+    "beats": [
+     {
+      "from": 0,
+      "text": "A mother grizzly rises up in front of you. And you're standing next to her *cubs*."
+     },
+     {
+      "from": 1,
+      "text": "Eighteen twenty-three. A real man named Hugh Glass. And this really *happened*."
+     },
+     7,
+     9,
+     12,
+     14,
+     15,
+     17,
+     19,
+     22
+    ],
+    "tag": "BASED ON A TRUE STORY"
+   },
+   "beats": [
+    {
+     "text": "A grizzly bear rises up in front of you. Taller than a *man*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0,
+         0,
+         -3.2
+        ],
+        "face": 0,
+        "act": "rear"
+       }
+      ],
+      "cam": {
+       "shot": "low",
+       "on": "bear",
+       "angle": -15,
+       "move": "push",
+       "dist": 5.0,
+       "h": -1.0
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "It's August, eighteen twenty-three. You are Hugh Glass. A fur trapper on the American *frontier*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 20,
+        "act": "carry_rifle"
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "glass",
+       "angle": 25,
+       "move": "push",
+       "dist": 2.5
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "This is a true story, as it was told by the men who were there, and written down years *later*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 60,
+        "act": "walk",
+        "to": [
+         2.5,
+         0,
+         1.4
+        ],
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "glass",
+       "angle": 70,
+       "move": "static",
+       "dist": 11,
+       "h": 2.5
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "Months ago, you joined a fur company. Boats full of men, heading up the Missouri *River*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         17,
+         0,
+         -2
+        ],
+        "face": 0,
+        "act": "sit",
+        "look": {
+         "coat": "#6e5a3e"
+        }
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r2",
+        "at": [
+         17.2,
+         0,
+         2.5
+        ],
+        "face": 0,
+        "act": "sit",
+        "look": {
+         "coat": "#5a4a3a"
+        }
+       },
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         17,
+         0,
+         6.5
+        ],
+        "face": 0,
+        "act": "sit"
+       }
+      ],
+      "cam": {
+       "from": [
+        17.5,
+        4.2,
+        17
+       ],
+       "look": [
+        17,
+        0.4,
+        1
+       ],
+       "fov": 44,
+       "to": [
+        17.4,
+        3.8,
+        15
+       ]
+      },
+      "props": [
+       {
+        "type": "canoe",
+        "at": [
+         17,
+         0,
+         -2
+        ],
+        "solid": false
+       },
+       {
+        "type": "canoe",
+        "at": [
+         17.2,
+         0,
+         2.5
+        ],
+        "solid": false
+       },
+       {
+        "type": "canoe",
+        "at": [
+         17,
+         0,
+         6.5
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "In June, Arikara warriors attacked your party on that river. Men *died*. And you were *wounded*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         9,
+         0,
+         0
+        ],
+        "face": 90,
+        "act": "crouch",
+        "holds": "rifle"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         8,
+         0,
+         2.2
+        ],
+        "face": 90,
+        "act": "aim",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        4.2,
+        1.9,
+        6.6
+       ],
+       "look": [
+        8.6,
+        1.0,
+        0.8
+       ],
+       "fov": 46,
+       "shake": 2,
+       "to": [
+        4.6,
+        1.8,
+        6.0
+       ]
+      },
+      "props": [
+       {
+        "type": "canoe",
+        "at": [
+         16.5,
+         0,
+         1
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "Now you're crossing dry, open country with a small group of men, led by Andrew *Henry*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 30,
+        "act": "walk",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        },
+        "to": [
+         1.5,
+         0,
+         2.6
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w0",
+        "at": [
+         -1.6,
+         0,
+         -1.6
+        ],
+        "face": 30,
+        "act": "walk",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         -0.1,
+         0,
+         1.0
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w1",
+        "at": [
+         -2.9000000000000004,
+         0,
+         -3.6
+        ],
+        "face": 30,
+        "act": "walk",
+        "look": {
+         "coat": "#5a4a3a"
+        },
+        "to": [
+         -1.4000000000000001,
+         0,
+         -1.0
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w2",
+        "at": [
+         -4.2,
+         0,
+         -5.6
+        ],
+        "face": 30,
+        "act": "walk",
+        "look": {
+         "coat": "#7a6448"
+        },
+        "to": [
+         -2.7,
+         0,
+         -3.0
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w3",
+        "at": [
+         -5.5,
+         0,
+         -7.6
+        ],
+        "face": 30,
+        "act": "walk",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         -4.0,
+         0,
+         -5.0
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "henry",
+       "angle": 110,
+       "move": "orbit",
+       "dist": 10,
+       "h": 2.2
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "Every day, somebody has to go ahead and find *food*. You're one of the best shots in the *group*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "aim",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 40,
+       "move": "push",
+       "dist": 3.8
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "So you walk ahead. *Alone*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         4
+        ],
+        "face": 180,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         -2
+        ],
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "glass",
+       "angle": 165,
+       "move": "static",
+       "dist": 9,
+       "h": 2.5
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Thick brush. Wild berries. A small river somewhere close. It's *quiet*. Too quiet.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         8,
+         0,
+         0
+        ],
+        "face": 90,
+        "act": "look",
+        "turn": 0.5,
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "over_shoulder",
+       "on": "glass",
+       "angle": 25,
+       "move": "push",
+       "at": [
+        16,
+        1,
+        0
+       ],
+       "dist": 2.6,
+       "h": 0.7
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         10,
+         0,
+         1.6
+        ],
+        "s": 0.5,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         10.4,
+         0,
+         -1.4
+        ],
+        "s": 0.6,
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "Then the bushes in front of you *move*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [],
+      "cam": {
+       "from": [
+        0,
+        1.2,
+        4
+       ],
+       "look": [
+        0,
+        1,
+        -3
+       ],
+       "fov": 44,
+       "shake": 1,
+       "to": [
+        0,
+        1.1,
+        2.8
+       ]
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -0.9,
+         0,
+         -3
+        ],
+        "s": 0.7,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         0.9,
+         0,
+         -3.2
+        ],
+        "s": 0.6,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         0,
+         0,
+         -4
+        ],
+        "s": 0.8,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "A cub. Small. Curious. And right behind it, its *mother*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "grizzly",
+        "id": "cub",
+        "at": [
+         0.5,
+         0,
+         -1.5
+        ],
+        "face": 0,
+        "act": "sniff",
+        "scale": 0.42
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         -0.6,
+         0,
+         -4.4
+        ],
+        "face": 10,
+        "act": "walk",
+        "to": [
+         -0.4,
+         0,
+         -3.4
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "low",
+       "on": "cub",
+       "angle": 10,
+       "move": "push",
+       "dist": 3.2,
+       "h": -0.2
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -2.4,
+         0,
+         -4.6
+        ],
+        "s": 0.7,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         2.2,
+         0,
+         -5
+        ],
+        "s": 0.7,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "You're standing between a mother grizzly and her *cubs*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "idle",
+        "holds": "rifle"
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0,
+         0,
+         -4.4
+        ],
+        "face": 0,
+        "act": "roar"
+       },
+       {
+        "kind": "grizzly",
+        "id": "c1",
+        "at": [
+         -1.2,
+         0,
+         2.6
+        ],
+        "face": 180,
+        "act": "idle",
+        "scale": 0.42
+       },
+       {
+        "kind": "grizzly",
+        "id": "c2",
+        "at": [
+         1.1,
+         0,
+         2.2
+        ],
+        "face": 170,
+        "act": "sniff",
+        "scale": 0.42
+       }
+      ],
+      "cam": {
+       "from": [
+        0.6,
+        1.7,
+        6.8
+       ],
+       "look": [
+        0,
+        1.0,
+        -2.6
+       ],
+       "fov": 46,
+       "to": [
+        0.5,
+        1.6,
+        6.2
+       ]
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "She doesn't wait. She *charges*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0,
+         0,
+         -7
+        ],
+        "face": 0,
+        "act": "run",
+        "to": [
+         0,
+         0,
+         -2.4
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "bear",
+       "angle": 0,
+       "move": "pull",
+       "dist": 4.6,
+       "h": -0.3,
+       "shake": 2
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "You raise your rifle. There's no time to *run*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "aim",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "glass",
+       "angle": 15,
+       "move": "push",
+       "dist": 2.4,
+       "shake": 1
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "She hits you like a falling *tree*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "fall",
+        "to": [
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0.3,
+         0,
+         -2.6
+        ],
+        "face": 0,
+        "act": "swipe"
+       }
+      ],
+      "cam": {
+       "from": [
+        5.5,
+        1.4,
+        0.5
+       ],
+       "look": [
+        0.2,
+        1.5,
+        -1.2
+       ],
+       "fov": 48,
+       "shake": 3
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Her claws tear into you. Again. And again. And *again*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0.6,
+         0,
+         -1.6
+        ],
+        "face": 10,
+        "act": "swipe"
+       }
+      ],
+      "cam": {
+       "shot": "high",
+       "on": "bear",
+       "angle": 40,
+       "move": "push",
+       "dist": 5,
+       "shake": 2
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       },
+       {
+        "type": "blood",
+        "at": [
+         -0.4,
+         0.02,
+         -1.2
+        ]
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "You scream. And far behind you, the other men hear it *too*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "look",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        },
+        "turn": 0.4
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         1.6,
+         0,
+         0.8
+        ],
+        "face": 200,
+        "act": "run",
+        "look": {
+         "coat": "#5a4a3a"
+        },
+        "to": [
+         1.6,
+         0,
+         -3
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "henry",
+       "angle": 20,
+       "move": "push",
+       "dist": 2.6
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "When they find you, the bear is *dead*. And you look like you will be *next*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         1.3,
+         0,
+         0.4
+        ],
+        "face": -90,
+        "act": "crouch",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        }
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         -2.6,
+         0,
+         -2
+        ],
+        "face": 70,
+        "act": "lie"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         2.4,
+         0,
+         -1.6
+        ],
+        "face": -60,
+        "act": "idle",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "high",
+       "on": "glass",
+       "angle": 160,
+       "move": "push",
+       "dist": 5.2
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       },
+       {
+        "type": "blood",
+        "at": [
+         -0.4,
+         0.02,
+         -1.2
+        ]
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "The accounts say your scalp was torn, your throat cut open, your back and your leg ripped apart. You can barely *breathe*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.4,
+        2.4,
+        -0.8
+       ],
+       "look": [
+        0,
+        0.3,
+        -1.4
+       ],
+       "fov": 44,
+       "to": [
+        0.35,
+        2.2,
+        -0.9
+       ]
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       },
+       {
+        "type": "blood",
+        "at": [
+         -0.4,
+         0.02,
+         -1.2
+        ]
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "But your heart is still *beating*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.7,
+        1.9,
+        0.9
+       ],
+       "look": [
+        0,
+        0.3,
+        -1.0
+       ],
+       "fov": 44,
+       "to": [
+        0.6,
+        1.7,
+        0.6
+       ]
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       },
+       {
+        "type": "blood",
+        "at": [
+         -0.4,
+         0.02,
+         -1.2
+        ]
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "The men look at each other. Nobody says it out loud. But everybody thinks it.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "idle",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        }
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         1.6,
+         0,
+         1.2
+        ],
+        "face": -120,
+        "act": "idle",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "holds": "rifle"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r2",
+        "at": [
+         -1.6,
+         0,
+         1.2
+        ],
+        "face": 120,
+        "act": "idle",
+        "look": {
+         "coat": "#5a4a3a"
+        }
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "henry",
+       "angle": 0,
+       "move": "push",
+       "dist": 4.6,
+       "h": 0.5
+      },
+      "props": [],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "Out here, a man who can't walk slows everybody down. And slow men get *killed*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "dusk",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 60,
+        "act": "look",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        },
+        "turn": -0.4
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "henry",
+       "angle": 30,
+       "move": "push",
+       "dist": 2.4
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "So now, somebody has to decide what to do with *you*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         1.5,
+         0,
+         0.2
+        ],
+        "face": -90,
+        "act": "idle",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        }
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         2.6,
+         0,
+         -1.4
+        ],
+        "face": -60,
+        "act": "idle",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        -2.6,
+        3.2,
+        3.6
+       ],
+       "look": [
+        0.8,
+        0.5,
+        -0.6
+       ],
+       "fov": 46,
+       "to": [
+        -2.2,
+        3.0,
+        3.2
+       ]
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         -1.8,
+         0,
+         -0.8
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    }
+   ]
+  },
+  {
+   "tt_hook": "LEFT FOR DEAD.",
+   "tt2": {
+    "hook": "LEFT FOR DEAD.",
+    "beats": [
+     {
+      "from": 10,
+      "text": "You wake up. The fire is cold. And the men paid to stay with you are *gone*."
+     },
+     {
+      "from": 0,
+      "text": "Eighteen twenty-three. A real man named Hugh Glass. Mauled by a grizzly. Left for *dead*."
+     },
+     3,
+     4,
+     7,
+     12,
+     13,
+     19,
+     20
+    ],
+    "tag": "BASED ON A TRUE STORY"
+   },
+   "beats": [
+    {
+     "text": "Two men are being paid to sit next to you. And wait for you to *die*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "moonlit",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 90,
+        "act": "lie"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         2.2,
+         0,
+         1.6
+        ],
+        "face": -120,
+        "act": "sit"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "bridger",
+        "at": [
+         2.6,
+         0,
+         -1.2
+        ],
+        "face": -60,
+        "act": "sit",
+        "look": {
+         "beard": null,
+         "coat": "#5a5a46"
+        }
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": [
+        1.4,
+        1,
+        0
+       ],
+       "angle": 200,
+       "move": "orbit",
+       "dist": 7,
+       "h": 2.5
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         1.4,
+         0,
+         0
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "yt": false
+    },
+    {
+     "text": "Hugh Glass. Eighteen twenty-three. A grizzly nearly killed you. And for days, the men carry you on a stretcher made of *branches*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0.7,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r1",
+        "at": [
+         -0.6,
+         0,
+         1.0
+        ],
+        "face": 180,
+        "act": "walk",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         -0.6,
+         0,
+         3.4
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "r2",
+        "at": [
+         0.6,
+         0,
+         -2.4
+        ],
+        "face": 180,
+        "act": "walk",
+        "look": {
+         "coat": "#5a4a3a"
+        },
+        "to": [
+         0.6,
+         0,
+         0
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "glass",
+       "angle": 70,
+       "move": "static",
+       "dist": 8,
+       "h": 2
+      },
+      "props": [
+       {
+        "type": "log",
+        "at": [
+         0,
+         0.45,
+         -0.8
+        ],
+        "l": 3.4,
+        "face": 0,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "It's slow. And every slow hour out here is *dangerous*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 120,
+        "act": "look",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        },
+        "turn": 0.5
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "henry",
+       "angle": 20,
+       "move": "push",
+       "dist": 2.4
+      },
+      "props": [],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "So Andrew Henry makes a choice. Two men will stay behind with you. And they'll be *paid* for it.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "point",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        }
+       },
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         -1.4,
+         0,
+         2.6
+        ],
+        "face": 160,
+        "act": "idle"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "bridger",
+        "at": [
+         1.4,
+         0,
+         2.6
+        ],
+        "face": 200,
+        "act": "idle",
+        "look": {
+         "beard": null,
+         "coat": "#5a5a46"
+        }
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "henry",
+       "angle": 160,
+       "move": "push",
+       "dist": 5
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "Their job? Stay with you until you die. Bury you. Then catch *up*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 30,
+        "act": "idle",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "fitz",
+       "angle": 20,
+       "move": "push",
+       "dist": 2.6
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "One of them is a man named John *Fitzgerald*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": -30,
+        "act": "look",
+        "turn": 0.3
+       }
+      ],
+      "cam": {
+       "shot": "extreme",
+       "on": "fitz",
+       "angle": 10,
+       "move": "push",
+       "dist": 1.7
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "The other is a young man. Most accounts say his name was Jim *Bridger*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "bridger",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 20,
+        "act": "idle",
+        "look": {
+         "beard": null,
+         "coat": "#5a5a46"
+        }
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "bridger",
+       "angle": 0,
+       "move": "push",
+       "dist": 2.4
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "The rest of the group walks away. And you're left by a spring. With two men who are waiting for you to *die*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         1.6,
+         0,
+         -1.4
+        ],
+        "face": -50,
+        "act": "idle",
+        "holds": "rifle"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "bridger",
+        "at": [
+         -1.4,
+         0,
+         0.8
+        ],
+        "face": 120,
+        "act": "sit",
+        "look": {
+         "beard": null,
+         "coat": "#5a5a46"
+        }
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w0",
+        "at": [
+         -1.0,
+         0,
+         -8.0
+        ],
+        "face": 180,
+        "act": "walk",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         -1.0,
+         0,
+         -12.0
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w1",
+        "at": [
+         0.19999999999999996,
+         0,
+         -8.8
+        ],
+        "face": 180,
+        "act": "walk",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         0.19999999999999996,
+         0,
+         -12.8
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "w2",
+        "at": [
+         1.4,
+         0,
+         -9.6
+        ],
+        "face": 180,
+        "act": "walk",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         1.4,
+         0,
+         -13.6
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        3.6,
+        4.2,
+        5.6
+       ],
+       "look": [
+        0,
+        0.5,
+        -4
+       ],
+       "fov": 46,
+       "to": [
+        3.2,
+        3.8,
+        5.0
+       ]
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "One day passes. Then another. You don't *die*. You just keep breathing.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "moonlit",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.6,
+        1.7,
+        1.2
+       ],
+       "look": [
+        0,
+        0.3,
+        -1.1
+       ],
+       "fov": 44,
+       "to": [
+        0.5,
+        1.6,
+        1.0
+       ]
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         1.6,
+         0,
+         -1
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "At night, the young one watches you breathe. The older one watches the *dark*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "moonlit",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         2.2,
+         0,
+         1.6
+        ],
+        "face": -120,
+        "act": "sit"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "bridger",
+        "at": [
+         -1.6,
+         0,
+         1.2
+        ],
+        "face": 100,
+        "act": "sit",
+        "look": {
+         "beard": null,
+         "coat": "#5a5a46"
+        }
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "fitz",
+       "angle": 10,
+       "move": "push",
+       "dist": 3.6,
+       "h": 0.2
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         0.4,
+         0,
+         0.4
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "And then one morning, you open your eyes. And the fire is *cold*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunrise",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "shot": "high",
+       "on": "glass",
+       "angle": 150,
+       "move": "push",
+       "dist": 4.6
+      },
+      "props": [
+       {
+        "type": "log",
+        "at": [
+         1.5,
+         0.1,
+         -1
+        ],
+        "l": 1.2,
+        "face": 40,
+        "solid": false
+       },
+       {
+        "type": "log",
+        "at": [
+         1.5,
+         0.1,
+         -1
+        ],
+        "l": 1.2,
+        "face": -40,
+        "solid": false
+       },
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "You turn your head. *Nobody*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunrise",
+      "cast": [],
+      "cam": {
+       "from": [
+        0,
+        0.4,
+        -1.6
+       ],
+       "look": [
+        4,
+        0.8,
+        2
+       ],
+       "fov": 48,
+       "to": [
+        0,
+        0.4,
+        -1.6
+       ]
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Your rifle is gone. Your knife is *gone*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunrise",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.2,
+        2.2,
+        0.8
+       ],
+       "look": [
+        0,
+        0.3,
+        -0.9
+       ],
+       "fov": 44,
+       "to": [
+        1.0,
+        2.0,
+        0.6
+       ]
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "Your flint and steel, the only way to make a fire. Gone. They took *everything*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunrise",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         5
+        ],
+        "holds": "rifle"
+       },
+       {
+        "kind": "frontiersman",
+        "id": "bridger",
+        "at": [
+         1.2,
+         0,
+         -1.2
+        ],
+        "face": 0,
+        "act": "walk",
+        "look": {
+         "beard": null,
+         "coat": "#5a5a46"
+        },
+        "to": [
+         1.2,
+         0,
+         3.8
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "fitz",
+       "angle": 180,
+       "move": "static",
+       "dist": 8,
+       "h": 2
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Later, those two men will tell Andrew Henry that Hugh Glass is *dead*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "frontiersman",
+        "id": "henry",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "idle",
+        "look": {
+         "coat": "#4e4a5a",
+         "beard": "#7a7470"
+        }
+       },
+       {
+        "kind": "frontiersman",
+        "id": "fitz",
+        "at": [
+         0,
+         0,
+         -2.6
+        ],
+        "face": 0,
+        "act": "idle",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "henry",
+       "angle": 90,
+       "move": "static",
+       "dist": 7,
+       "h": 0.2
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         1.6,
+         0,
+         -1.4
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "But you're not dead. You're *angry*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.5,
+        2.0,
+        0.8
+       ],
+       "look": [
+        0,
+        0.35,
+        -1.3
+       ],
+       "fov": 42,
+       "to": [
+        0.4,
+        1.8,
+        0.5
+       ]
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "You try to stand. Your leg won't hold you. You fall hard, and the pain goes through your whole *body*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 30,
+        "act": "fall",
+        "to": [
+         0.3,
+         0,
+         0.6
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 40,
+       "move": "push",
+       "dist": 4,
+       "shake": 2
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "The nearest help is Fort Kiowa, a trading post on the Missouri River. And it is very, very *far* away.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         -0.6
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 130,
+       "move": "static",
+       "dist": 4.5,
+       "h": 1.0
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "You can't walk. You can't hunt. You can't make a *fire*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "shot": "top",
+       "on": "glass",
+       "angle": 25,
+       "move": "push",
+       "dist": 10
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         0.3,
+         0.02,
+         -0.6
+        ]
+       },
+       {
+        "type": "blood",
+        "at": [
+         -0.4,
+         0.02,
+         -1.2
+        ]
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "What do you do *now*?",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         -0.5
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 30,
+       "move": "push",
+       "dist": 3.4,
+       "h": 0.5
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "You *crawl*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         1.2
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 90,
+       "move": "push",
+       "dist": 4,
+       "h": 0.2
+      },
+      "props": [],
+      "v2": true
+     }
+    }
+   ]
+  },
+  {
+   "tt_hook": "HE CRAWLED.",
+   "tt2": {
+    "hook": "HE CRAWLED.",
+    "beats": [
+     {
+      "from": 0,
+      "text": "No rifle. No fire. A leg that won't hold you. So you *crawl*."
+     },
+     {
+      "from": 1,
+      "text": "Eighteen twenty-three. A real man named Hugh Glass. Mauled by a bear and left for *dead*."
+     },
+     4,
+     6,
+     7,
+     10,
+     14,
+     15,
+     16,
+     20
+    ],
+    "tag": "BASED ON A TRUE STORY"
+   },
+   "beats": [
+    {
+     "text": "You drag yourself through the grass. One arm. Then the *other*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         1.0
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 60,
+       "move": "push",
+       "dist": 3.6,
+       "h": 0.6
+      },
+      "props": [],
+      "v2": true
+     },
+     "yt": false
+    },
+    {
+     "text": "You are Hugh Glass. A grizzly tore you apart. Your own men left you to die. And you are not *done*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 60,
+        "act": "crawl",
+        "to": [
+         0.8,
+         0,
+         0.5
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "glass",
+       "angle": 120,
+       "move": "orbit",
+       "dist": 10,
+       "h": 3
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "You set your face toward the Missouri River. Toward Fort *Kiowa*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         -0.8
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 140,
+       "move": "pull",
+       "dist": 4.5,
+       "h": 1.0
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "Every move hurts. The wounds on your back are open to the *sky*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 90,
+        "act": "crawl",
+        "to": [
+         0.8,
+         0,
+         0
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "high",
+       "on": "glass",
+       "angle": 200,
+       "move": "push",
+       "dist": 4
+      },
+      "props": [
+       {
+        "type": "blood",
+        "at": [
+         -0.6,
+         0.02,
+         0
+        ]
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "You eat whatever you can reach. Wild berries. *Roots*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         -0.4
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 45,
+       "move": "push",
+       "dist": 3.4,
+       "h": 0.5
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         0.6,
+         0,
+         -1.6
+        ],
+        "s": 0.45,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -0.7,
+         0,
+         -1.9
+        ],
+        "s": 0.4,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "One story says you found a rattlesnake. And ate that *too*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie_face"
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 60,
+       "move": "push",
+       "dist": 3.4,
+       "h": 0.6
+      },
+      "props": [
+       {
+        "type": "rock",
+        "at": [
+         0.9,
+         0,
+         1.3
+        ],
+        "s": 0.6,
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "Days turn into weeks. And still, you *move*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 30,
+        "act": "crawl",
+        "to": [
+         0.5,
+         0,
+         0.9
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "extra_wide",
+       "on": "glass",
+       "angle": 160,
+       "move": "static",
+       "dist": 22,
+       "h": 7
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "At night, it's freezing. No fire. No blanket. Just you, and the *stars*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "moonlit",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "lie"
+       }
+      ],
+      "cam": {
+       "from": [
+        2.4,
+        0.8,
+        1.6
+       ],
+       "look": [
+        0,
+        0.5,
+        -1
+       ],
+       "fov": 48,
+       "to": [
+        2.0,
+        1.4,
+        1.2
+       ]
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "The story goes that one day, you found wolves around a dead *buffalo*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "wolf",
+        "id": "wolf0",
+        "at": [
+         -1.2,
+         0,
+         -1
+        ],
+        "face": 90,
+        "act": "sniff"
+       },
+       {
+        "kind": "wolf",
+        "id": "wolf1",
+        "at": [
+         1.3,
+         0,
+         -0.6
+        ],
+        "face": -100,
+        "act": "sniff"
+       },
+       {
+        "kind": "wolf",
+        "id": "wolf2",
+        "at": [
+         0,
+         0,
+         0.6
+        ],
+        "face": 180,
+        "act": "sniff"
+       }
+      ],
+      "cam": {
+       "from": [
+        0,
+        2.6,
+        5.5
+       ],
+       "look": [
+        0,
+        0.4,
+        -0.5
+       ],
+       "fov": 46,
+       "to": [
+        0,
+        2.4,
+        5.0
+       ]
+      },
+      "props": [
+       {
+        "type": "rock",
+        "at": [
+         0,
+         0,
+         -0.8
+        ],
+        "s": 1.0,
+        "color": "#5a4030",
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Some say you waited. Some say you chased them off. Either way, you *eat*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         -2.6,
+         0,
+         0
+        ],
+        "face": 90,
+        "act": "crawl",
+        "to": [
+         -1.6,
+         0,
+         0
+        ]
+       },
+       {
+        "kind": "wolf",
+        "id": "wolf0",
+        "at": [
+         1.5,
+         0,
+         1
+        ],
+        "face": 60,
+        "act": "run",
+        "to": [
+         7,
+         0,
+         5
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 120,
+       "move": "static",
+       "dist": 4.5,
+       "h": 1.0
+      },
+      "props": [
+       {
+        "type": "rock",
+        "at": [
+         0,
+         0,
+         -0.8
+        ],
+        "s": 1.0,
+        "color": "#5a4030",
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Slowly, your leg gets stronger. You crawl less. You limp *more*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "limp",
+        "to": [
+         0,
+         0,
+         2.2
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": -40,
+       "move": "push",
+       "dist": 4
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "You find a branch. You lean on it. And you keep *going*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         -3,
+         0,
+         0
+        ],
+        "face": 90,
+        "act": "limp",
+        "to": [
+         -0.5,
+         0,
+         0.5
+        ],
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "glass",
+       "angle": -70,
+       "move": "static",
+       "dist": 8,
+       "h": 1.5
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -4,
+         0,
+         -6
+        ],
+        "s": 1.2,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         5,
+         0,
+         -7
+        ],
+        "s": 1.0,
+        "solid": false
+       },
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         3
+        ],
+        "s": 0.9,
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "Rivers to cross. Hills to climb. The prairie never seems to *end*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "sunset",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "limp",
+        "to": [
+         0,
+         0,
+         -2
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "extra_wide",
+       "on": "glass",
+       "angle": 170,
+       "move": "rise",
+       "dist": 20,
+       "h": 4
+      },
+      "props": [],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "Some accounts say that for the last part of the trip, you floated down a river on a little *raft*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         18,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "sit"
+       }
+      ],
+      "cam": {
+       "from": [
+        12,
+        3,
+        6
+       ],
+       "look": [
+        18,
+        0.6,
+        -2
+       ],
+       "fov": 44,
+       "to": [
+        12,
+        2.6,
+        2
+       ]
+      },
+      "props": [
+       {
+        "type": "canoe",
+        "at": [
+         18,
+         0,
+         -0.3
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     },
+     "tt": false
+    },
+    {
+     "text": "And then, one day in October, you see smoke. *Walls*. A *gate*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         14
+        ],
+        "face": 180,
+        "act": "limp",
+        "to": [
+         0,
+         0,
+         10
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        1.3,
+        1.9,
+        19
+       ],
+       "look": [
+        0,
+        1.5,
+        -5
+       ],
+       "fov": 44
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "Fort *Kiowa*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "cast": [],
+      "cam": {
+       "from": [
+        0,
+        1.6,
+        22
+       ],
+       "look": [
+        0,
+        2.5,
+        -10
+       ],
+       "fov": 44,
+       "to": [
+        0,
+        2.2,
+        16
+       ]
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "People run out of the gate. They can't believe what they're *seeing*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         3
+        ],
+        "face": 180,
+        "act": "limp",
+        "to": [
+         0,
+         0,
+         1.6
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "f0",
+        "at": [
+         -1.2,
+         0,
+         -6
+        ],
+        "face": 0,
+        "act": "run",
+        "look": {
+         "coat": "#6e5a3e"
+        },
+        "to": [
+         -1.2,
+         0,
+         -1.4
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "f1",
+        "at": [
+         0.0,
+         0,
+         -6
+        ],
+        "face": 0,
+        "act": "run",
+        "look": {
+         "coat": "#5a4a3a"
+        },
+        "to": [
+         0.0,
+         0,
+         -1.4
+        ]
+       },
+       {
+        "kind": "frontiersman",
+        "id": "f2",
+        "at": [
+         1.2,
+         0,
+         -6
+        ],
+        "face": 0,
+        "act": "run",
+        "look": {
+         "coat": "#4e4a5a"
+        },
+        "to": [
+         1.2,
+         0,
+         -1.4
+        ]
+       }
+      ],
+      "cam": {
+       "shot": "wide",
+       "on": "f1",
+       "angle": 0,
+       "move": "static",
+       "dist": 8,
+       "h": 1.5
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "A man the bear should have killed. A man left behind to *die*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         2
+        ],
+        "face": 0,
+        "act": "idle"
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "glass",
+       "angle": 20,
+       "move": "push",
+       "dist": 2.6
+      },
+      "props": [],
+      "v2": true
+     }
+    },
+    {
+     "text": "They give you food. Rest. A warm place by the *fire*. For the first time in weeks, you are safe.",
+     "s3d": {
+      "set": "fort",
+      "time": "dusk",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         1.6,
+         0,
+         -15
+        ],
+        "face": -90,
+        "act": "sit"
+       }
+      ],
+      "cam": {
+       "shot": "medium",
+       "on": "glass",
+       "angle": 40,
+       "move": "push",
+       "dist": 3.6
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         3,
+         0,
+         -15
+        ],
+        "solid": false
+       },
+       {
+        "type": "tent",
+        "at": [
+         -2,
+         0,
+         -20
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "But you can't stop thinking about two men. And one *rifle*.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         1.6,
+         0,
+         -15
+        ],
+        "face": -90,
+        "act": "sit"
+       }
+      ],
+      "cam": {
+       "shot": "extreme",
+       "on": "glass",
+       "angle": 25,
+       "move": "push",
+       "dist": 1.8
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         3,
+         0,
+         -15
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    },
+    {
+     "text": "So you ask the only question that matters. Where did they *go*?",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "cast": [
+       {
+        "kind": "trapper",
+        "id": "glass",
+        "at": [
+         1.6,
+         0,
+         -15
+        ],
+        "face": -60,
+        "act": "idle"
+       }
+      ],
+      "cam": {
+       "shot": "close",
+       "on": "glass",
+       "angle": -10,
+       "move": "pull",
+       "dist": 2.4
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         3,
+         0,
+         -15
+        ],
+        "solid": false
+       }
+      ],
+      "v2": true
+     }
+    }
+   ]
+  },
+  {
+   "tt_hook": "HE CAME BACK.",
+   "tt2": {
+    "hook": "HE CAME BACK.",
+    "beats": [
+     {
+      "from": 4,
+      "text": "You walk in. And the men who left you for dead see a *ghost*."
+     },
+     {
+      "from": 1,
+      "text": "Eighteen twenty-three. A real man named Hugh Glass. And he came back for his *rifle*."
+     },
+     6,
+     8,
+     9,
+     11,
+     13,
+     21
+    ],
+    "tag": "BASED ON A TRUE STORY"
+   },
+   "beats": [
+    {
+     "text": "You survived the bear. You survived being left behind. Now you're coming back for your *rifle*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         -5.4
+        ],
+        "face": 0,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         0.1
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        0.75,
+        1.05,
+        2.9
+       ],
+       "look": [
+        0,
+        1.4,
+        -4
+       ],
+       "lookTo": [
+        0,
+        1.45,
+        0
+       ],
+       "fov": 40,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -3.6,
+         0,
+         -9
+        ],
+        "s": 1.3
+       },
+       {
+        "type": "pine",
+        "at": [
+         3.4,
+         0,
+         -11
+        ],
+        "s": 1.5
+       },
+       {
+        "type": "pine",
+        "at": [
+         2.3,
+         0,
+         -6.5
+        ],
+        "s": 0.55
+       }
+      ],
+      "sun": [
+       -30,
+       60,
+       50
+      ]
+     }
+    },
+    {
+     "text": "It's eighteen twenty-three. You're Hugh Glass, the man who was left for dead. And now, you go *looking*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 0,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         7
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        0.95,
+        2.05,
+        2.7
+       ],
+       "look": [
+        0,
+        1.88,
+        0
+       ],
+       "to": [
+        0.8,
+        2.05,
+        9.5
+       ],
+       "lookTo": [
+        0,
+        1.88,
+        7
+       ],
+       "fov": 36,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -3.4,
+         0,
+         -4
+        ],
+        "s": 1.2
+       },
+       {
+        "type": "pine",
+        "at": [
+         3.4,
+         0,
+         -6
+        ],
+        "s": 1.4
+       },
+       {
+        "type": "pine",
+        "at": [
+         -3.6,
+         0,
+         3
+        ],
+        "s": 1.1
+       }
+      ],
+      "sun": [
+       -60,
+       26,
+       60
+      ]
+     },
+     "yt": false
+    },
+    {
+     "text": "You head up the Missouri River again, as the winter *comes*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "look": {
+       "particles": "snow"
+      },
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         9.4,
+         0,
+         3.2
+        ],
+        "face": 180,
+        "act": "walk",
+        "to": [
+         9.4,
+         0,
+         -1.6
+        ]
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "r1",
+        "at": [
+         9.0,
+         0,
+         4.8
+        ],
+        "face": 180,
+        "act": "walk",
+        "z": {
+         "wool": true,
+         "shirt": "#a89a7c",
+         "legs": "#33291f",
+         "hair": "#3a2a1c",
+         "beard": "#4a3524",
+         "beardStyle": "full",
+         "hat": "fur",
+         "fur": "#4a3a2c",
+         "eyes": "#4a3a2a",
+         "width": 1.05
+        },
+        "to": [
+         9.0,
+         0,
+         0
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        4.0,
+        2.0,
+        -1.9
+       ],
+       "look": [
+        9.4,
+        1.25,
+        3.7
+       ],
+       "to": [
+        4.0,
+        2.0,
+        -6.0
+       ],
+       "lookTo": [
+        9.4,
+        1.25,
+        -0.9
+       ],
+       "fov": 50,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "canoe",
+        "at": [
+         11.7,
+         0.02,
+         0.4
+        ],
+        "face": 8,
+        "solid": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "At the turn of the year, you find Henry's men at a new post, where the Bighorn River meets the *Yellowstone*.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         8.6
+        ],
+        "face": 180,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         1.2
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        1.9,
+        2.6,
+        13.4
+       ],
+       "look": [
+        0.2,
+        1.9,
+        6
+       ],
+       "to": [
+        1.7,
+        2.4,
+        6.6
+       ],
+       "lookTo": [
+        0.2,
+        2.1,
+        -2
+       ],
+       "fov": 46,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "fill",
+        "at": [
+         2.6,
+         3.4,
+         9.5
+        ],
+        "to": [
+         2.6,
+         3.4,
+         3
+        ],
+        "color": "#b8caff",
+        "power": 16,
+        "range": 14
+       },
+       {
+        "type": "fill",
+        "at": [
+         0,
+         2.6,
+         -8
+        ],
+        "color": "#ff9a4a",
+        "power": 20,
+        "range": 16
+       }
+      ],
+      "snow": true
+     }
+    },
+    {
+     "text": "You walk in. And everything goes *quiet*.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "frontiersman_z",
+        "id": "henry",
+        "at": [
+         2.25,
+         0,
+         -16.7
+        ],
+        "face": 0,
+        "act": "idle",
+        "z": {
+         "wool": true,
+         "shirt": "#3d4b63",
+         "legs": "#3a332c",
+         "hair": "#6a625a",
+         "beard": "#7a7268",
+         "beardStyle": "full",
+         "hat": "brim",
+         "felt": "#3c3630",
+         "age": 0.7
+        },
+        "mood": "fear"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "r1",
+        "at": [
+         3.9,
+         0,
+         -16.8
+        ],
+        "face": -8,
+        "act": "idle",
+        "z": {
+         "wool": true,
+         "shirt": "#a89a7c",
+         "legs": "#33291f",
+         "hair": "#3a2a1c",
+         "beard": "#4a3524",
+         "beardStyle": "full",
+         "hat": "fur",
+         "fur": "#4a3a2c",
+         "eyes": "#4a3a2a",
+         "width": 1.05
+        },
+        "mood": "fear"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "bridger",
+        "at": [
+         4.75,
+         0,
+         -14.6
+        ],
+        "face": -100,
+        "act": "sit",
+        "z": {
+         "wool": true,
+         "shirt": "#6f7d55",
+         "legs": "#4a4030",
+         "hair": "#6b4a2c",
+         "beardStyle": "none",
+         "beard": "#6b4a2c",
+         "hairStyle": "messy",
+         "hat": "none",
+         "age": 0,
+         "eyes": "#4f7a9a",
+         "width": 0.96,
+         "skin": "#e2ae8c"
+        }
+       }
+      ],
+      "cam": {
+       "from": [
+        2.3,
+        2.0,
+        -7.2
+       ],
+       "look": [
+        3.15,
+        1.3,
+        -15.4
+       ],
+       "to": [
+        2.6,
+        1.95,
+        -9.6
+       ],
+       "fov": 42,
+       "on": "henry"
+      },
+      "props": [],
+      "snow": true
+     }
+    },
+    {
+     "text": "They're not looking at a man. They're looking at a *ghost*.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "frontiersman_z",
+        "id": "henry",
+        "at": [
+         2.3,
+         0,
+         -16.8
+        ],
+        "face": 2,
+        "act": "idle",
+        "z": {
+         "wool": true,
+         "shirt": "#3d4b63",
+         "legs": "#3a332c",
+         "hair": "#6a625a",
+         "beard": "#7a7268",
+         "beardStyle": "full",
+         "hat": "brim",
+         "felt": "#3c3630",
+         "age": 0.7
+        },
+        "mood": "fear"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "r1",
+        "at": [
+         3.75,
+         0,
+         -16.7
+        ],
+        "face": -3,
+        "act": "idle",
+        "z": {
+         "wool": true,
+         "shirt": "#a89a7c",
+         "legs": "#33291f",
+         "hair": "#3a2a1c",
+         "beard": "#4a3524",
+         "beardStyle": "full",
+         "hat": "fur",
+         "fur": "#4a3a2c",
+         "eyes": "#4a3a2a",
+         "width": 1.05
+        },
+        "mood": "fear"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "r2",
+        "at": [
+         3.05,
+         0,
+         -17.6
+        ],
+        "face": 0,
+        "act": "idle",
+        "mood": "fear"
+       }
+      ],
+      "cam": {
+       "from": [
+        3.0,
+        2.0,
+        -10.6
+       ],
+       "look": [
+        3.0,
+        1.65,
+        -17
+       ],
+       "to": [
+        3.0,
+        2.0,
+        -11.7
+       ],
+       "fov": 38,
+       "on": "henry"
+      },
+      "props": [],
+      "snow": true
+     }
+    },
+    {
+     "text": "And there he is. The young one. The one most accounts call Jim *Bridger*.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "frontiersman_z",
+        "id": "bridger",
+        "at": [
+         4.75,
+         0,
+         -14.6
+        ],
+        "face": -96,
+        "act": "sit",
+        "z": {
+         "wool": true,
+         "shirt": "#6f7d55",
+         "legs": "#4a4030",
+         "hair": "#6b4a2c",
+         "beardStyle": "none",
+         "beard": "#6b4a2c",
+         "hairStyle": "messy",
+         "hat": "none",
+         "age": 0,
+         "eyes": "#4f7a9a",
+         "width": 0.96,
+         "skin": "#e2ae8c"
+        },
+        "mood": "sad"
+       }
+      ],
+      "cam": {
+       "from": [
+        2.95,
+        1.66,
+        -13.4
+       ],
+       "look": [
+        4.68,
+        1.5,
+        -14.6
+       ],
+       "to": [
+        3.3,
+        1.62,
+        -13.6
+       ],
+       "fov": 33,
+       "on": "bridger"
+      },
+      "props": [
+       {
+        "type": "fill",
+        "at": [
+         3.3,
+         2.1,
+         -12.6
+        ],
+        "color": "#ffb878",
+        "power": 5,
+        "range": 7
+       }
+      ],
+      "snow": true
+     }
+    },
+    {
+     "text": "You've thought about this moment for *months*.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         2.7,
+         0,
+         -12.6
+        ],
+        "face": 172,
+        "act": "idle",
+        "mood": "calm"
+       }
+      ],
+      "cam": {
+       "from": [
+        2.3,
+        2.12,
+        -14.5
+       ],
+       "look": [
+        2.69,
+        2.08,
+        -12.6
+       ],
+       "to": [
+        2.42,
+        2.12,
+        -14.1
+       ],
+       "fov": 30,
+       "on": "glass"
+      },
+      "props": [],
+      "snow": true
+     },
+     "tt": false
+    },
+    {
+     "text": "But he's young. And according to the story, you *forgive* him.",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         1.75,
+         0,
+         -12.9
+        ],
+        "face": 86,
+        "act": "idle"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "bridger",
+        "at": [
+         3.05,
+         0,
+         -12.95
+        ],
+        "face": -86,
+        "act": "look_down",
+        "z": {
+         "wool": true,
+         "shirt": "#6f7d55",
+         "legs": "#4a4030",
+         "hair": "#6b4a2c",
+         "beardStyle": "none",
+         "beard": "#6b4a2c",
+         "hairStyle": "messy",
+         "hat": "none",
+         "age": 0,
+         "eyes": "#4f7a9a",
+         "width": 0.96,
+         "skin": "#e2ae8c"
+        },
+        "mood": "sad"
+       }
+      ],
+      "cam": {
+       "from": [
+        2.2,
+        1.9,
+        -7.6
+       ],
+       "look": [
+        2.42,
+        1.55,
+        -13
+       ],
+       "to": [
+        2.3,
+        1.9,
+        -8.2
+       ],
+       "fov": 40,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "fill",
+        "at": [
+         2.4,
+         2.3,
+         -10.3
+        ],
+        "color": "#ffb070",
+        "power": 9,
+        "range": 10
+       }
+      ],
+      "snow": true
+     }
+    },
+    {
+     "text": "Fitzgerald isn't there. They say he has joined the Army, at Fort Atkinson, far down the *river*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "frontiersman_z",
+        "id": "fitz",
+        "at": [
+         0,
+         0,
+         -12
+        ],
+        "face": 4,
+        "act": "carry_rifle",
+        "z": {
+         "uniform": true,
+         "shirt": "#26344f",
+         "legs": "#b4b1a6",
+         "hat": "shako",
+         "hairStyle": "messy",
+         "hair": "#3a2a1c",
+         "beard": "#3a2a1c",
+         "beardStyle": "stubble",
+         "age": 0.5,
+         "eyes": "#59604a",
+         "width": 1.03
+        },
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.35,
+        1.9,
+        -8.7
+       ],
+       "look": [
+        0,
+        1.6,
+        -12
+       ],
+       "to": [
+        1.0,
+        1.95,
+        -9.4
+       ],
+       "fov": 38,
+       "on": "fitz"
+      },
+      "props": [],
+      "nofire": true,
+      "sun": [
+       -34,
+       62,
+       46
+      ]
+     }
+    },
+    {
+     "text": "So you keep *going*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         -2.3
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        1.3,
+        1.5,
+        3.4
+       ],
+       "look": [
+        0,
+        1.4,
+        -1.5
+       ],
+       "to": [
+        1.1,
+        1.6,
+        2.2
+       ],
+       "lookTo": [
+        0,
+        1.5,
+        -4
+       ],
+       "fov": 46,
+       "on": "glass"
+      },
+      "props": []
+     }
+    },
+    {
+     "text": "The story goes that you find him there in eighteen twenty-four. Wearing a soldier's *coat*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0.03,
+         0,
+         -9.3
+        ],
+        "face": 172,
+        "act": "idle"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "fitz",
+        "at": [
+         0.5,
+         0,
+         -12.6
+        ],
+        "face": -14,
+        "act": "idle",
+        "z": {
+         "uniform": true,
+         "shirt": "#26344f",
+         "legs": "#b4b1a6",
+         "hat": "shako",
+         "hairStyle": "messy",
+         "hair": "#3a2a1c",
+         "beard": "#3a2a1c",
+         "beardStyle": "stubble",
+         "age": 0.5,
+         "eyes": "#59604a",
+         "width": 1.03
+        },
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.75,
+        2.1,
+        -6.9
+       ],
+       "look": [
+        0.0,
+        1.6,
+        -12
+       ],
+       "to": [
+        0.65,
+        2.05,
+        -7.5
+       ],
+       "fov": 38,
+       "on": "fitz"
+      },
+      "props": [],
+      "nofire": true,
+      "sun": [
+       -34,
+       62,
+       46
+      ]
+     }
+    },
+    {
+     "text": "But a soldier belongs to the Army now. And the Army protects its *own*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "frontiersman_z",
+        "id": "fitz",
+        "at": [
+         0,
+         0,
+         -12.4
+        ],
+        "face": 0,
+        "act": "idle",
+        "z": {
+         "uniform": true,
+         "shirt": "#26344f",
+         "legs": "#b4b1a6",
+         "hat": "shako",
+         "hairStyle": "messy",
+         "hair": "#3a2a1c",
+         "beard": "#3a2a1c",
+         "beardStyle": "stubble",
+         "age": 0.5,
+         "eyes": "#59604a",
+         "width": 1.03
+        },
+        "holds": "rifle"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "s1",
+        "at": [
+         -1.15,
+         0,
+         -13.3
+        ],
+        "face": 6,
+        "act": "carry_rifle",
+        "z": {
+         "uniform": true,
+         "shirt": "#26344f",
+         "legs": "#b4b1a6",
+         "hat": "shako",
+         "hairStyle": "messy",
+         "hair": "#8a5a30",
+         "beardStyle": "none",
+         "age": 0.1,
+         "eyes": "#5a7a8a"
+        },
+        "holds": "rifle"
+       },
+       {
+        "kind": "frontiersman_z",
+        "id": "s2",
+        "at": [
+         1.15,
+         0,
+         -13.3
+        ],
+        "face": -6,
+        "act": "carry_rifle",
+        "z": {
+         "uniform": true,
+         "shirt": "#26344f",
+         "legs": "#b4b1a6",
+         "hat": "shako",
+         "hairStyle": "messy",
+         "hair": "#241a12",
+         "beardStyle": "none",
+         "age": 0.35,
+         "nose": 1.1,
+         "skin": "#d6a07a"
+        },
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.25,
+        1.0,
+        -7.6
+       ],
+       "look": [
+        0,
+        1.5,
+        -12.6
+       ],
+       "to": [
+        0.2,
+        1.05,
+        -8.3
+       ],
+       "fov": 42,
+       "on": "fitz"
+      },
+      "props": [],
+      "nofire": true,
+      "sun": [
+       -34,
+       62,
+       46
+      ]
+     },
+     "tt": false
+    },
+    {
+     "text": "So you don't get your revenge. Accounts say you got something else back. Your *rifle*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         -12
+        ],
+        "face": 8,
+        "act": "carry_rifle",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.15,
+        2.1,
+        -9.4
+       ],
+       "look": [
+        0.02,
+        1.8,
+        -12
+       ],
+       "to": [
+        0.8,
+        2.05,
+        -10.1
+       ],
+       "fov": 38,
+       "on": "glass"
+      },
+      "props": [],
+      "nofire": true,
+      "sun": [
+       -34,
+       62,
+       46
+      ]
+     }
+    },
+    {
+     "text": "Your own rifle. The one they took from you while you were *dying*.",
+     "s3d": {
+      "set": "fort",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         -12
+        ],
+        "face": 0,
+        "act": "carry_rifle",
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        -1.3,
+        1.95,
+        -9.3
+       ],
+       "look": [
+        0,
+        1.66,
+        -11.9
+       ],
+       "to": [
+        1.2,
+        1.85,
+        -9.4
+       ],
+       "fov": 40,
+       "on": [
+        0,
+        1.6,
+        -11.8
+       ]
+      },
+      "props": [],
+      "nofire": true,
+      "sun": [
+       -34,
+       62,
+       46
+      ]
+     }
+    },
+    {
+     "text": "And then, you go back to the only life you know. Rivers. Mountains. *Furs*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         7.6,
+         0,
+         1.5
+        ],
+        "face": 180,
+        "act": "walk",
+        "to": [
+         7.6,
+         0,
+         -4.8
+        ],
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.2,
+        3.1,
+        9.5
+       ],
+       "look": [
+        9.5,
+        1.2,
+        -4
+       ],
+       "to": [
+        1.2,
+        3.6,
+        8.5
+       ],
+       "fov": 50,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         3.0,
+         0,
+         -9.5
+        ],
+        "s": 1.5
+       }
+      ]
+     }
+    },
+    {
+     "text": "About ten years later, in the winter of eighteen thirty-three, Hugh Glass was killed in an attack on the Yellowstone *River*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         8.2,
+         0,
+         -0.4
+        ],
+        "face": -20,
+        "act": "look",
+        "turn": 0.45,
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        5.2,
+        2.0,
+        5.6
+       ],
+       "look": [
+        8.5,
+        1.35,
+        -0.2
+       ],
+       "to": [
+        6.0,
+        1.95,
+        5.2
+       ],
+       "fov": 42,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         9.35,
+         0,
+         1.1
+        ],
+        "solid": false
+       }
+      ],
+      "snow": true
+     }
+    },
+    {
+     "text": "But his story didn't *die*.",
+     "s3d": {
+      "set": "prairie",
+      "time": "sunset",
+      "look": true,
+      "cast": [],
+      "cam": {
+       "from": [
+        0,
+        1.25,
+        4.6
+       ],
+       "look": [
+        0,
+        0.75,
+        0
+       ],
+       "to": [
+        0,
+        1.7,
+        5.4
+       ],
+       "lookTo": [
+        0,
+        2.4,
+        -6
+       ],
+       "fov": 46,
+       "on": [
+        0,
+        0.7,
+        0
+       ]
+      },
+      "props": [
+       {
+        "type": "campfire",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "solid": false
+       }
+      ],
+      "sun": [
+       -60,
+       26,
+       60
+      ]
+     }
+    },
+    {
+     "text": "Nearly two hundred years later, it became a Hollywood movie. *The Revenant*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "day",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "aim",
+        "pitch": 0.16,
+        "holds": "rifle"
+       },
+       {
+        "kind": "grizzly",
+        "id": "bear",
+        "at": [
+         0.25,
+         0,
+         -2.9
+        ],
+        "face": 0,
+        "act": "rear"
+       }
+      ],
+      "cam": {
+       "from": [
+        7.6,
+        1.7,
+        -0.6
+       ],
+       "look": [
+        0.1,
+        1.55,
+        -1.45
+       ],
+       "to": [
+        6.9,
+        1.65,
+        -0.8
+       ],
+       "fov": 46,
+       "on": "bear"
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -6,
+         0,
+         -5
+        ],
+        "s": 1.3
+       },
+       {
+        "type": "pine",
+        "at": [
+         -5.4,
+         0,
+         -9
+        ],
+        "s": 1.5
+       }
+      ],
+      "sun": [
+       60,
+       60,
+       30
+      ]
+     }
+    },
+    {
+     "text": "The man a grizzly couldn't kill. The man his own men left behind. And he crawled *back*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         -0.8
+        ],
+        "face": 0,
+        "act": "crawl",
+        "to": [
+         0,
+         0,
+         0.6
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        1.35,
+        0.8,
+        3.0
+       ],
+       "look": [
+        0,
+        0.42,
+        0.35
+       ],
+       "to": [
+        1.3,
+        0.75,
+        3.55
+       ],
+       "lookTo": [
+        -0.05,
+        0.42,
+        1.0
+       ],
+       "fov": 48
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -3.5,
+         0,
+         -7
+        ],
+        "s": 1.3
+       },
+       {
+        "type": "pine",
+        "at": [
+         3,
+         0,
+         -10
+        ],
+        "s": 1.5
+       },
+       {
+        "type": "rock",
+        "at": [
+         -2.2,
+         0,
+         -1.8
+        ],
+        "s": 0.8
+       }
+      ]
+     }
+    },
+    {
+     "text": "What would *you* have done?",
+     "s3d": {
+      "set": "fort",
+      "time": "moonlit",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         3.0,
+         0,
+         -16.9
+        ],
+        "face": 0,
+        "act": "idle"
+       }
+      ],
+      "cam": {
+       "from": [
+        3.35,
+        2.0,
+        -13.6
+       ],
+       "look": [
+        3.0,
+        1.85,
+        -16.9
+       ],
+       "to": [
+        3.2,
+        2.0,
+        -14.1
+       ],
+       "fov": 34,
+       "on": "glass"
+      },
+      "props": [],
+      "snow": true
+     }
+    },
+    {
+     "text": "This was a true story. Follow for the next *one*.",
+     "s3d": {
+      "set": "wilderness",
+      "time": "sunset",
+      "look": true,
+      "cast": [
+       {
+        "kind": "trapper_z",
+        "id": "glass",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 180,
+        "act": "walk",
+        "to": [
+         0,
+         0,
+         -5
+        ],
+        "holds": "rifle"
+       }
+      ],
+      "cam": {
+       "from": [
+        1.35,
+        1.9,
+        3.7
+       ],
+       "look": [
+        0,
+        1.45,
+        -1.5
+       ],
+       "to": [
+        1.35,
+        2.5,
+        3.2
+       ],
+       "lookTo": [
+        0,
+        1.5,
+        -6
+       ],
+       "fov": 44,
+       "on": "glass"
+      },
+      "props": [
+       {
+        "type": "pine",
+        "at": [
+         -3.4,
+         0,
+         -6
+        ],
+        "s": 1.3
+       },
+       {
+        "type": "pine",
+        "at": [
+         3.4,
+         0,
+         -9
+        ],
+        "s": 1.5
+       }
+      ]
+     }
+    }
+   ],
+   "end_card": "FOLLOW FOR\\NTHE NEXT TRUE STORY"
+  }
+ ],
+ "posts": {
+  "instagram": [
+   "A grizzly rises up in front of you 🐻\n\n1823. Hugh Glass walks ahead of his group to hunt. Then the bushes move.\n\nSend this to the friend who'd run first 👀\n\nWhat would you do? 👇\n\nPart 2 is on my page. Follow so you don't miss it.\n\n🎬 True Story #1 · Part 1\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory #animatedstory #whatwouldyoudo",
+   "They were paid to wait for him to die 🔥\n\nTwo men stay with the dying Hugh Glass. Then one morning, the fire is cold. And his rifle is gone.\n\nSend this to the friend who would never leave you behind 👀\n\nWould you have stayed? 👇\n\nPart 3 is on my page. Follow so you don't miss it.\n\n🎬 True Story #1 · Part 2\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory #animatedstory #whatwouldyoudo",
+   "No rifle. No fire. So he crawled 🌾\n\nMauled by a grizzly and left alone, Hugh Glass sets out for a fort on the Missouri River.\n\nSend this to the toughest person you know 👀\n\nHow long would you have lasted? 👇\n\nPart 4 is on my page. Follow so you don't miss it.\n\n🎬 True Story #1 · Part 3\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory #animatedstory #whatwouldyoudo",
+   "He came back for his rifle 🪶\n\nHugh Glass finds the men who left him for dead. What he does next is not what you expect.\n\nSend this to someone who loves true stories 👀\n\nWould you have forgiven them? 👇\n\nA new true story is coming. Follow so you don't miss it.\n\n🎬 True Story #1 · Part 4\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory #animatedstory #whatwouldyoudo"
+  ],
+  "facebook": [
+   "1823: a grizzly rises up in front of Hugh Glass 🐻 What would you do?\n\nFollow for part 2 👉\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory",
+   "Mauled by a grizzly, then left for dead by his own men 🔥 Would you have stayed?\n\nFollow for part 3 👉\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory",
+   "No rifle, no fire, a leg that won't hold him. So he crawled 🌾 Could you?\n\nFollow for part 4 👉\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory",
+   "He found the men who left him for dead 🪶 Would you forgive them?\n\nFollow for the next true story 👉\n\nBased on a true story. Some scenes are dramatised.\n\n#truestory #history #survivalstory"
+  ],
+  "tiktok": [
+   {
+    "text": "True survival story: a grizzly attack in 1823 🐻 What would you do? 👇 #truestory #history #survivalstory #storytime #hughglass",
+    "title": "True Story #1 – Hugh Glass · Part 1"
+   },
+   {
+    "text": "True story: left for dead after a grizzly attack 🔥 Would you have stayed? 👇 #truestory #history #survivalstory #storytime #hughglass",
+    "title": "True Story #1 – Hugh Glass · Part 2"
+   },
+   {
+    "text": "True survival story: he crawled after a grizzly attack 🌾 Could you? 👇 #truestory #history #survivalstory #storytime #hughglass",
+    "title": "True Story #1 – Hugh Glass · Part 3"
+   },
+   {
+    "text": "Hugh Glass true story: he came back for his rifle 🪶 Would you forgive them? 👇 #truestory #history #survivalstory #storytime #hughglass",
+    "title": "True Story #1 – Hugh Glass · Part 4"
+   }
+  ],
+  "facebook_title": [
+   "True Story #1 – Hugh Glass · Part 1",
+   "True Story #1 – Hugh Glass · Part 2",
+   "True Story #1 – Hugh Glass · Part 3",
+   "True Story #1 – Hugh Glass · Part 4"
+  ]
+ }
+}

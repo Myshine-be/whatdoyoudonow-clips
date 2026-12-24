@@ -64,7 +64,16 @@ def build(epjson, part, out, mode="short"):
     if not (os.path.exists(vid) and os.path.exists(vid + ".sig") and open(vid + ".sig").read() == sig):
         # the end-card hold continues the last beat's camera instead of restarting it
         last = rb[-2]; rb_r = rb[:-2] + [{"s3d": last["s3d"], "dur": last["dur"] + END}]
-        render3d.render_beats([{"s3d": b["s3d"], "dur": b["dur"]} for b in rb_r], vid, fps=FPS)
+        shots = os.environ.get("WDYDN_SHOTS")   # folder with 00.mp4, 01.mp4, ... from the Renderstudio (laptop GPU); without them: write job.json and stop
+        if shots:
+            files = [os.path.join(shots, f"{i:02d}.mp4") for i in range(len(rb_r))]
+            if not all(os.path.exists(f) for f in files):
+                os.makedirs(shots, exist_ok=True)
+                json.dump({"name": os.path.basename(out), "n": 1, "kind": "video", "fps": FPS, "w": 1080, "h": 1920, "state": "todo", "items": [{"s3d": b["s3d"], "dur": round(b["dur"], 4)} for b in rb_r]}, open(os.path.join(shots, "job.json"), "w"))
+                print(json.dumps({"job": os.path.join(shots, "job.json"), "seconds": round(total, 1), "shots": len(rb_r)})); return
+            ls = os.path.join(shots, "list.txt"); open(ls, "w").write("".join(f"file '{f}'\n" for f in files))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", ls, "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", vid], check=True)
+        else: render3d.render_beats([{"s3d": b["s3d"], "dur": b["dur"]} for b in rb_r], vid, fps=FPS)
         open(vid + ".sig", "w").write(sig)
 
     Y = "&H0042C8F5"

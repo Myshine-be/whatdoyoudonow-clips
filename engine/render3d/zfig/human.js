@@ -265,6 +265,8 @@ export function makeHuman(outfit = 'plate', opts = {}) {
   const M = Object.assign({}, materials());
   const tint = (k, c) => { if (c == null) return; M[k] = M[k].clone(); M[k].color = new THREE.Color(c); };
   tint('skin', opts.skin); tint('hair', opts.hair); tint('beard', opts.beard ?? opts.hair); tint('fur', opts.fur); tint('felt', opts.felt);
+  if (opts.uniform) { M.buckskin = M.cloth; M.leatherDark = M.cloth; }   // wool coat instead of buckskin
+  if (opts.wool) M.buckskin = M.cloth;   // blanket coat (capote) instead of buckskin
   tint('buckskin', opts.shirt); tint('leatherDark', opts.legs); tint('cloth', opts.cloth);
   if (opts.skin != null) { M.skinShade = M.skinShade.clone(); M.skinShade.color = new THREE.Color(opts.skin).multiplyScalar(0.78); }
   const knight = outfit === 'knight', frontier = outfit === 'frontier';
@@ -404,7 +406,7 @@ export function makeHuman(outfit = 'plate', opts = {}) {
     const upG = wrinkle(torsoShell(0.1, 0.565, 0.028, { segs: 96, rows: 48 }), 0.0018, 5, 26, 6, true); upG.translate(0, -0.2, 0); const upM = new THREE.Mesh(upG, M.buckskin); chest.add(upM); shirt.push(upM);
     // V-neck opening with criss-cross lacing
     const vn = new THREE.Mesh(new THREE.PlaneGeometry(0.034, 0.085), M.skinShade); vn.position.set(0, 0.29, torsoR(0.49) * TORSO_SZ + 0.0235); vn.rotation.x = -0.35; chest.add(vn);
-    for (let i = 0; i < 5; i++) for (const sx of [-1, 1]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.0028, 0.003), M.leather); l.position.set(0, 0.255 + i * 0.016, torsoR(0.455 + i * 0.016) * TORSO_SZ + 0.025); l.scale.x = 0.8; l.rotation.set(-0.35, 0, sx * 0.45); chest.add(l); }
+    for (let i = 0; i < 5; i++) for (const sx of [-1, 1]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.0028, 0.003), M.leather); l.position.set(0, 0.255 + i * 0.016, torsoR(0.455 + i * 0.016) * TORSO_SZ + 0.025); l.scale.x = 0.8; l.rotation.set(-0.35, 0, sx * 0.45); l.userData.deco = 1; chest.add(l); }
     // kerchief at the neck
     const ker = new THREE.Mesh(new THREE.TorusGeometry(0.062, 0.018, 8, 28), M.kerchief); ker.rotation.x = Math.PI / 2; ker.position.set(0, 0.372, 0.008); ker.scale.set(1.12, 1.0, 1.1); chest.add(ker);
     const knot = sph(0.016, M.kerchief, [0.02, 0.33, 0.065], [1.2, 0.9, 0.8]); chest.add(knot);
@@ -438,7 +440,7 @@ export function makeHuman(outfit = 'plate', opts = {}) {
       const x = -0.15 + i * 0.0143, y = 0.42 - Math.abs(x) * 0.25;
       const st = new THREE.Mesh(new THREE.BoxGeometry(0.007, 0.0025, 0.0025), M.stitch); st.position.set(x, y - 0.2, torsoR(y) * TORSO_SZ * (1 - (x / 0.2) ** 2 * 0.25) + 0.024); chest.add(st);
     }
-    const yoke = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.004, 4, 30, Math.PI * 0.9), M.leather); yoke.position.set(0, 0.24, 0.1); yoke.rotation.set(0.35, 0, Math.PI * 1.05); chest.add(yoke);
+    const yoke = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.004, 4, 30, Math.PI * 0.9), M.leather); yoke.position.set(0, 0.24, 0.1); yoke.rotation.set(0.35, 0, Math.PI * 1.05); yoke.userData.deco = 1; chest.add(yoke);
     for (const s of [1, -1]) {   // sleeve fringe + seam
       const k = s > 0 ? 'l' : 'r';
       for (let i = 0; i < 9; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.04, 0.008), fringeM); f.position.set(s * 0.058, -0.03 - i * 0.025, 0); f.rotation.z = s * 0.4; j[k + 'Sh'].add(f); }
@@ -453,9 +455,9 @@ export function makeHuman(outfit = 'plate', opts = {}) {
       [0xb83a2a, 0xe8e0cc, 0x22304a, 0xe8e0cc, 0xb83a2a].forEach((cHex, qi) => { const qm = M.bead.clone(); qm.color = new THREE.Color(cHex); const q = new THREE.Mesh(new THREE.CylinderGeometry(0.0735, 0.0735, 0.007, 32, 1, true), qm); q.position.y = -0.03 - qi * 0.007; j[k + 'Sh'].add(q); });
       for (let i = 0; i < 12; i++) { const st = new THREE.Mesh(new THREE.BoxGeometry(0.0025, 0.008, 0.0025), M.stitch); st.position.set(0, -0.05 - i * 0.016, -0.072); j[k + 'Sh'].add(st); }
       // knee patch with stitches
-      const patch = new THREE.Mesh(new THREE.SphereGeometry(0.074, 20, 10, -0.7, 1.4, 1.2, 0.75), M.leather); patch.position.y = 0.0; j[k + 'Kn'].add(patch);
+      const patch = new THREE.Mesh(new THREE.SphereGeometry(0.074, 20, 10, -0.7, 1.4, 1.2, 0.75), M.leather); patch.position.y = 0.0; patch.userData.deco = 1; j[k + 'Kn'].add(patch);
       tube(j[k + 'Hip'], 0.092, 0.078, 0.37, -0.19, M.leatherDark, 3); tube(j[k + 'Kn'], 0.073, 0.062, 0.37, -0.2, M.leatherDark, 4);
-      const gart = new THREE.Mesh(new THREE.TorusGeometry(0.062, 0.006, 6, 20), M.leather); gart.rotation.x = Math.PI / 2; gart.position.y = -0.05; j[k + 'Kn'].add(gart);
+      const gart = new THREE.Mesh(new THREE.TorusGeometry(0.062, 0.006, 6, 20), M.leather); gart.rotation.x = Math.PI / 2; gart.position.y = -0.05; gart.userData.deco = 1; j[k + 'Kn'].add(gart);
       for (let i = 0; i < 6; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.05, 0.008), fringeM); f.position.set(s * 0.075, -0.06 - i * 0.045, 0); j[k + 'Hip'].add(f); }   // legging fringe
       const moc = new THREE.Mesh(new THREE.CylinderGeometry(0.052, 0.05, 0.06, 20), M.leather); moc.position.y = 0.01; j[k + 'An'].add(moc);
     }
@@ -465,6 +467,25 @@ export function makeHuman(outfit = 'plate', opts = {}) {
     const hilt = new THREE.Mesh(new THREE.CylinderGeometry(0.009, 0.01, 0.06, 10), M.woodDark); hilt.position.set(-0.115, 0.005, 0.09); hilt.rotation.z = 0.2; spine.add(hilt);
     const strap = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.008, 6, 40, Math.PI * 0.75), M.leather); strap.position.set(0, 0.12, 0.0); strap.rotation.set(0, 0.0, -0.75); strap.scale.z = 0.62; chest.add(strap);
     const pouch = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.08, 0.03), M.leather); pouch.position.set(0.17, -0.06, 0.06); spine.add(pouch);
+    if (opts.wool) { for (const o of [...skirt.fringe, yoke]) o.visible = false; skirt.fringe.length = 0; root.traverse(o => { if (o.isMesh && (o.material === fringeM || (o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height === 0.007) || (o.material === M.stitch && o.parent === chest))) o.visible = false; }); }
+    if (opts.uniform) {   // US infantry coat, 1824: dark blue wool, stand collar, white-metal buttons, white cross belts, no fringe or trapper kit
+      for (const o of [hornG, bag, knot, ker, tail, vn, sheath, hilt, strap, hstrap, pouch, ...skirt.fringe]) o.visible = false; skirt.fringe.length = 0;
+      root.traverse(o => { if (o.isMesh && (o.userData.deco || o.material === fringeM || o.material === M.stitch || (o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height === 0.007))) o.visible = false; });
+      const white = M.linen.clone(); white.color = new THREE.Color('#e9e4d6'); const met = new THREE.MeshPhysicalMaterial({ color: '#e4e1d6', metalness: 0.25, roughness: 0.3, clearcoat: 0.8 }); met.userData.zfig = true;
+      const co = new THREE.Mesh(new THREE.CylinderGeometry(0.066, 0.074, 0.062, 40, 3, true, 0.12, Math.PI * 2 - 0.24), M.buckskin.clone()); co.material.side = THREE.DoubleSide; co.position.set(0, 0.383, 0.004); co.scale.z = 1.02; chest.add(co);
+      for (const y of [0.413, 0.355]) { const t = new THREE.Mesh(new THREE.TorusGeometry(y > .4 ? 0.0665 : 0.0745, 0.0028, 6, 40, Math.PI * 2 - 0.3), white); t.rotation.set(Math.PI / 2, 0, Math.PI / 2 + 0.15); t.position.set(0, y, 0.004); chest.add(t); }
+      const fr = y => torsoR(y) * TORSO_SZ + 0.0285;
+      for (let i = 0; i < 9; i++) { const y = 0.51 - i * 0.056, b = new THREE.Mesh(new THREE.SphereGeometry(0.0088, 14, 10), met); b.scale.setScalar(1.25); b.scale.z = 0.7; const up = y > 0.17; b.position.set(0, up ? y - 0.2 : y, fr(y) + 0.003); (up ? chest : spine).add(b); }
+      const pl = new THREE.Mesh(new THREE.BoxGeometry(0.004, 0.36, 0.004), M.stitch); pl.position.set(0.016, 0.14, fr(0.34) + 0.001); chest.add(pl); pl.visible = false;
+      for (const sx of [-1, 1]) { const pts = []; for (let i = 0; i <= 28; i++) { const a = i / 28, y = 0.555 - a * 0.555, x = sx * (0.115 - a * 0.25), R = torsoR(y) + 0.036, q = Math.min(0.97, Math.abs(x) / (R * TORSO_SX)); pts.push([x, y, Math.sqrt(1 - q * q) * R * TORSO_SZ + 0.003 + (sx > 0 ? 0.004 : 0)]); }
+        const w = 0.021, pos = [], ix = []; pts.forEach(([x, y, z], i) => { pos.push(x - w * 0.92, y - sx * w * 0.42 - 0.2, z, x + w * 0.92, y + sx * w * 0.42 - 0.2, z); if (i) { const b = i * 2; ix.push(b - 2, b, b - 1, b - 1, b, b + 1); } });
+        const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(pos.flatMap((v, i) => i % 3 === 2 ? [] : [v * 4]), 2)); g.setIndex(ix); g.computeVertexNormals(); const bm = white.clone(); bm.side = THREE.DoubleSide; chest.add(new THREE.Mesh(g, bm)); }
+      const pt = new THREE.Mesh(new THREE.SphereGeometry(0.024, 20, 12), met); pt.scale.set(0.8, 1.05, 0.25); pt.position.set(-0.006, 0.075, fr(0.275) + 0.014); chest.add(pt);
+      const cb = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.1, 0.05), M.leather); cb.position.set(-0.15, -0.09, -0.1); cb.rotation.y = 0.5; spine.add(cb);
+      for (const k of ['l', 'r']) { // straight wool trousers over the knee, black shoes
+        const kn2 = new THREE.Mesh(new THREE.SphereGeometry(0.0785, 28, 20), M.leatherDark); kn2.scale.set(1, 1.25, 1); j[k + 'Kn'].add(kn2); const t2 = new THREE.Mesh(wrinkle(new THREE.CylinderGeometry(0.079, 0.07, 0.42, 40, 30, true), 0.0035, 5, 30, 4), M.leatherDark); t2.position.y = -0.205; j[k + 'Kn'].add(t2);
+        const c = new THREE.Mesh(new THREE.CylinderGeometry(0.0645, 0.0635, 0.045, 32), M.buckskin); c.position.y = -0.19; j[k + 'El'].add(c); for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.005, 10, 8), met); b.position.set((k === 'l' ? 1 : -1) * 0.063, -0.175 - i * 0.014, 0); j[k + 'El'].add(b); } }
+    }
   }
   if (outfit === 'archer') {
     const g = torsoShell(-0.3, 0.5, (y) => 0.025 + Math.max(0, -y) * 0.15);

@@ -289,7 +289,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
     for (const m of ms) { if (!m || !m.isMeshStandardMaterial || m.transparent) continue;
       const hex = m.color.getHexString(), water = WATERC.includes(hex) && m.roughness <= .25, big = o.geometry?.parameters?.width >= 100;
       const who = onCast.has(m); m.color.getHSL(hsl); const skin = m.userData.zfig ? !!m.userData.skin : who && hsl.h > .02 && hsl.h < .11 && hsl.s > .2 && hsl.s < .75 && hsl.l > .3 && hsl.l < .85;
-      surfacePass(m, {water, fine: big ? 1.6 : who ? 9 : 5.5, amp: big ? .22 : .14, groundY, env: inside ? .25 : .5, rim: who && !m.userData.noRim ? (L.rim ?? .32) : 0, sss: skin ? .07 : 0}); } });
+      surfacePass(m, {water, fine: big ? 1.6 : who ? 9 : 5.5, amp: big ? .22 : .14, groundY, env: inside ? .25 : .5, rim: who && !m.userData.noRim ? (L.rim ?? (spec.snow ? .16 : .32)) : 0, sss: skin ? .07 : 0}); } });
   rimCol.value.set(T.sun[1] > .8 ? T.sun[0] : '#a8c0ff');
   // Rim Light: a back light opposite the camera so the cast separates from the background
   if (cam && L.rim !== 0) { const bl = new THREE.DirectionalLight(T.sun[1] > .8 ? T.sun[0] : '#b0c4ff', 1.4); const d = center.clone().sub(cam.position).setY(0).normalize();
@@ -297,13 +297,13 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   // Fur Shading: real strands on furry animals
   if (L.fur !== false) for (const o of Object.values(cast)) { const k = String(o.userData.c?.kind || ''); if (!o.userData.sculpt && /grizzly|bear|wolf/.test(k)) furOn(o, {density: 9000, max: 4200, len: [.035, .08], rad: .014, tip: k.includes('grizzly') ? '#c8a878' : '#d8d2c8', seed: 7}); }
   // Instanced Foliage
-  if (!inside && GRASSY[spec.set] && L.grass !== false) {
+  if (!inside && GRASSY[spec.set] && L.grass !== false && !spec.snow) {
     const g = time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk' ? ['#3a4a2a', '#6a7a44'] : spec.set === 'prairie' ? ['#7a7a3a', '#d0c47a'] : ['#4a6a2a', '#a8b45a'];
     grass(scene, center, {eye: cam && cam.position, bare: (spec.props || []).filter(p => ['campfire', 'rock', 'log'].includes(p.type)).map(p => [p.at[0], p.at[2], p.type === 'campfire' ? .95 : .4]).concat(L.bare || []), count: L.grassCount ? L.grassCount * 1.5 : 46000, radius: L.grassR || 13, h: [.18, .5], y: groundY, color: g[0], tip: g[1],
-      skip: spec.set === 'wilderness' ? (x => x > 10.8 && x < 25.2) : spec.set === 'fort' ? ((x, z) => x > 22.5 || (z < -4 && z > -36 && Math.abs(x) < 16)) : null});
+      skip: spec.set === 'wilderness' ? (x => x > 10.8 && x < 25.2) : spec.set === 'fort' ? ((x, z) => x > 22.5 || (z < -4 && z > -36 && Math.abs(x) < 16) || (z >= -4 && Math.abs(x) < 1.7 + .5 * Math.sin(z * 1.3))) : null});
   }
   // Particle System
-  const pk = L.particles ?? (spec.set === 'alps' || spec.set === 'polar' || time_ === 'polar' ? 'snow' : inside ? 'dust' : (time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk') ? (GRASSY[spec.set] ? 'fireflies' : null) : 'dust');
+  const pk = L.particles ?? (spec.snow || spec.set === 'alps' || spec.set === 'polar' || time_ === 'polar' ? 'snow' : inside ? 'dust' : (time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk') ? (GRASSY[spec.set] ? 'fireflies' : null) : 'dust');
   if (pk) particles(scene, center.clone().setY(groundY), pk);
   // Cloud Layers
   if (!inside && L.clouds !== false) clouds(scene, T, time_);
@@ -311,10 +311,11 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   const dl = spec.decals || L.decals; if (dl) decals(scene, dl, groundY);
   // Volumetric Light
   if (!inside && ['day', 'sunset', 'sunrise'].includes(time_) && L.rays !== false) godRays(scene, center, new THREE.Vector3(...T.sunPos), T.sun[0]);
-  const G = GRADE[time_] || GRADE.sunset;
-  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.bloom ?? G[1], sat: G[2], con: G[3], sh: G[4], hi: G[5], tint: G[6], vig: L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(center)}, noPost: L.post === false};
+  const G = GRADE[time_] || GRADE.sunset; focus = center.clone();
+  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.bloom ?? G[1], sat: G[2], con: G[3], sh: G[4], hi: G[5], tint: G[6], vig: L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
 }
 
+let focus = null; export const setFocus = v => { if (focus) focus.copy(v); };   // focus follows a walking subject
 // single hairs are far thinner than a shadow texel: the skin below them casts the shadow (much faster)
 export function lightHair(scene) { scene.traverse(o => { if (o.isMesh && o.material && o.material.userData && o.material.userData.noRim && o.geometry.index && o.geometry.attributes.color && o.geometry.index.count > 9000) o.castShadow = false; }); }
 export function lookRender(renderer, scene, cam, t) { time.value = t; if (S.noPost) { renderer.setRenderTarget(null); renderer.render(scene, cam); } else S.render(scene, cam, t, S.look); }
