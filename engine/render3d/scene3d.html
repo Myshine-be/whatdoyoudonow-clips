@@ -850,7 +850,7 @@ function setupCam(c) {
   c = Object.assign({shot: 'medium', on: 'hero', angle: 25, move: 'push'}, c || {});
   cam = new THREE.PerspectiveCamera(38, W / H, .05, 900);
   camFn = (t, dur) => {
-    const k = ease(t / Math.max(dur, .1));
+    const k = window.__look && c.lookTo ? Math.min(1, t / Math.max(dur, .1)) : ease(t / Math.max(dur, .1));   // tracking shot: same steady speed as the walker
     const tgt = targetOf(c.on), sh = SHOTS[c.shot] || SHOTS.medium;
     let dist = c.dist || sh[0], hy = (c.h ?? sh[1]), fov = c.fov || sh[2], ang = (c.angle || 0) * Math.PI / 180;
     const face = cast[c.on || 'hero'] ? cast[c.on || 'hero'].rotation.y : 0;
