@@ -275,7 +275,7 @@ const WATERC = ['3a6a8a', '5a8aa8', '2a4a6a'];
 
 export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}, cam = null) {
   const L = Object.assign({}, typeof spec.look === 'object' ? spec.look : {});
-  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway'].includes(spec.set);
+  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery'].includes(spec.set);
   // Soft Shadows: sharper map + softer edge, tight frustum around the action
   if (sun && sun.castShadow) { sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; Object.assign(sun.shadow.camera, {left: -14, right: 14, top: 14, bottom: -14}); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; }
   // PBR + image-based light from this shot's own sky
@@ -304,7 +304,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   }
   // Particle System
   const pk = L.particles ?? (spec.snow || spec.set === 'alps' || spec.set === 'polar' || time_ === 'polar' ? 'snow' : inside ? 'dust' : (time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk') ? (GRASSY[spec.set] ? 'fireflies' : null) : 'dust');
-  if (pk) particles(scene, center.clone().setY(groundY), pk);
+  if (pk && pk !== 'none') particles(scene, center.clone().setY(groundY), pk);
   // Cloud Layers
   if (!inside && L.clouds !== false) clouds(scene, T, time_);
   // Footprints / decals (spec.decals or look.decals)

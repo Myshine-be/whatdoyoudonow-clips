@@ -67,6 +67,9 @@ def build(epjson, part, out, mode="short"):
         shots = os.environ.get("WDYDN_SHOTS")   # folder with 00.mp4, 01.mp4, ... from the Renderstudio (laptop GPU); without them: write job.json and stop
         if shots:
             files = [os.path.join(shots, f"{i:02d}.mp4") for i in range(len(rb_r))]
+            import glob
+            reels = sorted(glob.glob(os.path.join(shots, "reel_*.mp4")))
+            if reels: files = reels
             if not all(os.path.exists(f) for f in files):
                 os.makedirs(shots, exist_ok=True)
                 json.dump({"name": os.path.basename(out), "n": 1, "kind": "video", "fps": FPS, "w": 1080, "h": 1920, "state": "todo", "items": [{"s3d": b["s3d"], "dur": round(b["dur"], 4)} for b in rb_r]}, open(os.path.join(shots, "job.json"), "w"))

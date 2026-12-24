@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { materials } from './materials.js';
-import { sculptHead, sculptHand } from './sculpt.js';
+import { groom, sculptHead, sculptHand } from './sculpt.js';
 
 // ---------- torso profile (radius by height in spine space) ----------
 const KEYS = [
@@ -260,12 +260,23 @@ function fist(M, mat, side) {
 
 // ---------- full character ----------
 // outfit: 'vest' | 'chainmail' | 'plate' | 'knight' | 'archer'
+const furC = new Map();
+function furStripes(a, b) {
+  const key = a + b; if (furC.has(key)) return furC.get(key); const mk = (n, c0, c1) => { const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const g = c.getContext('2d'), w = 1024 / n; let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < n; i++) { g.fillStyle = i % 2 ? c1 : c0; g.fillRect(i * w, 0, w + 1, 512); }
+    for (let i = 0; i < 26000; i++) { const x = r() * 1024, y = r() * 512, l = 8 + r() * 16; g.strokeStyle = r() < .5 ? `rgba(20,10,4,${.1 + r() * .16})` : `rgba(255,236,205,${.05 + r() * .12})`; g.lineWidth = .7 + r(); g.beginPath(); g.moveTo(x, y); g.lineTo(x + (r() - .5) * 5, y + l); g.stroke(); }
+    if (n > 1) for (let i = 0; i < n; i++) for (let y = 0; y < 512; y += 15) { g.strokeStyle = 'rgba(38,22,10,.85)'; g.lineWidth = 2; g.beginPath(); g.moveTo(i * w - 5, y + 4); g.lineTo(i * w + 5, y); g.stroke(); }   // sinew stitches between the strips
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; return new THREE.MeshStandardMaterial({ map: t, bumpMap: t, bumpScale: 3, roughness: 1 }); };
+  const o = { coat: mk(16, a, b), sleeve: mk(6, a, b), legs: mk(1, '#8a6f50', '#8a6f50') }; furC.set(key, o); return o;
+}
 export function makeHuman(outfit = 'plate', opts = {}) {
   // per-character colours: clone the shared materials that change
   const M = Object.assign({}, materials());
   const tint = (k, c) => { if (c == null) return; M[k] = M[k].clone(); M[k].color = new THREE.Color(c); };
   tint('skin', opts.skin); tint('hair', opts.hair); tint('beard', opts.beard ?? opts.hair); tint('fur', opts.fur); tint('felt', opts.felt);
   if (opts.uniform) { M.buckskin = M.cloth; M.leatherDark = M.cloth; }   // wool coat instead of buckskin
+  if (opts.hide) { const f = furStripes(opts.hide[0], opts.hide[1]); M.buckskin = f.coat; M.furSleeve = f.sleeve; M.leatherDark = f.legs; }   // Copper Age: coat of light and dark goat/sheep hide strips, fur side out
+  if (opts.modern) M.leatherDark = M.cloth;
   if (opts.wool) M.buckskin = M.cloth;   // blanket coat (capote) instead of buckskin
   tint('buckskin', opts.shirt); tint('leatherDark', opts.legs); tint('cloth', opts.cloth);
   if (opts.skin != null) { M.skinShade = M.skinShade.clone(); M.skinShade.color = new THREE.Color(opts.skin).multiplyScalar(0.78); }
@@ -468,6 +479,27 @@ export function makeHuman(outfit = 'plate', opts = {}) {
     const strap = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.008, 6, 40, Math.PI * 0.75), M.leather); strap.position.set(0, 0.12, 0.0); strap.rotation.set(0, 0.0, -0.75); strap.scale.z = 0.62; chest.add(strap);
     const pouch = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.08, 0.03), M.leather); pouch.position.set(0.17, -0.06, 0.06); spine.add(pouch);
     if (opts.wool) { for (const o of [...skirt.fringe, yoke]) o.visible = false; skirt.fringe.length = 0; root.traverse(o => { if (o.isMesh && (o.material === fringeM || (o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height === 0.007) || (o.material === M.stitch && o.parent === chest))) o.visible = false; }); }
+    if (opts.hide || opts.modern) {   // no trapper kit
+      for (const o of [hornG, bag, knot, ker, tail, vn, hstrap, yoke, buckle, ...(opts.modern ? [sheath, hilt, strap, pouch] : []), ...skirt.fringe]) o.visible = false; skirt.fringe.length = 0;
+      root.traverse(o => { if (o.isMesh && (o.userData.deco || o.material === fringeM || o.material === M.stitch || (o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height === 0.007))) o.visible = false; });
+    }
+    if (opts.modern) for (const k of ['l', 'r']) { const kn2 = new THREE.Mesh(new THREE.SphereGeometry(0.0785, 28, 20), M.leatherDark); kn2.scale.set(1, 1.25, 1); j[k + 'Kn'].add(kn2); const t2 = new THREE.Mesh(wrinkle(new THREE.CylinderGeometry(0.079, 0.072, 0.42, 40, 30, true), 0.0045, 5, 30, 4), M.leatherDark); t2.position.y = -0.205; j[k + 'Kn'].add(t2); }
+    if (opts.modern) {   // hiker, 1991: zipped jacket with collar, backpack with straps
+      const co = new THREE.Mesh(new THREE.CylinderGeometry(0.068, 0.08, 0.06, 40, 3, true, 0.2, Math.PI * 2 - 0.4), M.buckskin.clone()); co.material.side = THREE.DoubleSide; co.position.set(0, 0.378, 0.004); chest.add(co);
+      const zip = new THREE.MeshStandardMaterial({ color: '#c8c8c4', metalness: .6, roughness: .4 }); for (let i = 0; i < 34; i++) { const y = 0.53 - i * 0.021, up = y > 0.17, b = new THREE.Mesh(new THREE.BoxGeometry(0.007, 0.012, 0.004), zip); b.position.set(0, up ? y - 0.2 : y, torsoR(y) * TORSO_SZ + 0.0295 + Math.max(0, -y) * 0.13); (up ? chest : spine).add(b); }
+      const pm = new THREE.MeshStandardMaterial({ color: opts.pack || '#2f4a6a', roughness: .9 }), pk = new THREE.Mesh(wrinkle(new THREE.CapsuleGeometry(0.13, 0.22, 8, 24), 0.004, 3, 24, 5), pm); pk.scale.set(1.05, 1, 0.62); pk.position.set(0, 0.1, -0.2); chest.add(pk); const lid = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.16, 6, 18), pm); lid.rotation.z = Math.PI / 2; lid.position.set(0, 0.31, -0.19); chest.add(lid);
+      for (const sx of [-1, 1]) { const c = new THREE.CatmullRomCurve3([[.09, .3, -.13], [.1, .385, -.02], [.1, .33, .1], [.105, .18, .15], [.14, .02, .08], [.13, -.02, -.1]].map(p => new THREE.Vector3(p[0] * sx, p[1], p[2]))); const t = new THREE.Mesh(new THREE.TubeGeometry(c, 40, 0.014, 6), pm); chest.add(t); }
+    }
+    if (opts.hide) {   // Ötzi's kit: real fur on the coat, grass-stuffed shoes, belt pouch, flint dagger, quiver of deer hide with unfinished shafts
+      const lc = new THREE.Color(opts.hide[0]), dc = new THREE.Color(opts.hide[1]), at = n => (x, y, z, C) => { C.copy(Math.floor((Math.atan2(x, z) / (Math.PI * 2) + 1) * n) % 2 ? dc : lc); }, hm = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .85 }); Object.assign(hm.userData, { noRim: true, hair: true, zfig: true });
+      const fur = (par, src, n, num, len, pos) => { const g = groom(src, { n: num, len, rad: .0012, seed: num % 97, col: '#ffffff', lift: .3, dir: (x, y, z, d) => { d[0] = 0; d[1] = -1; d[2] = 0; }, colAt: at(n) }); const m = new THREE.Mesh(g, hm); if (pos) m.position.copy(pos); par.add(m); };
+      fur(chest, upM.geometry, 16, 14000, [.014, .026]); fur(spine, skirt.mesh.geometry, 16, 13000, [.016, .03]);
+      for (const k of ['l', 'r']) for (const seg of ['Sh', 'El']) for (const o of [...j[k + seg].children]) if (o.isMesh && o.material === M.buckskin && o.geometry.type === 'CylinderGeometry' && o.visible) { o.material = M.furSleeve; if (o.geometry.parameters.openEnded) fur(j[k + seg], o.geometry, 6, 3000, [.012, .022], o.position); }
+      const gr = new THREE.MeshStandardMaterial({ color: '#b59a5c', roughness: 1 }); for (const k of ['l', 'r']) { for (let i = 0; i < 46; i++) { const a = i * 2.4, b = new THREE.Mesh(new THREE.CylinderGeometry(.0012, .0016, .05 + (i % 5) * .008, 4), gr); b.position.set(Math.sin(a) * .054, .045, Math.cos(a) * .054); b.rotation.set(Math.cos(a) * .5, 0, -Math.sin(a) * .5); j[k + 'An'].add(b); }
+        for (let i = 0; i < 4; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(.0535, .003, 5, 24), M.stitch); t.rotation.x = Math.PI / 2 + (i % 2 ? .25 : -.25); t.position.y = -.005 + i * .014; j[k + 'An'].add(t); } }
+      const q = new THREE.Group(); q.visible = !opts.noQuiver; q.position.set(-.03, .12, -.185); q.rotation.z = .42; chest.add(q); q.add(new THREE.Mesh(wrinkle(new THREE.CylinderGeometry(.052, .042, .5, 28, 12), .003, 2, 22, 5), M.leather)); for (let i = 0; i < 12; i++) { const s = new THREE.Mesh(new THREE.CylinderGeometry(.0042, .0042, .3, 6), M.woodDark); s.position.set(Math.sin(i * 2.4) * .032 * Math.sqrt(i / 12 + .1), .33 + (i % 4) * .015, Math.cos(i * 2.4) * .032 * Math.sqrt(i / 12 + .1)); q.add(s); if (i < 2) for (let f = 0; f < 3; f++) { const v = new THREE.Mesh(new THREE.BoxGeometry(.001, .07, .016), M.linen); v.position.copy(s.position); v.position.y += .11; v.rotation.y = f * 2.1; q.add(v); } }
+      const chin = new THREE.Mesh(new THREE.TorusGeometry(.098, .003, 6, 40, Math.PI), M.leather); chin.rotation.set(0, Math.PI / 2, 0); chin.rotation.z = Math.PI; chin.scale.set(.72, 1.18, 1); chin.position.set(0, .115, .018); chin.rotation.set(0, 0, Math.PI); H.head.add(chin);
+    }
     if (opts.uniform) {   // US infantry coat, 1824: dark blue wool, stand collar, white-metal buttons, white cross belts, no fringe or trapper kit
       for (const o of [hornG, bag, knot, ker, tail, vn, sheath, hilt, strap, hstrap, pouch, ...skirt.fringe]) o.visible = false; skirt.fringe.length = 0;
       root.traverse(o => { if (o.isMesh && (o.userData.deco || o.material === fringeM || o.material === M.stitch || (o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height === 0.007))) o.visible = false; });

@@ -90,6 +90,8 @@ const KINDS = {
   // TRUE STORIES — historical people. Options: hat (cap|fur|brim|helmet|hood|none), beard (hex), coat/limb colours, belt
   trapper:   {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', hat: 'fur', beard: '#6a4428', belt: '#3a2614', scale: 1},   // Hugh Glass (1823)
   trapper_z: {skin: '#e9c7a3', coat: '#a3794c', limb: '#4a3524', scale: 1, z: {outfit: 'frontier', skin: '#d9a07c', hair: '#4a2e1a', beard: '#5a3a22', beardStyle: 'full', hairStyle: 'messy', hat: 'fur', fur: '#5a3e26', shirt: '#b88a5a', legs: '#4a3524', age: .6, gaunt: .35, eyes: '#5f7686'}},   // Hugh Glass, detailed
+  iceman_z: {skin: '#8c5a3e', coat: '#8a6a48', limb: '#5e4632', scale: .93, z: {outfit: 'frontier', skin: '#94603f', hair: '#1e140d', beard: '#241810', beardStyle: 'full', hairStyle: 'messy', hat: 'fur', fur: '#3a271a', hide: ['#a98a60', '#4a3220'], age: .75, gaunt: .5, eyes: '#4a3020', nose: 1.08}},   // Ötzi: dark skin (DNA 2023), bearskin cap, striped goat-hide coat
+  hiker_z: {skin: '#e3bf98', coat: '#c0392b', limb: '#3a4a6a', scale: 1, z: {outfit: 'frontier', modern: true, wool: true, skin: '#e2ac8a', hair: '#6a5238', beardStyle: 'none', hairStyle: 'messy', hat: 'none', shirt: '#b8402f', legs: '#4a5568', age: .5, eyes: '#5a7a8a'}},   // hiker, 1991
   frontiersman_z: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', scale: 1, z: {outfit: 'frontier', skin: '#e0a883', hair: '#2e2016', beard: '#3a2a1a', beardStyle: 'stubble', hairStyle: 'long', hat: 'brim', felt: '#5a4734', shirt: '#7a6446', legs: '#3e3020', age: .3, eyes: '#5a4632', nose: .92}},
   frontiersman: {skin: '#e3bf98', coat: '#6e5a3e', limb: '#3e3020', hat: 'brim', beard: '#3a2a1a', belt: '#2a1c10', scale: 1},
   knight:    {skin: '#e8c9a8', coat: '#9aa0a8', limb: '#7a8088', hat: 'helmet', belt: '#5a3a22', scale: 1},
@@ -684,13 +686,16 @@ const PROPS = {
   canoe(p) { if (DET()) return NAT.dugout(p); const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CapsuleGeometry(.4, 3.4, 4, 8), M('#8a5a32')); c.rotation.x = Math.PI / 2; c.scale.set(1, 1, .5); c.position.y = .2; add(c, g); return g; },
   blood(p) { const g = new THREE.Group(); for (let i = 0; i < 6; i++) { const d = new THREE.Mesh(new THREE.CircleGeometry(.08 + (i % 3) * .05, 8), MB('#5a0a0a')); d.rotation.x = -Math.PI / 2; d.position.set((i * .37) % 1 - .5, .02, (i * .61) % 1.2 - .6); g.add(d); } return g; },
   // Ötzi (c. 3300 BC): bow (1.82 m yew stave, along y), arrow (along z, flint tip at +z), copper axe (haft along z), quiver, birch-bark box
-  bow(p) { const g = new THREE.Group(), pts = []; for (let i = 0; i <= 8; i++) { const y = -.91 + i * .2275; pts.push(V(0, y, -.06 * (1 - (y / .91) ** 2))); }
+  bow(p) { if (DET() && !p.string) return NAT.bowStave(); const g = new THREE.Group(), pts = []; for (let i = 0; i <= 8; i++) { const y = -.91 + i * .2275; pts.push(V(0, y, -.06 * (1 - (y / .91) ** 2))); }
     add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 16, .018, 5), M('#8a5a2e')), g); if (p.string) cyl(.003, .003, 1.8, M('#d8c8a0'), 0, 0, 0, 3, g); return g; },
-  arrow(p) { const g = new THREE.Group(); cyl(.008, .008, .85, M('#b89868'), 0, 0, 0, 4, g).rotation.x = Math.PI / 2; const tip = new THREE.Mesh(new THREE.ConeGeometry(.02, .07, 4), M('#4a4a50')); tip.rotation.x = Math.PI / 2; tip.position.z = .46; add(tip, g);
+  arrow(p) { if (DET()) return NAT.arrowZ(); const g = new THREE.Group(); cyl(.008, .008, .85, M('#b89868'), 0, 0, 0, 4, g).rotation.x = Math.PI / 2; const tip = new THREE.Mesh(new THREE.ConeGeometry(.02, .07, 4), M('#4a4a50')); tip.rotation.x = Math.PI / 2; tip.position.z = .46; add(tip, g);
     for (let i = 0; i < 3; i++) { const f = box(.002, .04, .12, M('#e8e0d0'), 0, 0, -.36, g); f.rotation.z = i * Math.PI / 1.5; f.position.set(Math.sin(i * 2.1) * .015, Math.cos(i * 2.1) * .015, -.36); } return g; },
-  copper_axe(p) { const g = new THREE.Group(); box(.04, .04, .6, M('#6a4a2a'), 0, 0, .3, g); const b = box(.03, .16, .1, M('#c87a3a', {metalness: .6, roughness: .35}), 0, -.06, .58, g); b.rotation.x = .2; box(.05, .05, .1, M('#3a2a1a'), 0, 0, .56, g); return g; },
+  ice(p) { return NAT.ice(p); },
+  pole(p) { return NAT.pole(p.l || 1, p.r0 || .03, p.r1 || .025, p.seed || 3, .004, p.color); },
+  xray(p) { return NAT.xray(p); },   // light box, 1.5 x 1.76 m, faces +z; mark = yellow ring around the arrowhead
+  copper_axe(p) { if (DET()) return NAT.copperAxe(p); const g = new THREE.Group(); box(.04, .04, .6, M('#6a4a2a'), 0, 0, .3, g); const b = box(.03, .16, .1, M('#c87a3a', {metalness: .6, roughness: .35}), 0, -.06, .58, g); b.rotation.x = .2; box(.05, .05, .1, M('#3a2a1a'), 0, 0, .56, g); return g; },
   quiver(p) { const g = new THREE.Group(); cyl(.07, .06, .8, M('#7a5a3a'), 0, .4, 0, 8, g); for (let i = 0; i < 4; i++) cyl(.008, .008, .35, M('#c8a878'), -.03 + i * .02, .9, 0, 4, g); return g; },
-  birch_box(p) { const g = new THREE.Group(); cyl(.09, .09, .2, M('#e8e2d4'), 0, .1, 0, 10, g); for (const y of [.05, .15]) cyl(.092, .092, .015, M('#3a3a34'), 0, y, 0, 10, g); return g; },
+  birch_box(p) { if (DET()) return NAT.birchBox(); const g = new THREE.Group(); cyl(.09, .09, .2, M('#e8e2d4'), 0, .1, 0, 10, g); for (const y of [.05, .15]) cyl(.092, .092, .015, M('#3a3a34'), 0, y, 0, 10, g); return g; },
   // Silent City finale: big fire (s = size; flames + light + smoke) — e.g. a burning barn/silo
   fire(p) { const g = new THREE.Group(), s = p.s || 2, fl = [];
     for (let i = 0; i < 9; i++) { const f = new THREE.Mesh(new THREE.ConeGeometry(s * (.45 - (i % 3) * .1), s * (1.6 - (i % 3) * .3), 6), MB(['#ff5a10', '#ff9a20', '#ffd050'][i % 3], {transparent: true, opacity: .85}));
@@ -827,6 +832,7 @@ const SETS = {
   // TRUE STORIES — high alpine pass (Ötzi, Tisenjoch ~3,210 m): open rocky/snowy area x,z∈[-10,10], meltwater pool at (6,0,-6),
   // rock hollow/gully at (-4,0,-4), ridges with snowy peaks on ±x (|x|>34), big mountains all around. No trees (above the tree line).
   alps() {
+    if (DET()) return NAT.alps(scene, {snow: spec.snow, dark: ['moonlit', 'night'].includes(spec.time), pool: spec.pool !== false});
     ground('#8a8680'); const r = seeded(spec.seed || 61), snow = M('#eef2f6'), rock = ['#7a7670', '#6a6660', '#8a847a'];
     for (let i = 0; i < 70; i++) { const s = new THREE.Mesh(new THREE.CircleGeometry(1.5 + r() * 4, 7), snow); s.rotation.x = -Math.PI / 2; s.position.set((r() - .5) * 80, .02 + i * .0005, (r() - .5) * 80); s.receiveShadow = true; if (Math.hypot(s.position.x - 6, s.position.z + 6) > 3) scene.add(s); }
     const pool = new THREE.Mesh(new THREE.CircleGeometry(2.2, 14), M('#5a8aa8', {roughness: .1, metalness: .2})); pool.rotation.x = -Math.PI / 2; pool.position.set(6, .05, -6); scene.add(pool);
@@ -840,6 +846,7 @@ const SETS = {
   hallway() { const wall = M('#c8c4b8'); box(3, .1, 30, M('#5a5a5a'), 0, -.05, 0); box(.2, 3, 30, wall, -1.5, 1.5, 0); box(.2, 3, 30, wall, 1.5, 1.5, 0); box(3, .1, 30, M('#e0ddd4'), 0, 3, 0);
     for (let z = -12; z <= 12; z += 6) { const l = new THREE.PointLight('#f0f4ff', spec.time === 'dark' ? 0 : 2.2, 7); l.position.set(0, 2.8, z); scene.add(l); box(.6, .04, .3, MB('#f0f4ff'), 0, 2.95, z, null, false); } },
   void() { ground('#1a1a22'); },
+  gallery() { NAT.gallery(scene, spec.nocase); },   // dark museum room, lit glass case (top of the plinth y = 1.03)
 };
 
 // ---------------- camera ----------------
@@ -1308,7 +1315,7 @@ window.setup = (s) => {
       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
-      if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
+      if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
       if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', c.beam ?? 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
     }
   }
@@ -1360,6 +1367,22 @@ async function video(it, fps, prog) {
   }
   await enc.flush(); enc.close(); mux.finalize(); return new Blob([target.buffer], {type: 'video/mp4'});
 }
+// one contact sheet of all shots (checking): a column per moment pair, 6 shots per row
+async function board(items, fracs, cols = 8) {
+  const w = 270, h = Math.round(w * H / W), n = items.length * fracs.length, c = document.createElement('canvas'); c.width = w * cols; c.height = h * Math.ceil(n / cols); const g = c.getContext('2d'); let k = 0; g.font = 'bold 26px sans-serif';
+  for (const [i, it] of items.entries()) { $('log').textContent = `shot ${i + 1} van ${items.length}`; $('pr').value = i / items.length; try { setup(it.s3d); for (const f of fracs) { renderAt(it.dur * f, it.dur); g.drawImage(renderer.domElement, k % cols * w, Math.floor(k / cols) * h, w, h); g.fillStyle = '#fd3'; g.fillText(it.id ?? i, k % cols * w + 8, Math.floor(k / cols) * h + 28); k++; await tick(); } } catch (e) { g.fillStyle = '#f00'; g.fillText((it.id ?? i) + ' ' + String(e.message).slice(0, 40), k % cols * w + 8, Math.floor(k / cols) * h + 60); k += fracs.length; } }
+  return new Promise(r => c.toBlob(r, 'image/jpeg', .85));
+}
+// all shots of a job in a few files of at most ~28 MB (fewer downloads than one file per shot)
+async function reel(j, id, db, assets, fps) {
+  const docs = (await db.collection('out').get()).docs.map(d => d.data()).filter(d => d.job === id).sort((a, b) => a.part - b.part); let i = docs.length ? docs.at(-1).to : 0, part = docs.length;
+  while (i < j.items.length) { const from = i, target = new Mp4Muxer.ArrayBufferTarget(), t0 = performance.now(); let err = null, bytes = 0, fr = 0;
+    const base = {width: W, height: H, bitrate: j.rate || 6e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'}, hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
+    const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'}), enc = new VideoEncoder({output: (c, m) => { bytes += c.byteLength; mux.addVideoChunk(c, m); }, error: e => { err = e; }}); enc.configure(hevc ? hv : {...base, codec: 'avc1.640033', bitrate: 9e6});
+    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 28e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); setup(it.s3d);
+      for (let k = 0; k < n; k++) { renderAt(k / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(fr * 1e6 / fps), duration: Math.round(1e6 / fps)}); enc.encode(f, {keyFrame: k % 60 === 0}); f.close(); fr++; while (enc.encodeQueueSize > 4) await tick(); if (err) throw err; if (k % 10 === 0) { $('pr').value = (i + k / n) / j.items.length; $('log').textContent = `beeld ${k} van ${n}`; } await tick(); } i++; }
+    await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; }
+}
 async function sheet(it, fracs) {
   setup(it.s3d); const w = 540, h = Math.round(w * H / W), c = document.createElement('canvas'); c.width = w * fracs.length; c.height = h; const g = c.getContext('2d');
   for (let i = 0; i < fracs.length; i++) { renderAt(it.dur * fracs[i], it.dur); g.drawImage(renderer.domElement, i * w, 0, w, h); await tick(); }
@@ -1377,6 +1400,10 @@ async function sheet(it, fracs) {
         const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo').sort((a, b) => a.data().n - b.data().n);
         for (const d of js) { const j = d.data(), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
           let ok = true;
+          if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;
+            try { if (j.kind === 'reel') await reel(j, d.id, db, assets, j.fps || 30); else { say('Proefbeelden maken: ' + (j.name || d.id)); const b = await board(j.items, j.fracs || [.1, .9], j.cols), up = await assets.upload(b); await db.doc('out/' + d.id).set({job: d.id, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); } await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)}); }
+            catch (e) { failed[d.id] = (failed[d.id] || 0) + 1; again = true; await db.doc('err/' + d.id).set({msg: String(e && e.stack || e).slice(0, 800)}); }
+            continue; }
           for (let i = 0; i < j.items.length; i++) { const key = d.id + '-' + i, ref = db.doc('out/' + key);
             if ((await ref.get()).exists) continue; if (failed[key] > 1) { ok = false; continue; }
             try { say(`Bezig met ${j.name || d.id}: shot ${i + 1} van ${j.items.length}`);

@@ -45,6 +45,22 @@ async function video(it, fps, prog) {
   }
   await enc.flush(); enc.close(); mux.finalize(); return new Blob([target.buffer], {type: 'video/mp4'});
 }
+// one contact sheet of all shots (checking): a column per moment pair, 6 shots per row
+async function board(items, fracs, cols = 8) {
+  const w = 270, h = Math.round(w * H / W), n = items.length * fracs.length, c = document.createElement('canvas'); c.width = w * cols; c.height = h * Math.ceil(n / cols); const g = c.getContext('2d'); let k = 0; g.font = 'bold 26px sans-serif';
+  for (const [i, it] of items.entries()) { $('log').textContent = `shot ${i + 1} van ${items.length}`; $('pr').value = i / items.length; try { setup(it.s3d); for (const f of fracs) { renderAt(it.dur * f, it.dur); g.drawImage(renderer.domElement, k % cols * w, Math.floor(k / cols) * h, w, h); g.fillStyle = '#fd3'; g.fillText(it.id ?? i, k % cols * w + 8, Math.floor(k / cols) * h + 28); k++; await tick(); } } catch (e) { g.fillStyle = '#f00'; g.fillText((it.id ?? i) + ' ' + String(e.message).slice(0, 40), k % cols * w + 8, Math.floor(k / cols) * h + 60); k += fracs.length; } }
+  return new Promise(r => c.toBlob(r, 'image/jpeg', .85));
+}
+// all shots of a job in a few files of at most ~28 MB (fewer downloads than one file per shot)
+async function reel(j, id, db, assets, fps) {
+  const docs = (await db.collection('out').get()).docs.map(d => d.data()).filter(d => d.job === id).sort((a, b) => a.part - b.part); let i = docs.length ? docs.at(-1).to : 0, part = docs.length;
+  while (i < j.items.length) { const from = i, target = new Mp4Muxer.ArrayBufferTarget(), t0 = performance.now(); let err = null, bytes = 0, fr = 0;
+    const base = {width: W, height: H, bitrate: j.rate || 6e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'}, hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
+    const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'}), enc = new VideoEncoder({output: (c, m) => { bytes += c.byteLength; mux.addVideoChunk(c, m); }, error: e => { err = e; }}); enc.configure(hevc ? hv : {...base, codec: 'avc1.640033', bitrate: 9e6});
+    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 28e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); setup(it.s3d);
+      for (let k = 0; k < n; k++) { renderAt(k / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(fr * 1e6 / fps), duration: Math.round(1e6 / fps)}); enc.encode(f, {keyFrame: k % 60 === 0}); f.close(); fr++; while (enc.encodeQueueSize > 4) await tick(); if (err) throw err; if (k % 10 === 0) { $('pr').value = (i + k / n) / j.items.length; $('log').textContent = `beeld ${k} van ${n}`; } await tick(); } i++; }
+    await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; }
+}
 async function sheet(it, fracs) {
   setup(it.s3d); const w = 540, h = Math.round(w * H / W), c = document.createElement('canvas'); c.width = w * fracs.length; c.height = h; const g = c.getContext('2d');
   for (let i = 0; i < fracs.length; i++) { renderAt(it.dur * fracs[i], it.dur); g.drawImage(renderer.domElement, i * w, 0, w, h); await tick(); }
@@ -62,6 +78,10 @@ async function sheet(it, fracs) {
         const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo').sort((a, b) => a.data().n - b.data().n);
         for (const d of js) { const j = d.data(), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
           let ok = true;
+          if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;
+            try { if (j.kind === 'reel') await reel(j, d.id, db, assets, j.fps || 30); else { say('Proefbeelden maken: ' + (j.name || d.id)); const b = await board(j.items, j.fracs || [.1, .9], j.cols), up = await assets.upload(b); await db.doc('out/' + d.id).set({job: d.id, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); } await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)}); }
+            catch (e) { failed[d.id] = (failed[d.id] || 0) + 1; again = true; await db.doc('err/' + d.id).set({msg: String(e && e.stack || e).slice(0, 800)}); }
+            continue; }
           for (let i = 0; i < j.items.length; i++) { const key = d.id + '-' + i, ref = db.doc('out/' + key);
             if ((await ref.get()).exists) continue; if (failed[key] > 1) { ok = false; continue; }
             try { say(`Bezig met ${j.name || d.id}: shot ${i + 1} van ${j.items.length}`);
