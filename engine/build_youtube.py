@@ -121,7 +121,7 @@ def main():
     if a.thumb_only:
         return
 
-    audio, rbeats, caps, t = [], [], [], 0.0
+    audio, rbeats, caps, keys, t = [], [], [], [], 0.0
     for pi, part in enumerate(epd["parts"]):
         beats = [(bi, b) for bi, b in enumerate(part["beats"]) if b.get("yt") is not False]
         for k, (bi, b) in enumerate(beats):
@@ -140,7 +140,7 @@ def main():
                 txt = " ".join(f"{{\\c&H0042C8F5&}}{be.ass_escape(words[j]['w'])}{{\\c&H00FFFFFF&}}" if j in ch["hl"] else be.ass_escape(words[j]["w"]) for j in ch["idx"])
                 caps.append({"s": t + words[ch["idx"][0]]["s"] - 0.05, "e": t + words[ch["idx"][-1]]["e"] + 0.12, "text": txt})
             scene = json.loads(json.dumps(b.get("scene") or {}))
-            audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d")}); t += dur
+            keys.append((pi, bi)); audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d")}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < 0.5:
             caps[i]["e"] = caps[i + 1]["s"]
@@ -159,12 +159,33 @@ def main():
     open(lst, "w").write(";".join(filt))
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", lst, "-map", "[out]", "-ac", "2", wav], check=True)
 
+    sfx = os.path.join(os.path.dirname(os.path.abspath(a.episode_json)), "sfx.json")   # ambience, effects, music (engine/sound.py)
+    if use3d and os.path.exists(sfx):
+        import sound
+        fx, bb, tt = json.load(open(sfx)), [], 0.0
+        for rb, (pi, bi) in zip(rbeats, keys): bb.append({"s3d": rb["s3d"], "dur": rb["dur"], "t0": tt, **fx.get(str(pi + 1), {}).get(str(bi), {}), **fx.get("yt", {}).get(f"{pi + 1}.{bi}", {})}); tt += rb["dur"]
+        sound.make_bed(bb, total, wav[:-4] + "_bed.wav"); sound.mix(wav, wav[:-4] + "_bed.wav", wav[:-4] + "_mix.wav", total); wav = wav[:-4] + "_mix.wav"
+
     panel = os.path.join(work, "yt_panel.mp4"); sigf = panel + ".sig"; sig = json.dumps(rbeats, sort_keys=True)
     print(f"YouTube Ep {ep}: {len(rbeats) - 1} beats, {total:.1f}s", flush=True)
-    if not (os.path.exists(panel) and os.path.exists(sigf) and open(sigf).read() == sig):
+    if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(panel) and os.path.exists(sigf) and open(sigf).read() == sig):
         if use3d:  # the end card continues the last beat; it is darkened below
             r3 = [{"s3d": b["s3d"], "dur": b["dur"]} for b in rbeats[:-1]]; r3[-1]["dur"] += END_CARD
-            render3d.render_beats(r3, panel, fps=be.FPS, size=(1920, 1080))
+            shots = os.environ.get("WDYDN_SHOTS")   # 00.mp4, 01.mp4, ... from the Renderstudio; without them: write job.json and stop (same as build_vertical3d.py)
+            if shots:
+                files = [os.path.join(shots, f"{i:02d}.mp4") for i in range(len(r3))]
+                if not all(os.path.exists(f) for f in files):
+                    os.makedirs(shots, exist_ok=True)
+                    json.dump({"name": pre + " lang", "n": 1, "kind": "reel", "fps": be.FPS, "w": 1920, "h": 1080, "state": "todo", "items": [{"s3d": b["s3d"], "dur": round(b["dur"], 4)} for b in r3]}, open(os.path.join(shots, "job.json"), "w"))
+                    print(json.dumps({"job": os.path.join(shots, "job.json"), "shots": len(r3), "seconds": round(total, 1)})); return
+                lst2 = os.path.join(work, "yt_shots.txt"); parts = []
+                for i, f in enumerate(files):   # one intermediate per shot: hevc (laptop) and h264 (cloud) may be mixed
+                    o = os.path.join(work, f"yt_{i:03d}.mp4"); parts.append(o)
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf", f"fps={be.FPS},setsar=1,format=yuv420p", "-frames:v", str(max(1, round(r3[i]["dur"] * be.FPS))), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", o], check=True)
+                open(lst2, "w").write("".join(f"file '{o}'\n" for o in parts))
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst2, "-c", "copy", panel], check=True)
+            else:
+                render3d.render_beats(r3, panel, fps=be.FPS, size=(1920, 1080))
         else:
             panel_render.render_beats([{k: v for k, v in b.items() if k != "s3d"} for b in rbeats], panel, fps=be.FPS, quality=85 if a.fast else 92, landscape=True)
         open(sigf, "w").write(sig)
