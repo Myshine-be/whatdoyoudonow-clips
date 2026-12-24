@@ -139,3 +139,12 @@ Still missing (next Scout run): South Georgia mountains + glacier crossing, Stro
 
 ## Exploded-view explainer beats
 See EXPLODE3D.md — separate page `render3d/explode3d.html`, render with `page="explode3d.html"`.
+
+## Detailed people (`_z` kinds, 24/12/2026)
+`trapper_z` (Hugh Glass: full beard, fur cap, buckskin with fringe) and `frontiersman_z` (long hair, stubble, brim hat).
+Real faces (nose, brows, lashes, catchlights, lids, folds, ears), strand hair/beard/fur, fabric/skin materials.
+Same acts as every person: our rig runs hidden and drives the figure (render3d/zfig, MIT, see zfig/README.md).
+New `_z` kind = a KINDS entry with a `z` block: {outfit:'frontier'|'vest'|'chainmail'|'plate'|'knight'|'archer',
+skin, hair, beard, beardStyle:'full'|'goatee'|'stubble'|'none', hairStyle:'quiff'|'messy'|'long'|'bald',
+hat:'fur'|'brim'|'none', shirt, legs, fur, felt, age:0..1, brow}. Cast option `"talk": true` moves the mouth.
+Use with `"look": true` (LOOK.md). Pending Mo's approval before the night run uses them by default.
