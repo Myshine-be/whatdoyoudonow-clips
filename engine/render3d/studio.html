@@ -1348,9 +1348,11 @@ const size = (w, h) => { if (w === W && h === H) return; W = w; H = h; renderer.
 const hex = async b => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await b.arrayBuffer()))].map(x => x.toString(16).padStart(2, '0')).join('');
 async function video(it, fps, prog) {
   setup(it.s3d); const target = new Mp4Muxer.ArrayBufferTarget(); let err = null;
-  const mux = new Mp4Muxer.Muxer({target, video: {codec: 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'});
+  const base = {width: W, height: H, bitrate: it.rate || 7e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'};   // HEVC when the card has it: half the size, same picture
+  const hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
+  const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'});
   const enc = new VideoEncoder({output: (c, m) => mux.addVideoChunk(c, m), error: e => { err = e; }});
-  enc.configure({codec: 'avc1.640033', width: W, height: H, bitrate: it.rate || 24e6, framerate: fps, latencyMode: 'quality'});
+  enc.configure(hevc ? hv : {...base, codec: 'avc1.640033', bitrate: it.rate || 10e6});
   const n = Math.max(1, Math.round(it.dur * fps));
   for (let i = 0; i < n; i++) {
     renderAt(i / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(i * 1e6 / fps), duration: Math.round(1e6 / fps)});
@@ -1364,6 +1366,7 @@ async function sheet(it, fracs) {
   return new Promise(r => c.toBlob(r, 'image/jpeg', .88));
 }
 (async () => {
+  if (matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 900) return say('Open deze pagina op je laptop. Een telefoon is te traag voor het renderen.');
   const db = await claude.use('db'), assets = await claude.use('assets');
   if (!db || !assets) return say('Geen verbinding. Open deze pagina terwijl je bent aangemeld bij Claude.');
   let busy = false, again = false; const failed = {};
