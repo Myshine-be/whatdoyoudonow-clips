@@ -78,3 +78,4 @@ Never wait for ChatGPT: if there is no result yet, the story goes on as prepared
 - ALLES wat beeld of video rendert loopt via zijn laptop (Renderstudio, jobs `reel` en `board`), ook proefbeelden en controles. Niet via de cloud (geen grafische kaart, 10x trager).
 - Staat de laptop uit of is de Renderstudio dicht: meteen melden aan Mo en wachten, niet stil overschakelen op de cloud.
 - Hooguit 20 shots per `board`-job: meer in één keer laat de Claude-app vastlopen.
+- Controleer bij elke start `state/now.gpu`: moet NVIDIA GeForce RTX 3050 zijn. Staat er AMD Radeon, dan gebruikt Windows de zwakke kaart (3x trager, liep vast): Instellingen > Systeem > Beeldscherm > Graphics > Claude op Hoge prestaties, Claude helemaal afsluiten en opnieuw openen.
