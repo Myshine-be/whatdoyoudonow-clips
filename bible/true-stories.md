@@ -6,8 +6,19 @@ from the past** (a knight, a peasant, a cave man, an explorer, a survivor…), t
 Every episode stands on its own (new viewers can start anywhere). Channel: WhatDoYouDoNow — the question "what do you do now?" fits.
 
 ## Order
-**QUEUE (Mo, 25/12/2026):** #3 William Marshal → Pompeii (Pliny, 79) → the vanished Flannan lighthouse keepers (1900) → Eyam, the plague village (1665-66).
-First a whole-story version of about 55 s, then the parts and the long YouTube video. Rules: movie look + show what you talk about (bible/style.md).
+**QUEUE ON HOLD (Mo, 25/12/2026 13:16).** Mo found William Marshal boring: "nobody wants to watch the next parts". Marshal (4 parts) is scheduled
+27-28/12 anyway, unchanged. Do NOT start a new story until Mo has picked one. Proposed to him: Juliane Koepcke (1971), Apollo 13 (1970), Dyatlov Pass (1959).
+Still possible: Flannan lighthouse (1900), Pompeii (79). Eyam: only if Mo asks, it is a slow story.
+Rules stay: movie look + show what you talk about (bible/style.md).
+
+### STORY TEST (permanent, from Mo's feedback) - a story must pass all five before research starts
+1. **People already talk about it**, or it touches something in the news now (anniversary, film, event). Write down the source.
+2. **One sentence makes you want to know the end** ("You fall 3 km out of a plane. And you wake up.").
+3. **One danger that keeps growing across all parts.** No life story with jumps in time.
+4. **One open question that is only answered in the last part.** Every part ends at the most dangerous moment, never after the relief.
+5. **A stranger understands it without knowing any history.** Few names, no politics.
+Why Marshal failed: in part 1 the danger is over at two thirds (the king spares the boy), then come flowers and a calm ending; every part is a new
+episode of his life. Hugh Glass and Otzi have one danger or one mystery from start to end. Speed (words per second) and number of cuts were NOT lower.
 
 1. **Hugh Glass (1823)** — mauled by a grizzly, left for dead by the men paid to stay with him, survives and goes after them. ← FIRST (Mo's choice)
 2. Then choose yourself, one per episode, and log it below. Good candidates (verify first!): Ötzi the Iceman, William Marshal, Joan of Arc,

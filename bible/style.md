@@ -64,3 +64,7 @@ Keep faces in close-ups below y 290 (of 1920). The end card keeps saying "episod
 ## Sound rule (Mo, 24/12/2026: "heel goed")
 - Every story video has ambience, effects and music: write `episodes/<slug>/sfx.json` (format in engine/build_vertical3d.py); the build then mixes it in (engine/sound.py, all synthesised, no licences).
 - The first second must have a sound effect. Mo approved the level BACK_DB = -2: do not make the background louder.
+
+## PACING (Mo, 25/12/2026 - permanent)
+Every story passes the STORY TEST in bible/true-stories.md. In every part: danger in second 1, something gets worse at least every 15 seconds,
+no calm stretch longer than two sentences, last sentence = the most dangerous moment or an unanswered question. Cut every sentence the story works without.
