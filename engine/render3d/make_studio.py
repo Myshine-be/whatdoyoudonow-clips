@@ -72,13 +72,13 @@ async function sheet(it, fracs) {
   if (matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 900) return say('Open deze pagina op je laptop. Een telefoon is te traag voor het renderen.');
   const db = await claude.use('db'), assets = await claude.use('assets');
   if (!db || !assets) return say('Geen verbinding. Open deze pagina terwijl je bent aangemeld bij Claude.');
-  let busy = false, again = false; const failed = {};
+  let busy = false, again = false, quiet = 0; const failed = {};
   // sign of life every 20 s (db state/now) so a stop can be explained from a distance; no progress for 60 s = reload (300 s for the first frame of a shot: the graphics card first compiles the movie look), the job goes on at the last finished reel
   const born = Date.now(); let wl = null; const wake = async () => { try { wl = await navigator.wakeLock.request('screen'); } catch (e) {} };
   document.addEventListener('visibilitychange', () => { if (!document.hidden && busy) wake(); });
   renderer.domElement.addEventListener('webglcontextlost', () => { if (!(HB.done >= 2)) HB.lost = true; });
   const beat = new Worker(URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 20000)'], {type: 'text/javascript'})));
-  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { await db.doc('state/now').set({at: HB.at, idle, busy, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); } catch (e) {} if (busy && (HB.lost || idle > (HB.first ? 300 : 60))) location.reload(); };
+  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { await db.doc('state/now').set({at: HB.at, idle, busy, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); } catch (e) {} if (busy && (HB.lost || idle > (HB.first ? 300 : 60))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
   async function run() {
     if (busy) { again = true; return; } busy = true; HB.t = performance.now(); wake();
     try {
