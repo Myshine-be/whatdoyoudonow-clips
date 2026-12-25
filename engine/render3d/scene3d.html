@@ -25,7 +25,7 @@ await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3', 'dad'], {skin: 'skin
 import * as NAT from './nature.js';   // detailed props for look shots only
 const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
-const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance'});
 renderer.setSize(W, H); renderer.setPixelRatio(1);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.outputColorSpace = THREE.SRGBColorSpace;

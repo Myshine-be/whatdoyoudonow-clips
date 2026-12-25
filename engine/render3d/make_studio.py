@@ -29,6 +29,7 @@ rep("  return renderer.domElement.toDataURL('image/jpeg', 0.92);\n", "  return t
 rep("window.ready = true;\n", r"""window.ready = true;
 // ---- job runner ----
 const HB = {at: '', t: performance.now()};
+const GPU = (() => { try { const g = renderer.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); return String(g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER)); } catch (e) { return '?'; } })();   // which graphics card draws (shown in state/now)
 const $ = i => document.getElementById(i), say = (s, l) => { $('st').textContent = s; if (l !== undefined) $('log').textContent = l; };
 const tick = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); });   // not slowed down in a hidden tab
 const size = (w, h) => { if (w === W && h === H) return; W = w; H = h; renderer.setSize(W, H); };
@@ -79,7 +80,7 @@ async function sheet(it, fracs) {
   document.addEventListener('visibilitychange', () => { if (!document.hidden && busy) wake(); });
   renderer.domElement.addEventListener('webglcontextlost', () => { if (!(HB.done >= 1)) HB.lost = true; });
   const beat = new Worker(URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 20000)'], {type: 'text/javascript'})));
-  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { await db.doc('state/now').set({at: HB.at, idle, busy, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); } catch (e) {} if (busy && (HB.lost || idle > (HB.first ? 300 : 60))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
+  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { await db.doc('state/now').set({at: HB.at, idle, busy, gpu: GPU, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); } catch (e) {} if (busy && (HB.lost || idle > (HB.first ? 300 : 60))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
   async function run() {
     if (busy) { again = true; return; } busy = true; HB.t = performance.now(); wake();
     try {
