@@ -113,13 +113,13 @@ Style: Tip,Poppins ExtraBold,40,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    ev = [f"Dialogue: 4,{be.ass_time(0)},{be.ass_time(hook_end)},Hook,,0,0,0,,{{\\pos(540,335)\\fscx70\\fscy70\\t(0,180,\\fscx100\\fscy100)}}{spec['hook']}",
-          f"Dialogue: 2,{be.ass_time(hook_end)},{be.ass_time(total - END)},Tag,,0,0,0,,{{\\pos(540,165)\\fad(200,0)}}{spec.get('tag', 'YOU ARE THE LAST ONE ALIVE')}"]
-    # The title stands at 335 so the 3:4 profile grid (cuts off the top and bottom 240 px) shows it whole.
+    ev = [f"Dialogue: 4,{be.ass_time(0)},{be.ass_time(hook_end)},Hook,,0,0,0,,{{\\pos(540,300)\\fscx70\\fscy70\\t(0,180,\\fscx100\\fscy100)}}{spec['hook']}",
+          f"Dialogue: 2,{be.ass_time(hook_end)},{be.ass_time(total - END)},Tag,,0,0,0,,{{\\pos(540,140)\\fad(200,0)}}{spec.get('tag', 'YOU ARE THE LAST ONE ALIVE')}"]
+    # The title stands at 300 so the 3:4 profile grid (cuts off the top and bottom 240 px) shows it whole.
     # "PART 2" under the title from the very first frame, so it also shows in the profile grid (Mo, 25/12/2026). Off: "part_label": false
     if len(ep["parts"]) > 1 and pdata.get("part_label", True):
-        ev += [f"Dialogue: 4,{be.ass_time(0)},{be.ass_time(hook_end)},Part,,0,0,0,,{{\\pos(540,462)\\fs112}}PART {part}",
-               f"Dialogue: 2,{be.ass_time(hook_end)},{be.ass_time(total - END)},Part,,0,0,0,,{{\\pos(540,246)}}PART {part}"]
+        ev += [f"Dialogue: 4,{be.ass_time(0)},{be.ass_time(hook_end)},Part,,0,0,0,,{{\\pos(540,410)\\fs112}}PART {part}",
+               f"Dialogue: 2,{be.ass_time(hook_end)},{be.ass_time(total - END)},Part,,0,0,0,,{{\\pos(540,215)}}PART {part}"]
     for c in caps:
         ev.append(f"Dialogue: 3,{be.ass_time(c['s'])},{be.ass_time(c['e'])},Cap,,0,0,0,,{{\\pos(540,1440)\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}}{c['text']}")
     ev.append(f"Dialogue: 5,{be.ass_time(total - END)},{be.ass_time(total)},End,,0,0,0,,{{\\pos(540,760)\\fad(120,0)}}{end_text}")
