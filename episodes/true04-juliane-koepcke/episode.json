@@ -2715,7 +2715,7 @@
         0.7,
         -1.6
        ],
-       "fov": 36,
+       "fov": 46,
        "on": [
         0,
         0.15,
@@ -3052,9 +3052,11 @@
            0
           ],
           "face": -30,
-          "act": "scream",
+          "act": "look",
           "scale": 0.92,
           "show": "n",
+          "tilt": -0.2,
+          "turn": 0.2,
           "mood": "scream",
           "posture": "afraid",
           "muscles": {
@@ -4013,6 +4015,7 @@
           "act": "idle",
           "show": "n",
           "face": 30,
+          "blink": false,
           "mood": "smile",
           "talk": true
          },
@@ -4128,6 +4131,7 @@
           "show": "n",
           "face": 14,
           "mood": "neutral",
+          "blink": false,
           "talk": true,
           "turn": 0.2
          }

@@ -18,6 +18,7 @@ import {applyLook, lookRender, lightHair, setFocus, setQuality, actors, gust} fr
 import {ground as GROUND} from './motionplus.js';
 import * as ENV from './environment.js';   // worlds from a seed
 import * as MATS from './materials.js';   // material library
+import * as WILD from './wild.js';   // animals, rain, falling bags, under water
 import * as DIR from './director.js';   // camera presets, handheld, rack focus, quality
 import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
 import {moveZ} from './zfig/motion.js';
@@ -27,7 +28,7 @@ import {worldMap} from './map.js';
 import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
 import * as JUN from './jungle.js';
 import * as PEOPLE from './people.js';   // anatomical persons (c.person = name)
-await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
+await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3', 'dad'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
 import * as NAT from './nature.js';   // detailed props for look shots only
 const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(''); let W = 1080, H = 1920;
@@ -1316,6 +1317,8 @@ for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => 
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
 Object.assign(PROPS, {book: () => MED.book(), anvil: p => MED.anvil(p, updaters), coins: p => MED.coins(p), crown: p => MED.crownProp(p), helmet: () => MED.helmet(), table: p => MED.tableProp(p), meal: () => MED.meal(), barrels: () => MED.barrels(), bed: () => MED.bed(), blanket: p => MED.blanket(p), cloak_fold: () => MED.foldedCloak(), rail: p => MED.rail(p), sword_z: () => MED.sword(), flowers: p => MED.flowers(p), oak: p => MED.oak(p), charter: () => MED.charter(), tomb: () => MED.tomb(), army: p => { const g = new THREE.Group(); MED.army(g, {...p, at: [0, 0, 0], face: 0}); return g; }});
 // Apollo 13 in the new look (space.js, Scout 25/12/2026)
+SETS.underwater = () => WILD.underwater(scene, spec, updaters);
+for (const k of ['vulture', 'caiman', 'ray', 'snake', 'dog', 'drip']) PROPS[k] = p => WILD[k](p, updaters); PROPS.trail = p => WILD.trail(p); PROPS.fuel_barrel = p => WILD.barrel(p);
 SETS.world = () => ENV.world(scene, spec, updaters);
 PROPS.swatch = p => { const g = new THREE.Group(), m = MATS.make(p.mat, p.opts || {}), q = new THREE.Mesh(new THREE.SphereGeometry(.5, 96, 64), m); q.castShadow = q.receiveShadow = true; q.position.y = .5; g.add(q); return g; };
 SETS.space = () => SPACE.space(scene, spec, updaters); SETS.mission_control = () => SPACE.missionControl(scene, spec, updaters); SETS.lm_inside = () => SPACE.lmInside(scene, spec);
@@ -1337,7 +1340,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
@@ -1348,7 +1351,7 @@ window.setup = (s) => {
       const light=new THREE.DirectionalLight(color,intensity);light.position.set(x,y,z);scene.add(light);
     }
   }
-  GROUND.H = null; { const g_ = (SETS[spec.set] || SETS.void)(); if (typeof g_ === 'function') GROUND.H = g_; }
+  GROUND.H = null; { const g_ = (SETS[spec.set] || SETS.void)(); if (typeof g_ === 'function') GROUND.H = g_; if (spec.rain) WILD.rain(scene, spec, updaters, GROUND.H); if (spec.cabin?.chaos != null) WILD.chaos(scene, spec.cabin, updaters); }
   for (const p of spec.props || []) { const o = (PROPS[p.type] || PROPS.crate)(p); o.position.copy(A(p.at || [0, 0, 0])); o.rotation.y = (p.face || 0) * Math.PI / 180; if (p.rot) o.rotation.set(...p.rot.map(x => x * Math.PI / 180)); if (p.scale) o.scale.setScalar(p.scale); scene.add(o);
     if(p.solid??!['arrow','knife','rifle','bow','blood','paper','flashlight','litter'].includes(p.type))solids.push([p.id||p.type+'-'+solids.length,o]);
     if (p.to) { const a0 = o.position.clone(), a1 = A(p.to); updaters.push(t => o.position.copy(a0).lerp(a1, Math.min(1, t / curDur))); } }   // moving prop (e.g. a flying arrow)
@@ -1363,7 +1366,7 @@ window.setup = (s) => {
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
       if (o.userData.zh && c.person && PEOPLE.has(c.person)) PEOPLE.attach(o.userData.zh, c, o.userData, updaters); else if (o.userData.zh && c.girl) JUN.girl(o.userData.zh, c, updaters);
-      if (o.userData.zh?.person) for (const w of c.wounds || []) { const q = PEOPLE.skinPoint(o.userData.zh.person, w.j, w.p); w.p = [q.p.x + q.n.x * .0006, q.p.y, q.p.z + q.n.z * .0006]; w.rot = [0, Math.atan2(q.n.x, q.n.z), 0]; }
+      if (o.userData.zh?.person) for (const w of c.wounds || []) { const q = PEOPLE.skinPoint(o.userData.zh.person, w.j, w.p); const lift = w.hole ? .0030 : .0006; w.p = [q.p.x + q.n.x * lift, q.p.y, q.p.z + q.n.z * lift]; w.rot = [0, Math.atan2(q.n.x, q.n.z), 0]; }
       if (o.userData.zh) for (const w of c.wounds || []) { MED.wound(o.userData.zh, w); if (w.grubs) JUN.grubs(o.userData.zh, {...w, n: w.grubs, r: (w.r || .05) * .42}, updaters); }
       if (c.stone && o.userData.zh) MED.petrify(o.userData.zh.root);
       if (o.userData.zh && DET() && ['sword', 'lance'].includes(c.holds)) o.userData.zw = MED[c.holds](); else if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
@@ -1463,7 +1466,7 @@ async function sheet(it, fracs) {
     try {
       do { again = false;
         const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo').sort((a, b) => a.data().n - b.data().n);
-        for (const d of js) { const j = d.data(), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
+        for (const d of js) { const j = structuredClone(d.data()), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
           let ok = true;
           if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;
             try { if (j.kind === 'reel') await reel(j, d.id, db, assets, j.fps || 30); else { say('Proefbeelden maken: ' + (j.name || d.id)); const b = await board(j.items, j.fracs || [.1, .9], j.cols), up = await assets.upload(b); await db.doc('out/' + d.id).set({job: d.id, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); } await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)}); }
