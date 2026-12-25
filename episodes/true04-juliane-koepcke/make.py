@@ -85,7 +85,7 @@ B1 = [
   S(J("look", (0, 0, 0), 6, turn=.25, tilt=-.12, mood="scream", **SW), D("close_up", -8, hand=1.2, frame=1.0), clear=2.2),
   "until", S(J("look", (0, 0, 0), -30, tilt=-.2, turn=.2, mood="scream", posture="afraid", **SW), D("low_angle", 30), clear=2.4, seed=8)),
  ("And the only thing that *answers* is the *jungle*.",
-  S(J("look", (0, 0, 0), 20, turn=.5, mood="fear", **SW), C([1.3, 5.2, 9.2], [0, 2.0, 0], to=[2.2, 11.5, 19], lookTo=[0, 2.6, 0], fov=50, on="j"), WRECK, clear=2.4, open=.3)),
+  S(J("look", (0, 0, 0), 20, turn=.5, mood="fear", **SW), C([1.3, 5.2, 9.2], [0, 2.0, 0], to=[1.9, 7.6, 15], lookTo=[0, 2.4, 0], fov=50, on="j"), WRECK, clear=2.4, open=.3)),
 ]
 B2 = [
  ("It takes you *half* a day just to *stand* up. Your *collarbone* is broken. There's a *hole* in your arm. And the seat next to yours is *empty*.",
