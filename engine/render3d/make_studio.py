@@ -88,7 +88,7 @@ async function sheet(it, fracs) {
           let ok = true;
           if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;
             try { if (j.kind === 'reel') await reel(j, d.id, db, assets, j.fps || 30); else { say('Proefbeelden maken: ' + (j.name || d.id)); const b = await board(j.items, j.fracs || [.1, .9], j.cols), up = await assets.upload(b); await db.doc('out/' + d.id).set({job: d.id, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); } await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)}); }
-            catch (e) { failed[d.id] = (failed[d.id] || 0) + 1; again = true; await db.doc('err/' + d.id).set({msg: String(e && e.stack || e).slice(0, 800)}); }
+            catch (e) { failed[d.id] = (failed[d.id] || 0) + 1; again = true; await db.doc('err/' + d.id).set({msg: String(e && (e.stack || e.message) || JSON.stringify(e)).slice(0, 800)}); }
             continue; }
           for (let i = 0; i < j.items.length; i++) { const key = d.id + '-' + i, ref = db.doc('out/' + key);
             if ((await ref.get()).exists) continue; if (failed[key] > 1) { ok = false; continue; }
@@ -96,7 +96,7 @@ async function sheet(it, fracs) {
               const t = performance.now();
               const b = j.kind === 'stills' ? await sheet(j.items[i], j.fracs || [.15, .85]) : await video(j.items[i], j.fps || 30, (a, n) => { if (a % 10 === 0) { $('pr').value = (i + a / n) / j.items.length; $('log').textContent = `beeld ${a} van ${n}`; } });
               const up = await assets.upload(b); await ref.set({job: d.id, i, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t)});
-            } catch (e) { ok = false; failed[key] = (failed[key] || 0) + 1; again = true; await db.doc('err/' + key).set({msg: String(e && e.stack || e).slice(0, 800)}); }
+            } catch (e) { ok = false; failed[key] = (failed[key] || 0) + 1; again = true; await db.doc('err/' + key).set({msg: String(e && (e.stack || e.message) || JSON.stringify(e)).slice(0, 800)}); }
           }
           if (ok) await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)});
         }
