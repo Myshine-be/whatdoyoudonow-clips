@@ -1469,7 +1469,7 @@ async function sheet(it, fracs) {
         for (const d of js) { const j = structuredClone(d.data()), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
           let ok = true;
           if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;
-            try { if (j.kind === 'reel') await reel(j, d.id, db, assets, j.fps || 30); else { say('Proefbeelden maken: ' + (j.name || d.id)); const b = await board(j.items, j.fracs || [.1, .9], j.cols), up = await assets.upload(b); await db.doc('out/' + d.id).set({job: d.id, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); } await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)}); }
+            try { if (j.kind === 'reel') await reel(j, d.id, db, assets, j.fps || 30); else { say('Proefbeelden maken: ' + (j.name || d.id)); const b = await board(j.items, j.fracs || [.1, .9], j.cols), up = await assets.upload(b); await db.doc('out/' + d.id).set({job: d.id, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); } await db.doc('jobs/' + d.id).update({state: 'done', ms: Math.round(performance.now() - t0)});  if (j.kind === 'board') { renderer.dispose(); renderer.forceContextLoss(); await new Promise(r => setTimeout(r, 1500)); location.reload(); await new Promise(() => {}); } }
             catch (e) { failed[d.id] = (failed[d.id] || 0) + 1; again = true; await db.doc('err/' + d.id).set({msg: String(e && (e.stack || e.message) || JSON.stringify(e)).slice(0, 800)}); }
             continue; }
           for (let i = 0; i < j.items.length; i++) { const key = d.id + '-' + i, ref = db.doc('out/' + key);

@@ -3207,7 +3207,7 @@
      "text": "It takes you *half* a day just to *stand* up. Your *collarbone* is broken. There's a *hole* in your arm. And the seat next to yours is *empty*.",
      "s3d": {
       "set": "jungle",
-      "time": "sunrise",
+      "time": "day",
       "look": {
        "dof": 0.5,
        "water": {
@@ -5180,16 +5180,16 @@
          {
           "type": "vulture",
           "at": [
-           2.2,
-           5.4,
-           -3
+           0.95,
+           5.6,
+           -2.8
           ],
-          "face": -70,
+          "face": -60,
           "fly": true,
           "to": [
-           -1.8,
+           -0.75,
            5.0,
-           -1.4
+           -1.8
           ],
           "solid": false
          }
