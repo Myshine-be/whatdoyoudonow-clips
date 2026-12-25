@@ -177,6 +177,8 @@ def main():
     if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(panel) and os.path.exists(sigf) and open(sigf).read() == sig):
         if use3d:  # the end card continues the last beat; it is darkened below
             r3 = [dict(q) for b in rbeats[:-1] for q in (b.get("sub") or [{"s3d": b["s3d"], "dur": b["dur"]}])]; r3[-1]["dur"] += END_CARD
+            for q in r3:   # wide picture: a shot may bring its own wide camera
+                if q["s3d"].get("yt_cam"): q["s3d"] = {**q["s3d"], "cam": q["s3d"]["yt_cam"]}
             shots = os.environ.get("WDYDN_SHOTS")   # 00.mp4, 01.mp4, ... from the Renderstudio; without them: write job.json and stop (same as build_vertical3d.py)
             if shots:
                 files = [os.path.join(shots, f"{i:02d}.mp4") for i in range(len(r3))]
