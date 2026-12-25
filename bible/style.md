@@ -1,5 +1,10 @@
 # Writing & video rules (from Mo — always follow)
 
+## PART NUMBER IN THE PICTURE (Mo, 25/12/2026 — permanent, every video with parts)
+"PART 1", "PART 2"... stands under the title from the very first frame until the end card, so viewers see it in the profile grid without opening the video.
+build_vertical3d.py does this by itself when the episode has more than one part. Whole-story versions and long YouTube videos get no part number.
+Keep faces in close-ups below y 290 (of 1920). The end card keeps saying "episode", never "part".
+
 ## SHOW WHAT YOU TALK ABOUT (Mo, 25/12/2026 — permanent, every video)
 "Dingen waar je over praat. Laat het dan zien waar je over praat."
 - A place is named → a **map** with a pin or a route. The past is mentioned → a **mini flashback** (1-3 s). An object, wound, tattoo, seal, weapon is named →
