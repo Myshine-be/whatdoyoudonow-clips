@@ -1,8 +1,23 @@
 """Several pictures inside one sentence (Mo, 25/12/2026: "show what you talk about").
 beat["cuts"] = [{"at": "hammer", "s3d": {...}}, ...]: from the moment that word is said the picture changes. "at" may also be a share 0-1.
 beat["s3d"] is the first picture. The voice and captions do not change."""
-import re
+import os, re
+def movie_look(b):
+    """Every new 3D shot gets the movie look with the 15 keywords (Mo, 25/12/2026). Only WDYDN_OLD_LOOK=1 or "look": false leaves it out."""
+    if os.environ.get("WDYDN_OLD_LOOK"): return
+    for s in [b.get("s3d")] + [c["s3d"] for c in b.get("cuts") or []]:
+        if s and "look" not in s: s["look"] = True
 FPS = 30
+def sfx(lst, b, words, dur):
+    """["coins", "@pay", .2] = .2 s after the picture that starts at the word "pay" (moves along when the voice changes)."""
+    out = []
+    for x in lst or []:
+        if isinstance(x[1], str):
+            ks = [str(c["at"]) for c in b.get("cuts") or []]; T, t = [0.0], 0.0
+            for q in expand(b, words, dur): t += q["dur"]; T.append(t)
+            x = [x[0], round(T[ks.index(x[1][1:]) + 1] + (x[2] if len(x) > 2 else 0), 3)]
+        out.append(x)
+    return out
 def expand(b, words, dur):
     n = lambda w: re.sub(r"[^\w']", "", w).lower(); T, S, i = [0.0], [b["s3d"]], 0
     for c in b.get("cuts") or []:

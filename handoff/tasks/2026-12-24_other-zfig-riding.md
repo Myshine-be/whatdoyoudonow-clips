@@ -1,4 +1,4 @@
-status: open
+status: done (built by Claude in chat, 25/12/2026: ridePose + kneelPose in zfig/motion.js)
 type: other
 for: chatgpt
 created: 2026-12-24T13:44:00+01:00 by claude (scout)

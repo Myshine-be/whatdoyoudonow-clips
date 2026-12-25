@@ -1,5 +1,16 @@
 # Writing & video rules (from Mo — always follow)
 
+## SHOW WHAT YOU TALK ABOUT (Mo, 25/12/2026 — permanent, every video)
+"Dingen waar je over praat. Laat het dan zien waar je over praat."
+- A place is named → a **map** with a pin or a route. The past is mentioned → a **mini flashback** (1-3 s). An object, wound, tattoo, seal, weapon is named →
+  a **close-up** of it. A wound looks like a wound: a cut with blood on it, not clean skin (no gore, no lingering).
+- Go through the script word by word before rendering: every noun that can be seen, is seen at the moment it is said. Explain in detail.
+- How: beat `"cuts": [{"at": "word", "s3d": {...}}]` changes the picture when that word is said (engine/cuts.py). Shots stay at least 0.7 s.
+  Map = `"set": "map"` + `"map": {view, lands, places, route}` (engine/render3d/map.js). Flashback = `"look": {"flash": true}`.
+  Wound = cast `"wounds": [{"j": "lHip", "p": [0,-.27,.09], "r": .13}]` (+ `"bandage"`). Sound at a cut: sfx.json `["coins", "@pay", 0.1]`.
+  Full example: episodes/true03-william-marshal/make.py.
+- Movie look with all 15 keywords on every shot: engine/LOOK.md.
+
 ## Narration
 - Second person, present tense, short punchy sentences, lots of one-word lines ("Nothing." "Empty.").
 - English, **perfect spelling** (the TTS reads it literally). Write numbers the way they should be spoken ("six forty-seven", "Day seventy-two").

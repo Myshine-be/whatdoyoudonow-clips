@@ -6,6 +6,9 @@ from the past** (a knight, a peasant, a cave man, an explorer, a survivor…), t
 Every episode stands on its own (new viewers can start anywhere). Channel: WhatDoYouDoNow — the question "what do you do now?" fits.
 
 ## Order
+**QUEUE (Mo, 25/12/2026):** #3 William Marshal → Pompeii (Pliny, 79) → the vanished Flannan lighthouse keepers (1900) → Eyam, the plague village (1665-66).
+First a whole-story version of about 55 s, then the parts and the long YouTube video. Rules: movie look + show what you talk about (bible/style.md).
+
 1. **Hugh Glass (1823)** — mauled by a grizzly, left for dead by the men paid to stay with him, survives and goes after them. ← FIRST (Mo's choice)
 2. Then choose yourself, one per episode, and log it below. Good candidates (verify first!): Ötzi the Iceman, William Marshal, Joan of Arc,
    Shackleton's Endurance crew, the Donner Party (handle with care), Spartacus, Juliane Koepcke, Mary Read & Anne Bonny, Hannibal crossing the Alps,

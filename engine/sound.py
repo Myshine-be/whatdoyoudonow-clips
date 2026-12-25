@@ -106,8 +106,18 @@ def fx_creak(rng):   # big wooden beam under load
     y = _t(1.2); f = 95 + 60 * np.sin(2 * np.pi * .7 * y) + 25 * np.sin(2 * np.pi * 3.1 * y); ph = np.cumsum(f) / SR; p = np.maximum(0, np.sin(2 * np.pi * ph)) ** 14; return _norm(_f(p * (1 + .6 * rng.standard_normal(len(y))), 180, 2600) * np.sin(np.pi * y / 1.2) ** .7)
 
 
-FX = {"clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
-GAIN = {"clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
+def fx_anvil(rng):   # hammer on an anvil: hard hit, long clear ring
+    y = _t(1.6); o = sum(a * np.sin(2 * np.pi * f * y + rng.random() * 6) * np.exp(-y / d) for f, a, d in ((1420, .6, .5), (2960, 1, .42), (4310, .6, .25), (6120, .35, .14))); return _norm(o * .5 + _f(rng.standard_normal(len(y)), 700, 6000) * np.exp(-y / .01))
+
+
+def fx_coins(rng):   # a handful of silver coins on wood
+    o = np.zeros(_n(1.3)); y = _t(.28)
+    for k in range(17): i = _n(rng.random() ** 1.5 * .9); f = rng.uniform(3600, 7800); o[i:i + len(y)] += rng.uniform(.3, 1) * (np.sin(2 * np.pi * f * y) + .5 * np.sin(2 * np.pi * f * 1.53 * y)) * np.exp(-y / rng.uniform(.03, .08))
+    return _norm(o)
+
+
+FX = {"anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
+GAIN = {"anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
 
 
 def _reverb(rng, x, d=2.6, wet=.35):

@@ -188,3 +188,9 @@ regression ep08 + Hugh Glass + Ötzi look shots pixel-identical). Use with `"loo
   standing shots, or the old v2 riders.
 - An ankle-length robe (king_z) is for standing shots; walking legs can poke through the hem.
 - Examples: episodes/examples/s3d_william_marshal.json keys `*_z` (8 shots, qc3d clean).
+
+## Middle Ages + things people talk about (25/12/2026, medieval.js, map.js — look shots only)
+Sets: `downs` (`castle`: "timber"|"stone", `camp`), `round_church` (also the dark table for close-ups), `map`.
+Horses: `horse_z` (bay), `horse_z_chestnut|black|grey`; acts idle, walk, trot, run, rear, fall, graze; `saddle: true`; rider: `"rides": "<horse id>"`.
+Props: pavilion, banner (`arms`), trebuchet (`arm`, `fire`, `at_t`), hedge, flowers, oak, army, charter, tomb, sword, lance (`bare` = no flag), shield, table, book, coins,
+crown, helmet, meal, anvil, barrels, bed, blanket, cloak_fold, rail. Table props stand at y .95 (`P("coins", (0, .95, 0))`), camera from above.

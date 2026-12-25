@@ -1,6 +1,7 @@
 # Nightly run — WhatDoYouDoNow engine
 
 **⛔ FIRST CHECK: if `handoff/FIGURES_HOLD.md` exists, obey it before anything else (no new True Story episode, no empty-queue alert).**
+**Every video (Mo, 25/12/2026): movie look with all 15 keywords (engine/LOOK.md) and "SHOW WHAT YOU TALK ABOUT" (bible/style.md): maps, mini flashbacks, close-ups.**
 **Every 3D episode: go through engine/CONTINUITY.md shot by shot before rendering (Mo, 24/12/2026).**
 
 This file is the runbook for the scheduled nightly task. Follow it top to bottom. No one is watching: decide, don't ask.

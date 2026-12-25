@@ -1,3 +1,30 @@
+# MOVIE LOOK — mandatory for EVERY future video (Mo, 25/12/2026)
+
+Mo: "Ik wil zeker dat al onze toekomstige videos ook de movie look hebben." Source: simualtions3d, "Same AI prompt, 15 extra keywords".
+All 15 are in the engine and switch on by themselves for every shot with `"look"`; both build scripts add `"look": true` when it is missing.
+
+| # | Keyword | In our engine |
+|---|---|---|
+| 1 | Noise Displacement | bumpy ground (look.js BUMP), displaced hills, rocks and river beds |
+| 2 | Procedural Modeling | every set and prop is built piece by piece in code |
+| 3 | Fractal Branching | `oak` trees (movie.js `fractalTree`); `"bare": true` = winter tree, `v` 0-3 = variant |
+| 4 | Instancing | grass, armies, pebbles, leaves |
+| 5 | PBR Materials | roughness + light from the shot's own sky |
+| 6 | Weathering | rain streaks, dirt at the foot, moss on wood and stone; off: `look.weather: false`, or `material.userData.noWeather` |
+| 7 | Ambient Occlusion | screen-space, 22 samples (`look.dbg: 1` shows it) |
+| 8 | Water Refraction | real bed under rivers, pools and sea, bent by the ripples, plus a mirror of the scene. `look.water: {depth, clear, ripple, flow: [x,z], deep: "#1c5a55", fish: 9}` |
+| 9 | Caustics | moving sun pattern on the bed |
+| 10 | Subsurface Scattering | sun through leaves and cloth (`material.userData.thin`), red glow in skin |
+| 11 | Wind Simulation | crowns, bushes, grass, banners |
+| 12 | Volumetric Light | beams through the sun's shadow map. `look.vol` strength, `look.gobo` 0-1 = how broken up (`dbg: 3` shows it) |
+| 13 | Global Illumination | coloured bounce light from the neighbours (`dbg: 2` shows it) |
+| 14 | Depth of Field | `look.dof` 0-1 |
+| 15 | Color Grading | per time of day (GRADE in look.js) |
+
+Quality first: these passes stay on in the final render. `look.movie: false` is only for comparing. Rendering is on Mo's laptop (RENDERSTUDIO.md).
+
+---
+
 # LOOK v3 — keyword passes (no more bare, smooth, amateur 3D)
 
 Source: Mo's screen recording 23/12/2026 — prompting.atlas ("15 keywords, 15 AI agents": pirate cove, ramen street)

@@ -124,7 +124,7 @@ def main():
     if a.thumb_only:
         return
 
-    audio, rbeats, caps, keys, t = [], [], [], [], 0.0
+    audio, rbeats, caps, keys, cw, t = [], [], [], [], [], 0.0
     for pi, part in enumerate(epd["parts"]):
         beats = [(bi, b) for bi, b in enumerate(part["beats"]) if b.get("yt") is not False]
         for k, (bi, b) in enumerate(beats):
@@ -143,7 +143,7 @@ def main():
                 txt = " ".join(f"{{\\c&H0042C8F5&}}{be.ass_escape(words[j]['w'])}{{\\c&H00FFFFFF&}}" if j in ch["hl"] else be.ass_escape(words[j]["w"]) for j in ch["idx"])
                 caps.append({"s": t + words[ch["idx"][0]]["s"] - 0.05, "e": t + words[ch["idx"][-1]]["e"] + 0.12, "text": txt})
             scene = json.loads(json.dumps(b.get("scene") or {}))
-            keys.append((pi, bi)); audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d"), **({"sub": cuts.expand(b, words, dur)} if b.get("cuts") else {})}); t += dur
+            cuts.movie_look(b); keys.append((pi, bi)); cw.append((b, words, dur)); audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d"), **({"sub": cuts.expand(b, words, dur)} if b.get("cuts") else {})}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < 0.5:
             caps[i]["e"] = caps[i + 1]["s"]
@@ -166,7 +166,7 @@ def main():
     if use3d and os.path.exists(sfx):
         import sound
         fx, bb, tt = json.load(open(sfx)), [], 0.0
-        for rb, (pi, bi) in zip(rbeats, keys): bb.append({"s3d": rb["s3d"], "dur": rb["dur"], "t0": tt, **fx.get(str(pi + 1), {}).get(str(bi), {}), **fx.get("yt", {}).get(f"{pi + 1}.{bi}", {})}); tt += rb["dur"]
+        for rb, (pi, bi), w3 in zip(rbeats, keys, cw): bb.append({"s3d": rb["s3d"], "dur": rb["dur"], "t0": tt, **fx.get(str(pi + 1), {}).get(str(bi), {}), **fx.get("yt", {}).get(f"{pi + 1}.{bi}", {})}); tt += rb["dur"]; bb[-1]["sfx"] = cuts.sfx(bb[-1].get("sfx"), *w3)
         sound.make_bed(bb, total, wav[:-4] + "_bed.wav"); sound.mix(wav, wav[:-4] + "_bed.wav", wav[:-4] + "_mix.wav", total); wav = wav[:-4] + "_mix.wav"
 
     panel = os.path.join(work, "yt_panel.mp4"); sigf = panel + ".sig"; sig = json.dumps(rbeats, sort_keys=True)

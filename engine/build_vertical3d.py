@@ -29,6 +29,7 @@ def build(epjson, part, out, mode="short"):
         else:
             b = dict(pdata["beats"][it["from"]]); b["text"] = it["text"]
             if "s3d" in it: b["s3d"] = it["s3d"]
+        cuts.movie_look(b)
         if "s3d" not in b: raise SystemExit(f"beat without s3d spec: {it}")
         beats.append(b)
 
@@ -48,7 +49,7 @@ def build(epjson, part, out, mode="short"):
         for ch in be.chunk_words(words, mi):
             txt = " ".join((f"{{\\c&H0042C8F5&}}{be.ass_escape(words[j]['w'])}{{\\c&H00FFFFFF&}}" if j in ch["hl"] else be.ass_escape(words[j]["w"])) for j in ch["idx"])
             caps.append({"s": t + words[ch["idx"][0]]["s"] - .05, "e": t + words[ch["idx"][-1]]["e"] + .1, "text": txt})
-        audio.append((mp3, dur)); rb.append({"s3d": b["s3d"], "dur": dur, "t0": t, "sub": cuts.expand(b, words, dur)}); t += dur
+        audio.append((mp3, dur)); rb.append({"s3d": b["s3d"], "dur": dur, "t0": t, "sub": cuts.expand(b, words, dur), "cut_sfx": lambda l, b=b, words=words, dur=dur: cuts.sfx(l, b, words, dur)}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < .5: caps[i]["e"] = caps[i + 1]["s"]
     END = 1.8
@@ -64,7 +65,7 @@ def build(epjson, part, out, mode="short"):
     if mode == "full" and os.path.exists(sfx):
         import sound
         fx = json.load(open(sfx)).get(str(part), {}); bed, mixed = wav[:-4] + "_bed.wav", wav[:-4] + "_mix.wav"
-        sound.make_bed([{**b, **fx.get(str(i), {})} for i, b in enumerate(rb)], total, bed); sound.mix(wav, bed, mixed, total); wav = mixed
+        sound.make_bed([{**b, **fx.get(str(i), {}), "sfx": b.get("cut_sfx", lambda l: l or [])(fx.get(str(i), {}).get("sfx"))} for i, b in enumerate(rb)], total, bed); sound.mix(wav, bed, mixed, total); wav = mixed
 
     vid = os.path.join(work, f"p{part}_{mode}_3d.mp4")
     sig = json.dumps([{"s3d": b.get("sub") or b["s3d"], "dur": round(b["dur"], 3)} for b in rb], sort_keys=True) + open(os.path.join(HERE, "render3d", "scene3d.html")).read()
