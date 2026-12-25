@@ -317,7 +317,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   const onCast = new Set(); for (const c of Object.values(cast)) c.traverse(o => o.material && onCast.add(o.material));
   const hsl = {};
   scene.traverse(o => { if (!o.isMesh && !o.isInstancedMesh) return; const ms = Array.isArray(o.material) ? o.material : [o.material];
-    for (const m of ms) { if (!m || !m.isMeshStandardMaterial || m.transparent) continue;
+    for (const m of ms) { if (!m || !m.isMeshStandardMaterial || m.transparent || m.userData.own) continue;
       const hex = m.color.getHexString(), water = WATERC.includes(hex) && m.roughness <= .25, big = o.geometry?.parameters?.width >= 100;
       if (movie && water && spec.set !== 'map') { if (!pools.includes(o)) pools.push(o); continue; }
       const who = onCast.has(m); m.color.getHSL(hsl); const skin = m.userData.zfig ? !!m.userData.skin : who && hsl.h > .02 && hsl.h < .11 && hsl.s > .2 && hsl.s < .75 && hsl.l > .3 && hsl.l < .85;

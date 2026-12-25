@@ -15,6 +15,8 @@ import * as MED from './medieval.js';
 import {worldMap} from './map.js';
 import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
 import * as JUN from './jungle.js';
+import * as PEOPLE from './people.js';   // anatomical persons (c.person = name)
+await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
 import * as NAT from './nature.js';   // detailed props for look shots only
 const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
@@ -1343,7 +1345,8 @@ window.setup = (s) => {
       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
-      if (o.userData.zh && c.girl) JUN.girl(o.userData.zh, c, updaters);
+      if (o.userData.zh && c.person && PEOPLE.has(c.person)) PEOPLE.attach(o.userData.zh, c, o.userData, updaters); else if (o.userData.zh && c.girl) JUN.girl(o.userData.zh, c, updaters);
+      if (o.userData.zh?.person) for (const w of c.wounds || []) { const q = PEOPLE.skinPoint(o.userData.zh.person, w.j, w.p); w.p = [q.p.x + q.n.x * .0006, q.p.y, q.p.z + q.n.z * .0006]; w.rot = [0, Math.atan2(q.n.x, q.n.z), 0]; }
       if (o.userData.zh) for (const w of c.wounds || []) { MED.wound(o.userData.zh, w); if (w.grubs) JUN.grubs(o.userData.zh, {...w, n: w.grubs, r: (w.r || .05) * .42}, updaters); }
       if (c.stone && o.userData.zh) MED.petrify(o.userData.zh.root);
       if (o.userData.zh && DET() && ['sword', 'lance'].includes(c.holds)) o.userData.zw = MED[c.holds](); else if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }

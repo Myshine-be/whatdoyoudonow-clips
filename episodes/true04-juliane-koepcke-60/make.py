@@ -7,10 +7,10 @@ def C(a, look, to=None, lookTo=None, fov=42, on=None): return {k: v for k, v in 
 def X(*a): return dict(cuts=[dict(at=a[i], s3d=a[i + 1]) for i in range(0, len(a), 2)])
 G0 = dict(hair="#8f6b45", len=.27, skin="#e8b797", dress="#efe3c8", print="#c8553a"); G1 = {**G0, "dirt": True, "one": True, "dress": "#d9ccb0"}
 Z0 = dict(slim=.9, medieval=dict(tunic="#efe3c8", hose="#e8b797", long="knee"), hair="#8f6b45", hairStyle="long", beardStyle="none", skin="#e8b797", width=.9, nose=.64, age=-.6, gaunt=-.35, dirt=0, eyes="#4f7f9a")
-def J(at=(0, 0, 0), f=0, act="idle", after=True, girl=None, z=None, **k):   # Juliane; after = after the crash (dirty dress, one sandal)
-    return dict(kind="lord_z", id="j", at=list(at), face=f, act=act, scale=.92, show="n", girl={**(G1 if after else G0), **(girl or {})}, z={**Z0, "dirt": .9 if after else 0, **(z or {})}, **k)
-def MOM(at, f, act="sit", **k): return dict(kind="lord_z", id="mom", at=list(at), face=f, act=act, scale=.95, show="n", girl=dict(hair="#6a4a30", len=.12, skin="#e2ad8c", dress="#5f7f8f", print=False), z={**Z0, "hair": "#6a4a30", "age": .15, "nose": .72, "eyes": "#5a5040"}, **k)
-def MAN(id, at, f, act="walk", shirt="#b9a27a", legs="#4a4438", hat="none", **k): return dict(kind="lord_z", id=id, at=list(at), face=f, act=act, show="n", z=dict(medieval=dict(tunic=shirt, hose=legs, long="short"), hair="#17110d", hairStyle="messy", beardStyle="stubble" if id != "m2" else "none", beard="#17110d", skin="#9a6644", age=.4, eyes="#2a1a10", hat=hat), **k)
+def J(at=(0, 0, 0), f=0, act="idle", after=True, girl=None, z=None, state=None, **k):   # Juliane; after = after the crash (dirty dress, one sandal)
+    return dict(kind="lord_z", person="juliane", state={**(dict(dirt=.55, tear=.8, oneShoe=True) if after else {}), **(dict(hairUp=True) if (girl or {}).get("up") else {}), **(state or {})}, id="j", at=list(at), face=f, act=act, scale=.92, show="n", girl={**(G1 if after else G0), **(girl or {})}, z={**Z0, "dirt": .9 if after else 0, **(z or {})}, **k)
+def MOM(at, f, act="sit", **k): return dict(kind="lord_z", person="maria", id="mom", at=list(at), face=f, act=act, scale=.95, show="n", girl=dict(hair="#6a4a30", len=.12, skin="#e2ad8c", dress="#5f7f8f", print=False), z={**Z0, "hair": "#6a4a30", "age": .15, "nose": .72, "eyes": "#5a5040"}, **k)
+def MAN(id, at, f, act="walk", shirt="#b9a27a", legs="#4a4438", hat="none", **k): return dict(kind="lord_z", person=dict(p0="m2", p1="m1", p2="m3", p3="m1").get(id, id), state={**dict(cloth=dict(color=shirt), trim=shirt), **(dict(hat=True) if hat == "brim" else {})}, id=id, at=list(at), face=f, act=act, show="n", z=dict(medieval=dict(tunic=shirt, hose=legs, long="short"), hair="#17110d", hairStyle="messy", beardStyle="stubble" if id != "m2" else "none", beard="#17110d", skin="#9a6644", age=.4, eyes="#2a1a10", hat=hat), **k)
 SIT = dict(seat=False, upright=True)
 def JU(cast, cam, props=(), time="day", look=None, sun=(30, 44, 58), **j): return dict(set="jungle", time=time, look={"dof": .35, **(look or {})}, cast=cast, props=list(props), cam=cam, sun=list(sun), jungle=j)
 def FALL(cast, cam, props=(), look=None, **f): return dict(set="freefall", time="day", look={"dof": .15, "particles": "none", **(look or {})}, cast=cast, props=list(props), cam=cam, fall=f)
@@ -72,6 +72,9 @@ B = [
     "walk", JU([J((.1, -.34, 1.2), 180, "walk", to=[0, -.34, -3.4])], C([-.4, 2.0, 5.4], [.1, 1.2, -1], to=[-.4, 2.1, 4.9], fov=46, on="j"), stream=STR, clear=0))),
 ]
 beats = [dict(text=b[0], s3d=b[1], **(b[2] if len(b) > 2 else {})) for b in B]
+# continuity: her dress and skin get dirtier and more worn day after day (24 Dec 1971 -> found on day 11)
+import sys; sys.path.insert(0, os.path.join(H, "..", "..", "engine")); from continuity import Track
+beats = cp(beats); Track("juliane", {1: dict(dirt=.32, tear=.45, oneShoe=True), 4: dict(dirt=.5, tear=.7, oneShoe=True), 10: dict(dirt=.8, tear=1.0, oneShoe=True), 11: dict(dirt=.7, tear=1.0, oneShoe=True)}).apply(beats, [None, None, None, None, 1, 1, 2, 4, 8, 10, 11, 11])
 sfx = {}
 ep = dict(episode=4, title="She Fell 2 Miles", series=dict(name="TRUE STORY", label="JULIANE KOEPCKE · 1971", file="True_Story_04_Juliane_60"), parts=[dict(tt_hook="SHE FELL 2 MILES.", tt2=dict(hook="SHE FELL 2 MILES.", tag="BASED ON A TRUE STORY", beats=[]), end_card="WOULD YOU STAY\\NOR WALK?", beats=beats)])
 json.dump(ep, open(os.path.join(H, "episode.json"), "w"), ensure_ascii=False, indent=1)
