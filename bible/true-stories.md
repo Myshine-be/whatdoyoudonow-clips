@@ -73,3 +73,8 @@ After the asset-prep agent (Scout) finishes `research.md` for a story, it create
 (format in `/CHATGPT.md`). On a later run Scout reads the `*.result.md`: every correction or extra fact is only used after Scout
 checked it itself against the source URL. Wrong facts get fixed in research.md; unverifiable suggestions are ignored and noted.
 Never wait for ChatGPT: if there is no result yet, the story goes on as prepared.
+
+## Renderen (vaste regel van Mo, 25/12/2026)
+- ALLES wat beeld of video rendert loopt via zijn laptop (Renderstudio, jobs `reel` en `board`), ook proefbeelden en controles. Niet via de cloud (geen grafische kaart, 10x trager).
+- Staat de laptop uit of is de Renderstudio dicht: meteen melden aan Mo en wachten, niet stil overschakelen op de cloud.
+- Hooguit 20 shots per `board`-job: meer in één keer laat de Claude-app vastlopen.
