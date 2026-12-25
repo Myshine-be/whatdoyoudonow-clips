@@ -1,5 +1,21 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1225-->
+## 2026-12-25 14:20 — daytime asset prep (Claude Scout): #5 Apollo 13 researched + 3D in the NEW LOOK; #6 Dyatlov Pass researched — DONE (Dyatlov 3D left)
+- New queue (Mo 25/12 13:21): #4 Juliane Koepcke is made in the DAY CHAT — Scout did not touch it.
+- #5 Apollo 13: episodes/true05-apollo-13/research.md (12 sources, story test passed, D/L marked; hook = Artemis II broke its distance record 6/4/2026).
+  3D in engine/render3d/space.js (new file, wired into scene3d.html; look.js only got 2 new inside sets + no particles in space; zfig `nopack`):
+  sets space / mission_control / lm_inside, props apollo (blown, vent, lm), mailbox, canister, console70, kinds astronaut_z / controller_z / kranz_z.
+  8 tested shots: episodes/examples/s3d_apollo_13.json. Docs: engine/SCENES3D.md "TRUE STORY #5". Regression ep08 + Hugh Glass + Marshal _z: pixel-identical.
+  Engine changed → republish the Renderstudio (make_studio.py) before rendering Apollo on the laptop.
+- #6 Dyatlov Pass: episodes/true06-dyatlov-pass/research.md (EPFL, NatGeo, Smithsonian; respectful: no bodies/injuries, never blame the Mansi).
+- ChatGPT review tasks open: handoff/tasks/2026-12-25_review-apollo-13.md, 2026-12-25_review-dyatlov-pass.md.
+- Left for next Scout run: Dyatlov 3D (snow slope, long tent on skis with a slit, cedar, 1959 ski clothes, night storm); apply both reviews.
+  qc3d was not run (it needs an episode.json; these are single example shots with at most 3 still people).
+- Ready to post: —
+
+<!--/scout1225-->
+
 <!--story007-->
 ## 2026-12-25 05:15 — nightly STORIES run (Claude): Story 007 "The Light That Never Goes Off" — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 27/12 01:00 (Metricool post 485134963). Next story: 008, series 100-days-on-mars (new premise, never repeat 004).

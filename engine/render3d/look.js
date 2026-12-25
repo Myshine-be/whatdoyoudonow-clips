@@ -305,7 +305,7 @@ const WATERC = ['3a6a8a', '5a8aa8', '2a4a6a'];
 
 export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}, cam = null) {
   const L = Object.assign({}, typeof spec.look === 'object' ? spec.look : {});
-  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery', 'round_church', 'map'].includes(spec.set);
+  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery', 'round_church', 'map', 'mission_control', 'lm_inside'].includes(spec.set);
   // Soft Shadows: sharper map + softer edge, tight frustum around the action
   if (sun && sun.castShadow) { sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; Object.assign(sun.shadow.camera, {left: -14, right: 14, top: 14, bottom: -14}); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; }
   // PBR + image-based light from this shot's own sky
@@ -336,7 +336,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
       skip: spec.set === 'wilderness' ? (x => x > 10.8 && x < 25.2) : spec.set === 'fort' ? ((x, z) => x > 22.5 || (z < -4 && z > -36 && Math.abs(x) < 16) || (z >= -4 && Math.abs(x) < 1.7 + .5 * Math.sin(z * 1.3))) : null});
   }
   // Particle System
-  const pk = L.particles ?? (spec.snow || spec.set === 'alps' || spec.set === 'polar' || time_ === 'polar' ? 'snow' : inside ? 'dust' : (time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk') ? (GRASSY[spec.set] ? 'fireflies' : null) : 'dust');
+  const pk = L.particles ?? (spec.set === 'space' ? 'none' : spec.snow || spec.set === 'alps' || spec.set === 'polar' || time_ === 'polar' ? 'snow' : inside ? 'dust' : (time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk') ? (GRASSY[spec.set] ? 'fireflies' : null) : 'dust');
   if (pk && pk !== 'none') particles(scene, center.clone().setY(groundY), pk);
   // Cloud Layers
   if (!inside && L.clouds !== false) clouds(scene, T, time_);

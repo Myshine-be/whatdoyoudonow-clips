@@ -194,3 +194,22 @@ Sets: `downs` (`castle`: "timber"|"stone", `camp`), `round_church` (also the dar
 Horses: `horse_z` (bay), `horse_z_chestnut|black|grey`; acts idle, walk, trot, run, rear, fall, graze; `saddle: true`; rider: `"rides": "<horse id>"`.
 Props: pavilion, banner (`arms`), trebuchet (`arm`, `fire`, `at_t`), hedge, flowers, oak, army, charter, tomb, sword, lance (`bare` = no flag), shield, table, book, coins,
 crown, helmet, meal, anvil, barrels, bed, blanket, cloak_fold, rail. Table props stand at y .95 (`P("coins", (0, .95, 0))`), camera from above.
+
+## TRUE STORY #5 Apollo 13 (1970) in the new look (Scout 25/12/2026, engine/render3d/space.js — look shots only)
+Additive: regression ep08 ×3 + Hugh Glass ×3 + Marshal `_z` ×1 pixel-identical. Republish the Renderstudio (make_studio.py) before rendering on the laptop.
+- **Set `space`**: black sky, 4,000 stars, Earth (`"earth": [x, y, z, r]` or false; clouds, slow spin, thin blue atmosphere) and Moon (`"moon": [x, y, z, r]` or false).
+  Use `"time": "day"` and `"look": {"vol": 0}` (no god rays in a vacuum). Keep the Moon big and far (r ≥ 300 at ≥ 400 away); a close Moon shows soft rings.
+- **Prop `apollo`**: Odyssey CSM (silver service module with RCS quads, radiators, engine bell, high-gain antenna; cone command module, windows, heat-shield ring)
+  docked nose-to-nose with Aquarius LM (grey ascent stage, gold-foil descent stage, folded legs). The CM nose/LM point to local +z; length ≈ 24 units → camera ≥ 30 away.
+  Options: `blown: true` (bay with panel gone: tanks, fuel cells, torn skin, scorch; `bay` = angle in degrees of the hole around the axis), `vent: true` (white oxygen
+  cloud streaming out of the bay, animated; number = speed), `lm: false` (after Aquarius is cast off), `csm: false` (LM alone), `tumble` (slow roll).
+- **Set `mission_control`** (Houston, 1970): rows of grey consoles with green/white text screens at z 0, 3 (+.3 high), 6 (+.6 high), five per row at x = -11 … 11 step 2.75;
+  big wall screen with the free-return path at z -12.9. Stand people at z = row + 1.1 (y = row height), face 180. Prop `console70` (`w`, `seed`) for extra desks.
+- **Set `lm_inside`** (Aquarius, cold): two triangular windows with stars + frost (`"frost": false`), switch panels left/right/front/back, dim blue window light + weak
+  orange instrument glow (`"power": false` = darker). Two men stand side by side at x ≈ ±.5, z 1.25–1.35, face 165 / 195; camera at the front panel
+  `{"from": [0.1, 2.5, -1.3], "look": [0, 2.05, 1], "fov": 64}` (they stood in the real LM; no seats).
+- **Props `mailbox`** (the CO2 fix: square canister, grey tape bands + strips, cardboard arch, plastic bag, red suit hose; put it on the LM console top at y 1.76, z -1.25),
+  `canister` (square CM type; `round: true` = LM type).
+- **Kinds**: `astronaut_z` (off-white in-flight coverall, no space suit — give Lovell/Swigert/Haise each a `z` override: hair colour, age), `controller_z`
+  (white shirt, dark trousers), `kranz_z` (flight director, short dark hair). zfig option `nopack` = modern jacket without the backpack.
+- Never show anyone hurt. Examples: episodes/examples/s3d_apollo_13.json (8 shots).

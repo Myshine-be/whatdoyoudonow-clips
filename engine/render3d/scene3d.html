@@ -13,6 +13,7 @@ import {moveZ} from './zfig/motion.js';
 import {sculptBear} from './zfig/bear.js';
 import * as MED from './medieval.js';
 import {worldMap} from './map.js';
+import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
 import * as NAT from './nature.js';   // detailed props for look shots only
 const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
@@ -1295,6 +1296,14 @@ Object.assign(SETS, {
 SETS.map = () => worldMap(scene, spec, updaters); SETS.downs = () => MED.downs(scene, ground, spec); SETS.round_church = () => MED.roundChurch(scene, spec.time);
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
 Object.assign(PROPS, {book: () => MED.book(), anvil: p => MED.anvil(p, updaters), coins: p => MED.coins(p), crown: p => MED.crownProp(p), helmet: () => MED.helmet(), table: p => MED.tableProp(p), meal: () => MED.meal(), barrels: () => MED.barrels(), bed: () => MED.bed(), blanket: p => MED.blanket(p), cloak_fold: () => MED.foldedCloak(), rail: p => MED.rail(p), sword_z: () => MED.sword(), flowers: p => MED.flowers(p), oak: p => MED.oak(p), charter: () => MED.charter(), tomb: () => MED.tomb(), army: p => { const g = new THREE.Group(); MED.army(g, {...p, at: [0, 0, 0], face: 0}); return g; }});
+// Apollo 13 in the new look (space.js, Scout 25/12/2026)
+SETS.space = () => SPACE.space(scene, spec, updaters); SETS.mission_control = () => SPACE.missionControl(scene, spec, updaters); SETS.lm_inside = () => SPACE.lmInside(scene, spec);
+Object.assign(PROPS, {apollo: p => SPACE.apollo(p, updaters), mailbox: p => SPACE.mailbox(p), canister: p => SPACE.canister(p), console70: p => SPACE.console70(p)});
+Object.assign(KINDS, {
+  astronaut_z:  {skin: '#e3bf98', coat: '#e6e4dc', limb: '#dcdad2', scale: 1, z: {outfit: 'frontier', modern: true, wool: true, nopack: true, skin: '#e0aa88', hair: '#5a4030', beardStyle: 'none', hairStyle: 'quiff', hat: 'none', shirt: '#e4e2da', legs: '#dad8d0', age: .55, eyes: '#5a6a7a'}},   // in-flight coverall (no space suit)
+  controller_z: {skin: '#e3bf98', coat: '#f2f0ea', limb: '#2e3038', scale: 1, z: {outfit: 'frontier', modern: true, wool: true, nopack: true, skin: '#e2ac8a', hair: '#3a2a1e', beardStyle: 'none', hairStyle: 'quiff', hat: 'none', shirt: '#f1efe8', legs: '#2e3038', age: .35, eyes: '#4a5a6a'}},   // Houston flight controller, white shirt
+  kranz_z:      {skin: '#e3bf98', coat: '#f4f2ec', limb: '#2a2c34', scale: 1.02, z: {outfit: 'frontier', modern: true, wool: true, nopack: true, skin: '#dca484', hair: '#2a2018', beardStyle: 'none', hairStyle: 'quiff', hat: 'none', shirt: '#f6f4ee', legs: '#2a2c34', age: .5, eyes: '#4a4a40'}},   // flight director with a crew cut + white vest
+});
 // ---------------- setup / render ----------------
 window.setup = (s) => {
   spec = Object.assign({set: 'rooftop', time: 'sunset', cast: [], props: [], cam: {}}, s);
@@ -1306,7 +1315,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
