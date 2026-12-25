@@ -79,3 +79,4 @@ Never wait for ChatGPT: if there is no result yet, the story goes on as prepared
 - Staat de laptop uit of is de Renderstudio dicht: meteen melden aan Mo en wachten, niet stil overschakelen op de cloud.
 - Hooguit 20 shots per `board`-job: meer in één keer laat de Claude-app vastlopen.
 - Controleer bij elke start `state/now.gpu`: moet NVIDIA GeForce RTX 3050 zijn. Staat er AMD Radeon, dan gebruikt Windows de zwakke kaart (3x trager, liep vast): Instellingen > Systeem > Beeldscherm > Graphics > Claude op Hoge prestaties, Claude helemaal afsluiten en opnieuw openen.
+- #4 Juliane parts 1-4 approved by Mo (26/12 00:14) and scheduled: 29/12 part 1 (IG/FB/YT 01:00, TikTok 12:00), part 2 (15:00, TikTok 18:00); 30/12 part 3 (08:00, TikTok 12:00), part 4 (18:00, TikTok 18:00). Night agents: do not schedule it again. Long 16:9 YouTube video is rendering on the laptop, not scheduled before Mo has seen it.
