@@ -6,9 +6,10 @@ from the past** (a knight, a peasant, a cave man, an explorer, a survivor…), t
 Every episode stands on its own (new viewers can start anywhere). Channel: WhatDoYouDoNow — the question "what do you do now?" fits.
 
 ## Order
-**QUEUE ON HOLD (Mo, 25/12/2026 13:16).** Mo found William Marshal boring: "nobody wants to watch the next parts". Marshal (4 parts) is scheduled
-27-28/12 anyway, unchanged. Do NOT start a new story until Mo has picked one. Proposed to him: Juliane Koepcke (1971), Apollo 13 (1970), Dyatlov Pass (1959).
-Still possible: Flannan lighthouse (1900), Pompeii (79). Eyam: only if Mo asks, it is a slow story.
+**QUEUE (Mo, 25/12/2026).** Mo found William Marshal boring: "nobody wants to watch the next parts". Marshal (4 parts) is scheduled
+27-28/12 anyway, unchanged. **NEW QUEUE, approved by Mo 25/12 13:21: #4 Juliane Koepcke (1971) -> #5 Apollo 13 (1970) -> #6 Dyatlov Pass (1959, online around 1 Feb).**
+First the 55-second version; the parts only after Mo says it is exciting. #4 is being made in the day chat: night agents leave it alone.
+Later, not started: Flannan lighthouse (1900), Pompeii (79), Shackleton. Eyam: only if Mo asks, it is a slow story.
 Rules stay: movie look + show what you talk about (bible/style.md).
 
 ### STORY TEST (permanent, from Mo's feedback) - a story must pass all five before research starts
