@@ -1413,6 +1413,7 @@ window.renderAt = (t, dur) => {
   return true;
 };
 window.probe = (id, j, p) => { scene.updateMatrixWorld(true); const o = cast[id].userData.zh.j[j]; return o.localToWorld(new THREE.Vector3(...p)).toArray(); };   // where is this spot on the body (to aim close-ups)
+window.crowns = (t, d) => { camFn(t, d); cam.updateMatrixWorld(); const out = []; scene.traverse(o => { if (!o.userData.crown) return; const q = o.position.clone(), k = cam.position.distanceTo(q); q.y += 1.2; q.project(cam); if (q.z < 1 && Math.abs(q.x) < 1.05 && Math.abs(q.y) < 1.05) out.push([+q.x.toFixed(2), +q.y.toFixed(2), Math.round(k)]); }); return out; };   // which tree tops start inside the picture (check, no rendering)
 window.ready = true;
 // ---- job runner ----
 const HB = {at: '', t: performance.now()};

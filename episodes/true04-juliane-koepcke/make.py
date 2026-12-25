@@ -125,7 +125,7 @@ B2 = [
   S(J("walk", (.1, -.34, -1.8), 0, to=[.1, -.34, .2], fatigue=.6, mood="exhausted", muscles=dict(blinkR=.4)), D("tracking", -30), stream=STR, clear=0, seed=5, time="sunrise", sun=(40, 34, 40)),
   "sound", S(J("look", (0, 0, 0), 0, turn=.4, moods=[[0, "exhausted"], [.4, "confused"]], gaze=[.2, .25], muscles=dict(blinkR=.35)), D("close_up", 40), clear=2.3, seed=5),
   "Wings", S([], C([0, 1.2, 2.2], [0, 5.2, -2], to=[.2, 1.2, 2.0], fov=44, on=[0, 5.2, -2]), [P("vulture", (.95, 5.6, -2.8), face=-60, fly=True, to=[-.75, 5.0, -1.8])], clear=1.6, gap=[0, -2, 3.2]),
-  "King", S([], C([.5, 1.2, 3.3], [.02, .80, -.1], to=[.35, 1.1, 2.7], fov=34, on=[-.2, .9, 0]), [P("vulture", (-.25, .27, 0), face=38), P("vulture", (.34, .27, -.45), face=-55, seed=3), P("log", (0, .05, -.2), l=3)], clear=2.4)),
+  "King", S([], C([.5, 1.2, 3.3], [.02, .80, -.1], to=[.35, 1.1, 2.7], fov=34, on=[-.2, .9, 0]), [P("vulture", (-.32, .46, -.2), face=38), P("vulture", (.36, .46, -.2), face=-55, seed=3), P("log", (0, .05, -.2), l=3)], clear=2.4)),
  ("And they only *land* when there's a lot of dead *meat*.",
   S([], C([1.5, .7, 3.6], [0, .7, -.4], to=[1.2, .65, 3.0], fov=42, on=[0, .7, 0]), [P("vulture", (-.42, 0, .4), face=70), P("vulture", (.5, 0, -.2), face=-40, seed=2), P("vulture", (-.1, 0, -1.2), face=20, seed=5), P("vulture", (.9, 2.3, -2.6), face=-30, fly=True, seed=1, to=[.35, 1.2, -1.8])], clear=2.8, time="dusk")),
  ("You walk around the *bend*. And *there*, stuck in the ground, is a row of three *seats*.",
