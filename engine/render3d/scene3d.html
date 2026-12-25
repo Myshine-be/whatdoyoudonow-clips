@@ -1360,7 +1360,13 @@ window.setup = (s) => {
       o.position.copy(from); cast[id] = o; plan(o);
       if (o.userData.zh && c.person && PEOPLE.has(c.person)) PEOPLE.attach(o.userData.zh, c, o.userData, updaters); else if (o.userData.zh && c.girl) JUN.girl(o.userData.zh, c, updaters);
       if (o.userData.zh?.person) for (const w of c.wounds || []) { const q = PEOPLE.skinPoint(o.userData.zh.person, w.j, w.p); const lift = w.hole ? .0030 : .0006; w.p = [q.p.x + q.n.x * lift, q.p.y, q.p.z + q.n.z * lift]; w.rot = [0, Math.atan2(q.n.x, q.n.z), 0]; }
-      if (o.userData.zh) for (const w of c.wounds || []) { MED.wound(o.userData.zh, w); if (w.grubs) JUN.grubs(o.userData.zh, {...w, n: w.grubs, r: (w.r || .05) * .42}, updaters); }
+      if (o.userData.zh) for (const w of c.wounds || []) { MED.wound(o.userData.zh, w);
+        if (w.hole && o.userData.zh.person) {   // the wound follows the real shape of the arm
+          const G = o.userData.zh.j[w.j].children.at(-1), M = G.children.find(q => q.renderOrder === 4), A = M.geometry.attributes.position, N = 13, z = [], cs = Math.cos(w.rot[1]), sn = Math.sin(w.rot[1]);
+          for (let i = 0; i < A.count; i++) { const x = A.getX(i), y = A.getY(i), z0 = A.getZ(i), q = PEOPLE.skinPoint(o.userData.zh.person, w.j, [w.p[0] + cs * x + sn * z0, w.p[1] + y, w.p[2] - sn * x + cs * z0]); z.push(sn * (q.p.x - w.p[0]) + cs * (q.p.z - w.p[2])); }
+          for (let k = 0; k < 3; k++) { const c = z.slice(); for (let i = 0; i < z.length; i++) { const r = Math.floor(i / N), m = i % N; let t = 0, n = 0; for (const [a, b] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) if (r + a >= 0 && r + a < N && m + b >= 0 && m + b < N) { t += c[(r + a) * N + m + b]; n++; } z[i] = t / n; } }
+          for (let i = 0; i < z.length; i++) A.setZ(i, z[i] + .0016); A.needsUpdate = true; M.geometry.computeVertexNormals(); }
+        if (w.grubs) JUN.grubs(o.userData.zh, {...w, n: w.grubs, r: (w.r || .05) * .42}, updaters); }
       if (c.stone && o.userData.zh) MED.petrify(o.userData.zh.root);
       if (o.userData.zh && DET() && ['sword', 'lance'].includes(c.holds)) o.userData.zw = MED[c.holds](); else if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
       if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', c.beam ?? 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
