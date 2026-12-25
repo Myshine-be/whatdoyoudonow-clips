@@ -14,12 +14,20 @@ main{width:min(420px,100%)}h1{font-size:36px;line-height:1.05;margin:0 0 12px}p{
 // The Silent City — 3D beat renderer (low-poly). Driven by one "s3d" spec per beat; see engine/SCENES3D.md.
 // window.setup(spec) builds the beat's world, window.renderAt(t) renders local time t (s) and returns a JPEG data URL.
 import * as THREE from 'three';
-import {applyLook, lookRender, lightHair, setFocus} from './look.js';
+import {applyLook, lookRender, lightHair, setFocus, setQuality, actors, gust} from './look.js';
+import {ground as GROUND} from './motionplus.js';
+import * as ENV from './environment.js';   // worlds from a seed
+import * as MATS from './materials.js';   // material library
+import * as DIR from './director.js';   // camera presets, handheld, rack focus, quality
 import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
 import {moveZ} from './zfig/motion.js';
 import {sculptBear} from './zfig/bear.js';
 import * as MED from './medieval.js';
 import {worldMap} from './map.js';
+import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
+import * as JUN from './jungle.js';
+import * as PEOPLE from './people.js';   // anatomical persons (c.person = name)
+await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
 import * as NAT from './nature.js';   // detailed props for look shots only
 const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(''); let W = 1080, H = 1920;
@@ -890,6 +898,9 @@ function setupCam(c) {
     const look = tgt.clone(); if (c.shot === 'top') { cam.position.set(tgt.x, tgt.y + (c.dist || 9) * lerp(1.1, .85, k), tgt.z + .01); }
     if (c.look) look.copy(A(c.look)); if (c.lookTo) look.lerp(A(c.lookTo), k);   // lookTo: tracking shot
     cam.lookAt(look); cam.fov = fov; cam.updateProjectionMatrix();
+    if (c.path) { const p = DIR.curve(c.path, k); cam.position.set(...p); cam.lookAt(look); }
+    if (c.hand) { const [hx, hy2, hr] = DIR.handheld(t + (c.seed || 0) * 7, c.hand, c.frame || cam.position.distanceTo(look) * .7); cam.translateX(hx); cam.translateY(hy2); cam.lookAt(look.x + hx * .35, look.y + hy2 * .35, look.z); cam.rotateZ(hr); }
+    if (c.focus || c.rack) { const pt = q => typeof q === 'string' ? targetOf(q) : A(q), a = c.focus ? pt(c.focus) : targetOf(c.on), r = c.rack; setFocus(r ? a.clone().lerp(pt(r.to), ease(Math.min(1, Math.max(0, (t / dur - (r.at ?? .45)) / (r.take ?? .22))))) : a); }
     if (c.shake) { cam.position.x += Math.sin(t * 37) * .03 * c.shake; cam.position.y += Math.sin(t * 29) * .03 * c.shake; }
   };
 }
@@ -1300,10 +1311,23 @@ Object.assign(SETS, {
 });
 // Middle Ages in the new look (medieval.js)
 SETS.map = () => worldMap(scene, spec, updaters); SETS.downs = () => MED.downs(scene, ground, spec); SETS.round_church = () => MED.roundChurch(scene, spec.time);
+for (const k of ['jungle', 'cabin', 'storm', 'freefall']) SETS[k] = () => JUN[k](scene, spec, updaters);
+for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => JUN.candy(p), glasses: () => JUN.glasses(), hut: () => JUN.hut(), outboard: () => JUN.outboard(), fuelcan: () => JUN.fuelcan(), boat_z: () => JUN.boat(), search_plane: () => JUN.searchPlane()})) PROPS[k] = f;
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
 Object.assign(PROPS, {book: () => MED.book(), anvil: p => MED.anvil(p, updaters), coins: p => MED.coins(p), crown: p => MED.crownProp(p), helmet: () => MED.helmet(), table: p => MED.tableProp(p), meal: () => MED.meal(), barrels: () => MED.barrels(), bed: () => MED.bed(), blanket: p => MED.blanket(p), cloak_fold: () => MED.foldedCloak(), rail: p => MED.rail(p), sword_z: () => MED.sword(), flowers: p => MED.flowers(p), oak: p => MED.oak(p), charter: () => MED.charter(), tomb: () => MED.tomb(), army: p => { const g = new THREE.Group(); MED.army(g, {...p, at: [0, 0, 0], face: 0}); return g; }});
+// Apollo 13 in the new look (space.js, Scout 25/12/2026)
+SETS.world = () => ENV.world(scene, spec, updaters);
+PROPS.swatch = p => { const g = new THREE.Group(), m = MATS.make(p.mat, p.opts || {}), q = new THREE.Mesh(new THREE.SphereGeometry(.5, 96, 64), m); q.castShadow = q.receiveShadow = true; q.position.y = .5; g.add(q); return g; };
+SETS.space = () => SPACE.space(scene, spec, updaters); SETS.mission_control = () => SPACE.missionControl(scene, spec, updaters); SETS.lm_inside = () => SPACE.lmInside(scene, spec);
+Object.assign(PROPS, {apollo: p => SPACE.apollo(p, updaters), mailbox: p => SPACE.mailbox(p), canister: p => SPACE.canister(p), console70: p => SPACE.console70(p)});
+Object.assign(KINDS, {
+  astronaut_z:  {skin: '#e3bf98', coat: '#e6e4dc', limb: '#dcdad2', scale: 1, z: {outfit: 'frontier', modern: true, wool: true, nopack: true, skin: '#e0aa88', hair: '#5a4030', beardStyle: 'none', hairStyle: 'quiff', hat: 'none', shirt: '#e4e2da', legs: '#dad8d0', age: .55, eyes: '#5a6a7a'}},   // in-flight coverall (no space suit)
+  controller_z: {skin: '#e3bf98', coat: '#f2f0ea', limb: '#2e3038', scale: 1, z: {outfit: 'frontier', modern: true, wool: true, nopack: true, skin: '#e2ac8a', hair: '#3a2a1e', beardStyle: 'none', hairStyle: 'quiff', hat: 'none', shirt: '#f1efe8', legs: '#2e3038', age: .35, eyes: '#4a5a6a'}},   // Houston flight controller, white shirt
+  kranz_z:      {skin: '#e3bf98', coat: '#f4f2ec', limb: '#2a2c34', scale: 1.02, z: {outfit: 'frontier', modern: true, wool: true, nopack: true, skin: '#dca484', hair: '#2a2018', beardStyle: 'none', hairStyle: 'quiff', hat: 'none', shirt: '#f6f4ee', legs: '#2a2c34', age: .5, eyes: '#4a4a40'}},   // flight director with a crew cut + white vest
+});
 // ---------------- setup / render ----------------
 window.setup = (s) => {
+  s = DIR.resolve(s); const QN = DIR.pickQuality(s, Q.get('quality')); if (s.set === 'space' && !(s.quality && s.quality.bokeh)) QN.bokeh = 0; setQuality(s.look ? QN : {sub: 1, bokeh: 0, shadow: 4096}); gust.value = s.wind ?? 1; for (const a of actors.value) a.set(0, -99, 0, 0);
   spec = Object.assign({set: 'rooftop', time: 'sunset', cast: [], props: [], cam: {}}, s);
   if (new URLSearchParams(location.search).get('v2') === '1') spec.cast = spec.cast.map(c => KINDS[(c.kind || 'hero') + '_v2'] ? Object.assign({}, c, {kind: (c.kind || 'hero') + '_v2'}) : c);  // re-render old episodes in v2 (WDYDN_V2=1)
   window.__v2 = !!(spec.v2 ?? spec.cast.some(c => String(c.kind || '').endsWith('_v2')));  // v2 shots get the detailed props
@@ -1313,7 +1337,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
@@ -1324,7 +1348,7 @@ window.setup = (s) => {
       const light=new THREE.DirectionalLight(color,intensity);light.position.set(x,y,z);scene.add(light);
     }
   }
-  (SETS[spec.set] || SETS.void)();
+  GROUND.H = null; { const g_ = (SETS[spec.set] || SETS.void)(); if (typeof g_ === 'function') GROUND.H = g_; }
   for (const p of spec.props || []) { const o = (PROPS[p.type] || PROPS.crate)(p); o.position.copy(A(p.at || [0, 0, 0])); o.rotation.y = (p.face || 0) * Math.PI / 180; if (p.rot) o.rotation.set(...p.rot.map(x => x * Math.PI / 180)); if (p.scale) o.scale.setScalar(p.scale); scene.add(o);
     if(p.solid??!['arrow','knife','rifle','bow','blood','paper','flashlight','litter'].includes(p.type))solids.push([p.id||p.type+'-'+solids.length,o]);
     if (p.to) { const a0 = o.position.clone(), a1 = A(p.to); updaters.push(t => o.position.copy(a0).lerp(a1, Math.min(1, t / curDur))); } }   // moving prop (e.g. a flying arrow)
@@ -1338,7 +1362,9 @@ window.setup = (s) => {
       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
-      if (o.userData.zh) for (const w of c.wounds || []) MED.wound(o.userData.zh, w);
+      if (o.userData.zh && c.person && PEOPLE.has(c.person)) PEOPLE.attach(o.userData.zh, c, o.userData, updaters); else if (o.userData.zh && c.girl) JUN.girl(o.userData.zh, c, updaters);
+      if (o.userData.zh?.person) for (const w of c.wounds || []) { const q = PEOPLE.skinPoint(o.userData.zh.person, w.j, w.p); w.p = [q.p.x + q.n.x * .0006, q.p.y, q.p.z + q.n.z * .0006]; w.rot = [0, Math.atan2(q.n.x, q.n.z), 0]; }
+      if (o.userData.zh) for (const w of c.wounds || []) { MED.wound(o.userData.zh, w); if (w.grubs) JUN.grubs(o.userData.zh, {...w, n: w.grubs, r: (w.r || .05) * .42}, updaters); }
       if (c.stone && o.userData.zh) MED.petrify(o.userData.zh.root);
       if (o.userData.zh && DET() && ['sword', 'lance'].includes(c.holds)) o.userData.zw = MED[c.holds](); else if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
       if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', c.beam ?? 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
@@ -1351,13 +1377,12 @@ window.setup = (s) => {
   if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast, cam); if (window.__look) lightHair(scene);
   return true;
 };
-window.renderAt = (t, dur) => {
-  dur = dur || spec.dur || 3; curDur = dur;
+function poseAll(t, dur) {
   for (const o of Object.values(cast)) {
     const c = o.userData.c, u = o.userData; u.quad ? resetQuad(u) : resetPose(u); o.rotation.x = 0;
     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall', 'carried', 'bearer_front', 'bearer_back'].includes(c.act) || (u.zh && ['crawl', 'limp'].includes(c.act)) ? Math.min(1, t / dur) : k);
-    const AC = u.hz ? {idle() {}} : u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    const AC = u.hz ? {idle() {}} : u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk', push_through: 'walk', treat: 'sit', wake: 'lie'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
     if (u.hz) { const d = u.to ? u.from.distanceTo(o.position) : null; MED.horsePose(u, {act: c.act || 'idle', t, dist: d == null ? null : d, seed: (c.seed || 0) + u.ph}); if (!u.riddenBy) MED.tackPose(u, null); }
     if(u.courser)courserPose(u,t+u.ph);
     if (u.sculpt) { if (['rear', 'swipe'].includes(c.act)) { u.body.position.y -= .15 * ease(t / .7); if (c.act === 'rear') for (const l of u.legs) if (l.front) { const e = ease(t / .7); l.hp.rotation.x = (.12 + .16 * Math.sin(t * 5 + l.hp.position.x * 4)) * e; l.kn.rotation.x = (.5 + .22 * Math.sin(t * 5 + 1 + l.hp.position.x * 4)) * e; } } else if (c.act !== 'lie') u.body.position.y -= .02; }
@@ -1367,12 +1392,18 @@ window.renderAt = (t, dur) => {
   histPost(t,dur);
   if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, o.userData.c.aim ?? -1.2, Math.cos(f) * 10))); }
   for (const u of updaters) u(t);
+  // people push plants aside: where they are now, and (weaker) where they were half a second ago
+  if (window.__look) { let n = 0; for (const o of Object.values(cast)) { if (n > 4 || o.userData.quad) continue; const c = o.userData.c, low = ['lie', 'lie_face', 'crawl'].includes(c.act), w = V(); o.updateMatrixWorld(); (o.userData.zh ? o.userData.zh.j.pelvis : o).getWorldPosition(w); actors.value[n++].set(w.x, o.position.y, w.z, low ? .95 : .62 * (c.scale || 1)); if (o.userData.to && n < 6) { const d = o.userData.to.clone().sub(o.userData.from).multiplyScalar(-Math.min(t, .55) / dur); actors.value[n++].set(w.x + d.x, o.position.y, w.z + d.z, .40 + .10 * Math.sin(t * 7)); } } }
   camFn(t, dur);
+}
+window.renderAt = (t, dur) => {
+  dur = dur || spec.dur || 3; curDur = dur; poseAll(t, dur);
   if(window.boundsOnly)return window.overlaps();
-  if (window.__look && typeof spec.cam?.on === 'string' && cast[spec.cam.on]) { scene.updateMatrixWorld(); setFocus(targetOf(spec.cam.on)); }
-  if (window.__look) lookRender(renderer, scene, cam, t); else renderer.render(scene, cam);
+  if (window.__look && !spec.cam?.rack && !spec.cam?.focus && typeof spec.cam?.on === 'string' && cast[spec.cam.on]) { scene.updateMatrixWorld(); setFocus(targetOf(spec.cam.on)); }
+  if (window.__look) lookRender(renderer, scene, cam, t, x => { poseAll(x, dur); cam.updateMatrixWorld(); }, DIR.shutter); else renderer.render(scene, cam);
   return true;
 };
+window.probe = (id, j, p) => { scene.updateMatrixWorld(true); const o = cast[id].userData.zh.j[j]; return o.localToWorld(new THREE.Vector3(...p)).toArray(); };   // where is this spot on the body (to aim close-ups)
 window.ready = true;
 // ---- job runner ----
 const HB = {at: '', t: performance.now()};

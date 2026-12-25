@@ -14,14 +14,24 @@ float lk_n(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
 float lk_f2(vec3 p){return lk_n(p)*.62+lk_n(p*2.7+1.7)*.32;}
 float lk_fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*lk_n(p);p*=2.03;a*=.5;}return s;}`;
 
-let S = null;  // per-shot state
+let S = null, QL = {sub: 1, bokeh: 0, shadow: 4096};  // per-shot state, quality (director.js)
+export const setQuality = q => { QL = q; };
 const time = {value: 0}, rimCol = {value: new THREE.Color('#ffe0b8')}, sunDir = {value: new THREE.Vector3(0, 1, 0)}, sunCol = {value: new THREE.Color('#fff')};
 
 // ---------- movie-look snippets (25/12/2026) ----------
 // Wind Simulation on trees and bushes: a slow push for the whole crown, a quick flutter for the leaves
+// Plants in large numbers (instanced): each plant bends from its own foot, leaves flutter, and people push it aside (it swings back behind them)
+export const actors = {value: Array.from({length: 6}, () => new THREE.Vector4(0, -99, 0, 0))}, gust = {value: 1};
 const WIND = `#include <begin_vertex>
+  #ifdef USE_INSTANCING
+  { mat4 im = modelMatrix * instanceMatrix; vec4 wp = im * vec4(transformed, 1.); vec3 rt = im[3].xyz, dv = wp.xyz - rt; float L = length(dv), up = max(0., dv.y), b = clamp(L * .55, 0., 1.6), ph = rt.x * .7 + rt.z * .9, g = (sin(lkTime * .9 + wp.x * .13 + wp.z * .09) * .6 + sin(lkTime * 1.9 + ph) * .4) * lkGust;
+    vec3 wd = vec3(.060, -.018, .034) * b * b * (g + .35 * lkGust) + vec3(sin(lkTime * 4.6 + ph * 5. + L * 5.), sin(lkTime * 5.7 + ph * 3. + L * 6.), cos(lkTime * 4.1 + ph * 4.)) * .012 * b * lkGust;
+    for (int i = 0; i < 6; i++) { vec4 a = lkAct[i]; if (a.w <= 0.) continue; vec2 d = wp.xz - a.xz; float q = length(d), dy = wp.y - a.y; if (q < a.w && dy > -.3 && dy < 2.3) { float k = 1. - q / a.w; k = k * k * (3. - 2. * k) * smoothstep(.04, .45, L); wd += vec3(d.x, 0., d.y) / max(q, .05) * k * a.w * .62; wd.y -= k * min(up, .5) * .55; } }
+    mat3 m3 = mat3(im); transformed += (transpose(m3) * wd) / vec3(dot(m3[0], m3[0]), dot(m3[1], m3[1]), dot(m3[2], m3[2])); }
+  #else
   { vec4 wp = modelMatrix * vec4(transformed, 1.); float hk = clamp((wp.y - .4) * .22, 0., 1.4), g = sin(lkTime * .9 + wp.x * .13 + wp.z * .09) * .6 + sin(lkTime * 1.7 + wp.x * .31) * .4;
-    vec3 wd = vec3(.055, .012, .03) * hk * (g + .5) + vec3(sin(lkTime * 5.3 + wp.x * 3.1 + wp.y * 4.), sin(lkTime * 6.1 + wp.z * 3.7), cos(lkTime * 4.7 + wp.y * 3.)) * .011 * hk; transformed += (transpose(mat3(modelMatrix)) * wd) / dot(modelMatrix[0].xyz, modelMatrix[0].xyz); }`;
+    vec3 wd = vec3(.055, .012, .03) * hk * (g + .5) + vec3(sin(lkTime * 5.3 + wp.x * 3.1 + wp.y * 4.), sin(lkTime * 6.1 + wp.z * 3.7), cos(lkTime * 4.7 + wp.y * 3.)) * .011 * hk; transformed += (transpose(mat3(modelMatrix)) * wd) / dot(modelMatrix[0].xyz, modelMatrix[0].xyz); }
+  #endif`;
 // Subsurface Scattering: the sun shines through leaves and canvas when it stands behind them
 const THIN = k => `
     { float bk = pow(max(0., dot(-Vw, lkSun)), 2.) * .8 + .2 * max(0., -dot(normalize(lkN), lkSun)); totalEmissiveRadiance += pow(diffuseColor.rgb, vec3(.8)) * vec3(1.05, 1.1, .55) * lkSunC * bk * ${k.toFixed(2)}; }`;
@@ -43,8 +53,8 @@ function surfacePass(m, opt) {
   const key_ = JSON.stringify(opt); if (m.userData.lk === key_) return; m.userData.lk = key_; const fol = m.userData.foliage, mv = opt.movie, thin = mv && (fol || m.userData.thin), old = mv && opt.old && !fol && m.metalness < .2;
   const water = opt.water;
   m.onBeforeCompile = sh => {
-    sh.uniforms.lkTime = time; sh.uniforms.lkRim = rimCol; sh.uniforms.lkSun = sunDir; sh.uniforms.lkSunC = sunCol;
-    if (mv && fol) sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nuniform float lkTime;').replace('#include <begin_vertex>', WIND);
+    sh.uniforms.lkTime = time; sh.uniforms.lkRim = rimCol; sh.uniforms.lkSun = sunDir; sh.uniforms.lkSunC = sunCol; sh.uniforms.lkAct = actors; sh.uniforms.lkGust = gust;
+    if (mv && fol) sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nuniform float lkTime, lkGust; uniform vec4 lkAct[6];').replace('#include <begin_vertex>', WIND);
     sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 lkW; varying vec3 lkN;')
       .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
   { vec4 lp = vec4(transformed,1.);
@@ -75,7 +85,7 @@ function surfacePass(m, opt) {
     vec3 wn = normalize(vec3((h0-hx)*2.2, 1., (h0-hz)*2.2));
     normal = normalize((viewMatrix * vec4(wn, 0.)).xyz); }`);
   };
-  if (m.userData.foliage) { const o = m.onBeforeCompile; m.onBeforeCompile = sh => { o(sh); sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n#ifdef DOUBLE_SIDED\n normal *= faceDirection;\n#endif'); }; }   // leaves: soft crown shading from both sides
+  if (m.userData.foliage) { const o = m.onBeforeCompile; m.onBeforeCompile = sh => { o(sh); if (mv) sh.fragmentShader = sh.fragmentShader.replace('#include <color_fragment>', '#include <color_fragment>\n{ float nd = distance(cameraPosition, lkW); if (nd < 1.5 && smoothstep(.75, 1.5, nd) < fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715))))) discard; }'); sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n#ifdef DOUBLE_SIDED\n normal *= faceDirection;\n#endif'); }; }   // leaves: soft crown shading from both sides
   m.customProgramCacheKey = () => 'lk' + (water ? 'w' : '') + (m.userData.foliage ? 'f' : '') + (mv ? 'm' : '') + (thin ? 't' : '') + (old ? 'o' : '') + (m.userData.thin ? 'T' : '') + (opt.big ? 'b' : '') + (opt.outside ? 'x' : '') + opt.fine + opt.amp + '_' + opt.rim + '_' + opt.sss;
   if (water) { m.roughness = .06; m.metalness = .15; m.envMapIntensity = 1.4; }
   else m.envMapIntensity = opt.env;
@@ -231,6 +241,13 @@ function post(renderer, W, H, opt) {
   const MV = opt && moviePost(renderer, W, H); const P = {main: mk(W, H, 4), a: mk(W >> 2, H >> 2), b: mk(W >> 2, H >> 2), c: mk(W >> 3, H >> 3), d: mk(W >> 3, H >> 3), e: mk(W >> 2, H >> 2), f: mk(W >> 2, H >> 2)};
   const dRT = MV ? MV.dRT : new THREE.WebGLRenderTarget(W >> 2, H >> 2); if (!MV) { dRT.depthTexture = new THREE.DepthTexture(W >> 2, H >> 2); dRT.depthTexture.type = THREE.FloatType; }   // depth for Depth of Field
   const out = [0, 1].map(() => new THREE.WebGLRenderTarget(W, H)); let cur = 0, lastT = -1;   // previous frame for Motion Blur
+  const acc = opt && QL.sub > 1 ? new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, depthBuffer: false}) : null, dofT = QL.bokeh ? new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, depthBuffer: false}) : null;
+  const addm = new THREE.ShaderMaterial({uniforms: {src: {value: null}, k: {value: 1}}, vertexShader: FSV, toneMapped: false, transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, blendEquation: THREE.AddEquation, depthTest: false, depthWrite: false, fragmentShader: 'uniform sampler2D src; uniform float k; varying vec2 vUv; void main(){ vec4 c = texture2D(src, vUv); if (!(c.r + c.g + c.b >= 0. && c.r + c.g + c.b < 1000.)) c = vec4(0.); gl_FragColor = vec4(min(c.rgb, vec3(40.)) * k, k); }'});
+  // Depth of Field like a real lens: round blur, bright points become discs, the sharp person in front never bleeds into the back
+  const bok = dofT && new THREE.ShaderMaterial({uniforms: {src: {value: null}, dep: {value: null}, focus: {value: 5}, frange: {value: 3}, near: {value: .1}, far: {value: 1000}, R: {value: 8}, dof: {value: 1}, res: {value: new THREE.Vector2(W, H)}}, vertexShader: FSV, toneMapped: false, depthTest: false, depthWrite: false, fragmentShader: `#include <packing>
+    uniform sampler2D src, dep; uniform float focus, frange, near, far, R, dof; uniform vec2 res; varying vec2 vUv; float Z(vec2 u){ return -perspectiveDepthToViewZ(texture2D(dep, u).x, near, far); } float coc(float z){ return dof * smoothstep(.06, 1., abs(z - focus) / frange); }
+    void main(){ float z = Z(vUv), c = coc(z); vec3 s = min(texture2D(src, vUv).rgb, vec3(12.)); float w = 1.; float a0 = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) * 6.2832;
+      for (int i = 0; i < ${QL.bokeh || 1}; i++) { float k = sqrt((float(i) + .5) / ${(QL.bokeh || 1).toFixed(1)}), a = a0 + float(i) * 2.39996; vec2 u = vUv + vec2(cos(a), sin(a)) * k * R / res; float zi = Z(u), ci = coc(zi); float g = zi > z ? min(ci, c) : ci; float ww = smoothstep(k - .12, k + .12, g); vec3 t = min(texture2D(src, u).rgb, vec3(12.)); ww *= 1. + .35 * smoothstep(1.2, 4., max(t.r, max(t.g, t.b))); s += t * ww; w += ww; } gl_FragColor = vec4(s / w, 1.); }`});
   const copy = new THREE.ShaderMaterial({uniforms: {src: {value: null}}, vertexShader: FSV, toneMapped: false, fragmentShader: 'uniform sampler2D src; varying vec2 vUv; void main(){ vec4 c = texture2D(src, vUv); float s = c.r + c.g + c.b; gl_FragColor = (s >= 0. && s < 1000.) ? c : vec4(0.,0.,0.,1.); }'});
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)), qs = new THREE.Scene(); qs.add(quad); const qc = new THREE.Camera();
   const bright = new THREE.ShaderMaterial({uniforms: {src: {value: null}, th: {value: 1}}, vertexShader: FSV, toneMapped: false,
@@ -265,10 +282,15 @@ function post(renderer, W, H, opt) {
   return (scene, cam, t, look) => {
     const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping;
     if (look.water) look.water.render(renderer, scene, cam, t, W, H);
-    renderer.setRenderTarget(P.main); renderer.render(scene, cam); let base = P.main;
+    let base = P.main; const N = acc && look.pose ? QL.sub : 1;
+    if (N > 1) { const ac = renderer.autoClear, cc = new THREE.Color(); renderer.getClearColor(cc); const ca = renderer.getClearAlpha(); renderer.setRenderTarget(acc); renderer.setClearColor(0, 0); renderer.clear(); renderer.setClearColor(cc, ca);
+      for (let i = 0; i < N; i++) { const h = (b, n) => { let f = 1, r = 0; while (n > 0) { f /= b; r += f * (n % b); n = Math.floor(n / b); } return r - .5; }; look.pose(t + ((i + .5) / N - .5) * look.shutter); cam.setViewOffset(W, H, h(2, i + 1), h(3, i + 1), W, H); renderer.setRenderTarget(P.main); renderer.render(scene, cam); cam.clearViewOffset(); addm.uniforms.src.value = P.main.texture; addm.uniforms.k.value = 1 / N; renderer.autoClear = false; pass(addm, acc); renderer.autoClear = ac; }
+      look.pose(t); base = acc; }
+    else { renderer.setRenderTarget(P.main); renderer.render(scene, cam); }
     if (MV || look.dof > 0) { renderer.setRenderTarget(dRT); renderer.render(scene, cam); }
-    if (MV) base = MV.run(P.main, scene, cam, t, look);                                                 // Ambient Occlusion, Global Illumination, Volumetric Light
-    if (look.dof > 0) {                       // small depth pass
+    if (MV) base = MV.run(base, scene, cam, t, look);                                                 // Ambient Occlusion, Global Illumination, Volumetric Light
+    const fz = look.focusOf ? look.focusOf(cam) : 5; if (bok && look.dof > 0) { const B = bok.uniforms; B.src.value = base.texture; B.dep.value = dRT.depthTexture; B.focus.value = fz; B.frange.value = Math.max(1.2, fz * 1.25); B.near.value = cam.near; B.far.value = cam.far; B.dof.value = Math.min(1, look.dof * 1.25); B.R.value = H * .0095 * (look.aperture ?? 1); pass(bok, dofT); base = dofT; }
+    else if (look.dof > 0) {                       // small depth pass
       copy.uniforms.src.value = base.texture; pass(copy, P.e);
       for (const w of [1, 1.6, 1.3]) { blur.uniforms.src.value = P.e.texture; blur.uniforms.dir.value.set(w / P.e.width, 0); pass(blur, P.f);
         blur.uniforms.src.value = P.f.texture; blur.uniforms.dir.value.set(0, w / P.e.height); pass(blur, P.e); } }
@@ -283,8 +305,8 @@ function post(renderer, W, H, opt) {
     const U = comp.uniforms;
     U.src.value = base.texture; U.b1.value = P.a.texture; U.b2.value = P.c.texture; U.exp.value = look.exp; U.t.value = t;
     U.bloom.value = look.bloom; U.sat.value = look.sat; U.con.value = look.con; U.sh.value.set(look.sh); U.hi.value.set(look.hi); U.tint.value = look.tint; U.vig.value = look.vig; U.grain.value = look.grain;
-    const dt = t - lastT; U.prev.value = out[1 - cur].texture; U.mb.value = (dt > 0 && dt < .06) ? look.mb : 0; lastT = t;
-    U.soft.value = P.e.texture; U.dep.value = dRT.depthTexture; U.near.value = cam.near; U.far.value = cam.far; U.dof.value = look.dof;
+    const dt = t - lastT; U.prev.value = out[1 - cur].texture; U.mb.value = (dt > 0 && dt < .06) && N < 2 ? look.mb : 0; lastT = t;
+    U.soft.value = P.e.texture; U.dep.value = dRT.depthTexture; U.near.value = cam.near; U.far.value = cam.far; U.dof.value = bok ? 0 : look.dof;
     const f = look.focusOf ? look.focusOf(cam) : 5; U.focus.value = f; U.frange.value = Math.max(2.6, f * 1.15);
     pass(comp, out[cur]); copy.uniforms.src.value = out[cur].texture; pass(copy, null); cur = 1 - cur;
     renderer.toneMapping = tm;
@@ -307,7 +329,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   const L = Object.assign({}, typeof spec.look === 'object' ? spec.look : {});
   const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery', 'round_church', 'map', 'mission_control', 'lm_inside', 'cabin'].includes(spec.set);
   // Soft Shadows: sharper map + softer edge, tight frustum around the action
-  if (sun && sun.castShadow) { sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; Object.assign(sun.shadow.camera, {left: -14, right: 14, top: 14, bottom: -14}); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; }
+  if (sun && sun.castShadow) { sun.shadow.mapSize.set(QL.shadow || 4096, QL.shadow || 4096); sun.shadow.radius = 4; Object.assign(sun.shadow.camera, {left: -14, right: 14, top: 14, bottom: -14}); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; }
   // PBR + image-based light from this shot's own sky
   const sky = scene.children.find(o => o.isMesh && o.material && o.material.isShaderMaterial);
   if (sky) { for (const k of ['top', 'mid', 'bot']) sky.material.uniforms[k]?.value.convertSRGBToLinear();
@@ -351,4 +373,4 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
 let focus = null; export const setFocus = v => { if (focus) focus.copy(v); };   // focus follows a walking subject
 // single hairs are far thinner than a shadow texel: the skin below them casts the shadow (much faster)
 export function lightHair(scene) { scene.traverse(o => { if (o.isMesh && o.material && o.material.userData && o.material.userData.noRim && o.geometry.index && o.geometry.attributes.color && o.geometry.index.count > 9000) o.castShadow = false; }); }
-export function lookRender(renderer, scene, cam, t) { time.value = t; if (S.noPost) { renderer.setRenderTarget(null); renderer.render(scene, cam); } else S.render(scene, cam, t, S.look); }
+export function lookRender(renderer, scene, cam, t, pose = null, shutter = 1 / 60) { time.value = t; if (S.look) { S.look.pose = pose && (x => { pose(x); time.value = x; }); S.look.shutter = shutter; } if (S.noPost) { renderer.setRenderTarget(null); renderer.render(scene, cam); } else S.render(scene, cam, t, S.look); }

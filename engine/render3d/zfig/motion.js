@@ -151,6 +151,7 @@ function shieldArm(h, X) {
 }
 // ctx: {t, act, seed, dist (world units travelled, or null), speed (world units/s), scale, rifle}
 export function moveZ(h, c, X) {
+  const RE = { push_through: 'walk', treat: 'sit', wake: 'lie', stumble: 'idle' }[X.act]; if (RE) X = { ...X, act: RE };   // acts of motionplus.js build on these
   const j = h.j, {t, act, seed, scale} = X, moving = X.speed > .15 && !['crawl', 'slide', 'climb', 'fall', 'lie', 'lie_face', 'hang', 'sit', 'carried', 'crouch', 'bearer_front', 'bearer_back'].includes(act);
   const T = t + seed * 3.7, br = Math.sin(T * 1.75) + .22 * Math.sin(T * 3.5 + .6), scared = act === 'scream' ? 2.2 : act === 'aim' ? 1.5 : 1;
   for (const k of ['rAn', 'lAn']) j[k].rotation.set(0, 0, 0); j.rWr.rotation.set(0, 1.25, 0, 'YXZ'); j.lWr.rotation.set(0, -1.25, 0, 'YXZ'); hand(j, 'r', act === 'run' ? 'fist' : 'relax'); hand(j, 'l', act === 'run' ? 'fist' : 'relax');
@@ -188,7 +189,7 @@ export function moveZ(h, c, X) {
   if (h.breathe) h.breathe(br * scared);
   if (act === 'sit') {   // forearms on the knees, hands near the fire
     j.chest.rotation.x += c.upright ? -.06 : .3; j.neck.rotation.x -= c.upright ? .02 : .15; if (c.tilt) j.neck.rotation.x += c.tilt; if (c.turn) j.neck.rotation.y += c.turn; h.root.updateWorldMatrix(true, true);
-    if (c.upright) for (const [k, s] of [['r', -1], ['l', 1]]) { const w = c.grip ? .012 * Math.sin(T * 23 + s) : 0; arm(j, k, j[k + 'Kn'].localToWorld(c.grip ? V(s * .155, .2 + w, -.19) : V(s * .0, .1, -.13)), V(s * .9, -.3, -.6)); }
+    if (c.upright) for (const [k, s] of [['r', -1], ['l', 1]]) { const w = c.grip ? .012 * Math.sin(T * 23 + s) : 0; arm(j, k, j[k + 'Kn'].localToWorld(c.grip ? V(s * .155, .2 + w, -.19) : V(s * .0, c.person ? .152 : .1, -.13)), V(s * .9, -.3, -.6)); }
     else for (const [k, s] of [['r', -1], ['l', 1]]) arm(j, k, j[k + 'Kn'].localToWorld(V(s * (c.apart ? .17 : .025), c.apart ? -.02 : .085, .1 + .006 * Math.sin(T * .8 + s))), V(s * .8, -.3, -.5));
   }
   if (X.weapon) weapon(h, X, T, br); if (X.shield) shieldArm(h, X);
@@ -239,3 +240,5 @@ function staff(h, X) {
   const z = q < .62 ? mix(half, -half, q / .62) : mix(-half, half, sm((q - .62) / .38)), y = q < .62 ? 0 : .06 * Math.sin(Math.PI * (q - .62) / .38), a = V(-.33, y, z + .14), b = V(-.27, .98, .2 + z * .25), d = b.clone().sub(a).normalize();
   S.position.copy(a); S.quaternion.setFromUnitVectors(V(0, 1, 0), d); S.scale.setScalar(1); h.root.updateWorldMatrix(true, true); grip(j, 'r', S.localToWorld(V(0, .94, 0)), V(0, 1, 0).transformDirection(S.matrixWorld), V(-.8, -.4, -.4));
 }
+
+export { leg, arm, flat, hand, grip, place, reach };

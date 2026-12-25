@@ -7,7 +7,11 @@
 // The Silent City — 3D beat renderer (low-poly). Driven by one "s3d" spec per beat; see engine/SCENES3D.md.
 // window.setup(spec) builds the beat's world, window.renderAt(t) renders local time t (s) and returns a JPEG data URL.
 import * as THREE from 'three';
-import {applyLook, lookRender, lightHair, setFocus} from './look.js';
+import {applyLook, lookRender, lightHair, setFocus, setQuality, actors, gust} from './look.js';
+import {ground as GROUND} from './motionplus.js';
+import * as ENV from './environment.js';   // worlds from a seed
+import * as MATS from './materials.js';   // material library
+import * as DIR from './director.js';   // camera presets, handheld, rack focus, quality
 import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
 import {moveZ} from './zfig/motion.js';
 import {sculptBear} from './zfig/bear.js';
@@ -887,6 +891,9 @@ function setupCam(c) {
     const look = tgt.clone(); if (c.shot === 'top') { cam.position.set(tgt.x, tgt.y + (c.dist || 9) * lerp(1.1, .85, k), tgt.z + .01); }
     if (c.look) look.copy(A(c.look)); if (c.lookTo) look.lerp(A(c.lookTo), k);   // lookTo: tracking shot
     cam.lookAt(look); cam.fov = fov; cam.updateProjectionMatrix();
+    if (c.path) { const p = DIR.curve(c.path, k); cam.position.set(...p); cam.lookAt(look); }
+    if (c.hand) { const [hx, hy2, hr] = DIR.handheld(t + (c.seed || 0) * 7, c.hand, c.frame || cam.position.distanceTo(look) * .7); cam.translateX(hx); cam.translateY(hy2); cam.lookAt(look.x + hx * .35, look.y + hy2 * .35, look.z); cam.rotateZ(hr); }
+    if (c.focus || c.rack) { const pt = q => typeof q === 'string' ? targetOf(q) : A(q), a = c.focus ? pt(c.focus) : targetOf(c.on), r = c.rack; setFocus(r ? a.clone().lerp(pt(r.to), ease(Math.min(1, Math.max(0, (t / dur - (r.at ?? .45)) / (r.take ?? .22))))) : a); }
     if (c.shake) { cam.position.x += Math.sin(t * 37) * .03 * c.shake; cam.position.y += Math.sin(t * 29) * .03 * c.shake; }
   };
 }
@@ -1302,6 +1309,8 @@ for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => 
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
 Object.assign(PROPS, {book: () => MED.book(), anvil: p => MED.anvil(p, updaters), coins: p => MED.coins(p), crown: p => MED.crownProp(p), helmet: () => MED.helmet(), table: p => MED.tableProp(p), meal: () => MED.meal(), barrels: () => MED.barrels(), bed: () => MED.bed(), blanket: p => MED.blanket(p), cloak_fold: () => MED.foldedCloak(), rail: p => MED.rail(p), sword_z: () => MED.sword(), flowers: p => MED.flowers(p), oak: p => MED.oak(p), charter: () => MED.charter(), tomb: () => MED.tomb(), army: p => { const g = new THREE.Group(); MED.army(g, {...p, at: [0, 0, 0], face: 0}); return g; }});
 // Apollo 13 in the new look (space.js, Scout 25/12/2026)
+SETS.world = () => ENV.world(scene, spec, updaters);
+PROPS.swatch = p => { const g = new THREE.Group(), m = MATS.make(p.mat, p.opts || {}), q = new THREE.Mesh(new THREE.SphereGeometry(.5, 96, 64), m); q.castShadow = q.receiveShadow = true; q.position.y = .5; g.add(q); return g; };
 SETS.space = () => SPACE.space(scene, spec, updaters); SETS.mission_control = () => SPACE.missionControl(scene, spec, updaters); SETS.lm_inside = () => SPACE.lmInside(scene, spec);
 Object.assign(PROPS, {apollo: p => SPACE.apollo(p, updaters), mailbox: p => SPACE.mailbox(p), canister: p => SPACE.canister(p), console70: p => SPACE.console70(p)});
 Object.assign(KINDS, {
@@ -1311,6 +1320,7 @@ Object.assign(KINDS, {
 });
 // ---------------- setup / render ----------------
 window.setup = (s) => {
+  s = DIR.resolve(s); const QN = DIR.pickQuality(s, Q.get('quality')); if (s.set === 'space' && !(s.quality && s.quality.bokeh)) QN.bokeh = 0; setQuality(s.look ? QN : {sub: 1, bokeh: 0, shadow: 4096}); gust.value = s.wind ?? 1; for (const a of actors.value) a.set(0, -99, 0, 0);
   spec = Object.assign({set: 'rooftop', time: 'sunset', cast: [], props: [], cam: {}}, s);
   if (new URLSearchParams(location.search).get('v2') === '1') spec.cast = spec.cast.map(c => KINDS[(c.kind || 'hero') + '_v2'] ? Object.assign({}, c, {kind: (c.kind || 'hero') + '_v2'}) : c);  // re-render old episodes in v2 (WDYDN_V2=1)
   window.__v2 = !!(spec.v2 ?? spec.cast.some(c => String(c.kind || '').endsWith('_v2')));  // v2 shots get the detailed props
@@ -1331,7 +1341,7 @@ window.setup = (s) => {
       const light=new THREE.DirectionalLight(color,intensity);light.position.set(x,y,z);scene.add(light);
     }
   }
-  (SETS[spec.set] || SETS.void)();
+  GROUND.H = null; { const g_ = (SETS[spec.set] || SETS.void)(); if (typeof g_ === 'function') GROUND.H = g_; }
   for (const p of spec.props || []) { const o = (PROPS[p.type] || PROPS.crate)(p); o.position.copy(A(p.at || [0, 0, 0])); o.rotation.y = (p.face || 0) * Math.PI / 180; if (p.rot) o.rotation.set(...p.rot.map(x => x * Math.PI / 180)); if (p.scale) o.scale.setScalar(p.scale); scene.add(o);
     if(p.solid??!['arrow','knife','rifle','bow','blood','paper','flashlight','litter'].includes(p.type))solids.push([p.id||p.type+'-'+solids.length,o]);
     if (p.to) { const a0 = o.position.clone(), a1 = A(p.to); updaters.push(t => o.position.copy(a0).lerp(a1, Math.min(1, t / curDur))); } }   // moving prop (e.g. a flying arrow)
@@ -1360,13 +1370,12 @@ window.setup = (s) => {
   if (window.__look) applyLook(scene, renderer, spec, T, sunL, targetOf(spec.cam?.on), W, H, cast, cam); if (window.__look) lightHair(scene);
   return true;
 };
-window.renderAt = (t, dur) => {
-  dur = dur || spec.dur || 3; curDur = dur;
+function poseAll(t, dur) {
   for (const o of Object.values(cast)) {
     const c = o.userData.c, u = o.userData; u.quad ? resetQuad(u) : resetPose(u); o.rotation.x = 0;
     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall', 'carried', 'bearer_front', 'bearer_back'].includes(c.act) || (u.zh && ['crawl', 'limp'].includes(c.act)) ? Math.min(1, t / dur) : k);
-    const AC = u.hz ? {idle() {}} : u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    const AC = u.hz ? {idle() {}} : u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk', push_through: 'walk', treat: 'sit', wake: 'lie'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
     if (u.hz) { const d = u.to ? u.from.distanceTo(o.position) : null; MED.horsePose(u, {act: c.act || 'idle', t, dist: d == null ? null : d, seed: (c.seed || 0) + u.ph}); if (!u.riddenBy) MED.tackPose(u, null); }
     if(u.courser)courserPose(u,t+u.ph);
     if (u.sculpt) { if (['rear', 'swipe'].includes(c.act)) { u.body.position.y -= .15 * ease(t / .7); if (c.act === 'rear') for (const l of u.legs) if (l.front) { const e = ease(t / .7); l.hp.rotation.x = (.12 + .16 * Math.sin(t * 5 + l.hp.position.x * 4)) * e; l.kn.rotation.x = (.5 + .22 * Math.sin(t * 5 + 1 + l.hp.position.x * 4)) * e; } } else if (c.act !== 'lie') u.body.position.y -= .02; }
@@ -1376,10 +1385,15 @@ window.renderAt = (t, dur) => {
   histPost(t,dur);
   if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, o.userData.c.aim ?? -1.2, Math.cos(f) * 10))); }
   for (const u of updaters) u(t);
+  // people push plants aside: where they are now, and (weaker) where they were half a second ago
+  if (window.__look) { let n = 0; for (const o of Object.values(cast)) { if (n > 4 || o.userData.quad) continue; const c = o.userData.c, low = ['lie', 'lie_face', 'crawl'].includes(c.act), w = V(); o.updateMatrixWorld(); (o.userData.zh ? o.userData.zh.j.pelvis : o).getWorldPosition(w); actors.value[n++].set(w.x, o.position.y, w.z, low ? .95 : .62 * (c.scale || 1)); if (o.userData.to && n < 6) { const d = o.userData.to.clone().sub(o.userData.from).multiplyScalar(-Math.min(t, .55) / dur); actors.value[n++].set(w.x + d.x, o.position.y, w.z + d.z, .40 + .10 * Math.sin(t * 7)); } } }
   camFn(t, dur);
+}
+window.renderAt = (t, dur) => {
+  dur = dur || spec.dur || 3; curDur = dur; poseAll(t, dur);
   if(window.boundsOnly)return window.overlaps();
-  if (window.__look && typeof spec.cam?.on === 'string' && cast[spec.cam.on]) { scene.updateMatrixWorld(); setFocus(targetOf(spec.cam.on)); }
-  if (window.__look) lookRender(renderer, scene, cam, t); else renderer.render(scene, cam);
+  if (window.__look && !spec.cam?.rack && !spec.cam?.focus && typeof spec.cam?.on === 'string' && cast[spec.cam.on]) { scene.updateMatrixWorld(); setFocus(targetOf(spec.cam.on)); }
+  if (window.__look) lookRender(renderer, scene, cam, t, x => { poseAll(x, dur); cam.updateMatrixWorld(); }, DIR.shutter); else renderer.render(scene, cam);
   return renderer.domElement.toDataURL('image/jpeg', 0.92);
 };
 window.probe = (id, j, p) => { scene.updateMatrixWorld(true); const o = cast[id].userData.zh.j[j]; return o.localToWorld(new THREE.Vector3(...p)).toArray(); };   // where is this spot on the body (to aim close-ups)

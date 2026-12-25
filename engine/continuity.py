@@ -22,3 +22,26 @@ class Track:
                     [walk(y) for y in x.values()]
             walk(b)
         return beats
+
+
+def check(beats, order=("predawn", "sunrise", "day", "sunset", "dusk", "moonlit", "night")):
+    """Finds breaks in the story before anything is rendered. Returns a list of sentences; empty = fine.
+    - same id = same person, same size and same clothes in every shot   - dirt and wear never go down unless the beat says "clean": true
+    - a lost shoe stays lost   - a camera preset must aim at somebody who is in the shot"""
+    out, who, last = [], {}, {}
+    def shots(b): yield b["s3d"]; yield from (c["s3d"] for c in b.get("cuts", []) if isinstance(c, dict) and "s3d" in c)
+    for i, b in enumerate(beats):
+        for k, s in enumerate(shots(b)):
+            n = f"beat {i} shot {k}"; ids = [c.get("id") or c.get("kind") for c in s.get("cast", [])]; on = s.get("cam", {}).get("on")
+            if s.get("cam", {}).get("preset") and isinstance(on, str) and on not in ids: out.append(f"{n}: camera aims at '{on}', who is not in the shot")
+            for c in s.get("cast", []):
+                if not c.get("person"): continue
+                key = c.get("id"); st = c.get("state") or {}; sig = (c["person"], c.get("scale", 1))
+                if who.setdefault(key, sig) != sig: out.append(f"{n}: '{key}' changes from {who[key]} to {sig}")
+                p = last.get(c["person"], {})
+                if not b.get("clean"):
+                    for q in ("dirt", "tear"):
+                        if st.get(q, 0) < p.get(q, 0) - .15 and not s.get("flashback"): out.append(f"{n}: {q} of {c['person']} drops from {p[q]} to {st.get(q, 0)}")
+                    if p.get("oneShoe") and not st.get("oneShoe") and not s.get("flashback"): out.append(f"{n}: the lost shoe of {c['person']} is back")
+                if not s.get("flashback"): last[c["person"]] = {**p, **st}
+    return out

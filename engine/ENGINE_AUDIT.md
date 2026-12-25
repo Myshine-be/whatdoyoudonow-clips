@@ -10,9 +10,9 @@ Everything is real 3D geometry. No AI pictures, no AI video.
 | Physically based light in linear space, HDR sky light, ACES, bloom, grain | IMPLEMENTED | look.js |
 | Ambient occlusion, coloured bounce light, light beams through the shadow map | IMPLEMENTED (screen space, not full global illumination) | movie.js |
 | Soft shadows | IMPLEMENTED, one 4096 map; cascades MISSING | look.js |
-| Depth of field, focus on the subject | IMPLEMENTED (two-layer blur, no lens shape) | look.js |
-| Motion blur | PARTIAL: blends with the previous picture; per-object vectors MISSING | look.js |
-| Edges | IMPLEMENTED: 4x multisampling; temporal anti-aliasing MISSING (not needed offline: render larger instead) | look.js |
+| Depth of field, focus on the subject | IMPLEMENTED (round lens blur) | look.js |
+| Motion blur | IMPLEMENTED: the scene is really drawn at several moments of one shutter time | look.js |
+| Edges | IMPLEMENTED: 4x multisampling x shutter samples | look.js |
 | Skin: light under the skin, second highlight, pores, dirt, wet | IMPLEMENTED 25/12 | people.js `skinMaterial` |
 | Eyes: sunken iris, cornea, separate gaze, lids follow, blinking | IMPLEMENTED 25/12; tear line MISSING | people.js `eyeMesh` |
 | Hair: 13,000 strands, parting, clumps, two highlights, wind, falling | IMPLEMENTED 25/12; hair does not react to a hand or a fast turn | dress_up.py, people.js |
@@ -20,18 +20,26 @@ Everything is real 3D geometry. No AI pictures, no AI video.
 | Human body and face: one continuous skin, 29 face muscles, teeth, tongue, hands | IMPLEMENTED 25/12 | human/build_human.py |
 | Skeleton, foot locking, arm and leg inverse kinematics, breathing | IMPLEMENTED | zfig/motion.js |
 | Moods that blend, talking mouth, eye jumps | IMPLEMENTED 25/12 | people.js `attach` |
-| Terrain-aware feet | PARTIAL: flat ground and stairs only | zfig/motion.js |
+| Terrain-aware feet | IMPLEMENTED for persons in jungle and worlds | motionplus.js |
 | Jungle, terrain noise, instancing, fractal trees, undergrowth | IMPLEMENTED | jungle.js, nature.js |
-| Erosion, plants that move when touched, levels of detail | MISSING (small visible gain) | - |
-| Camera: moves, focus target, 9:16 safe zones | IMPLEMENTED; named presets MISSING | scene3d.html, build_vertical3d.py |
+| Rain erosion, Poisson placement, wind, plants that move when touched, two levels of detail | IMPLEMENTED | environment.js, look.js |
+| Camera: 15 named shots, real lenses, handheld, rack focus, reveal, 9:16 safe zones | IMPLEMENTED | director.js |
 | Story state per person | IMPLEMENTED 25/12 | continuity.py |
-| Quality presets preview / production / cinematic | MISSING | next |
+| Quality presets preview / production / cinematic | IMPLEMENTED | director.js, look.js |
 | HumanForge code (third party) | REQUIRES APPROVAL, not used. Only three CC0 MakeHuman skin pictures were taken from that repository | - |
 
-## The seven modules: same idea, no rewrite
-Seven new engines next to each other would mean seven times the upkeep and would put finished episodes at risk. The jobs map on files we have:
-CharacterFactory = human/build_human.py + people.py · FacialAnimationSystem = people.js · EnvironmentFactory = jungle.js, nature.js, medieval.js, space.js ·
-MaterialLibrary = look.js + materials in people.js · MotionController = zfig/motion.js · CinematicDirector = cam in the shot spec + look.js · ContinuityManager = continuity.py
+## The seven systems (finished 25/12/2026, all inside this engine, old episodes keep working)
+| # | System | File | Use in a shot |
+|---|---|---|---|
+| 1 | CharacterFactory | human/people.py, human/build_human.py, render3d/people.js | `person: "juliane"`, `state: {dirt, wet, tear, oneShoe, hairUp, hat, cloth}` |
+| 2 | FacialAnimationSystem | render3d/face.js | `mood`, `moods: [[0,"fear"],[1.2,"relief"]]`, `face_: {brow_raise: .5}`, `talk`, `gaze` (or `[[s,x,y],..]`). 18 moods, 14 controls |
+| 3 | EnvironmentFactory | render3d/environment.js (+ jungle, medieval, space, nature) | `set: "world"`, `world: {biome: desert, mountains, snow, forest, ocean, beach, village, city; seed, style, night, waves, wet}` |
+| 4 | MaterialLibrary | render3d/materials.js | 22 materials with wet, dirt, wear, rust, snow: `make("stone", {wet: .5})`; test: prop `swatch` |
+| 5 | MotionController | render3d/motionplus.js on zfig/motion.js | acts `swim climb drink treat push_through stumble wake`, `fatigue: 0..1`, `posture: afraid, cold, proud`; feet follow the ground |
+| 6 | CinematicDirector | render3d/director.js | `cam: {preset: "close_up", on: "j", side: 25, mm: 85, move, hand, rack: {to, at}, frame, top}`, 15 presets; `quality: preview, production, cinematic` |
+| 7 | ContinuityManager | continuity.py | `Track(person, {day: state}).apply(beats, days)` and `check(beats)` before every render |
+Plants (all instanced plants) move in the wind and bend away from people: `wind: 0..3` per shot.
+Quality: preview = 1 sample; production = 2 moments of the shutter + round lens blur; cinematic = 5 moments (real motion blur). Costs per picture about 1x / 1.6x / 3x.
 
 ## A new person
 Add a recipe in `human/people.py`, run `python3 engine/human/build_human.py <name>`, add the name to `PEOPLE.preload` in scene3d.html, use `person="<name>"` on a cast member.

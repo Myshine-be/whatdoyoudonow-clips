@@ -6,7 +6,7 @@ Result = db docs out/<job>-<item>: {"asset": id, "bytes": n, "sha": sha256}. Fin
 import os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]
 os.makedirs(os.path.join(out, "zfig"), exist_ok=True)
-for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "map.js", "geo.js", "people.js"): shutil.copy(os.path.join(HERE, f), out)
+for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "map.js", "geo.js", "people.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js"): shutil.copy(os.path.join(HERE, f), out)
 shutil.copytree(os.path.join(HERE, "people"), os.path.join(out, "people"), dirs_exist_ok=True)   # anatomical persons + skin textures
 for f in ("human.js", "materials.js", "textures.js", "sculpt.js", "motion.js", "bear.js"): shutil.copy(os.path.join(HERE, "zfig", f), os.path.join(out, "zfig"))
 h = open(os.path.join(HERE, "scene3d.html")).read()

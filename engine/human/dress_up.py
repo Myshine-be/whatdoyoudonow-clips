@@ -158,7 +158,7 @@ def teeth(Q, F, X, r):
     """two arches of separate teeth with gums; they move with the jaw (morphs copied from the base mesh)"""
     out = {}
     for nm, g, sg in (("teethUp", "helper-upper-teeth", -1), ("teethLo", "helper-lower-teeth", 1)):
-        ids = np.unique(F[g]); q = Q[ids]; lo, hi = q.min(0), q.max(0); hw = (hi[0] - lo[0]) / 2 * .86; zf, zb = hi[2] - .0030, lo[2]; occ = (Q[np.unique(F['helper-lower-teeth']), 1].max() + Q[np.unique(F['helper-upper-teeth']), 1].min()) / 2; yb = occ + (.0112 if sg < 0 else -.0100); zf -= .0014 if sg > 0 else 0; V, f, col, n = [], [], [], 0
+        ids = np.unique(F[g]); q = Q[ids]; lo, hi = q.min(0), q.max(0); hw = (hi[0] - lo[0]) / 2 * .86; zf, zb = hi[2] - .0030, lo[2]; occ = (Q[np.unique(F['helper-lower-teeth']), 1].max() + Q[np.unique(F['helper-upper-teeth']), 1].min()) / 2; yb = occ + (.0118 if sg < 0 else -.0128); zf -= .0030 if sg > 0 else .0004; V, f, col, n = [], [], [], 0
         W = [.0092, .0072, .0080, .0074, .0072, .0098, .0098] if sg < 0 else [.0058, .0064, .0072, .0074, .0076, .0104, .0100]; H = [.0106, .0094, .0104, .0088, .0082, .0074, .0070]; dep = zf - zb; arc = np.linspace(0, 1.45, 400); C = np.stack([hw * np.sin(arc) ** .95, zf - dep * (1 - np.cos(arc)) * 1.02], 1); L = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(C, axis=0), axis=1))]); k_ = L[-1] / (sum(W) * 1.0)
         for side in (1, -1):
             a = 0
