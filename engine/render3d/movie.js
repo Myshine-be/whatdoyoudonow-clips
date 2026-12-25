@@ -9,6 +9,7 @@ float lk_h(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p
 float lk_n(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
  return mix(mix(mix(lk_h(i),lk_h(i+vec3(1,0,0)),f.x),mix(lk_h(i+vec3(0,1,0)),lk_h(i+vec3(1,1,0)),f.x),f.y),
             mix(mix(lk_h(i+vec3(0,0,1)),lk_h(i+vec3(1,0,1)),f.x),mix(lk_h(i+vec3(0,1,1)),lk_h(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float lk_f2(vec3 p){return lk_n(p)*.62+lk_n(p*2.7+1.7)*.32;}
 float lk_fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*lk_n(p);p*=2.03;a*=.5;}return s;}
 float lk_caustic(vec2 p, float t){ vec2 w = vec2(lk_n(vec3(p*.7, t*.35)), lk_n(vec3(p.yx*.7+7., t*.3))) * 1.6; p += w;     // Caustics: thin bright folds that drift
   float a = 1. - abs(2.*lk_n(vec3(p*1.35, t*.55)) - 1.), b = 1. - abs(2.*lk_n(vec3(p*1.9 + 11., t*.6 + 4.)) - 1.); return pow(a, 7.) + .7 * pow(b, 8.) ; }`;

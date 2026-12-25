@@ -81,7 +81,7 @@ def build(epjson, part, out, mode="short"):
             if reels: files = reels
             if not all(os.path.exists(f) for f in files):
                 os.makedirs(shots, exist_ok=True)
-                json.dump({"name": os.path.basename(out), "n": 1, "kind": "video", "fps": FPS, "w": 1080, "h": 1920, "state": "todo", "items": [{"s3d": b["s3d"], "dur": round(b["dur"], 4)} for b in rb_r]}, open(os.path.join(shots, "job.json"), "w"))
+                json.dump({"name": os.path.basename(out), "n": 1, "kind": "reel", "fps": FPS, "w": 1080, "h": 1920, "state": "todo", "items": [{"s3d": b["s3d"], "dur": round(b["dur"], 4)} for b in rb_r]}, open(os.path.join(shots, "job.json"), "w"))
                 print(json.dumps({"job": os.path.join(shots, "job.json"), "seconds": round(total, 1), "shots": len(rb_r)})); return
             # concat filter, not the demuxer: shots from the laptop (hevc) and from the cloud (h264) may be mixed
             subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-y", *[x for f in files for x in ("-threads", "1", "-i", f)], "-filter_complex",

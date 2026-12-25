@@ -11,6 +11,7 @@ float lk_h(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p
 float lk_n(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
  return mix(mix(mix(lk_h(i),lk_h(i+vec3(1,0,0)),f.x),mix(lk_h(i+vec3(0,1,0)),lk_h(i+vec3(1,1,0)),f.x),f.y),
             mix(mix(lk_h(i+vec3(0,0,1)),lk_h(i+vec3(1,0,1)),f.x),mix(lk_h(i+vec3(0,1,1)),lk_h(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float lk_f2(vec3 p){return lk_n(p)*.62+lk_n(p*2.7+1.7)*.32;}
 float lk_fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*lk_n(p);p*=2.03;a*=.5;}return s;}`;
 
 let S = null;  // per-shot state
@@ -29,12 +30,12 @@ const SKIN = `
 // Weathering: rain streaks, worn dirt at the foot, green moss on top and in damp spots
 const OLD = (outside, gy) => `
     { vec3 on = normalize(lkN); float ver = 1. - abs(on.y), st = lk_n(vec3(lkW.x * 7., lkW.y * .55, lkW.z * 7.)) * lk_n(vec3(lkW.x * 2.3, lkW.y * .3, lkW.z * 2.3)); diffuseColor.rgb *= 1. - ver * smoothstep(.22, .6, st) * .34;
-      float wear = smoothstep(.62, .8, lk_fbm(lkW * 2.7 + 5.)); diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.28 + .015, wear * .5);
+      float wear = smoothstep(.62, .8, lk_f2(lkW * 2.7 + 5.)); diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.28 + .015, wear * .5);
       ${outside ? `float foot = 1. - smoothstep(.05, 1.1, lkW.y - ${gy.toFixed(2)} + .5 * lk_n(lkW * 1.7)); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.085, .066, .04), foot * .42);
-      float moss = smoothstep(.5, .68, lk_fbm(lkW * 1.5 + 9.) + .22 * on.y + .1 * foot); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.09, .125, .03) * (.7 + .7 * fine), moss * .55);` : ''} }`;
+      float moss = smoothstep(.5, .68, lk_f2(lkW * 1.5 + 9.) + .22 * on.y + .1 * foot); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.09, .125, .03) * (.7 + .7 * fine), moss * .55);` : ''} }`;
 // Noise Displacement for the ground close by: bumps and hollows that catch the light
 const BUMP = `#include <normal_fragment_maps>
-  { vec3 q = lkW * vec3(1., 0., 1.); float e = .05, h0 = lk_fbm(q * .55) * 1.6 + lk_n(q * 4.7) * .16, hx = lk_fbm((q + vec3(e,0.,0.)) * .55) * 1.6 + lk_n((q + vec3(e,0.,0.)) * 4.7) * .16, hz = lk_fbm((q + vec3(0.,0.,e)) * .55) * 1.6 + lk_n((q + vec3(0.,0.,e)) * 4.7) * .16;
+  { vec3 q = lkW * vec3(1., 0., 1.); float e = .05, h0 = lk_f2(q * .55) * 1.6 + lk_n(q * 4.7) * .16, hx = lk_f2((q + vec3(e,0.,0.)) * .55) * 1.6 + lk_n((q + vec3(e,0.,0.)) * 4.7) * .16, hz = lk_f2((q + vec3(0.,0.,e)) * .55) * 1.6 + lk_n((q + vec3(0.,0.,e)) * 4.7) * .16;
     vec3 gn = normalize(vec3((h0 - hx) / e * .3, 1., (h0 - hz) / e * .3)); if (lkN.y > .9) normal = normalize((viewMatrix * vec4(gn, 0.)).xyz); }`;
 
 // ---------- material passes ----------
