@@ -1,0 +1,8349 @@
+{
+ "episode": 7,
+ "title": "The Light That Never Goes Off",
+ "series": {
+  "name": "THE NEIGHBOR",
+  "label": "20 YEARS",
+  "file": "Story_007_The_Light_That_Never_Goes_Off",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "THE NEIGHBOR"
+ },
+ "youtube": {
+  "title": "My Neighbor's Attic Light Has Been On for 20 Years. It Points at My Window | The Neighbor",
+  "description": "The light in your neighbor's attic has not gone dark in twenty years. Every night at 11:11 it starts to blink. And it's pointed at one window across the street: yours. You film it, you decode the Morse code, you call the police. Then one night the light goes out. An animated mystery story about a strange neighbor, a secret signal and a twist you won't see coming.\n\nWould YOU have blinked back? Tell me in the comments 👇\n\nThe Neighbor: strange people next door, and the truth behind their habits. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "the neighbor",
+   "strange neighbor story",
+   "attic light",
+   "morse code story",
+   "animated mystery story",
+   "animated story",
+   "what would you do",
+   "storytime animated",
+   "story with a twist",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 22,
+   "t": 0.6,
+   "text": "WHO IS IT FOR?",
+   "scene": {
+    "elements": [
+     {
+      "sky": [
+       "#14284e",
+       "#3a5a8a"
+      ],
+      "type": "sky"
+     },
+     {
+      "seed": 5,
+      "type": "stars"
+     },
+     {
+      "x": 330,
+      "y": 900,
+      "night": 0.3,
+      "lit": [
+       2
+      ],
+      "seed": 2,
+      "color": "#d9c49a",
+      "roof": "#6b4038",
+      "door": "#2f5a6e",
+      "number": "6",
+      "type": "home"
+     },
+     {
+      "x": 1430,
+      "y": 900,
+      "scale": 1.15,
+      "night": 0.25,
+      "seed": 7,
+      "color": "#b9b0c8",
+      "roof": "#3f5a50",
+      "door": "#7a5a3a",
+      "number": "15",
+      "type": "home"
+     },
+     {
+      "x": 1234.5,
+      "y": 555.0,
+      "r": 69,
+      "beam": 177.4,
+      "beamLen": 1060,
+      "type": "attic_glow"
+     },
+     {
+      "top": 890,
+      "night": 0.2,
+      "seed": 3,
+      "type": "suburb_road"
+     },
+     {
+      "x": 1080,
+      "y": 1100,
+      "scale": 1.6,
+      "tunic": "#9aa0aa",
+      "belt": "#7a7f88",
+      "legs": "#3a3d48",
+      "hair": "#d8d8d4",
+      "glasses": true,
+      "facing": "left",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.1
+   }
+  }
+ },
+ "summary": "Fiction. Ray Dunn (15 Linden Court) keeps his attic light on for 20 years; every night at 11:11 it blinks Morse COME HOME at your bedroom window (No. 6). You blink back, he bangs on your door; a table set for two; the 6:45 bus nobody gets off; wellness check finds a lamp and a timer box. The light goes dark: Ray fell, you save him. Twist: your bedroom was his son Danny's room (left in 2006 after 'don't ever come back'); your landlord D. Dunn Properties is Danny. You email him and keep the light on; night five a flashlight at the bus stop blinks I'M HOME. Ending: the light is off, a flashlight blinks THANK YOU, a third plate on Sundays.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "The light in your neighbor's attic has not gone *dark* in twenty years.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 6,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 6,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 6,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      }
+     }
+    },
+    {
+     "text": "Not one night. Not on Christmas. Not *once*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 5,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 5,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 5,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        1280,
+        600
+       ]
+      },
+      "overlay": "20 YEARS.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "And every night at eleven eleven, it starts to *blink*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 8,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 8,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "blink": "COME HOME",
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 8,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.2
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      },
+      "label": "11:11 PM"
+     }
+    },
+    {
+     "text": "Three weeks ago, you moved into number six, Linden *Court*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 720,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 3,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1250,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 3,
+        "type": "suburb_road"
+       },
+       {
+        "x": 420,
+        "y": 1050,
+        "type": "van"
+       },
+       {
+        "x": 860,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "item": "bundle",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "6 LINDEN COURT"
+     }
+    },
+    {
+     "text": "Small house. Quiet street. Big old trees. And the rent is almost too low. You never ask *why*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 1000,
+        "y": 900,
+        "scale": 1.35,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "top": 890,
+        "type": "lawn"
+       },
+       {
+        "x": 420,
+        "y": 1020,
+        "scale": 1.5,
+        "text": "FOR RENT",
+        "type": "yard_sign"
+       },
+       {
+        "x": 1560,
+        "y": 1020,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your bedroom is upstairs, at the front. The window looks straight across the *street*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": true,
+        "bed": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1600,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1500,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Straight at number *fifteen*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": -300,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1050,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 9,
+        "type": "suburb_road"
+       },
+       {
+        "x": 880.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "That's where Ray Dunn lives. He's about seventy. He keeps his lawn perfect, he never has visitors, and he wears the same gray cardigan every single *day*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 720,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        720,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "On your first morning, you wave at him. He looks at you. He looks up at your window. And he goes back *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 580,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 2,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 2,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1380,
+        "y": 960,
+        "scale": 1.1,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, you notice the *light*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "bed": false,
+        "glow": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1300,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1400,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "A small square window, up under his roof. Warm. Yellow. At *midnight*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 12,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 12,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.25,
+        1.45
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      },
+      "label": "12:00 AM"
+     }
+    },
+    {
+     "text": "At two in the morning, it's still on. At five, still *on*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2233",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 530,
+        "hour": 2,
+        "minute": 0,
+        "scale": 2.3,
+        "animProps": [
+         "hour"
+        ],
+        "anim": [
+         {
+          "prop": "hour",
+          "from": 2,
+          "to": 5,
+          "t0": 0.3,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      },
+      "label": "5:00 AM"
+     }
+    },
+    {
+     "text": "When the sun comes up, it's still on. And the next night. And the night after *that*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 200,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 360,
+        "y": 260,
+        "r": 60,
+        "rays": false,
+        "type": "sun"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 6,
+        "size": 1.6,
+        "night": false,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": false,
+        "seed": 6,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The next day, you meet Mrs. Pike from number eleven. She delivered the mail on this street for thirty-two *years*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 900,
+        "y": 880,
+        "seed": 11,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#a5423a",
+        "number": "11",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "seed": 12,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280,
+        "y": 960,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#5a7a9a",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "smile": true,
+        "facing": "left",
+        "item": "bucket",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 420,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 260,
+          "to": 620,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Oh, that light, she says. That light has been on since two thousand *six*.",
+     "scene": {
+      "elements": [
+       {
+        "view": {
+         "seed": 11,
+         "color": "#c9d6c0",
+         "roof": "#5a5148",
+         "door": "#a5423a",
+         "number": "11"
+        },
+        "type": "living_in"
+       },
+       {
+        "x": 1080,
+        "y": 1500,
+        "scale": 2.7,
+        "dress": true,
+        "tunic": "#5a7a9a",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      },
+      "overlay": "SINCE 2006.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "Don't ask Ray about it, honey. Just *don't*.",
+     "scene": {
+      "elements": [
+       {
+        "view": {
+         "seed": 11,
+         "color": "#c9d6c0",
+         "roof": "#5a5148",
+         "door": "#a5423a",
+         "number": "11"
+        },
+        "type": "living_in"
+       },
+       {
+        "x": 420,
+        "y": 990,
+        "type": "armchair"
+       },
+       {
+        "x": 430,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1030,
+        "type": "tea_table"
+       },
+       {
+        "x": 1260,
+        "y": 1000,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#5a7a9a",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "left",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "So, of course, you do the one thing she told you not to do. You *watch*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "bed": false,
+        "glow": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1120,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "binoculars",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        1200,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "On your fourth night, at exactly eleven eleven, the light goes *off*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 14,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 14,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 14,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "on": false,
+        "type": "attic_glow"
+       },
+       {
+        "type": "binocs"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.4
+       ],
+       "focus": [
+        1280,
+        600
+       ]
+      },
+      "label": "11:11 PM"
+     }
+    },
+    {
+     "text": "Then on. Then off. Long. Short. Long. *Short*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 15,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 15,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "blink": "COME HOME",
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 15,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.5
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      }
+     }
+    },
+    {
+     "text": "It goes on for almost a minute. Then it stops, and it stays on *again*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 16,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 16,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 380,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1520,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 16,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1350.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1300,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "You film it with your phone. Every night, the same pattern. Always at eleven *eleven*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "wall": "#2a3040",
+        "sky": "#0e1420",
+        "type": "window_closeup"
+       },
+       {
+        "x": 1200,
+        "y": 950,
+        "scale": 0.55,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 1106.5,
+        "y": 785.0,
+        "r": 33.0,
+        "blink": "COME HOME",
+        "type": "attic_glow"
+       },
+       {
+        "x": 680,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "phone",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "NIGHT 5"
+     }
+    },
+    {
+     "text": "And then, one night, you notice something that makes your skin go *cold*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": true,
+        "bed": false,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "The light isn't just shining out into the street. It's pointed at one window. *Yours*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 18,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 18,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 18,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "beam": 178,
+        "beamLen": 860,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "overlay": "YOURS.",
+      "overlayAt": 0.7
+     }
+    },
+    {
+     "text": "So you do something stupid. You grab a flashlight, you point it at his window, and you click it off and on. Three *times*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "bed": false,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1240,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "torchlight",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1300,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Across the street, the attic light goes *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 19,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 19,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "on": false,
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 19,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      }
+     }
+    },
+    {
+     "text": "One second. Five seconds. *Ten*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#0c0f16",
+        "type": "rect"
+       },
+       {
+        "x": 520,
+        "y": 420,
+        "text": "1",
+        "size": 170,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.08,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "text": "5",
+        "size": 210,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.3,
+          "t1": 0.38,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       },
+       {
+        "x": 1400,
+        "y": 880,
+        "text": "10",
+        "size": 250,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.6,
+          "t1": 0.68,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then it starts blinking again. Fast. Wild. Like somebody *screaming*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 21,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "blink": "SOS SOS SOS",
+        "u": 0.07,
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 21,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.4
+       ],
+       "focus": [
+        925,
+        730
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "And at seven the next morning, somebody bangs on your front *door*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1000,
+        "y": 800,
+        "scale": 0.6,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 790,
+        "type": "lawn"
+       },
+       {
+        "x": 960,
+        "y": 1420,
+        "scale": 2.5,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "raise",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "type": "peephole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 2
+      },
+      "label": "7:00 AM"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "It's Ray. His face is red, and his hands are *shaking*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1450,
+        "y": 900,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 820,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "angry": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        820,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Who sleeps in the front room, he says. Who sleeps in that *room*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1150,
+        "y": 1250,
+        "scale": 1.6,
+        "lit": [
+         2
+        ],
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "top": 1240,
+        "type": "lawn"
+       },
+       {
+        "x": 560,
+        "y": 1500,
+        "scale": 2.6,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "point",
+        "angry": true,
+        "facing": "right",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        860,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You tell him the truth. You do. You just moved in. You're *renting*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 760,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "scared": false,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        760,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "For a long moment, he just stares at you. Then he says six *words*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1140,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 6,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 6,
+        "type": "suburb_road"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        850,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Don't you ever touch that light *again*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3d32",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "DON'T YOU EVER",
+         "TOUCH THAT LIGHT",
+         {
+          "t": "AGAIN.",
+          "red": true
+         }
+        ],
+        "size": 120,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then he walks back across the street, and he slams his *door*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1280,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 7,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 7,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 1360,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Okay. Now you *need* to know.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "mug": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 820,
+        "y": 1380,
+        "scale": 2.4,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "mug",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        880,
+        540
+       ]
+      }
+     }
+    },
+    {
+     "text": "You start a notebook, and you write down everything Ray does. He only goes out once a day, at six forty in the *evening*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a4636",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.35,
+        "lines": [
+         "RAY DUNN, No. 15",
+         "Out: 6:40 PM",
+         "Every day.",
+         "Same way.",
+         "",
+         "",
+         "Light: always ON",
+         {
+          "t": "11:11 = BLINK",
+          "red": true
+         }
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        760,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "He walks to the bus stop at the end of the street, and he sits down on the *bench*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": false,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 4,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": false,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       },
+       {
+        "x": 720,
+        "y": 990,
+        "scale": 1.2,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "sit",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        760,
+        760
+       ]
+      },
+      "label": "6:40 PM"
+     }
+    },
+    {
+     "text": "The last bus from the city comes at six forty-five. The doors open. Nobody gets *off*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": false,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 4,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": false,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       },
+       {
+        "x": 720,
+        "y": 990,
+        "scale": 1.2,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x0": 1500,
+        "y0": 620,
+        "w": 900,
+        "h": 330,
+        "rx": 30,
+        "color": "#2f6a8a",
+        "anim": [
+         {
+          "prop": "x0",
+          "from": 2200,
+          "to": 1300,
+          "t0": 0,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1520,
+        "y0": 650,
+        "w": 860,
+        "h": 90,
+        "color": "#bfe0ee",
+        "anim": [
+         {
+          "prop": "x0",
+          "from": 2220,
+          "to": 1320,
+          "t0": 0,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1600,
+        "y0": 900,
+        "w": 96,
+        "h": 96,
+        "rx": 48,
+        "color": "#24262b",
+        "anim": [
+         {
+          "prop": "x0",
+          "from": 2300,
+          "to": 1400,
+          "t0": 0,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 900,
+        "w": 96,
+        "h": 96,
+        "rx": 48,
+        "color": "#24262b",
+        "anim": [
+         {
+          "prop": "x0",
+          "from": 2650,
+          "to": 1750,
+          "t0": 0,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "6:45 PM"
+     }
+    },
+    {
+     "text": "And Ray walks home *alone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1420,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 8,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 8,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every day. Rain or *snow*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": true,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 4,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": true,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       },
+       {
+        "x": 720,
+        "y": 990,
+        "scale": 1.2,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x0": -40,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -300,
+          "to": 250,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 97,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -211,
+          "to": 339,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 234,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -122,
+          "to": 428,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 371,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -33,
+          "to": 517,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 508,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 56,
+          "to": 606,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 645,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 145,
+          "to": 695,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 782,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 234,
+          "to": 784,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 919,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 323,
+          "to": 873,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1056,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 412,
+          "to": 962,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1193,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 501,
+          "to": 1051,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1330,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 590,
+          "to": 1140,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1467,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -221,
+          "to": 329,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1604,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -132,
+          "to": 418,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1741,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -43,
+          "to": 507,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1878,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 46,
+          "to": 596,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 15,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 135,
+          "to": 685,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 152,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 224,
+          "to": 774,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 289,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 313,
+          "to": 863,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 426,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 402,
+          "to": 952,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 563,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 491,
+          "to": 1041,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 580,
+          "to": 1130,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 837,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -231,
+          "to": 319,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 974,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -142,
+          "to": 408,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1111,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -53,
+          "to": 497,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1248,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 36,
+          "to": 586,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1385,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 125,
+          "to": 675,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1522,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 214,
+          "to": 764,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1659,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 303,
+          "to": 853,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1796,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 392,
+          "to": 942,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1933,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 481,
+          "to": 1031,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 70,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 570,
+          "to": 1120,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 207,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -241,
+          "to": 309,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 344,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -152,
+          "to": 398,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 481,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -63,
+          "to": 487,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 618,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 26,
+          "to": 576,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 755,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 115,
+          "to": 665,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 892,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 204,
+          "to": 754,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1029,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 293,
+          "to": 843,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1166,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 382,
+          "to": 932,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1303,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 471,
+          "to": 1021,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1440,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 560,
+          "to": 1110,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1577,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -251,
+          "to": 299,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1714,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -162,
+          "to": 388,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1851,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -73,
+          "to": 477,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": -12,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 16,
+          "to": 566,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 125,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 105,
+          "to": 655,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 262,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 194,
+          "to": 744,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 399,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 283,
+          "to": 833,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 536,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 372,
+          "to": 922,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 673,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 461,
+          "to": 1011,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 810,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 550,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 947,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -261,
+          "to": 289,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1084,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -172,
+          "to": 378,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1221,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -83,
+          "to": 467,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1358,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 6,
+          "to": 556,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1495,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 95,
+          "to": 645,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1632,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 184,
+          "to": 734,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1769,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 273,
+          "to": 823,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1906,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 362,
+          "to": 912,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 43,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 451,
+          "to": 1001,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 180,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 540,
+          "to": 1090,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 317,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -271,
+          "to": 279,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 454,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -182,
+          "to": 368,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 591,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -93,
+          "to": 457,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 728,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": -4,
+          "to": 546,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 865,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 85,
+          "to": 635,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1002,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 174,
+          "to": 724,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1139,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 263,
+          "to": 813,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1276,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 352,
+          "to": 902,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1413,
+        "y0": -60,
+        "w": 9,
+        "h": 9,
+        "rx": 4,
+        "color": "#ffffff",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 441,
+          "to": 991,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        760,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then one evening, you look through his kitchen window. The table is set for two. Two plates. Two *cups*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#8a8f98",
+        "type": "rect"
+       },
+       {
+        "night": true,
+        "glow": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "plates": 2,
+        "night": true,
+        "type": "table_set"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "gx": 980,
+        "gw": 1000,
+        "type": "fence_gap"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        980,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "But you've never seen anybody else go in or out of that *house*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1700,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": -200,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 10,
+        "type": "suburb_road"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "So who is the second plate *for*?",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a4636",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.35,
+        "lines": [
+         "Table set for 2.",
+         "Nobody else here.",
+         "Bus at 6:45.",
+         "Nobody gets off.",
+         "",
+         "",
+         {
+          "t": "WHO IS",
+          "red": true
+         },
+         {
+          "t": "IT FOR?",
+          "red": true
+         }
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.18
+       ],
+       "focus": [
+        1250,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "You play your videos again, slowly, frame by frame. A short flash is a dot. A long flash is a *dash*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "COME HOME",
+        "reveal": 0,
+        "size": 0.95,
+        "type": "morse_strip"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's Morse *code*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "COME HOME",
+        "reveal": 0,
+        "size": 0.95,
+        "type": "morse_strip",
+        "title": "MORSE CODE"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Long, short, long, short. That's a *C*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "COME HOME",
+        "reveal": 0.125,
+        "size": 0.95,
+        "type": "morse_strip"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.4
+       ],
+       "focus": [
+        400,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then an O. Then an M. Then an *E*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "COME HOME",
+        "reveal": 1.0,
+        "size": 0.95,
+        "type": "morse_strip",
+        "animProps": [
+         "reveal"
+        ],
+        "anim": [
+         {
+          "prop": "reveal",
+          "from": 0.125,
+          "to": 0.5,
+          "t0": 0.1,
+          "t1": 0.9,
+          "ease": "inout"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.1
+       ],
+       "focus": [
+        700,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then four more letters. You stare at the screen until your eyes *burn*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "COME HOME",
+        "reveal": 1.0,
+        "size": 0.95,
+        "type": "morse_strip",
+        "animProps": [
+         "reveal"
+        ],
+        "anim": [
+         {
+          "prop": "reveal",
+          "from": 0.5,
+          "to": 1,
+          "t0": 0.1,
+          "t1": 0.9,
+          "ease": "inout"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ],
+       "focus": [
+        1300,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Come. *Home*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a1a24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "COME HOME",
+        "reveal": 1,
+        "size": 0.95,
+        "type": "morse_strip"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "COME HOME.",
+      "overlayAt": 0.25
+     }
+    },
+    {
+     "text": "Every night for twenty years, Ray Dunn has been telling somebody to come *home*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 22,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 22,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 22,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "blink": "COME HOME",
+        "beam": 178,
+        "beamLen": 860,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1200,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Somebody who never *came*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "type": "stars"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": true,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 23,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": true,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        760,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Now your mind starts racing. What if somebody is locked up in that attic? What if they need *help*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": true,
+        "bed": false,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        560
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "So you call the police, and you ask for a wellness *check*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "pics": false,
+        "view": {
+         "seed": 7,
+         "color": "#b9b0c8",
+         "roof": "#3f5a50",
+         "door": "#7a5a3a",
+         "number": "15",
+         "night": true,
+         "lit": []
+        },
+        "wall": "#7f9a94",
+        "type": "living_in"
+       },
+       {
+        "x": 1420,
+        "y": 990,
+        "color": "#a57f55",
+        "type": "armchair"
+       },
+       {
+        "x": 860,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "phone",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Two officers knock on Ray's door. He lets them in. They go up to the *attic*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 24,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 24,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 24,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       },
+       {
+        "x": 560,
+        "y": 1060,
+        "type": "police_car"
+       },
+       {
+        "x": 1300,
+        "y": 990,
+        "scale": 1.1,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#3a2a20",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 990,
+        "scale": 1.1,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1560,
+        "y": 980,
+        "scale": 1.05,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Twenty minutes later, they come back out, shaking their *heads*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 25,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 25,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 25,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       },
+       {
+        "x": 560,
+        "y": 1060,
+        "type": "police_car"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#3a2a20",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1250,
+          "to": 950,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1400,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody's up there, one of them tells you. Just an old lamp, a timer, and a little box with a *button*.",
+     "scene": {
+      "elements": [
+       {
+        "on": true,
+        "photo": true,
+        "type": "attic_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.4
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ray stands on his porch and watches them drive away. Then he looks up at your window. He doesn't look angry anymore. He looks *broken*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 26,
+        "type": "stars"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.2,
+        "night": true,
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 796.0,
+        "y": 640.0,
+        "r": 72.0,
+        "type": "attic_glow"
+       },
+       {
+        "top": 990,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 1020,
+        "y": 1500,
+        "scale": 2.3,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "eyesClosed": false,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, at eleven eleven, you wait at your *window*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "bed": false,
+        "lamp": false,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1300,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1450,
+        520
+       ]
+      },
+      "label": "11:10 PM"
+     }
+    },
+    {
+     "text": "And for the first time in twenty years, the light across the street is *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 27,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 27,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 27,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "on": false,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1280,
+        600
+       ]
+      },
+      "label": "11:11 PM",
+      "overlay": "DARK.",
+      "overlayAt": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "No blinking. No glow. *Nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 30,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 30,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "on": false,
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 30,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      }
+     }
+    },
+    {
+     "text": "At first, you feel guilty. You think he's angry, and he's punishing *you*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": true,
+        "bed": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1500,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1200,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "But the next night, it's dark *again*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 31,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 300,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1560,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 31,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1390.0,
+        "y": 580.0,
+        "r": 60.0,
+        "on": false,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1400,
+        620
+       ]
+      },
+      "label": "NIGHT 2"
+     }
+    },
+    {
+     "text": "His newspapers are still on the porch. Two of *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.3,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 1010,
+        "type": "lawn"
+       },
+       {
+        "x": 900,
+        "y": 1060,
+        "n": 2,
+        "scale": 1.4,
+        "type": "newspapers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.16
+       ],
+       "focus": [
+        900,
+        860
+       ]
+      }
+     }
+    },
+    {
+     "text": "And at six forty, the bench at the bus stop is *empty*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": false,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 32,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": false,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        760,
+        820
+       ]
+      },
+      "label": "6:40 PM"
+     }
+    },
+    {
+     "text": "You run across the street. You knock. No answer. The door is *unlocked*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "x": 1000,
+        "y": 1100,
+        "scale": 1.4,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 1090,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 760,
+        "y": 1110,
+        "scale": 1.6,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        780
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ray? Mister *Dunn*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "pics": true,
+        "view": {
+         "seed": 2,
+         "color": "#d9c49a",
+         "roof": "#6b4038",
+         "door": "#2f5a6e",
+         "number": "6",
+         "night": true,
+         "lit": [
+          2
+         ]
+        },
+        "wall": "#8a8478",
+        "type": "living_in"
+       },
+       {
+        "x": 820,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "item": "phone",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 620,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You find him on the kitchen floor. He fell two days ago, and he couldn't reach the *phone*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5e6a64",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 300,
+        "w": 2520,
+        "h": 420,
+        "color": "#3f5a50",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 700,
+        "w": 2520,
+        "h": 24,
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 724,
+        "w": 2520,
+        "h": 800,
+        "color": "#8f8676",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": -100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 500,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 900,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1700,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1900,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 2100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 2300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x": 1150,
+        "y": 960,
+        "scale": 1.6,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "kind": "radio",
+        "x": 1500,
+        "y": 860,
+        "scale": 1.3,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "He's weak. He's thirsty. His lips are cracked. But his eyes are *open*, and he's trying to say something.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5e6a64",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 300,
+        "w": 2520,
+        "h": 420,
+        "color": "#3f5a50",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 700,
+        "w": 2520,
+        "h": 24,
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 724,
+        "w": 2520,
+        "h": 800,
+        "color": "#8f8676",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": -100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 500,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 900,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1700,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 1900,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 2100,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x0": 2300,
+        "y0": 724,
+        "w": 6,
+        "h": 800,
+        "color": "#6f6658",
+        "type": "rect"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 2.3,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 1600,
+        "y": 1060,
+        "scale": 1.9,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "pose": "kneel",
+        "item": "mug",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "You call nine one one, and you hold his hand until you hear the *siren*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 33,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 33,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 33,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "on": false,
+        "type": "attic_glow"
+       },
+       {
+        "x": 760,
+        "y": 1060,
+        "night": true,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": -300,
+          "to": 700,
+          "t0": 0,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "type": "ambulance"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "In the ambulance, he grabs your sleeve. He has only one question. Is the light *on*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 34,
+        "type": "stars"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 34,
+        "type": "suburb_road"
+       },
+       {
+        "x": 960,
+        "y": 1100,
+        "scale": 1.45,
+        "night": true,
+        "type": "ambulance"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "overlay": "IS THE LIGHT ON?",
+      "overlayAt": 0.65
+     }
+    },
+    {
+     "text": "The next day, you visit him in the hospital. He has a broken hip and a tube in his arm, and he can't stop looking at the *window*.",
+     "scene": {
+      "elements": [
+       {
+        "patient": {
+         "hair": "#d8d8d4",
+         "glasses": true
+        },
+        "awake": true,
+        "type": "hospital_in"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "And Ray Dunn finally tells you the *truth*.",
+     "scene": {
+      "elements": [
+       {
+        "patient": {
+         "hair": "#d8d8d4",
+         "glasses": true
+        },
+        "awake": true,
+        "type": "hospital_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.6
+       ],
+       "focus": [
+        800,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "The second plate is for Danny. His *son*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3d32",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 490,
+        "people": [
+         {
+          "tunic": "#6a7a5a",
+          "belt": "#5a6a4a",
+          "legs": "#3a3d48",
+          "hair": "#5a4a3a",
+          "x": -120,
+          "s": 1.3,
+          "smile": true
+         },
+         {
+          "tunic": "#3f6fa0",
+          "belt": "#8a3530",
+          "legs": "#2a3040",
+          "hair": "#5a3a24",
+          "x": 150,
+          "s": 0.85,
+          "smile": true
+         }
+        ],
+        "caption": "RAY + DANNY",
+        "type": "old_photo"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "When Danny was a little boy, Ray taught him Morse code with two *flashlights*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 35,
+        "type": "stars"
+       },
+       {
+        "x": 1150,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#6a7a5a",
+        "belt": "#5a6a4a",
+        "legs": "#3a3d48",
+        "hair": "#5a4a3a",
+        "item": "torchlight",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        860,
+        600
+       ]
+      },
+      "label": "1997",
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "Danny up in his bedroom. Ray down in the yard. Good night. Love you. See you *tomorrow*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "bed": false,
+        "glow": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1300,
+        "y": 1300,
+        "scale": 1.6,
+        "tunic": "#3f6fa0",
+        "belt": "#8a3530",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "item": "torchlight",
+        "pose": "hold",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        600
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "Then Danny turned seventeen. They fought about everything. And about *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.4,
+        "tunic": "#6a7a5a",
+        "belt": "#5a6a4a",
+        "legs": "#3a3d48",
+        "hair": "#5a4a3a",
+        "angry": true,
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 1220,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#a5423a",
+        "belt": "#8a3530",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "angry": true,
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "2006",
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "And one night, Ray said the worst thing a father can *say*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 860,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#6a7a5a",
+        "belt": "#5a6a4a",
+        "legs": "#3a3d48",
+        "hair": "#5a4a3a",
+        "shout": true,
+        "angry": true,
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        860,
+        560
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "If you walk out that door, don't you ever come *back*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3d32",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "IF YOU WALK OUT",
+         "THAT DOOR,",
+         {
+          "t": "DON'T EVER",
+          "red": true
+         },
+         {
+          "t": "COME BACK.",
+          "red": true
+         }
+        ],
+        "size": 110,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1,
+        1.06
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "Danny took the last bus to the city. Six forty-five. Ray didn't stop him. He didn't even look out the window. And Danny never came *back*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": false,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 36,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": false,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "scale": 1.2,
+        "tunic": "#a5423a",
+        "belt": "#8a3530",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "pose": "walk",
+        "item": "bundle",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "2006",
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "His mother couldn't forgive Ray. They split up. She kept the house. And Danny's *room*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 760,
+        "y": 880,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "seed": 37,
+        "type": "suburb_road"
+       },
+       {
+        "x": 700,
+        "y": 960,
+        "scale": 1.1,
+        "dress": true,
+        "tunic": "#a56a8a",
+        "longHair": true,
+        "hair": "#8a5a3a",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#6a7a5a",
+        "belt": "#5a6a4a",
+        "legs": "#3a3d48",
+        "hair": "#5a4a3a",
+        "pose": "walk",
+        "item": "bundle",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1150,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "So Ray bought the house right across the street, so he could see Danny's window every night. And at eleven eleven, the minute Danny was born, he sends the same two *words*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 38,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 38,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 38,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "beam": 178,
+        "beamLen": 860,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "And suddenly, you understand. The room. The window. The light that points at *it*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "bed": true,
+        "glow": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1600,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1500,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's *your* house.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 39,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 39,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 39,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "beam": 178,
+        "beamLen": 860,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        420,
+        600
+       ]
+      },
+      "overlay": "YOUR HOUSE.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You're sleeping in Danny's *room*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "sleeper": true,
+        "lamp": false,
+        "glow": true,
+        "type": "bedroom_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1200,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Last year, his mother died. And the house went to *Danny*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 820,
+        "color": "#7f9a5c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "scale": 1.6,
+        "seed": 3,
+        "type": "headstone"
+       },
+       {
+        "x": 1500,
+        "y": 880,
+        "seed": 8,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 620,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Wait, you say. The house went to Danny? Then who rents it *out*?",
+     "scene": {
+      "elements": [
+       {
+        "patient": {
+         "hair": "#d8d8d4",
+         "glasses": true
+        },
+        "awake": true,
+        "type": "hospital_in"
+       },
+       {
+        "x": 560,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        700,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ray looks at you. A company, he says. D. Dunn *Properties*.",
+     "scene": {
+      "elements": [
+       {
+        "patient": {
+         "hair": "#d8d8d4",
+         "glasses": true
+        },
+        "awake": true,
+        "type": "hospital_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.4,
+        1.7
+       ],
+       "focus": [
+        800,
+        620
+       ]
+      },
+      "overlay": "D. DUNN PROPERTIES",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "Your rent. Every month, you send it to the same email *address*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "title": "INBOX",
+        "rows": [
+         {
+          "t": "D. Dunn Properties",
+          "sub": "Rent received. Thank you."
+         },
+         {
+          "t": "D. Dunn Properties",
+          "sub": "Welcome to 6 Linden Court."
+         },
+         {
+          "t": "D. Dunn Properties",
+          "sub": "Your lease is attached."
+         }
+        ],
+        "cursor": false,
+        "type": "laptop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "For three weeks, you've been writing to *Danny*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "title": "INBOX",
+        "rows": [
+         {
+          "t": "D. Dunn Properties",
+          "sub": "Rent received. Thank you.",
+          "red": true
+         },
+         {
+          "t": "D = DANNY",
+          "red": true
+         }
+        ],
+        "cursor": false,
+        "type": "laptop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        960,
+        400
+       ]
+      },
+      "overlay": "DANNY.",
+      "overlayAt": 0.55
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "That night, you open your laptop, and you write the hardest email of your *life*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "pics": false,
+        "view": {
+         "seed": 7,
+         "color": "#b9b0c8",
+         "roof": "#3f5a50",
+         "door": "#7a5a3a",
+         "number": "15",
+         "night": true,
+         "lit": []
+        },
+        "wall": "#6a7488",
+        "type": "living_in"
+       },
+       {
+        "x0": 700,
+        "y0": 790,
+        "w": 520,
+        "h": 30,
+        "color": "#6b4a34",
+        "type": "rect"
+       },
+       {
+        "x0": 800,
+        "y0": 650,
+        "w": 300,
+        "h": 150,
+        "rx": 10,
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x0": 815,
+        "y0": 665,
+        "w": 270,
+        "h": 120,
+        "color": "#f4f6f8",
+        "type": "rect"
+       },
+       {
+        "x": 1300,
+        "y": 990,
+        "type": "armchair"
+       },
+       {
+        "x": 1280,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        740
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your dad is in the hospital. He's going to be okay. The light was for you. Every night. For twenty *years*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "title": "NEW MESSAGE",
+        "rows": [
+         {
+          "t": "To: D. Dunn Properties"
+         },
+         {
+          "t": "Your dad is in the hospital."
+         },
+         {
+          "t": "He's going to be okay."
+         },
+         {
+          "t": "The light was for you.",
+          "red": true
+         }
+        ],
+        "cursor": true,
+        "type": "laptop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "You press send. Then you sit there in the dark, and you refresh the screen. Again. And again. And *again*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "title": "SENT",
+        "rows": [
+         {
+          "t": "To: D. Dunn Properties",
+          "sub": "Sent 11:58 PM"
+         }
+        ],
+        "cursor": false,
+        "type": "laptop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ],
+       "focus": [
+        960,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "One day. Two days. *Nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "title": "INBOX",
+        "rows": [
+         {
+          "t": "No new messages.",
+          "sub": "Last checked: 1 minute ago"
+         }
+        ],
+        "cursor": false,
+        "type": "laptop"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      },
+      "label": "DAY 2"
+     }
+    },
+    {
+     "text": "In the hospital, Ray asks you for one thing. Please. Keep the light *on*.",
+     "scene": {
+      "elements": [
+       {
+        "patient": {
+         "hair": "#d8d8d4",
+         "glasses": true
+        },
+        "awake": true,
+        "type": "hospital_in"
+       },
+       {
+        "x": 620,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        700,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "So every night, you take his key, and you climb up into his *attic*.",
+     "scene": {
+      "elements": [
+       {
+        "on": false,
+        "photo": true,
+        "type": "attic_in"
+       },
+       {
+        "x": 500,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "torchlight",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The lamp. The timer. The little box with the red *button*.",
+     "scene": {
+      "elements": [
+       {
+        "on": false,
+        "photo": true,
+        "type": "attic_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.5,
+        1.9
+       ],
+       "focus": [
+        860,
+        650
+       ]
+      }
+     }
+    },
+    {
+     "text": "At eleven eleven, the light blinks across the street, into the dark window of Danny's old room. Your *room*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 41,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 41,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 41,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "blink": "COME HOME",
+        "beam": 178,
+        "beamLen": 860,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "label": "11:11 PM"
+     }
+    },
+    {
+     "text": "Come. *Home*.",
+     "scene": {
+      "elements": [
+       {
+        "blink": "COME HOME",
+        "photo": true,
+        "type": "attic_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1100,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Night one. Night two. Night *three*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 42,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 170,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "x": 330,
+        "y": 1100,
+        "seed": 42,
+        "size": 1.6,
+        "night": true,
+        "type": "tree"
+       },
+       {
+        "x": 1180,
+        "y": 1180,
+        "scale": 1.5,
+        "night": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "x": 925.0,
+        "y": 730.0,
+        "r": 90.0,
+        "blink": "COME HOME",
+        "type": "attic_glow"
+       },
+       {
+        "top": 1170,
+        "night": true,
+        "seed": 42,
+        "type": "lawn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        925,
+        730
+       ]
+      },
+      "label": "NIGHT 3"
+     }
+    },
+    {
+     "text": "On the fifth day, Ray comes home with a walker. He looks smaller now. Older. And he tells you to *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 6320,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 43,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 43,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1180,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "pose": "walk",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1050,
+          "to": 1250,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 1.1,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1170,
+          "to": 1370,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "walker"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 780,
+          "to": 980,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "He waited twenty years, he says. Maybe that's long *enough*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 720,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        720,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "But you climb up one more time. One last night. Night *five*.",
+     "scene": {
+      "elements": [
+       {
+        "on": false,
+        "photo": true,
+        "type": "attic_in"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        640
+       ]
+      },
+      "label": "NIGHT 5"
+     }
+    },
+    {
+     "text": "Eleven eleven. The light blinks. And you *wait*.",
+     "scene": {
+      "elements": [
+       {
+        "blink": "COME HOME",
+        "photo": true,
+        "type": "attic_in"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        1300,
+        480
+       ]
+      },
+      "label": "11:11 PM"
+     }
+    },
+    {
+     "text": "Then, down on the street, something blinks *back*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 44,
+        "type": "stars"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": true,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 44,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": true,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       },
+       {
+        "x": 560,
+        "y": 990,
+        "scale": 1.2,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "item": "torchlight",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        700,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "A flashlight. By the bus stop. Short, short. Long, *long*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 45,
+        "type": "stars"
+       },
+       {
+        "x": 1560,
+        "y": 860,
+        "scale": 0.75,
+        "night": true,
+        "seed": 14,
+        "color": "#c9b0a0",
+        "roof": "#4b4f5c",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 45,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "night": true,
+        "name": "LINDEN CT",
+        "type": "bus_stop"
+       },
+       {
+        "x": 560,
+        "y": 990,
+        "scale": 1.2,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "item": "torchlight",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.4,
+        1.7
+       ],
+       "focus": [
+        600,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "You grab a pen, and you write it *down*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a4636",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.35,
+        "lines": [
+         "NIGHT 5",
+         "11:11 PM",
+         "Bus stop.",
+         "Flashlight:",
+         "..  --",
+         "....  ---  --  .",
+         {
+          "t": "I'M HOME",
+          "red": true
+         }
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1200,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "I'm. *Home*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a1a24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "IM HOME",
+        "reveal": 1,
+        "size": 0.95,
+        "type": "morse_strip"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "I'M HOME.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You fly down the attic stairs. Ray is already at his front door, in his gray cardigan, holding on to his *walker*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 46,
+        "type": "stars"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.2,
+        "night": true,
+        "porch": true,
+        "lit": [
+         0
+        ],
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 990,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 1080,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1015,
+        "scale": 1.15,
+        "type": "walker"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1050,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "A man walks up from the bus stop with a backpack. He's tall. He has a beard. And he's *crying*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 47,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 47,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0
+        ],
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 47,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "pose": "walk",
+        "item": "bundle",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 820,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Hi, *Dad*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 48,
+        "type": "stars"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "night": true,
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 760,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        760,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ray doesn't say a word. He lets go of the walker, and he *holds* him.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 49,
+        "type": "stars"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.2,
+        "night": true,
+        "porch": true,
+        "lit": [
+         0
+        ],
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 990,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 640,
+        "y": 1015,
+        "scale": 1.15,
+        "type": "walker"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "facing": "right",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 1040,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "pose": "hold",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.16
+       ],
+       "focus": [
+        970,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "And you walk back across the street, to your house. To Danny's old *room*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 50,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 50,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0,
+         1
+        ],
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 50,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "type": "attic_glow"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The next night, for the first time in twenty years, the attic light is off. Because nobody needs it *anymore*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 51,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 51,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0,
+         1
+        ],
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 51,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "on": false,
+        "type": "attic_glow"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1300,
+        620
+       ]
+      },
+      "overlay": "OFF.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "But at eleven eleven, a flashlight blinks at your window from the porch across the *street*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 52,
+        "type": "stars"
+       },
+       {
+        "x": 700,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 52,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0,
+         1
+        ],
+        "porch": true,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 52,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1280.0,
+        "y": 580.0,
+        "r": 60.0,
+        "on": false,
+        "type": "attic_glow"
+       },
+       {
+        "x": 1330,
+        "y": 990,
+        "scale": 1.0,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 990,
+        "scale": 1.05,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "facing": "left",
+        "item": "torchlight",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "11:11 PM"
+     }
+    },
+    {
+     "text": "Two words. This time, you don't even have to write them down. You know exactly what they *say*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a1a24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "code": "THANK YOU",
+        "reveal": 1,
+        "size": 0.9,
+        "type": "morse_strip"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "And every Sunday now, there's a third plate on Ray's kitchen table. It's for you. And Ray always makes way too much *food*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "plates": 3,
+        "type": "table_set"
+       },
+       {
+        "x": 420,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 440,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 1,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#d9c49a",
+        "roof": "#6b4038",
+        "door": "#2f5a6e",
+        "number": "6",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 7,
+        "color": "#b9b0c8",
+        "roof": "#3f5a50",
+        "door": "#7a5a3a",
+        "number": "15",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 1,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#8a8f98",
+        "belt": "#7a7f88",
+        "legs": "#3a3d48",
+        "hair": "#d8d8d4",
+        "glasses": true,
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1140,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3a5a3a",
+        "belt": "#2f4a2f",
+        "legs": "#2a3040",
+        "hair": "#5a3a24",
+        "beard": true,
+        "beardColor": "#5a3a24",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
