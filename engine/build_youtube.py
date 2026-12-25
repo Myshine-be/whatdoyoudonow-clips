@@ -68,7 +68,10 @@ def make_thumb(ep, scene, text, out_jpg, t=0.6, badge=None, s3d=None):
     tmp = tempfile.mkdtemp()
     png = os.path.join(tmp, "s.png")
     from playwright.sync_api import sync_playwright
-    if s3d:  # 3D episode: still from the beat's 3D spec
+    own = os.path.join(os.environ.get("WDYDN_SHOTS") or "/none", "thumb.png")   # still from the laptop (Mo: never render in the cloud)
+    if os.environ.get("WDYDN_SHOTS") and not os.path.exists(own): print("thumb.png not in the shots folder: thumbnail skipped"); return
+    if os.path.exists(own): png = own
+    elif s3d:  # 3D episode: still from the beat's 3D spec
         png = render3d.stills([{"s3d": s3d, "dur": 3}], [t], tmp, size=(1920, 1080))[0]
     else:
       with sync_playwright() as p:

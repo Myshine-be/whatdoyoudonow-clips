@@ -279,6 +279,10 @@ for n, (B, hook, tag, end) in enumerate([(B1, "SHE FELL 2 MILES.", None, None), 
             s["quality"] = os.environ.get("QUALITY", "cinematic")
     parts.append(dict(tt_hook=hook, tt2=dict(hook=hook, tag="BASED ON A TRUE STORY", beats=[]), beats=bs, **({"end_card": end} if end else {}))); allb += bs
 bad = check(allb); print("\n".join(bad) or "continuity ok")
-ep = dict(episode=4, title="She Fell 2 Miles", series=dict(name="TRUE STORY", label="JULIANE KOEPCKE · 1971", file="True_Story_04_Juliane"), parts=parts)
+ep = dict(episode=4, title="She Fell 2 Miles", series=dict(name="TRUE STORY", label="JULIANE KOEPCKE · 1971", file="True_Story_04_Juliane"), parts=parts,
+    youtube=dict(title="She Fell 2 Miles and Woke Up Alone in the Jungle | True Story: Juliane Koepcke (1971)",
+        description="Christmas Eve, 1971. Lightning hits a plane over Peru. Juliane Koepcke is 17. She falls two miles, still strapped to her row of seats, and wakes up alone in the rainforest. One sandal, no glasses, a small bag of candy. And one lesson from her father: follow the water.\n\nWould you stay with the wreck, or walk? Tell me in the comments 👇\n\nTRUE STORIES on WhatDoYouDoNow: every episode a different real story from the past, told in the second person. You are the one it happens to.\n\nA new true story is coming. Subscribe so you don't miss it.\n\nBased on a true story. Some scenes are dramatised. Facts: Juliane Diller's (born Koepcke) own accounts to the BBC, VICE and The Irish Times.\n\n#truestory #survival #animatedstory",
+        tags=["juliane koepcke", "lansa flight 508", "plane crash survivor", "survival story", "amazon rainforest", "1971", "sole survivor", "animated history", "true story", "whatdoyoudonow"],
+        thumb=dict(part=1, beat=0, t=.6, text="SHE FELL 2 MILES")))
 json.dump(ep, open(os.path.join(H, "episode.json"), "w"), ensure_ascii=False, indent=1)
 for i, p in enumerate(parts): print("part", i + 1, sum(len(b["text"].split()) for b in p["beats"]), "words", sum(1 + len(b.get("cuts", [])) for b in p["beats"]), "shots")
