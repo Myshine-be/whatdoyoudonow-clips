@@ -169,7 +169,7 @@ B3 = [
   "coming", S(J("swim", (.5, -.28, -4.6), 10, to=[.8, -.28, -3.4], mood="fear"), C([.0, .30, 3.3], [.2, .05, 0], to=[.1, .28, 3.0], fov=36, on=[.1, 0, .4]), [P("caiman", (.1, -.19, -1.0), face=4, to=[.2, -.19, .5])], stream=WIDE, river=True, clear=0),
   "keep", S(J("swim", (0, -.28, -1), 0, to=[0, -.28, 1.2], mood="fear"), D("wide", 24, up=14, frame=2.4, follow=True, hand=1.0), stream=WIDE, river=True, clear=0)),
  ("The candy is *gone*. You eat *nothing*. You drink brown river *water*. At night, the rain is ice *cold*, and you've got one thin *dress*.",
-  S([], C([.36, .8, .66], [0, .06, 0], to=[.24, .6, .48], fov=40, on=[0, .05, 0]), [P("candy", (0, .02, 0), face=-15, n=1, out=0)], clear=1.4, seed=8),
+  S([], C([.36, .8, .66], [0, .06, 0], to=[.24, .6, .48], fov=40, on=[0, .05, 0]), [P("candy", (0, .02, 0), face=-15, n=0, out=0)], clear=1.4, seed=8),
   "nothing", S(J("walk", (0, 0, -1), 0, to=[0, 0, .4], fatigue=.9, mood="exhausted"), D("tracking", 28, frame=2.2), clear=1.6, seed=12),
   "drink", S(J("drink", (-.9, 0, 0), 90, mood="exhausted"), C([1.2, .9, 2.0], [-.4, .75, 0], to=[1.0, .85, 1.7], fov=40, on="j"), stream=dict(x=.35, w=1.0, winding=.2), clear=0, seed=5),
   "night", S(J("crouch", (0, 0, 0), 20, mood="cry", posture="cold", state=dict(wet=1)), D("full", 28, frame=3.0, up=8), time="night", rain=2, wind=2.2, clear=2.6, look={"exp": 1.3}),
