@@ -32,6 +32,7 @@ export function jungle(scene, spec, updaters) {
   const J = spec.jungle || {}, r = rng(J.seed || 31), clear = J.clear ?? 3.2, st = J.stream, dusk = spec.time !== 'day';
   const mid = z => st ? st.x + (st.winding ?? 1) * Math.sin(z * .16 + 1) + .4 * Math.sin(z * .5) : 0, chan = (x, z) => st ? Math.abs(x - mid(z)) - st.w / 2 : 99;
   const H = (x, z) => { const c = chan(x, z), d = Math.hypot(x, z), flat = sm((d - clear) / 5); let y = (.28 * (fbm(x * .22, 3, z * .22) - .45) + 1.6 * (fbm(x * .05, 8, z * .05) - .45) * sm((d - 9) / 20)) * flat; if (st) y = Math.min(y, .9) * sm((c - .2) / 3) + -.55 * (1 - sm((c + .5) / 1.1)); return y; };
+  globalThis.__floorH = H;   // props that lie on the floor follow its bumps
   scene.traverse(l => { if (l.isHemisphereLight) { l.color.set('#dcecc4'); l.groundColor.set('#4a4a2a'); l.intensity = dusk ? 1.0 : 1.55; } else if (l.isDirectionalLight && spec.time === 'dusk') l.color.set('#d2b690'); });
   scene.fog = new THREE.Fog(dusk ? '#50604e' : J.river ? '#c3d2b4' : '#93aa7c', J.river ? 24 : 9, J.river ? 170 : 62);
   scene.children.filter(o => o.isMesh && o.material.isShaderMaterial).forEach(o => { const u = o.material.uniforms, q = J.river ? ['#8fb4cf', '#cfdccb', '#dfe6c8'] : spec.time === 'night' ? ['#1a2a24', '#16221a', '#0e1610'] : ['#f0f4dc', '#d2dfb4', '#a9bd84']; ['top', 'mid', 'bot'].forEach((k, i) => u[k].value.set(q[i])); }); if (typeof spec.look === 'object' && !J.river) spec.look.clouds ??= false;
