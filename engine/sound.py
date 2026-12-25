@@ -92,8 +92,22 @@ def fx_step(rng, ground="gravel"):
     return _norm(s * (.4 + (rng.random(len(x)) > .6)) + .5 * np.sin(2 * np.pi * 75 * x) * np.exp(-x / .03))
 
 
-FX = {"impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
-GAIN = {"arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
+def fx_clash(rng):   # sword on sword / shield: inharmonic steel ring + a short hit
+    y = _t(1.1); o = np.zeros(len(y)); b = rng.uniform(.9, 1.12)
+    for f, a, d in ((1180, .5, .16), (2210, .8, .24), (3340, .7, .2), (4470, .5, .13), (5930, .35, .09), (7400, .2, .06)): o += a * np.sin(2 * np.pi * f * b * y * (1 + rng.uniform(-.01, .01)) + rng.random() * 6) * np.exp(-y / d)
+    h = _f(rng.standard_normal(len(y)), 900, 7000) * np.exp(-y / .012); return _norm((o * .3 + h * .9) * np.minimum(1, y / .0008))
+
+
+def fx_hoof(rng, soft=1.0):   # one hoof on turf: low thud + a little earth
+    y = _t(.2); return _norm(np.sin(2 * np.pi * (72 * y + 1.5 * (1 - np.exp(-y / .02)))) * np.exp(-y / .042) + .45 * soft * _f(rng.standard_normal(len(y)), 250, 1500) * np.exp(-y / .028))
+
+
+def fx_creak(rng):   # big wooden beam under load
+    y = _t(1.2); f = 95 + 60 * np.sin(2 * np.pi * .7 * y) + 25 * np.sin(2 * np.pi * 3.1 * y); ph = np.cumsum(f) / SR; p = np.maximum(0, np.sin(2 * np.pi * ph)) ** 14; return _norm(_f(p * (1 + .6 * rng.standard_normal(len(y))), 180, 2600) * np.sin(np.pi * y / 1.2) ** .7)
+
+
+FX = {"clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
+GAIN = {"clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
 
 
 def _reverb(rng, x, d=2.6, wet=.35):
@@ -128,7 +142,7 @@ def music(rng, total, bar=6.0):
 def _amb(rng, s, d, extra=()):
     st, tm, pr = s.get("set", ""), s.get("time", "day"), [p.get("type") for p in s.get("props", [])] + list(extra); tm = "night" if tm == "moonlit" else tm; o = np.zeros(_n(d))
     def rms(x, db): return x * 10 ** (db / 20) / (np.sqrt(np.mean(x ** 2)) + 1e-9)
-    if st == "gallery": o += rms(_f(rng.standard_normal(len(o)), 90, 500), -38)
+    if st in ("gallery", "round_church"): o += rms(_f(rng.standard_normal(len(o)), 90, 500), -38)
     elif st in ("alps", "pack_ice", "southern_ocean") or s.get("snow"): o += rms(wind(rng, d), -22)
     else:
         o += rms(wind(rng, d, .6), -31)
@@ -150,9 +164,15 @@ def make_bed(beats, total, out, seed=7):
         d, s = b["dur"] + 2 * X, b["s3d"]; a = np.stack([_amb(rng, s, d, b.get("amb", ())), _amb(rng, s, d, b.get("amb", ()))]); m = a.mean(0); a = .55 * a + .45 * m; t = _t(d); a = a * np.minimum(1, np.minimum(t if b["t0"] > 0 else t + 9, d - t) / (2 * X)); i = _n(b["t0"] - X); j = max(0, -i); e = min(n, i + a.shape[1])
         bed[:, i + j:e] += a[:, j:e - i]
         for name, at, *g in b.get("sfx", []): put(name, b["t0"] + at, *g)
-        w = [c for c in s.get("cast", []) if c.get("act") == "walk"]
+        for q, c in enumerate([c for c in s.get("cast", []) if str(c.get("kind", "")).startswith("horse") and c.get("act") in ("run", "walk", "trot")][:3]):   # hooves follow the gait
+            run = c["act"] == "run"; per = .54 if run else 1.17; pat = (0, .12, .5, .62) if run else (0, .25, .5, .75); t0 = .05 + .13 * q
+            while t0 < b["dur"]:
+                for ph in pat:
+                    if t0 + ph * per < b["dur"]: put("hoof", b["t0"] + t0 + ph * per, GAIN["hoof"] * (1 if run else .4) * (.6 if q else 1) * rng.uniform(.75, 1.1), rng.uniform(-.25, .25))
+                t0 += per
+        w = [c for c in s.get("cast", []) if c.get("act") == "walk" and not str(c.get("kind", "")).startswith("horse")]
         if w and not b.get("nosteps"):
-            gr = "snow" if s.get("snow") else "grass" if s.get("set") == "wilderness" else "gravel"; t0 = .15
+            gr = "snow" if s.get("snow") else "grass" if s.get("set") in ("wilderness", "downs") else "gravel"; t0 = .15
             while t0 < b["dur"] - .15:
                 st = fx_step(rng, gr); i = _n(b["t0"] + t0); e = min(n, i + len(st)); fx[:, i:e] += st[:e - i] * GAIN["step"] * rng.uniform(.7, 1); t0 += .56
     fx = _reverb(rng, fx, 1.4, .16); mu = music(rng, total)

@@ -19,6 +19,7 @@ sys.path.insert(0, HERE)
 import build_episode as be  # noqa: E402
 import panel_render  # noqa: E402
 import render3d  # noqa: E402
+import cuts  # noqa: E402
 
 PART_GAP = 0.45   # extra breath between parts
 END_CARD = 7.0
@@ -142,7 +143,7 @@ def main():
                 txt = " ".join(f"{{\\c&H0042C8F5&}}{be.ass_escape(words[j]['w'])}{{\\c&H00FFFFFF&}}" if j in ch["hl"] else be.ass_escape(words[j]["w"]) for j in ch["idx"])
                 caps.append({"s": t + words[ch["idx"][0]]["s"] - 0.05, "e": t + words[ch["idx"][-1]]["e"] + 0.12, "text": txt})
             scene = json.loads(json.dumps(b.get("scene") or {}))
-            keys.append((pi, bi)); audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d")}); t += dur
+            keys.append((pi, bi)); audio.append((mp3, dur)); rbeats.append({"scene": scene, "dur": dur, "s3d": b.get("s3d"), **({"sub": cuts.expand(b, words, dur)} if b.get("cuts") else {})}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < 0.5:
             caps[i]["e"] = caps[i + 1]["s"]
@@ -172,7 +173,7 @@ def main():
     print(f"YouTube Ep {ep}: {len(rbeats) - 1} beats, {total:.1f}s", flush=True)
     if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(panel) and os.path.exists(sigf) and open(sigf).read() == sig):
         if use3d:  # the end card continues the last beat; it is darkened below
-            r3 = [{"s3d": b["s3d"], "dur": b["dur"]} for b in rbeats[:-1]]; r3[-1]["dur"] += END_CARD
+            r3 = [dict(q) for b in rbeats[:-1] for q in (b.get("sub") or [{"s3d": b["s3d"], "dur": b["dur"]}])]; r3[-1]["dur"] += END_CARD
             shots = os.environ.get("WDYDN_SHOTS")   # 00.mp4, 01.mp4, ... from the Renderstudio; without them: write job.json and stop (same as build_vertical3d.py)
             if shots:
                 files = [os.path.join(shots, f"{i:02d}.mp4") for i in range(len(r3))]

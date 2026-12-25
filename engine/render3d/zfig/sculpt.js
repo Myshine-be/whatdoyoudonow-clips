@@ -47,7 +47,8 @@ function headField(o) {
     d = smin(d, ell(x, y, z, 0, .012, .03, .05, .036, .05), .025);
     d = smin(d, cap(x, y, z, .06, .045, -.004, .02, -.006, .064, .013), .022);
     d = smin(d, ell(x, y, z, 0, -.006, .073, .021, .018, .017), .014);
-    d = smin(d, ell(x, y, z, .046, .079, .057, .021, .012, .02), .014);                       // cheekbone
+    if (age < 0) { d = smin(d, ell(x, y, z, .039, .06, .046, .034, .034, .036), .03); d = smin(d, ell(x, y, z, 0, .158, .03, .07, .05, .062), .03); }   // children and young women: round cheeks and forehead, no hard cheekbone
+    else d = smin(d, ell(x, y, z, .046, .079, .057, .021, .012, .02), .014);                       // cheekbone
     d = smin(d, ell(x, y, z, .034, .046, .062, .019, .021, .016 - .008 * gaunt), .02);
     d = smin(d, ell(x, y, z, 0, .034, .078, .027, .021, .0165), .014);                         // muzzle
     d = smin(d, cap(x, y, z, .013, .1215, .084, .05, .121, .062, .0095, .008), .012);          // brow ridge
@@ -61,11 +62,11 @@ function headField(o) {
     d = smin(d, min(cap(x, y, z, 0, .0228, .0952, .009, .0236, .0932, .0052), cap(x, y, z, .009, .0236, .0932, .0195, .0282, .0855, .0052, .0022)), .0035);    // lower lip
     d = smax(d, -ell(x, y, z, 0, MY, .088, .0205, .0024, .0185), .0016);                          // mouth
     const groove = (a, wd, dp) => { d += dp * exp(-(a / wd) * (a / wd)); };
-    groove(cap(x, y, z, .0165, .061, .1, .03, .028, .083, 0), .0042, .0022 + .0016 * age);          // nasolabial fold
-    groove(cap(x, y, z, .012, .092, .092, .036, .083, .08, 0), .0035, .0012 * age + .0004);          // bag under the eye
+    groove(cap(x, y, z, .0165, .061, .1, .03, .028, .083, 0), .0042, age < 0 ? .0004 : .0022 + .0016 * age);          // nasolabial fold
+    groove(cap(x, y, z, .012, .092, .092, .036, .083, .08, 0), .0035, Math.max(0, .0012 * age + .0004));          // bag under the eye
     if (age > .3 && x < .045) for (let i = 0; i < 3; i++) groove(abs(y - (.144 + i * .013 + .002 * sin(x * 160 + i))), .0026, .0013 * age * sm((.045 - x) / .012));
     if (age > .3) for (let i = -1; i < 2; i++) groove(cap(x, y, z, .053, .1 + i * .003, .064, .066, .1 + i * .011, .045, 0), .0022, .0012 * age);   // crow's feet
-    groove(cap(x, y, z, .005, .118, .097, .0045, .132, .093, 0), .0025, .0011 * age);                 // frown line
+    groove(cap(x, y, z, .005, .118, .097, .0045, .132, .093, 0), .0025, .0011 * Math.max(0, age));                 // frown line
     d = smin(d, ell(x, y, z, .084, .089, -.01, .0085, .028, .0175), .007);                              // ear
     d = smax(d, -ell(x, y, z, .0945, .093, -.006, .0072, .0165, .0095), .005);
     d = smin(d, cap(x, y, z, 0, .02, -.02, 0, -.1, -.018, .043, .046), .025);                              // neck
@@ -118,7 +119,7 @@ export function sculptHead(o, M) {
     const G = surfaceNets(f, [-.104, -.098, -.122], [.104, .222, .13], .0027);
     const lip = lin('#a4574a'), red = lin('#c4614a'), dark = lin('#7a4632'), stub = lin(o.beard || '#4a3626');
     paint(G, (x, y, z, c) => { const ax = abs(x), e = (cx, cy, cz, r) => exp(-(((ax - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2) / (r * r))); const q = skin.clone(), n = noise(x * 90, y * 90, z * 90), n2 = noise(x * 28 + 5, y * 28, z * 28);
-      q.lerp(red, .34 * e(0, .066, .112, .014) + .3 * e(.046, .068, .072, .02) + .3 * e(.09, .09, -.01, .025)); q.lerp(dark, .42 * e(EX, EY + .002, .085, .02) + .16 * e(0, .02, .084, .012));
+      q.lerp(red, .34 * e(0, .066, .112, .014) + .3 * e(.046, .068, .072, .02) + .3 * e(.09, .09, -.01, .025)); q.lerp(dark, ((o.age || 0) < 0 ? .12 : .42) * e(EX, EY + .002, .085, .02) + .16 * e(0, .02, .084, .012));
       const lp = min(cap(ax, y, z, 0, .0325, .0965, .0205, .029, .0855, .0052, .0022), cap(ax, y, z, 0, .0228, .0952, .0195, .0282, .0855, .006, .0022)); q.lerp(lip, .72 * sm((.0016 - lp) / .002));
       if (abs(y - MY) < .0045 && z < .0925 && ax < .021) q.lerp(lin('#2a0d0b'), sm((.0925 - z) / .004));                                   // inside of the mouth
       if (o.beardStyle !== 'none') q.lerp(stub, (o.beardStyle === 'stubble' ? .42 : .3) * beardMask(ax, y, z, 1.25) * (.6 + .5 * n));

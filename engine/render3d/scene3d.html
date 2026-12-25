@@ -11,6 +11,8 @@ import {applyLook, lookRender, lightHair, setFocus} from './look.js';
 import {makeHuman as makeZ, makeLongRifle} from './zfig/human.js';
 import {moveZ} from './zfig/motion.js';
 import {sculptBear} from './zfig/bear.js';
+import * as MED from './medieval.js';
+import {worldMap} from './map.js';
 import * as NAT from './nature.js';   // detailed props for look shots only
 const DET = () => window.__look;   // detailed people (zfig/README.md, MIT)   // LOOK v3 keyword passes (engine/LOOK.md); off unless spec.look
 const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
@@ -342,7 +344,7 @@ function makePerson(kind, opt = {}) {
 function attachZ(g, K) {
   const h = makeZ(K.z.outfit || 'frontier', K.z), s = K.z.scale || 1.3, u = g.userData;
   g.traverse(o => { if (o.isMesh) o.visible = false; });
-  h.root.scale.setScalar(s); g.add(h.root); u.zh = h;
+  h.root.scale.set(s * (K.z.slim || 1), s, s); g.add(h.root); u.zh = h;
   let moved = false;
   u.zsync = (t, c) => {
     const j = h.j;
@@ -364,7 +366,7 @@ function attachZ(g, K) {
     if (u.path) { dist = u.length * Math.min(1, t / curDur); speed = u.length / curDur; }
     else if (u.to) { dist = u.from.distanceTo(g.position); speed = u.from.distanceTo(u.to) * (c.dist_frac || 1) / curDur; }
     h.setMouth(act === 'scream' ? .9 + Math.sin(t * 18) * .1 : act === 'aim' ? .12 : c.talk ? Math.max(0, Math.sin(t * 11)) * .5 : (c.mouth || 0));
-    moveZ(h, c, {t, act, seed: u.ph || 0, dist, speed, scale: s * (K.scale || 1), rifle: u.zr, staff: u.zstaff, pitch: c.pitch, g, y0: u.to ? lerp(u.from.y, u.to.y, u.from.distanceTo(u.to) ? u.from.distanceTo(g.position) / u.from.distanceTo(u.to) : 0) : u.from.y, c});
+    moveZ(h, c, {t, act, seed: u.ph || 0, dist, speed, scale: s * (K.scale || 1), rifle: u.zr, staff: u.zstaff, weapon: u.zw, shield: u.zshield, ride: u.zride, pitch: c.pitch, g, y0: u.to ? lerp(u.from.y, u.to.y, u.from.distanceTo(u.to) ? u.from.distanceTo(g.position) / u.from.distanceTo(u.to) : 0) : u.from.y, c});
   };
 }
 function resetPose(u) {
@@ -511,7 +513,7 @@ function courserPose(u,t){
  }
 }
 
-function makeQuad(kind) {
+function makeQuad(kind) { if (kind.startsWith('horse_z')) { const g = MED.horse(kind.slice(8) || 'bay'); scene.add(g); return g; }
   if(kind==='horse_v2')return buildCourser();
   const Q = QUADS[kind]; const g = new THREE.Group(); const fur = M(Q.fur), dark = M(Q.dark);
   const body = new THREE.Group(); body.position.y = Q.h; g.add(body);
@@ -542,7 +544,7 @@ function makeQuad(kind) {
   }
   g.scale.setScalar(Q.scale); g.userData = {quad: true, Q, body, neck, head, jaw, legs}; if (DET() && kind === 'grizzly') sculptBear(g); scene.add(g); return g;
 }
-function resetQuad(u) { u.body.position.y = u.Q.h; u.body.rotation.set(0, 0, 0); u.neck.rotation.set(0, 0, 0); u.head.rotation.set(0, 0, 0); u.jaw.rotation.x = 0; for (const l of u.legs) { l.hp.rotation.set(0, 0, 0); l.kn.rotation.set(0, 0, 0); } }
+function resetQuad(u) { if (u.hz) return; u.body.position.y = u.Q.h; u.body.rotation.set(0, 0, 0); u.neck.rotation.set(0, 0, 0); u.head.rotation.set(0, 0, 0); u.jaw.rotation.x = 0; for (const l of u.legs) { l.hp.rotation.set(0, 0, 0); l.kn.rotation.set(0, 0, 0); } }
 function quadGait(u, p, a) { u.legs.forEach((l, i) => { const ph = p + (i === 0 || i === 3 ? 0 : Math.PI); l.hp.rotation.x = Math.sin(ph) * a; l.kn.rotation.x = Math.max(0, Math.sin(ph + 1)) * a * (l.front ? -1 : 1) * .8; });
   u.body.position.y = u.Q.h + Math.abs(Math.sin(p)) * a * .08; u.body.rotation.z = Math.sin(p) * .04; }
 const QACTS = {
@@ -846,7 +848,7 @@ const SETS = {
 function targetOf(on) {
   if (Array.isArray(on)) return A(on);
   const c = cast[on || 'hero'] || Object.values(cast)[0]; if (!c) return V(0, 1, 0);
-  const p = V(); (c.userData.quad ? c.userData.head : c.userData.neck).getWorldPosition(p); p.y += .1; return p;
+  const p = V(); (c.userData.zrider || c.userData.hz ? (c.userData.zh ? c.userData.zh.j.neck : c.userData.head) : c.userData.quad ? c.userData.head : c.userData.neck).getWorldPosition(p); p.y += .1; return p;
 }
 const SHOTS = { // [distance, height offset, fov]
   extreme: [1.3, .05, 34], close: [2.2, .1, 36], medium: [4.2, .4, 38], wide: [9, 2, 40], extra_wide: [20, 6, 42],
@@ -1015,6 +1017,8 @@ function shieldMesh(p) {
 }
 function histSetup(cast) {
   for (const o of Object.values(cast)) { const c = o.userData.c; if (!c) continue;
+    if (o.userData.hz) { const rd = Object.values(cast).find(r => r.userData.c?.rides === (c.id || c.kind)); o.userData.riddenBy = rd; if (rd) rd.userData.zrider = true; if (rd || c.saddle) MED.tack(o.userData, c.cloth); continue; }
+    if (c.shield && o.userData.zh) { o.userData.zshield = MED.shield(typeof c.shield === 'object' ? c.shield.arms : c.shield); continue; }
     if (c.shield && !o.userData.quad) { const sh = shieldMesh(typeof c.shield === 'object' ? c.shield : {arms: c.shield}); const ch = o.userData.chest;   // carried on the left, in front of the body
       sh.position.set(.36, .2, .22); sh.rotation.set(-.08, .55, 0); if (c.act === 'guard' || c.act === 'strike' || c.rides) { sh.position.set(.22, .25, .36); sh.rotation.set(-.05, .3, 0); } ch.add(sh); }
     if (o.userData.quad && (c.caparison || c.saddle || Object.values(cast).some(r => r.userData.c?.rides === (c.id || c.kind)))) { const u = o.userData, Q = u.Q, b = u.body;
@@ -1033,7 +1037,8 @@ function histSetup(cast) {
 const F_ = Math.PI / 2, L2 = c => new THREE.MeshLambertMaterial({color: c, side: THREE.DoubleSide});
 function histPost(t, dur) {
   for (const o of Object.values(cast)) { const c = o.userData.c; if (!c || !c.rides) continue; const h = cast[c.rides]; if (!h) continue;
-    const u = o.userData, hb = V(); h.userData.body.getWorldPosition(hb);
+    const u = o.userData, hb = V(); if (h.userData.hz) { const H = h.userData; o.position.copy(h.position); o.rotation.y = h.rotation.y; H.inner.updateWorldMatrix(true, true); const feet = [-1, 1].map(s => H.body.localToWorld(V(s * .355, -.4, .1))), rein = H.body.localToWorld(V(0, .52, .28)); u.zride = {seat: H.body.localToWorld(V(0, .315, -.03)), feet, rein, pitch: H.pitchNow || 0, ph: H.gph || 0, run: h.userData.c.act === 'run', gait: ['walk', 'trot', 'run'].includes(h.userData.c.act)}; o.updateWorldMatrix(true, true); u.zsync(t, c); MED.tackPose(H, {feet, rein}); continue; }
+    h.userData.body.getWorldPosition(hb);
     o.rotation.y = h.rotation.y; o.position.set(hb.x, hb.y + h.userData.Q.h * .42 * h.scale.y - 1.02 * o.scale.y + .12, hb.z);
     if(h.userData.courser){
       const seat=h.userData.body.localToWorld(V(0,h.userData.Q.h*.42+.12,0));
@@ -1073,6 +1078,8 @@ Object.assign(KINDS, {
   boy_v2:     {hist: true, skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', shoe: '#3a2616', tunic: '#4a6a3a', hair: '#5a3a22', belt: '#3a2616', child: true, scale: .58},
   peasant_v2: {hist: true, skin: '#d4a080', coat: '#8a7a5a', limb: '#5a4a34', shoe: '#3a2616', tunic: true, hat: 'hood', hatColor: '#6a5a40', beard: '#4a3a28', belt: '#3a2a1a', scale: 1},
 });
+for (const k of ['horse_z', 'horse_z_chestnut', 'horse_z_black', 'horse_z_grey']) QUADS[k] = {scale: 1};   // sculpted warhorse (medieval.js): acts idle, walk, trot, run, rear, fall, graze
+// kneel / strike for zfig people come from motion.js
 // TRUE STORY #3 in the new look (zfig `medieval`, Scout 24/12/2026). Marshal arms = later identifier only (research.md).
 const MARSHAL_ARMS = {surcoat: ['#d1a227', '#2c6636'], lion: '#b3261e'};
 Object.assign(KINDS, {
@@ -1083,7 +1090,7 @@ Object.assign(KINDS, {
   knight_coif_z:  {skin: '#d9a282', coat: '#8a8e96', limb: '#7e828a', scale: 1, z: {outfit: 'frontier', medieval: {mail: true, head: 'coif', sword: true}, skin: '#e0ab8a', hair: '#6a4a2a', beard: '#6a4a2a', beardStyle: 'stubble', age: .25, eyes: '#5a7080'}},
   king_z:         {skin: '#d6a084', coat: '#7a1a26', limb: '#5a1a20', scale: 1.02, z: {outfit: 'frontier', medieval: {tunic: '#7a1a26', hose: '#3a2a20', long: 'ankle', cloak: '#1f3a7a', head: 'crown'}, skin: '#d4a080', hair: '#6a5a4a', beard: '#7a6a5a', beardStyle: 'full', hairStyle: 'long', age: .75, eyes: '#5a5040'}},   // King Stephen (1152)
   lord_z:         {skin: '#d9a282', coat: '#3a5a7a', limb: '#4a3a2a', scale: 1, z: {outfit: 'frontier', medieval: {tunic: '#3a5a7a', hose: '#4a3a2a', cloak: '#6a2a2a', sword: true}, skin: '#dca484', hair: '#3a2a1a', beard: '#3a2a1a', beardStyle: 'full', hairStyle: 'messy', age: .5, eyes: '#4a3a2a'}},   // John Marshal / nobles
-  boy_z:          {skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', scale: .6, z: {outfit: 'frontier', medieval: {tunic: '#4a6a3a', hose: '#5a4a34', long: 'short', child: true}, skin: '#e8b494', hair: '#6a4426', beardStyle: 'none', hairStyle: 'messy', age: 0, eyes: '#5a7a8a', nose: .85, width: 1.04}},   // William at about five or six
+  boy_z:          {skin: '#e6b496', coat: '#4a6a3a', limb: '#5a4a34', scale: .6, z: {outfit: 'frontier', medieval: {tunic: '#4a6a3a', hose: '#5a4a34', long: 'short', child: true}, skin: '#e8b494', hair: '#6a4426', beardStyle: 'none', hairStyle: 'messy', age: -.35, gaunt: -.5, dirt: 0, eyes: '#5a7a8a', nose: .74, width: 1.1}},   // William at about five or six
 });
 // props
 Object.assign(PROPS, {
@@ -1284,6 +1291,10 @@ Object.assign(SETS, {
     if (spec.island) { const isl = new THREE.Mesh(new THREE.ConeGeometry(60, 50, 7), M('#4a4a4e')); isl.position.set(...spec.island, 0); isl.position.set(spec.island[0], 18, spec.island[1]); add(isl, null, false); const cap = new THREE.Mesh(new THREE.ConeGeometry(28, 24, 7), M('#eef2f6')); cap.position.set(spec.island[0], 35.5, spec.island[1]); add(cap, null, false); }
   },
 });
+// Middle Ages in the new look (medieval.js)
+SETS.map = () => worldMap(scene, spec, updaters); SETS.downs = () => MED.downs(scene, ground, spec); SETS.round_church = () => MED.roundChurch(scene, spec.time);
+for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
+Object.assign(PROPS, {book: () => MED.book(), anvil: p => MED.anvil(p, updaters), coins: p => MED.coins(p), crown: p => MED.crownProp(p), helmet: () => MED.helmet(), table: p => MED.tableProp(p), meal: () => MED.meal(), barrels: () => MED.barrels(), bed: () => MED.bed(), blanket: p => MED.blanket(p), cloak_fold: () => MED.foldedCloak(), rail: p => MED.rail(p), sword_z: () => MED.sword(), flowers: p => MED.flowers(p), oak: p => MED.oak(p), charter: () => MED.charter(), tomb: () => MED.tomb(), army: p => { const g = new THREE.Group(); MED.army(g, {...p, at: [0, 0, 0], face: 0}); return g; }});
 // ---------------- setup / render ----------------
 window.setup = (s) => {
   spec = Object.assign({set: 'rooftop', time: 'sunset', cast: [], props: [], cam: {}}, s);
@@ -1294,8 +1305,8 @@ window.setup = (s) => {
   const T = window.__look && spec.time === 'sunset' ? Object.assign({}, TIMES.sunset, {top: '#4a6a9c', mid: '#dfb48e', bot: '#ffdca6', fog: '#d8bda6', hemi: ['#ffe6cf', '#62647a', 1.45], sun: ['#ffc48a', 2.5]}) : window.__look && spec.snow && spec.time === 'moonlit' ? Object.assign({}, TIMES.moonlit, {hemi: ['#9fb2ec', '#5a6484', 1.75], amb: .7, exp: 1.35, mid: '#25366a', bot: '#46598c'}) : Object.assign({}, TIMES[spec.time] || TIMES.sunset); if (window.__look) NAT.setNight(['moonlit', 'night', 'dusk', 'predawn'].includes(spec.time));   // look: golden evening instead of a red sky
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
-  scene.fog = new THREE.Fog(T.fog, spec.fogNear || 60, spec.fogFar || 260);
-  const inside = ['room', 'silo_inside', 'barn_inside', 'hallway'].includes(spec.set);
+  scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
@@ -1320,7 +1331,9 @@ window.setup = (s) => {
       o.rotation.y = (c.face || 0) * Math.PI / 180; o.userData.c = c; o.userData.from = from; o.userData.to = to; o.userData.ph = i * 1.7;
       if (to && c.face === undefined) o.rotation.y = Math.atan2(to.x - from.x, to.z - from.z);
       o.position.copy(from); cast[id] = o; plan(o);
-      if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
+      if (o.userData.zh) for (const w of c.wounds || []) MED.wound(o.userData.zh, w);
+      if (c.stone && o.userData.zh) MED.petrify(o.userData.zh.root);
+      if (o.userData.zh && DET() && ['sword', 'lance'].includes(c.holds)) o.userData.zw = MED[c.holds](); else if (c.holds && !o.userData.quad) { const h = (PROPS[c.holds] || PROPS.knife)({}); h.rotation.x = c.holds === 'rifle' ? Math.PI / 2 : Math.PI / 2; if (c.holds === 'bow' && c.act !== 'aim') h.rotation.x = 0; if (c.holds === 'copper_axe' && window.__look) { h.rotation.x = -.15; h.children.forEach(q => { q.position.z -= .2; }); } h.position.set(0, -.05, 0); o.userData.arms[0].hand.add(h); }
       if (c.act === 'flashlight' && !flashlightFor) { const sp = new THREE.SpotLight('#fff2d0', c.beam ?? 60, 40, .35, .45, 1.2); sp.castShadow = true; scene.add(sp); scene.add(sp.target); flashlightFor = {o, sp}; }
     }
   }
@@ -1337,11 +1350,12 @@ window.renderAt = (t, dur) => {
     const c = o.userData.c, u = o.userData; u.quad ? resetQuad(u) : resetPose(u); o.rotation.x = 0;
     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall', 'carried', 'bearer_front', 'bearer_back'].includes(c.act) || (u.zh && ['crawl', 'limp'].includes(c.act)) ? Math.min(1, t / dur) : k);
-    const AC = u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    const AC = u.hz ? {idle() {}} : u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    if (u.hz) { const d = u.to ? u.from.distanceTo(o.position) : null; MED.horsePose(u, {act: c.act || 'idle', t, dist: d == null ? null : d, seed: (c.seed || 0) + u.ph}); if (!u.riddenBy) MED.tackPose(u, null); }
     if(u.courser)courserPose(u,t+u.ph);
     if (u.sculpt) { if (['rear', 'swipe'].includes(c.act)) { u.body.position.y -= .15 * ease(t / .7); if (c.act === 'rear') for (const l of u.legs) if (l.front) { const e = ease(t / .7); l.hp.rotation.x = (.12 + .16 * Math.sin(t * 5 + l.hp.position.x * 4)) * e; l.kn.rotation.x = (.5 + .22 * Math.sin(t * 5 + 1 + l.hp.position.x * 4)) * e; } } else if (c.act !== 'lie') u.body.position.y -= .02; }
     poseV2(o,t,dur);
-    if (u.zsync) u.zsync(t, c);
+    if (u.zsync && !u.zrider) u.zsync(t, c);
   }
   histPost(t,dur);
   if (flashlightFor) { const {o, sp} = flashlightFor, h = V(); o.userData.arms[0].hand.getWorldPosition(h); sp.position.copy(h); const f = o.rotation.y; sp.target.position.copy(h.clone().add(V(Math.sin(f) * 10, o.userData.c.aim ?? -1.2, Math.cos(f) * 10))); }

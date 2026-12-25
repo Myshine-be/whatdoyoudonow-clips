@@ -11,6 +11,7 @@ import json, os, re, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import build_episode as be
 import render3d
+import cuts
 
 FPS = 30
 
@@ -47,7 +48,7 @@ def build(epjson, part, out, mode="short"):
         for ch in be.chunk_words(words, mi):
             txt = " ".join((f"{{\\c&H0042C8F5&}}{be.ass_escape(words[j]['w'])}{{\\c&H00FFFFFF&}}" if j in ch["hl"] else be.ass_escape(words[j]["w"])) for j in ch["idx"])
             caps.append({"s": t + words[ch["idx"][0]]["s"] - .05, "e": t + words[ch["idx"][-1]]["e"] + .1, "text": txt})
-        audio.append((mp3, dur)); rb.append({"s3d": b["s3d"], "dur": dur, "t0": t}); t += dur
+        audio.append((mp3, dur)); rb.append({"s3d": b["s3d"], "dur": dur, "t0": t, "sub": cuts.expand(b, words, dur)}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < .5: caps[i]["e"] = caps[i + 1]["s"]
     END = 1.8
@@ -66,11 +67,11 @@ def build(epjson, part, out, mode="short"):
         sound.make_bed([{**b, **fx.get(str(i), {})} for i, b in enumerate(rb)], total, bed); sound.mix(wav, bed, mixed, total); wav = mixed
 
     vid = os.path.join(work, f"p{part}_{mode}_3d.mp4")
-    sig = json.dumps([{"s3d": b["s3d"], "dur": round(b["dur"], 3)} for b in rb], sort_keys=True) + open(os.path.join(HERE, "render3d", "scene3d.html")).read()
+    sig = json.dumps([{"s3d": b.get("sub") or b["s3d"], "dur": round(b["dur"], 3)} for b in rb], sort_keys=True) + open(os.path.join(HERE, "render3d", "scene3d.html")).read()
     if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(vid) and   # shots from the laptop: always join again (the sig does not see changed .js files)
             os.path.exists(vid + ".sig") and open(vid + ".sig").read() == sig):
         # the end-card hold continues the last beat's camera instead of restarting it
-        last = rb[-2]; rb_r = rb[:-2] + [{"s3d": last["s3d"], "dur": last["dur"] + END}]
+        rb_r = [dict(q) for b in rb[:-1] for q in b["sub"]]; rb_r[-1]["dur"] += END
         shots = os.environ.get("WDYDN_SHOTS")   # folder with 00.mp4, 01.mp4, ... from the Renderstudio (laptop GPU); without them: write job.json and stop
         if shots:
             files = [os.path.join(shots, f"{i:02d}.mp4") for i in range(len(rb_r))]

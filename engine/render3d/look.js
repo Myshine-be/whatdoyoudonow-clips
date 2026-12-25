@@ -270,12 +270,12 @@ const GRADE = {
   day: [1.1, .45, 1.1, 1.06, '#2a4a5e', '#ffe2b8', .14], sunset: [.9, .75, 1.12, 1.08, '#2a2a5a', '#ffc890', .2], sunrise: [.9, .7, 1.1, 1.06, '#2a3a6a', '#ffd2a0', .18],
   dusk: [.8, .8, 1.05, 1.08, '#1a2050', '#ffb0c8', .18], night: [.7, .95, .95, 1.1, '#0e1e40', '#ffd8a0', .2], moonlit: [.75, .9, .95, 1.08, '#102248', '#ffe0b0', .2],
   predawn: [.8, .85, 1.0, 1.08, '#1a2050', '#ffc0a0', .18], polar: [1.2, .4, 1.0, 1.05, '#2a4a6e', '#fff0d8', .12], dark: [.6, 1, .9, 1.1, '#0a1020', '#ffd0a0', .15]};
-const GRASSY = {wilderness: 1, prairie: 1, farm: 1, fort: 1, bridge: 1};
+const GRASSY = {downs: 1, wilderness: 1, prairie: 1, farm: 1, fort: 1, bridge: 1};
 const WATERC = ['3a6a8a', '5a8aa8', '2a4a6a'];
 
 export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}, cam = null) {
   const L = Object.assign({}, typeof spec.look === 'object' ? spec.look : {});
-  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery'].includes(spec.set);
+  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery', 'round_church', 'map'].includes(spec.set);
   // Soft Shadows: sharper map + softer edge, tight frustum around the action
   if (sun && sun.castShadow) { sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; Object.assign(sun.shadow.camera, {left: -14, right: 14, top: 14, bottom: -14}); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; }
   // PBR + image-based light from this shot's own sky
@@ -298,8 +298,8 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   if (L.fur !== false) for (const o of Object.values(cast)) { const k = String(o.userData.c?.kind || ''); if (!o.userData.sculpt && /grizzly|bear|wolf/.test(k)) furOn(o, {density: 9000, max: 4200, len: [.035, .08], rad: .014, tip: k.includes('grizzly') ? '#c8a878' : '#d8d2c8', seed: 7}); }
   // Instanced Foliage
   if (!inside && GRASSY[spec.set] && L.grass !== false && !spec.snow) {
-    const g = time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk' ? ['#3a4a2a', '#6a7a44'] : spec.set === 'prairie' ? ['#7a7a3a', '#d0c47a'] : ['#4a6a2a', '#a8b45a'];
-    grass(scene, center, {eye: cam && cam.position, bare: (spec.props || []).filter(p => ['campfire', 'rock', 'log'].includes(p.type)).map(p => [p.at[0], p.at[2], p.type === 'campfire' ? .95 : .4]).concat(L.bare || []), count: L.grassCount ? L.grassCount * 1.5 : 46000, radius: L.grassR || 13, h: [.18, .5], y: groundY, color: g[0], tip: g[1],
+    const g = time_ === 'night' || time_ === 'moonlit' || time_ === 'dusk' ? ['#3a4a2a', '#6a7a44'] : spec.set === 'downs' ? ['#4c6628', '#93a350'] : spec.set === 'prairie' ? ['#7a7a3a', '#d0c47a'] : ['#4a6a2a', '#a8b45a'];
+    grass(scene, center, {eye: cam && cam.position, bare: (spec.props || []).filter(p => ['campfire', 'rock', 'log'].includes(p.type)).map(p => [p.at[0], p.at[2], p.type === 'campfire' ? .95 : .4]).concat(L.bare || []), count: L.grassCount ? L.grassCount * 1.5 : 46000, radius: L.grassR || 13, h: L.grassH || (spec.set === 'downs' ? [.09, .25] : [.18, .5]), y: groundY, color: g[0], tip: g[1],
       skip: spec.set === 'wilderness' ? (x => x > 10.8 && x < 25.2) : spec.set === 'fort' ? ((x, z) => x > 22.5 || (z < -4 && z > -36 && Math.abs(x) < 16) || (z >= -4 && Math.abs(x) < 1.7 + .5 * Math.sin(z * 1.3))) : null});
   }
   // Particle System
@@ -312,7 +312,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   // Volumetric Light
   if (!inside && ['day', 'sunset', 'sunrise'].includes(time_) && L.rays !== false) godRays(scene, center, new THREE.Vector3(...T.sunPos), T.sun[0]);
   const G = GRADE[time_] || GRADE.sunset; focus = center.clone();
-  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.bloom ?? G[1], sat: G[2], con: G[3], sh: G[4], hi: G[5], tint: G[6], vig: L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
+  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.flash ? 1.25 : L.bloom ?? G[1], sat: L.flash ? .3 : L.sat ?? G[2], con: L.flash ? 1.16 : G[3], sh: L.flash ? '#3a2a1c' : G[4], hi: L.flash ? '#f2dcb4' : G[5], tint: L.flash ? .5 : G[6], vig: L.flash ? .95 : L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
 }
 
 let focus = null; export const setFocus = v => { if (focus) focus.copy(v); };   // focus follows a walking subject

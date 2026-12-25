@@ -566,8 +566,9 @@ function mailMat(M, k) {   // chain mail with its own (finer) ring repeat
 function setRepeat(m, x, y, up) { for (const t of [m.map, m.bumpMap]) if (t) t.repeat.set(x, y); if (up) m.color.multiplyScalar(.62); return m; }   // up: faces the sky (coif, mantle) -> darker so it matches the body mail
 function lathe(pts, mat, a = 0) { if (pts[0][1] > pts[pts.length - 1][1]) pts = [...pts].reverse();   // bottom-up profile = normals point outward (look.js rim light needs that)
   const g = new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 64, a, Math.PI * 2 - 2 * a); const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true; return m; }
+function wrinkleMesh(m) { const p = m.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), a = Math.atan2(x, z), k = 1 + .045 * Math.max(0, (.12 - y) / .28) * Math.sin(a * 15 + y * 9); p.setX(i, x * k); p.setZ(i, z * k); } m.geometry.computeVertexNormals(); return m; }
 function medievalHead(head, MD, M) {
-  if (MD.child) head.scale.setScalar(1.2);   // children: bigger head for the body
+  if (MD.child) head.scale.setScalar(1.42);   // children: bigger head for the body
   if (MD.head === 'coif' || MD.head === 'helm') {   // mail hood: closed over the skull, open from the brows to under the chin
     const cm = setRepeat(mailMat(M, 1), 12, 5, 1), g = new THREE.Group(); g.position.z = -.012; g.scale.set(1, 1, 1.18); head.add(g);
     g.add(lathe([[0, .226], [.05, .22], [.084, .203], [.1, .175], [.107, .14], [.108, .128]], cm));
@@ -586,8 +587,12 @@ function medievalHead(head, MD, M) {
     const ridge = new THREE.Mesh(new THREE.TorusGeometry(.12, .0035, 6, 40, Math.PI * .62), M.steelDark); ridge.rotation.set(0, Math.PI / 2, Math.PI * .19); ridge.position.y = .135; g.add(ridge);
     const nasal = new THREE.Mesh(new THREE.BoxGeometry(.02, .085, .007), st); nasal.position.set(0, .1, .116); nasal.rotation.x = .12; nasal.scale.z = 1 / 1.18; g.add(nasal);
   }
+  if (MD.veil) {   // linen veil over the hair, down to the shoulders (12th-century lady)
+    const vm = M.cloth.clone(); vm.color = new THREE.Color(MD.veil === true ? '#d9d0bd' : MD.veil); vm.side = THREE.DoubleSide; vm.userData.zfig = true; const g = new THREE.Group(); g.position.z = -.014; g.scale.set(1, 1, 1.2); head.add(g);
+    g.add(lathe([[0, .243], [.05, .237], [.09, .217], [.111, .186], [.119, .15]], vm)); g.add(wrinkleMesh(lathe([[.119, .152], [.12, .1], [.118, .05], [.121, 0], [.136, -.05], [.168, -.1], [.19, -.16]], vm, .74)));
+  }
   if (MD.head === 'crown') {   // gold circlet with small leaves
-    const gold = M.brass, g = new THREE.Group(); g.position.set(0, .168, -.012); g.rotation.x = -.08; head.add(g);
+    const gold = M.brass.clone(); gold.color = new THREE.Color('#dcaa3c'); gold.metalness = .4; gold.roughness = .32; gold.userData.zfig = true; const g = new THREE.Group(), q = MD.veil ? 1.32 : 1.13; g.position.set(0, MD.veil ? .176 : .17, -.012); g.scale.set(q, 1.25, q); g.rotation.x = -.08; head.add(g);
     const c = new THREE.Mesh(new THREE.CylinderGeometry(.094, .092, .022, 48, 1, true), gold); c.scale.z = 1.17; c.material = gold.clone(); c.material.side = THREE.DoubleSide; g.add(c);
     for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, f = new THREE.Mesh(new THREE.ConeGeometry(.01, .016, 3), gold); f.scale.z = .5; f.position.set(Math.sin(a) * .094, .024, Math.cos(a) * .094 * 1.17); g.add(f); }
     for (let i = 0; i < 4; i++) { const a = (i / 4 + .125) * Math.PI * 2, gem = new THREE.Mesh(new THREE.SphereGeometry(.007, 10, 8), new THREE.MeshStandardMaterial({ color: i % 2 ? '#2a5ad0' : '#c02a2a', roughness: .2 })); gem.position.set(Math.sin(a) * .097, 0, Math.cos(a) * .097 * 1.17); g.add(gem); }
@@ -633,7 +638,7 @@ function medievalBody(MD, M, j, spine, chest, skirt, root, shirt, kit, fringeM) 
     const pm = new THREE.Mesh(new THREE.SphereGeometry(.026, 14, 10), M.brass); pm.scale.set(1, 1, .55); pm.position.y = .125; sc.add(pm); }
   if (MD.cloak) {   // cloak over the back, fastened at the right shoulder
     const cl = M.cloth.clone(); cl.color = new THREE.Color(MD.cloak); cl.side = THREE.DoubleSide;
-    const g = new THREE.LatheGeometry([[.12, .44], [.2, .4], [.265, .33], [.27, .2], [.25, 0], [.25, -.4], [.27, (MD.long === 'ankle' ? -.95 : -.75)]].map(([r, y]) => new THREE.Vector2(r, y)), 72, Math.PI * .62, Math.PI * .76);
+    const g = new THREE.LatheGeometry([[.085, .475], [.14, .445], [.215, .392], [.252, .33], [.262, .2], [.25, 0], [.255, -.4], [.27, (MD.long === 'ankle' ? -.95 : -.75)]].map(([r, y]) => new THREE.Vector2(r, y)), 72, Math.PI * .62, Math.PI * .76);
     wrinkle(g, .006, 7, 6, 7, true); const m = new THREE.Mesh(g, cl); m.scale.set(1.12, 1, .78); m.position.z = -.012; m.castShadow = m.receiveShadow = true; chest.add(m);
     const br = new THREE.Mesh(new THREE.SphereGeometry(.018, 16, 12), M.brass); br.scale.z = .5; br.position.set(-.13, .37, .085); chest.add(br); }
 }

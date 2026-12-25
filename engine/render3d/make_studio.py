@@ -6,7 +6,7 @@ Result = db docs out/<job>-<item>: {"asset": id, "bytes": n, "sha": sha256}. Fin
 import os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]
 os.makedirs(os.path.join(out, "zfig"), exist_ok=True)
-for f in ("three.module.js", "look.js", "nature.js"): shutil.copy(os.path.join(HERE, f), out)
+for f in ("three.module.js", "look.js", "nature.js", "medieval.js", "map.js", "geo.js"): shutil.copy(os.path.join(HERE, f), out)
 for f in ("human.js", "materials.js", "textures.js", "sculpt.js", "motion.js", "bear.js"): shutil.copy(os.path.join(HERE, "zfig", f), os.path.join(out, "zfig"))
 h = open(os.path.join(HERE, "scene3d.html")).read()
 def rep(a, b):

@@ -110,15 +110,54 @@ function gaitPose(j, act, ph, stride, t) {   // ph in cycles, stride in figure u
     j[k + 'El'].rotation.set(run ? -1.45 + sg * .25 * cL : -.32 + sg * .2 * cL * A, 0, 0); j[k + 'Wr'].rotation.set(sg * .12 * cL, -s * 1.25, 0, 'YXZ');
   }
 }
+// one knee down (the right one), the other foot flat; the head stays up unless c.bow
+function kneelPose(h, T, br, c) {
+  const j = h.j; j.pelvis.position.set(0, .56 + .003 * br, -.02); j.pelvis.rotation.set(.04, 0, 0, 'YXZ'); j.chest.rotation.set((c.bow ? .3 : .1) + .012 * br, .03 * Math.sin(T * .4), 0, 'YXZ'); j.neck.rotation.set((c.bow ? .35 : -.18) + .02 * Math.sin(T * .7), .05 * Math.sin(T * .5), 0, 'YXZ');
+  leg(j, 'l', .14, ANK, .36, 0, .2); leg(j, 'r', -.13, .1, -.47, 1.25, .05); h.root.updateWorldMatrix(true, true);
+  flat(j, 'l', j.lKn.localToWorld(V(-.01, .05, .085)), V(-.35, -.2, .9), DOWN, V(1, -.4, -.3), 'relax'); flat(j, 'r', h.root.localToWorld(V(-.12, .62, .26)), V(.4, -.3, .85), DOWN, V(-1, -.3, -.4), 'relax');
+}
+// in the saddle: X.ride = {seat, feet: [right, left], rein (world points), pitch, ph, run}
+function ridePose(h, T, br, X) {
+  const j = h.j, R = X.ride, S = h.root.worldToLocal(R.seat.clone()), w = R.ph * Math.PI * 2, run = R.run, k = R.gait ? 1 : 0;
+  j.pelvis.position.copy(S).add(V(0, .085 + (run ? .035 * Math.sin(w - .4) : 0), 0)); j.pelvis.rotation.set(R.pitch * .35 + (run ? .16 : 0) + .02 * k * Math.sin(w), 0, .02 * k * Math.sin(w * .5), 'YXZ');
+  const lean = X.act === 'charge' ? .3 : run ? .16 : .03; j.chest.rotation.set(j.chest.rotation.x * .4 + lean - .05 * k * Math.sin(w + .8) + .012 * br, j.chest.rotation.y * .6 + .03 * Math.sin(T * .5), 0, 'YXZ'); j.neck.rotation.set(j.neck.rotation.x - lean * .75, j.neck.rotation.y, j.neck.rotation.z, 'YXZ');
+  for (const [k2, i, s] of [['r', 0, -1], ['l', 1, 1]]) { const f = h.root.worldToLocal(R.feet[i].clone()); leg(j, k2, f.x, f.y + ANK, f.z - .03, -.12, .32, .62); }
+  h.root.updateWorldMatrix(true, true); const q = new THREE.Vector3(1, 0, 0).transformDirection(h.root.matrixWorld);
+  grip(j, 'l', R.rein.clone(), q.clone(), V(.75, -.6, -.2)); if (!X.weapon) grip(j, 'r', R.rein.clone().addScaledVector(q, -.075), q.clone().negate(), V(-.75, -.6, -.2));
+}
+// sword, lance and shield: the weapon gets a place and a direction, then the hand closes around it (chest space)
+const QZ = d => new THREE.Quaternion().setFromUnitVectors(V(0, 0, 1), d.clone().normalize());
+function weapon(h, X, T, br) {
+  const j = h.j, W = X.weapon, c = X.c || {}, act = X.act, t = X.t, L = c.holds === 'lance'; if (W.parent !== h.root) h.root.add(W); h.root.updateWorldMatrix(true, true);
+  let p = V(-.3, .06, .24), d = V(.05, .55, .85), pole = V(-.8, -.5, -.3), free = false;
+  if (act === 'raise') { const k = sm(t / .55); p.lerp(V(-.27, .66 + .01 * br, .1), k); d.lerp(V(-.1, .97, .22), k); pole = V(-.9, .1, .1); }
+  else if (act === 'charge') { p = V(-.27, .14, .2); d = V(.13, -.06 + .02 * Math.sin(T * 6), 1); }
+  else if (act === 'guard') { p = V(-.27, .15 + .01 * br, .3); d = V(.18, .9, .42); }
+  else if (act === 'strike') { const q = (t * .85 + (c.phase || 0)) % 1, a = q < .45 ? sm(q / .45) : q < .62 ? 1 - sm((q - .45) / .17) * 1.0 : 0, b = q >= .45 && q < .62 ? sm((q - .45) / .17) : q >= .62 ? 1 - sm((q - .62) / .38) : 0; p = V(-.27 + .16 * b, .12 + .46 * a - .02 * b, .28 - .16 * a + .2 * b); d = V(.1 + .5 * b, .75 + .2 * a - 1.15 * b, .5 - 1.0 * a + .7 * b); j.chest.rotation.y += -.28 * a + .3 * b; j.chest.rotation.x += .16 * b - .06 * a; h.root.updateWorldMatrix(true, true); }
+  else if (act === 'kneel' || c.plant) { free = true; const y = act === 'kneel' ? .8 : .93; W.position.set(0, y, .34); W.quaternion.copy(QZ(V(0, -1, .03))); }
+  else if (L && !X.ride) { free = true; W.position.set(-.4, 1.12, .2); W.quaternion.copy(QZ(V(.02, 1, -.03))); }
+  else if (L) { p = V(-.33, .08, .22); d = V(-.05, 1, .12); }
+  else if (['idle', 'look', 'look_down', 'walk', 'run'].includes(act)) { p = V(-.31, -.17, .2); d = V(.05, act === 'run' ? .5 : -.42, .9); }
+  if (c.aim) d = V(...c.aim);
+  if (!free) { const m = j.chest.matrixWorld, inv = h.root.matrixWorld.clone().invert(); W.position.copy(p.applyMatrix4(m).applyMatrix4(inv)); const D = act === 'charge' ? d : d.transformDirection(m).transformDirection(inv); W.quaternion.copy(QZ(D)); }
+  // roll the blade so its flat side faces sideways
+  W.updateWorldMatrix(true, true); const ax = V(0, 0, 1).transformDirection(W.matrixWorld); grip(j, 'r', W.localToWorld(V(0, 0, act === 'charge' ? 0 : -.005)), ax, pole);
+  if (free && !L) grip(j, 'l', W.localToWorld(V(0, 0, -.05)), ax, V(.8, -.5, -.3));
+}
+function shieldArm(h, X) {
+  const j = h.j, S = X.shield, act = X.act, up = ['guard', 'strike', 'charge', 'raise'].includes(act) || X.ride; if (S.parent !== j.chest) j.chest.add(S);
+  S.position.set(up ? .15 : .33, up ? .1 : -.1, up ? .4 : .16); S.rotation.set(up ? -.06 : 0, up ? .38 : 1.15, up ? .04 : 0, 'YXZ'); h.root.updateWorldMatrix(true, true);
+  grip(j, 'l', S.localToWorld(V(0, .07, -.075)), V(1, 0, 0).transformDirection(S.matrixWorld), V(.8, -.6, -.2));
+}
 // ctx: {t, act, seed, dist (world units travelled, or null), speed (world units/s), scale, rifle}
 export function moveZ(h, c, X) {
   const j = h.j, {t, act, seed, scale} = X, moving = X.speed > .15 && !['crawl', 'slide', 'climb', 'fall', 'lie', 'lie_face', 'hang', 'sit', 'carried', 'crouch', 'bearer_front', 'bearer_back'].includes(act);
   const T = t + seed * 3.7, br = Math.sin(T * 1.75) + .22 * Math.sin(T * 3.5 + .6), scared = act === 'scream' ? 2.2 : act === 'aim' ? 1.5 : 1;
   for (const k of ['rAn', 'lAn']) j[k].rotation.set(0, 0, 0); j.rWr.rotation.set(0, 1.25, 0, 'YXZ'); j.lWr.rotation.set(0, -1.25, 0, 'YXZ'); hand(j, 'r', act === 'run' ? 'fist' : 'relax'); hand(j, 'l', act === 'run' ? 'fist' : 'relax');
-  const FLOOR = { lie: 1, lie_face: 1, crawl: 1, fall: 1, crouch: 1, carried: 1 }[act]; if (FLOOR && X.g) { X.g.rotation.x = 0; X.g.position.y = X.y0; }
+  const FLOOR = !X.ride && { kneel: 1, lie: 1, lie_face: 1, crawl: 1, fall: 1, crouch: 1, carried: 1 }[act]; if (FLOOR && X.g) { X.g.rotation.x = 0; X.g.position.y = X.y0; }
   const bearer = act === 'bearer_front' ? -1 : act === 'bearer_back' ? 1 : 0;
-  if (FLOOR) { const pant = Math.sin(T * 2.6) + .25 * Math.sin(T * 5.2);
-    if (act === 'crawl') crawlPose(h, T, pant, X); else if (act === 'crouch') crouchPose(h, T, br); else if (act === 'lie_face') prone(h, T, pant);
+  if (X.ride) ridePose(h, T, br, X); else if (FLOOR) { const pant = Math.sin(T * 2.6) + .25 * Math.sin(T * 5.2);
+    if (act === 'crawl') crawlPose(h, T, pant, X); else if (act === 'kneel') kneelPose(h, T, br, X.c || {}); else if (act === 'crouch') crouchPose(h, T, br); else if (act === 'lie_face') prone(h, T, pant);
     else if (act === 'fall') {   // knocked over: arms fly up, the hips drop, the back hits the ground and the body settles
       const k = cl(t / .72, 0, 1), st = Math.sin(Math.PI * k); j.pelvis.position.set(0, .95, 0); j.pelvis.rotation.set(0, 0, 0); leg(j, 'l', .12, ANK, .06); leg(j, 'r', -.12, ANK, -.04); const a = grab(j); liePose(h, T, pant, X); const b = grab(j);
       blend(j, a, b, k * k * (1.6 - .6 * k)); j.pelvis.position.y += .1 * st * (1 - k) + .035 * Math.max(0, Math.sin((t - .72) * 13)) * Math.exp(-Math.max(0, t - .72) * 7) * (t > .72);
@@ -149,8 +188,9 @@ export function moveZ(h, c, X) {
   if (h.breathe) h.breathe(br * scared);
   if (act === 'sit') {   // forearms on the knees, hands near the fire
     j.chest.rotation.x += .3; j.neck.rotation.x -= .15; h.root.updateWorldMatrix(true, true);
-    for (const [k, s] of [['r', -1], ['l', 1]]) arm(j, k, j[k + 'Kn'].localToWorld(V(s * .025, .085, .1 + .006 * Math.sin(T * .8 + s))), V(s * .8, -.3, -.5));
+    for (const [k, s] of [['r', -1], ['l', 1]]) arm(j, k, j[k + 'Kn'].localToWorld(V(s * (c.apart ? .17 : .025), c.apart ? -.02 : .085, .1 + .006 * Math.sin(T * .8 + s))), V(s * .8, -.3, -.5));
   }
+  if (X.weapon) weapon(h, X, T, br); if (X.shield) shieldArm(h, X);
   if (X.staff) staff(h, X);
   if (h.skirt && h.skirt.mesh && act !== 'sit') drape(h);
   if (X.rifle) rifle(h, X, T, br, moving);
