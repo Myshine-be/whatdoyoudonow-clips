@@ -23,7 +23,7 @@ def expand(b, words, dur):
     for c in b.get("cuts") or []:
         at = c["at"]
         if isinstance(at, str):
-            k = next((q for q in range(i, len(words)) if n(words[q]["w"]) == n(at)), None)
+            k = next((q for q in range(i, len(words)) if n(at) in [n(x) for x in words[q]["w"].split()]), None)   # the voice sometimes joins two words ("You close")
             if k is None: raise SystemExit(f"cut word not found: {at!r} in {b['text']!r}")
             i, t = k + 1, words[k]["s"] - .1
         else: t = at * dur

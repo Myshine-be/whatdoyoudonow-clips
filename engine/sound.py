@@ -57,6 +57,101 @@ def river(rng, d):
     n = _n(d); return _f(rng.standard_normal(n), 350, 3200) * (.6 + .4 * _slow(rng, n, 2)) + .5 * _f(rng.standard_normal(n), 150, 500)
 
 
+def jungle(rng, d, night=False):
+    """Rainforest: layers of insects that swell and fade, far calls that glide, frogs at night."""
+    n = _n(d); x = _t(d); o = np.zeros(n)
+    for f, a, r in ((3900, .5, 31), (5200, .8, 47), (6700, .45, 58)) if not night else ((2900, .7, 22), (4400, .8, 28), (5600, .4, 39)):
+        o += a * (.25 + _slow(rng, n, .35)) * 3.2 * _f(rng.standard_normal(n), f * .93, f * 1.07) *  (.35 + .65 * np.maximum(0, np.sin(2 * np.pi * r * x + rng.random() * 6)) ** 1.5) * .35
+    o += .7 * _f(rng.standard_normal(n), 3000, 9000) * (.12 + .25 * _slow(rng, n, .5))
+    t = rng.uniform(.2, 1.5)
+    while t < d - .7:
+        if night:   # frogs
+            L, q = .16, rng.integers(2, 6); f0 = rng.uniform(420, 900); y = _t(L); c = np.sin(2 * np.pi * f0 * y) * np.maximum(0, np.sin(2 * np.pi * 62 * y)) * np.sin(np.pi * y / L); st = .24
+        else:   # birds that whoop
+            L, q = rng.uniform(.16, .34), rng.integers(1, 4); f0 = rng.uniform(900, 2100); y = _t(L); c = np.sin(2 * np.pi * (f0 * y + rng.uniform(-1, 1) * 900 * y * y / L * .5)) * np.sin(np.pi * y / L) ** 1.5; c += .25 * np.sin(4 * np.pi * f0 * y) * np.sin(np.pi * y / L) ** 2; st = L + .1
+        for k in range(q):
+            i = _n(t + k * st)
+            if i + len(c) < n: o[i:i + len(c)] += c * rng.uniform(.5, 1.0)
+        t += rng.uniform(1.2, 3.2)
+    return o
+
+
+def rain(rng, d, hard=1.0):
+    n = _n(d); o = _f(rng.standard_normal(n), 900, 7500) * (.8 + .25 * _slow(rng, n, 1.5)) + .7 * _f(rng.standard_normal(n), 200, 900)
+    y = _t(.03)
+    for _ in range(int(d * 45 * hard)):   # big drops on leaves
+        i = rng.integers(0, max(1, n - len(y) - 1)); f = rng.uniform(500, 1700); o[i:i + len(y)] += rng.uniform(.8, 2.6) * np.sin(2 * np.pi * f * y) * np.exp(-y / .006)
+    return o
+
+
+def engines(rng, d, rough=0.0):   # propeller airliner from inside: blade tone, beating of the engines, air
+    n = _n(d); x = _t(d); o = np.zeros(n)
+    for f, a in ((68, 1), (68.7, .9), (136, .6), (137.3, .5), (204, .3), (272, .18), (411, .08)): o += a * np.sin(2 * np.pi * f * x + rng.random() * 6 + rough * 3 * _slow(rng, n, 5))
+    return o * (1 - .35 * rough * _slow(rng, n, 6)) + 1.4 * _f(rng.standard_normal(n), 120, 1400) * (.6 + rough * _slow(rng, n, 7)) + rough * _f(rng.standard_normal(n), 600, 3500) * _slow(rng, n, 11) ** 3 * 3
+
+
+def fallwind(rng, d):   # air past the ears at 200 km/h
+    n = _n(d); w = rng.standard_normal(n); g = _slow(rng, n, 5); return 1.6 * _f(w, 70, 380) * (.6 + .5 * g) + 1.3 * _f(w, 380, 1500) * (.5 + .7 * _slow(rng, n, 3)) + .55 * _f(w, 1500, 6000) * (.3 + g ** 2)
+
+
+def under(rng, d):
+    n = _n(d); o = _f(rng.standard_normal(n), 40, 260) * (.6 + .4 * _slow(rng, n, 1)); t = .2
+    while t < d - .3:
+        y = _t(.09); f = rng.uniform(380, 800); i = _n(t); b = np.sin(2 * np.pi * (f * y + 2600 * y * y)) * np.sin(np.pi * y / .09) ** 2
+        if i + len(b) < n: o[i:i + len(b)] += b * rng.uniform(.05, .22)
+        t += rng.uniform(.07, .5)
+    return o
+
+
+def fx_thunder(rng):
+    x = _t(3.2); n = len(x); cr = _f(rng.standard_normal(n), 500, 6000) * np.exp(-x / .07) * (1 + 2 * (_slow(rng, n, 60) > .7)); lo = _f(rng.standard_normal(n), 35, 220) * np.exp(-x / .95) * (.4 + .8 * _slow(rng, n, 7)) * np.minimum(1, x / .02)
+    return _norm(np.tanh(2 * (.55 * _norm(cr) + 1.1 * _norm(lo))))
+
+
+def fx_drip(rng):   # one drop into still water
+    x = _t(.34); f = 900 + 1500 * (x / .34) ** .6; return _norm(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x / .055) * np.minimum(1, x / .003) + .25 * _f(rng.standard_normal(len(x)), 1500, 6000) * np.exp(-x / .01))
+
+
+def fx_splash(rng):
+    x = _t(1.0); n = len(x); return _norm(_f(rng.standard_normal(n), 350, 5500) * np.exp(-x / .2) * np.minimum(1, x / .015) * (.5 + _slow(rng, n, 30)) + .6 * _f(rng.standard_normal(n), 90, 420) * np.exp(-x / .11))
+
+
+def fx_wings(rng):   # heavy wing beats, three of them
+    o = np.zeros(_n(1.5)); y = _t(.3)
+    for k, g in enumerate((1, .85, .6)): i = _n(.38 * k); o[i:i + len(y)] += g * _f(rng.standard_normal(len(y)), 110, 1300) * np.sin(np.pi * y / .3) ** 2.2
+    return _norm(o)
+
+
+def fx_plane(rng):   # small search plane passes overhead (1.7 s until it is above you)
+    d = 3.6; x = _t(d); u = (x - 1.7) / .9; f = 98 * (1 + .055 * -np.tanh(u)); ph = 2 * np.pi * np.cumsum(f) / SR; o = sum(np.sin(ph * h + h) / h ** .8 for h in range(1, 12)); o = _f(o, 80, 2400) + .8 * _f(rng.standard_normal(len(x)), 150, 1400)
+    return _norm(o / (1 + 1.4 * u * u) * np.minimum(1, x / .3) * np.minimum(1, (d - x) / .8))
+
+
+def fx_rip(rng):   # the plane breaks: metal tears, then a low blow
+    x = _t(2.0); n = len(x); a = _f(rng.standard_normal(n), 300, 5200) * (_slow(rng, n, 38) ** 2.5) * np.exp(-x / .5) * np.minimum(1, x / .03); f = 210 - 90 * x / 2 + 40 * np.sin(2 * np.pi * 9 * x); g = np.maximum(0, np.sin(2 * np.pi * np.cumsum(f) / SR)) ** 6 * np.exp(-x / .45)
+    b = np.sin(2 * np.pi * 41 * x) * np.exp(-x / .5); return _norm(np.tanh(2.2 * (_norm(a) + .5 * _f(g, 250, 3000) + .8 * b)))
+
+
+def fx_leaves(rng):   # through leaves and small branches
+    x = _t(.8); n = len(x); return _norm(_f(rng.standard_normal(n), 1300, 8000) * np.sin(np.pi * x / .8) * _slow(rng, n, 26) ** 2)
+
+
+def fx_burn(rng):   # sting: the fuel hisses in the wound
+    x = _t(1.3); n = len(x); return _norm(_f(rng.standard_normal(n), 2600, 10000) * np.exp(-x / .4) * np.minimum(1, x / .05) * (.6 + .6 * _slow(rng, n, 40)))
+
+
+def fx_pour(rng):
+    x = _t(1.2); n = len(x); o = _f(rng.standard_normal(n), 500, 2600) * .4 * _slow(rng, n, 14); y = _t(.06)
+    for _ in range(26): i = rng.integers(0, n - len(y)); f = rng.uniform(420, 1100); o[i:i + len(y)] += np.sin(2 * np.pi * (f * y + 3500 * y * y)) * np.sin(np.pi * y / .06) ** 2 * .5
+    return _norm(o * np.sin(np.pi * x / 1.2) ** .5)
+
+
+def fx_bags(rng):   # luggage tumbles out of the racks
+    o = np.zeros(_n(1.6))
+    for k in range(6): h = fx_bodyfall(rng); i = _n(rng.uniform(0, .85)); o[i:i + len(h)] += h[:len(o) - i] * rng.uniform(.35, 1)
+    return _norm(o)
+
+
 def fx_arrow(rng):   # flies past the ear, then hits: the hit is at 0.55 s
     d = .55; x = _t(d); e = (x / d) ** 3; air = _f(rng.standard_normal(len(x)), 1100, 5200) * e; flut = np.sin(2 * np.pi * 47 * x) * .35 + .65
     hit = fx_impact(rng); o = np.zeros(len(x) + len(hit)); o[:len(x)] = _norm(air * flut, .75); o[len(x):] += hit
@@ -116,8 +211,8 @@ def fx_coins(rng):   # a handful of silver coins on wood
     return _norm(o)
 
 
-FX = {"anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
-GAIN = {"anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
+FX = {"thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
+GAIN = {"thunder": .75, "drip": .5, "splash": .45, "wings": .55, "plane": .5, "rip": .8, "leaves": .4, "burn": .4, "pour": .35, "bags": .6, "anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
 
 
 def _reverb(rng, x, d=2.6, wet=.35):
@@ -152,6 +247,21 @@ def music(rng, total, bar=6.0):
 def _amb(rng, s, d, extra=()):
     st, tm, pr = s.get("set", ""), s.get("time", "day"), [p.get("type") for p in s.get("props", [])] + list(extra); tm = "night" if tm == "moonlit" else tm; o = np.zeros(_n(d))
     def rms(x, db): return x * 10 ** (db / 20) / (np.sqrt(np.mean(x ** 2)) + 1e-9)
+    if st in NEWSETS:
+        lvl = s.get("amb_db", 0); J = s.get("jungle") or {}
+        if st == "map": o += rms(engines(rng, d), -36)
+        elif st == "cabin": h = s.get("cabin") or {}; calm = (h.get("flash") or [0])[0] > 5; o += rms(engines(rng, d, 0 if calm else 1), -31 if calm else -23) + (0 if calm else rms(rain(rng, d, .3), -33))
+        elif st == "storm": o += rms(engines(rng, d, .7), -29) + rms(rain(rng, d, .2), -28) + rms(wind(rng, d), -26) + (rms(fire(rng, d), -26) if (s.get("storm") or {}).get("hit", 9) < 2 else 0)
+        elif st == "freefall":
+            if (s.get("fall") or {}).get("spin", 1): o += rms(fallwind(rng, d), -20)
+            else: o += rms(wind(rng, d, .6), -29) + rms(jungle(rng, d), -36)
+        elif st == "underwater": o += rms(under(rng, d), -22)
+        else:
+            nt = tm == "night"; o += rms(jungle(rng, d, nt), -36 if s.get("rain") else -33) + rms(wind(rng, d, .5), -37)
+            if s.get("rain"): o += rms(rain(rng, d, s["rain"]), -25 if s["rain"] > 1 else -29)
+            if J.get("river"): o += rms(river(rng, d), -28)
+            elif J.get("stream"): o += rms(river(rng, d), -32)
+        return o * 10 ** (lvl / 20)
     if st in ("gallery", "round_church"): o += rms(_f(rng.standard_normal(len(o)), 90, 500), -38)
     elif st in ("alps", "pack_ice", "southern_ocean") or s.get("snow"): o += rms(wind(rng, d), -22)
     else:
@@ -163,6 +273,9 @@ def _amb(rng, s, d, extra=()):
     return o
 
 
+NEWSETS = ("map", "cabin", "storm", "freefall", "underwater", "jungle")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
+
+
 def make_bed(beats, total, out, seed=7):
     rng = np.random.default_rng(seed); n = _n(total); bed = np.zeros((2, n)); fx = np.zeros((2, n)); X = .25
     def put(name, t, g=None, pan=0.0):
@@ -170,6 +283,16 @@ def make_bed(beats, total, out, seed=7):
         if i < 0: s = s[-i:]; i = 0
         e = min(n, i + len(s)); g = GAIN[name] if g is None else g
         if e > i: fx[0, i:e] += s[:e - i] * g * (1 - pan); fx[1, i:e] += s[:e - i] * g * (1 + pan)
+    split = any((q.get("s3d") or {}).get("set") in ("jungle", "cabin", "freefall") for b in beats for q in [b])
+    amb = []
+    for b in beats:
+        if not split: amb.append(b); continue
+        t0 = b["t0"]
+        for q in b.get("sub") or [b]: amb.append({**{k: v for k, v in b.items() if k in ("amb", "nosteps")}, "s3d": q["s3d"], "dur": q["dur"], "t0": t0}); t0 += q["dur"]
+    if split:   # effects once per beat, ambience and steps per picture
+        for b in beats:
+            for name, at, *g in b.get("sfx", []): put(name, b["t0"] + at, *g)
+        beats = amb; X = .12
     for b in beats:
         d, s = b["dur"] + 2 * X, b["s3d"]; a = np.stack([_amb(rng, s, d, b.get("amb", ())), _amb(rng, s, d, b.get("amb", ()))]); m = a.mean(0); a = .55 * a + .45 * m; t = _t(d); a = a * np.minimum(1, np.minimum(t if b["t0"] > 0 else t + 9, d - t) / (2 * X)); i = _n(b["t0"] - X); j = max(0, -i); e = min(n, i + a.shape[1])
         bed[:, i + j:e] += a[:, j:e - i]
@@ -182,7 +305,7 @@ def make_bed(beats, total, out, seed=7):
                 t0 += per
         w = [c for c in s.get("cast", []) if c.get("act") == "walk" and not str(c.get("kind", "")).startswith("horse")]
         if w and not b.get("nosteps"):
-            gr = "snow" if s.get("snow") else "grass" if s.get("set") in ("wilderness", "downs") else "gravel"; t0 = .15
+            gr = "snow" if s.get("snow") else "grass" if s.get("set") in ("wilderness", "downs", "jungle") else "gravel"; t0 = .15
             while t0 < b["dur"] - .15:
                 st = fx_step(rng, gr); i = _n(b["t0"] + t0); e = min(n, i + len(st)); fx[:, i:e] += st[:e - i] * GAIN["step"] * rng.uniform(.7, 1); t0 += .56
     fx = _reverb(rng, fx, 1.4, .16); mu = music(rng, total)

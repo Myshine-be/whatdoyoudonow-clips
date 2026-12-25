@@ -1,0 +1,566 @@
+{
+ "1": {
+  "0": {
+   "sfx": [
+    [
+     "whoosh",
+     0.05
+    ],
+    [
+     "whoosh",
+     "@Two",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@strapped",
+     0.2
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "whoosh",
+     "@jungle",
+     0.1
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "thunder",
+     0.3
+    ],
+    [
+     "bags",
+     "@Bags",
+     0.25
+    ],
+    [
+     "bags",
+     "@Presents",
+     0.1
+    ],
+    [
+     "creak",
+     "@People",
+     0.1
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "thunder",
+     0.32
+    ],
+    [
+     "boom",
+     0.34
+    ],
+    [
+     "heartbeat",
+     "@mom",
+     0.6
+    ],
+    [
+     "heartbeat",
+     "@mom",
+     1.7
+    ],
+    [
+     "heartbeat",
+     "@all",
+     0.3
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "rip",
+     0.08
+    ],
+    [
+     "creak",
+     "@Everybody",
+     0.1
+    ],
+    [
+     "bags",
+     "@Everybody",
+     0.3
+    ],
+    [
+     "whoosh",
+     "@suddenly",
+     0
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "boom",
+     "@plane",
+     0.1
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@One",
+     0.2
+    ],
+    [
+     "whoosh",
+     "@trees",
+     0.2
+    ],
+    [
+     "whoosh",
+     "@broccoli",
+     0.3
+    ],
+    [
+     "leaves",
+     "@everything",
+     0
+    ],
+    [
+     "impact",
+     "@everything",
+     0.12
+    ],
+    [
+     "bodyfall",
+     "@everything",
+     0.4
+    ],
+    [
+     "boom",
+     "@everything",
+     0.4
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "bodyfall",
+     "@world",
+     0.5
+    ],
+    [
+     "heartbeat",
+     "@world",
+     0.9
+    ]
+   ]
+  },
+  "12": {
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  }
+ },
+ "2": {
+  "0": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@hole",
+     0.2
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "leaves",
+     "@look",
+     0.1
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "drip",
+     "@Drip",
+     0.42
+    ],
+    [
+     "drip",
+     "@Drip",
+     1.27
+    ],
+    [
+     "splash",
+     "@tiny",
+     0.3,
+     0.12
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "splash",
+     0.3,
+     0.12
+    ],
+    [
+     "whoosh",
+     "@because",
+     0.2
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "plane",
+     "@Planes",
+     1.0
+    ],
+    [
+     "plane",
+     "@trees",
+     1.2
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "wings",
+     "@Wings",
+     0.1
+    ],
+    [
+     "wings",
+     "@King",
+     0.1
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "wings",
+     1.2
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "leaves",
+     0.1
+    ],
+    [
+     "boom",
+     "@there",
+     0.1
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.4
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ],
+    [
+     "heartbeat",
+     1.3
+    ],
+    [
+     "heartbeat",
+     "@think",
+     0.3
+    ],
+    [
+     "heartbeat",
+     "@think",
+     1.2
+    ],
+    [
+     "boom",
+     "@think",
+     2.2
+    ]
+   ]
+  }
+ },
+ "3": {
+  "0": {
+   "sfx": [
+    [
+     "wings",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@know",
+     0.2
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@painted",
+     0.2
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "splash",
+     0.4,
+     0.1
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "leaves",
+     0.2
+    ],
+    [
+     "splash",
+     "@water",
+     0.4
+    ],
+    [
+     "splash",
+     "@carry",
+     0.3,
+     0.25
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "splash",
+     "@On",
+     0.9
+    ],
+    [
+     "boom",
+     "@Eight",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@coming",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@coming",
+     0.9
+    ],
+    [
+     "splash",
+     "@keep",
+     0.2,
+     0.3
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "splash",
+     "@drink",
+     0.2,
+     0.12
+    ],
+    [
+     "thunder",
+     "@night",
+     0.2
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@look",
+     0.2
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "boom",
+     0.05
+    ],
+    [
+     "heartbeat",
+     "@Maggots",
+     0.2
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@know",
+     0.2
+    ],
+    [
+     "heartbeat",
+     "@know",
+     1.3
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "bodyfall",
+     "@fall",
+     0.7
+    ],
+    [
+     "heartbeat",
+     "@You",
+     0.2
+    ]
+   ]
+  },
+  "12": {
+   "sfx": [
+    [
+     "whoosh",
+     "@there's",
+     0
+    ],
+    [
+     "boom",
+     "@there's",
+     1.4
+    ]
+   ]
+  }
+ },
+ "4": {
+  "0": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@isn't",
+     0.2
+    ],
+    [
+     "impact",
+     "@touch",
+     0.5,
+     0.3
+    ]
+   ]
+  },
+  "2": {
+   "sfx": [
+    [
+     "creak",
+     "@end",
+     0.3
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "pour",
+     0.3
+    ],
+    [
+     "burn",
+     "@burns",
+     0.05
+    ],
+    [
+     "heartbeat",
+     "@burns",
+     0.3
+    ],
+    [
+     "heartbeat",
+     "@come",
+     0.2
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "thunder",
+     0.4
+    ],
+    [
+     "heartbeat",
+     "@where",
+     0.4
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "leaves",
+     "@Three",
+     0.1
+    ],
+    [
+     "boom",
+     "@freeze",
+     0.1
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "thunder",
+     "@waited",
+     0.1
+    ]
+   ]
+  },
+  "13": {
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  }
+ }
+}

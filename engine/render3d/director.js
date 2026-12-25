@@ -22,12 +22,13 @@ export const SHOTS = {
   pov:          { frame: 3.0, mm: 26, move: 'dolly_in', hand: .8 },
 };
 // eye height above the feet per act, in figure metres (figure = 1.72 to the eyes)
-const EYE = { sit: 1.12, lie: .24, lie_face: .2, carried: .24, crawl: .56, kneel: 1.28, crouch: .98, drink: .62, swim: .22, wake: .52, push_through: 1.66, treat: 1.12, climb: 1.68, fall: 1.1 };
+const EYE = { sit: 1.37, lie: .24, lie_face: .2, carried: .24, crawl: .56, kneel: 1.28, crouch: .98, drink: .62, swim: .22, wake: .52, push_through: 1.66, treat: 1.33, climb: 1.68, fall: 1.1 };
 export function eye(c, end = false) { const s = 1.3 * (c.scale || 1) * (c.zscale || 1), p = end && c.to ? c.to : c.at || [0, 0, 0], f = facing(c), h = (EYE[c.act] ?? 1.70), fw = c.act === 'crawl' ? .62 : c.act === 'lie' ? -.78 : c.act === 'wake' ? -.42 : c.act === 'swim' ? .62 : .08; return [p[0] + Math.sin(f) * fw * s, p[1] + h * s, p[2] + Math.cos(f) * fw * s]; }
 export const facing = c => c.face !== undefined ? c.face * D2R : c.to ? Math.atan2(c.to[0] - (c.at || [0, 0, 0])[0], c.to[2] - (c.at || [0, 0, 0])[2]) : 0;
 export function resolve(spec) {
   const q = spec.cam; if (!q || !q.preset) return spec; const S = SHOTS[q.preset]; if (!S) throw new Error('unknown camera preset ' + q.preset + ' (use ' + Object.keys(SHOTS).join(', ') + ')');
   const P = { ...S, ...q }, who = (spec.cast || []).find(c => (c.id || c.kind) === q.on), e0 = who ? eye(who) : Array.isArray(q.on) ? q.on : [0, 1.2, 0], e1 = who ? eye(who, true) : e0, face = (who ? facing(who) : (q.face || 0) * D2R) + (who && who.turn && (q.frame || S.frame) < 2 && q.preset !== 'pov' ? who.turn * .8 : 0), amt = P.amount ?? 1, fov = lens(P.mm), dist = P.frame / (2 * Math.tan(fov * D2R / 2)), a = face + P.side * D2R, el = P.up * D2R;
+  if (who && P.frame < 1.2) { who.calm ??= .12; if (who.act === 'look') who.act = 'idle'; if (P.frame < .9) who.blink ??= false; }   // close-ups: she keeps her weight still, so the face stays in the frame
   const dir = [Math.sin(a) * Math.cos(el), Math.sin(el), Math.cos(a) * Math.cos(el)], right = [Math.cos(a), 0, -Math.sin(a)], drop = (.5 - P.top) * P.frame, aim = e => [e[0], e[1] - drop, e[2]], travel = P.move === 'track' || q.follow;
   if (q.preset === 'pov') { const f = [Math.sin(face), 0, Math.cos(face)], to = Array.isArray(q.look) ? q.look : add(add(e0, f, 6), [0, -.6, 0]); return { ...spec, cam: { ...q, fov, from: add(e0, f, .12), to: add(add(e1, f, .12), sub(to, e0).map(v => v / len(sub(to, e0))), .5 * amt), look: to, lookTo: q.lookTo || to, hand: P.hand, frame: 3, focus: to } }; }
   let l0 = aim(e0), l1 = aim(e1), A = add(travel || !who || !who.to ? l0 : mix3(l0, l1, .45), dir, dist), B = travel ? add(l1, dir, dist) : [...A];

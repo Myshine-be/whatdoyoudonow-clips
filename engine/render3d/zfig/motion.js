@@ -171,7 +171,7 @@ export function moveZ(h, c, X) {
     if (bearer) { j.chest.rotation.x += .1; h.root.updateWorldMatrix(true, true); for (const [k, s] of [['r', -1], ['l', 1]]) grip(j, k, h.root.localToWorld(V(s * .258, .815, bearer * .03)), FWD.clone().transformDirection(h.root.matrixWorld), V(s * .5, -.2, -.8)); }
   } else if (STAND.has(act)) {
     const sw = Math.sin(T * .62) + .35 * Math.sin(T * 1.13 + 1), aim = act === 'aim';
-    const held = X.c && X.c.holds && !['rifle', 'crutch'].includes(X.c.holds) ? X.c.holds : null, loose = ['idle', 'look', 'look_down'].includes(act) && !X.rifle, sd = [...String((X.c && X.c.id) || 'a')].reduce((a, q) => (a * 31 + q.charCodeAt(0)) % 997, 7), wt = loose ? Math.tanh(2.6 * Math.sin(T * .55 + seed + sd)) : 0;   // which leg carries the weight
+    const held = X.c && X.c.holds && !['rifle', 'crutch'].includes(X.c.holds) ? X.c.holds : null, loose = ['idle', 'look', 'look_down'].includes(act) && !X.rifle, sd = [...String((X.c && X.c.id) || 'a')].reduce((a, q) => (a * 31 + q.charCodeAt(0)) % 997, 7), wt = loose ? ((X.c && X.c.calm) ?? 1) * Math.tanh(2.6 * Math.sin(T * .55 + seed + sd)) : 0;   // which leg carries the weight
     j.pelvis.position.set(.02 * sw + .034 * wt, .95 + .06 - .022 - .008 * Math.abs(wt) + .003 * br, aim ? -.03 : .006 * Math.sin(T * .8)); j.pelvis.rotation.set(0, (aim ? -.35 : .05 * Math.sin(T * .45) - .1 * wt), -.03 * sw - .055 * wt, 'YXZ');
     const cr = j.chest.rotation, nr = j.neck.rotation;   // keep what the act asked for, add life on top
     cr.set(cr.x + .012 * br * scared, cr.y - .04 * Math.sin(T * .45 - .4), cr.z + .038 * sw + .075 * wt, 'YXZ');

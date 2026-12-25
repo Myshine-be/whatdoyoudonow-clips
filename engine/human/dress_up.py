@@ -158,12 +158,12 @@ def teeth(Q, F, X, r):
     """two arches of separate teeth with gums; they move with the jaw (morphs copied from the base mesh)"""
     out = {}
     for nm, g, sg in (("teethUp", "helper-upper-teeth", -1), ("teethLo", "helper-lower-teeth", 1)):
-        ids = np.unique(F[g]); q = Q[ids]; lo, hi = q.min(0), q.max(0); hw = (hi[0] - lo[0]) / 2 * .86; zf, zb = hi[2] - .0030, lo[2]; occ = (Q[np.unique(F['helper-lower-teeth']), 1].max() + Q[np.unique(F['helper-upper-teeth']), 1].min()) / 2; yb = occ + (.0118 if sg < 0 else -.0128); zf -= .0030 if sg > 0 else .0004; V, f, col, n = [], [], [], 0
-        W = [.0092, .0072, .0080, .0074, .0072, .0098, .0098] if sg < 0 else [.0058, .0064, .0072, .0074, .0076, .0104, .0100]; H = [.0106, .0094, .0104, .0088, .0082, .0074, .0070]; dep = zf - zb; arc = np.linspace(0, 1.45, 400); C = np.stack([hw * np.sin(arc) ** .95, zf - dep * (1 - np.cos(arc)) * 1.02], 1); L = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(C, axis=0), axis=1))]); k_ = L[-1] / (sum(W) * 1.0)
+        ids = np.unique(F[g]); q = Q[ids]; lo, hi = q.min(0), q.max(0); hw = (hi[0] - lo[0]) / 2 * (.84 if sg < 0 else .78); zf, zb = hi[2] - .0030, lo[2]; occ = (Q[np.unique(F['helper-lower-teeth']), 1].max() + Q[np.unique(F['helper-upper-teeth']), 1].min()) / 2; yb = occ + (.0098 if sg < 0 else -.0152); zf -= .0030 if sg > 0 else .0004; V, f, col, n = [], [], [], 0
+        W = [.0092, .0072, .0080, .0074, .0072, .0098, .0098] if sg < 0 else [.0058, .0064, .0072, .0074, .0076, .0104, .0100]; H = [.0106, .0096, .0102, .0088, .0082, .0074, .0070] if sg < 0 else [.0094, .0094, .0097, .0088, .0082, .0074, .0070]; dep = zf - zb; arc = np.linspace(0, 1.45, 400); C = np.stack([hw * np.sin(arc) ** .95, zf - dep * (1 - np.cos(arc)) * 1.02], 1); L = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(C, axis=0), axis=1))]); k_ = L[-1] / (sum(W) * 1.0)
         for side in (1, -1):
             a = 0
             for i, (w, h) in enumerate(zip(W, H)):
-                w = w * k_; c = a + w / 2; a += w; p = np.array([np.interp(c, L, C[:, 0]), np.interp(c, L, C[:, 1])]); p2 = np.array([np.interp(c + 1e-3, L, C[:, 0]), np.interp(c + 1e-3, L, C[:, 1])]); t = (p2 - p) / np.linalg.norm(p2 - p); no = np.array([-t[1], t[0]]); no = no if no[1] > 0 or no[0] > 0 else -no; R, S = 14, 18; th = .0055 if i < 3 else .0085; h = h * (.95 + .1 * r.random())
+                w = w * k_; c = a + w / 2; a += w; p = np.array([np.interp(c, L, C[:, 0]), np.interp(c, L, C[:, 1])]); p2 = np.array([np.interp(c + 1e-3, L, C[:, 0]), np.interp(c + 1e-3, L, C[:, 1])]); t = (p2 - p) / np.linalg.norm(p2 - p); no = np.array([-t[1], t[0]]); no = no if no[1] > 0 or no[0] > 0 else -no; R, S = 14, 18; th = .0055 if i < 3 else .0085; h = h * (.985 + .03 * r.random())
                 u = np.linspace(0, 1, R); ph = np.arange(S) / S * 2 * np.pi; wv = (.86 + .14 * np.sin(np.pi * np.minimum(1, u * .9 + .1))) * np.sqrt(np.clip(1 - np.clip((u - .82) / .19, 0, 1) ** 2.4, 0, 1)); tv = (1 - .55 * u ** 1.4 if i < 3 else 1 - .15 * u) * np.sqrt(np.clip(1 - np.clip((u - .85) / .16, 0, 1) ** 2.4, 0, 1)); sq = lambda x: np.sign(x) * np.abs(x) ** .62
                 x = sq(np.cos(ph))[None] * (w * .485 * wv)[:, None]; z = sq(np.sin(ph))[None] * (th * .5 * tv)[:, None]; y = yb + sg * (u * h)[:, None] + 0 * x; X_ = side * (p[0] + t[0] * x + no[0] * z); Z_ = p[1] + t[1] * x + no[1] * z; V.append(np.stack([X_, y, Z_], -1).reshape(-1, 3)); a_, b_ = np.meshgrid(np.arange(R - 1), np.arange(S), indexing="ij"); fq = np.stack([a_ * S + b_, a_ * S + (b_ + 1) % S, (a_ + 1) * S + (b_ + 1) % S, (a_ + 1) * S + b_], -1).reshape(-1, 4); fq = fq if side * sg < 0 else fq[:, ::-1]; f.append(fq + n); n += R * S; base = np.array([.90, .85, .74]) - np.array([.0, .02, .05]) * (i / 6); gumk = sm((.16 - u) / .12)[:, None]; col.append(np.repeat(base * (1 - .12 * gumk), S, 0))
         # gum: a soft roll along the arch
@@ -189,6 +189,12 @@ def man_clothes(Q, F, W, B, BI, Qb, Nb, Wb, subdivide, o):
     cyl = lambda P, A: np.stack([np.arctan2(P[:, 0], P[:, 2]) * .17, P[:, 1]], 1); hang = lambda P: sm((B["chest"][1, 3] - P[:, 1]) / .2)
     leg = sum(W[:, BI[s + j]] for s in "lr" for j in ("Hip", "Kn", "An"))
     P, f, w, uv, L = piece((np.linalg.norm(Q - nc_, axis=1) > RN - .016) & (Q[:, 1] < top + .02) & ~((Q[:, 1] > top - .055) & (np.hypot(Q[:, 0], Q[:, 2]) < .098)) & ((arm > .5) | (Q[:, 1] > lo - .03)) & ((arm < .5) | (ta < SL + .02)), cs, ps, lambda P, A: (.007 + .020 * hang(P) * (A < .5))[:, None], lambda P, A: .006 + .012 * hang(P), (1.09, 1.05), 320, cyl)
+    for l in L:   # clean sewn edges
+        q = P[l]
+        for _ in range(14): q = q * .5 + .25 * (np.roll(q, 1, 0) + np.roll(q, -1, 0))
+        if abs(q[:, 0].mean()) < .03 and q[:, 1].mean() > top - .1:   # neckline: one clean curve
+            a = np.arctan2(q[:, 0], q[:, 2] - .004); F_ = np.stack([np.ones_like(a), np.cos(a), np.cos(2 * a), np.cos(3 * a)], 1); r_ = np.hypot(q[:, 0], q[:, 2] - .004); rr, yy = (F_ @ np.linalg.lstsq(F_, v, rcond=None)[0] for v in (r_, q[:, 1])); q = np.stack([np.sin(a) * rr, yy, np.cos(a) * rr + .004], 1)
+        P[l] = q
     out["bodice"] = (P, f, w, uv, np.zeros(len(P)))
     for l in L: r = .0050 if P[l, 1].mean() > top - .1 else .0030; V, g, ww, u = tube(P[l], w[l], r, up=2.4 if r > .004 else 1); pv.append(V); pf.append(g + pn); pw.append(ww); pu.append(u); pn += len(V)
     out["trim"] = (np.vstack(pv), np.vstack(pf), np.vstack(pw), np.vstack(pu), np.zeros(pn))

@@ -87,7 +87,7 @@ export function makeWater(scene, meshes, time, sun, opt = {}) {
     fragmentShader: `uniform sampler2D refr, refl; uniform vec2 res, flow; uniform float lkTime, rip; uniform vec3 sd, sc, bmin, bmax; varying vec3 w; ${NOISE}
       float hh(vec2 p){ p -= flow * lkTime; return lk_n(vec3(p * 1.7, lkTime * .5)) + .5 * lk_n(vec3(p * 4.1 + 3., lkTime * .8)) + .22 * lk_n(vec3(p * 9.3, lkTime * 1.1)); }
       void main(){ vec3 V = cameraPosition - w; float D = length(V); V /= D; float e = .04, h = hh(w.xz), k = rip * .075 / (1. + D * .03); vec3 n = normalize(vec3(-(hh(w.xz + vec2(e,0.)) - h) / e * k, 1., -(hh(w.xz + vec2(0.,e)) - h) / e * k));
-        vec2 u = gl_FragCoord.xy / res; float s = .16 / (1. + D * .12); vec3 a = texture2D(refr, clamp(u + n.xz * s, .001, .999)).rgb, b = texture2D(refl, clamp(vec2(1. - u.x, u.y) + vec2(-n.x, n.z) * s * 1.5, .001, .999)).rgb;
+        vec2 u = gl_FragCoord.xy / res; float s = .16 / (1. + D * .12); vec3 a = texture2D(refr, clamp(u + n.xz * s, .001, .999)).rgb, b = texture2D(refl, clamp(vec2(u.x, 1. - u.y) + vec2(n.x, n.z) * s * 1.5, .001, .999)).rgb;
         float f = .02 + .98 * pow(1. - max(0., dot(n, V)), 5.); vec3 c = mix(a, b, clamp(f, 0., .85)); vec3 hv = normalize(V + sd); c += sc * pow(max(0., dot(n, hv)), 900.) * .5;
         float ed = min(min(w.x - bmin.x, bmax.x - w.x), min(w.z - bmin.z, bmax.z - w.z)); c += vec3(.5) * smoothstep(.35, .0, ed + .18 * lk_n(vec3(w.xz * 5., lkTime * .6)) - .05) * .35;   // thin foam line at the bank
         gl_FragColor = vec4(c, 1.); }` });
