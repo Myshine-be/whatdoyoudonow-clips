@@ -1,5 +1,11 @@
 # Current state (updated by every run — newest first)
 
+<!--story007-->
+## 2026-12-25 05:15 — nightly STORIES run (Claude): Story 007 "The Light That Never Goes Off" — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 27/12 01:00 (Metricool post 485134963). Next story: 008, series 100-days-on-mars (new premise, never repeat 004).
+- Ready to post: —
+
+<!--/story007-->
 <!--scout1224-->
 ## 2026-12-24 13:45 — daytime asset prep (Claude Scout): Shackleton review applied + William Marshal people in the NEW LOOK — DONE
 - Shackleton (#4): ChatGPT review checked at the sources and applied (episodes/true04-shackleton/research.md "Review log"): no "only four sights",

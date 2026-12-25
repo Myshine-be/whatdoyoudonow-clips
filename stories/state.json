@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "the-neighbor",
-  "next_n": 7,
+  "next_series": "100-days-on-mars",
+  "next_n": 8,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -68,6 +68,16 @@
       "file": "Story_006_The_Last_Two_Hours_of_the_Titanic",
       "scheduled": "2026-12-26 01:00 Europe/Brussels",
       "post_id": 483644607
+    },
+    {
+      "n": 7,
+      "series": "the-neighbor",
+      "slug": "007-the-light-that-never-goes-off",
+      "title": "The Light That Never Goes Off",
+      "premise": "Ray Dunn (15 Linden Court) keeps his attic light on for 20 years; 11:11 Morse COME HOME aimed at your bedroom (No. 6); table for two, 6:45 bus nobody gets off, wellness check finds lamp + timer; light goes dark, Ray fell, you save him; twist: your room was son Danny's (left 2006), landlord D. Dunn Properties = Danny; you email him and keep blinking; flashlight at the bus stop blinks I'M HOME; ending THANK YOU + a third plate on Sundays.",
+      "file": "Story_007_The_Light_That_Never_Goes_Off",
+      "scheduled": "2026-12-27 01:00 Europe/Brussels",
+      "post_id": 485134963
     }
   ]
 }
