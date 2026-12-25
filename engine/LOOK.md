@@ -1,3 +1,4 @@
+<!-- design advice: engine/LEXICON.md -->
 # MOVIE LOOK — mandatory for EVERY future video (Mo, 25/12/2026)
 
 Mo: "Ik wil zeker dat al onze toekomstige videos ook de movie look hebben." Source: simualtions3d, "Same AI prompt, 15 extra keywords".
