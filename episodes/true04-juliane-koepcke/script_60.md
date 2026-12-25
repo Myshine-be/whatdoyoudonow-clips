@@ -1,4 +1,4 @@
-# 55-second version. Hook on screen: SHE FELL 2 MILES. - status: WAITING FOR MO'S YES
+# 55-second version. Hook on screen: SHE FELL 2 MILES. - status: APPROVED BY MO 25/12 13:25; pictures sent, waiting for his yes to render
 1. You fall out of a plane. Two miles up. Still strapped to your seat.
 2. It's Christmas Eve, nineteen seventy-one. You're Juliane. You're seventeen. And your mom was sitting right next to you.
 3. Lightning hits the plane. It breaks apart. And the jungle is coming closer.

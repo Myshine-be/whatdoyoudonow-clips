@@ -187,14 +187,16 @@ export function moveZ(h, c, X) {
   }
   if (h.breathe) h.breathe(br * scared);
   if (act === 'sit') {   // forearms on the knees, hands near the fire
-    j.chest.rotation.x += .3; j.neck.rotation.x -= .15; h.root.updateWorldMatrix(true, true);
-    for (const [k, s] of [['r', -1], ['l', 1]]) arm(j, k, j[k + 'Kn'].localToWorld(V(s * (c.apart ? .17 : .025), c.apart ? -.02 : .085, .1 + .006 * Math.sin(T * .8 + s))), V(s * .8, -.3, -.5));
+    j.chest.rotation.x += c.upright ? -.06 : .3; j.neck.rotation.x -= c.upright ? .02 : .15; if (c.tilt) j.neck.rotation.x += c.tilt; if (c.turn) j.neck.rotation.y += c.turn; h.root.updateWorldMatrix(true, true);
+    if (c.upright) for (const [k, s] of [['r', -1], ['l', 1]]) { const w = c.grip ? .012 * Math.sin(T * 23 + s) : 0; arm(j, k, j[k + 'Kn'].localToWorld(c.grip ? V(s * .155, .2 + w, -.19) : V(s * .0, .1, -.13)), V(s * .9, -.3, -.6)); }
+    else for (const [k, s] of [['r', -1], ['l', 1]]) arm(j, k, j[k + 'Kn'].localToWorld(V(s * (c.apart ? .17 : .025), c.apart ? -.02 : .085, .1 + .006 * Math.sin(T * .8 + s))), V(s * .8, -.3, -.5));
   }
   if (X.weapon) weapon(h, X, T, br); if (X.shield) shieldArm(h, X);
   if (X.staff) staff(h, X);
   if (h.skirt && h.skirt.mesh && act !== 'sit') drape(h);
   if (X.rifle) rifle(h, X, T, br, moving);
   const bt = (T + seed) % 3.4, blink = bt < .16 ? Math.sin(Math.PI * bt / .16) : 0; h.setBlink && h.setBlink(blink);
+  if (X.c && X.c.hold === 'shoulder') { h.root.updateWorldMatrix(true, true); arm(j, 'l', j.chest.localToWorld(V(-.115, .235, .115)), V(.75, -.75, .25)); hand(j, 'l', 'claw'); }   // presses the other hand on a broken collarbone
   if (h.face) {   // expression: from the act, or c.mood = pain | fear | angry | sad | dead | sleep
     const m = (X.c && X.c.mood) || ({ scream: 'scream', fall: 'scream', crawl: 'pain', lie: 'hurt', carried: 'hurt', limp: 'pain', aim: 'aim', run: 'fear' }[act] || 'calm'), pant = .5 + .5 * Math.sin(T * 2.6), n = Math.floor(T * .9), rnd = a => { const q = Math.sin(a * 91.7 + seed * 7) * 4375.5; return q - Math.floor(q); };
     const F = { calm: { brow: .05 * Math.sin(T * .4), pain: 0, squint: .05, grim: 0, wide: 0 }, pain: { brow: -.35, pain: .75, squint: .35 + .2 * pant, grim: .8, wide: 0, jaw: .1 + .22 * pant }, hurt: { brow: -.1, pain: .5, squint: .3, grim: .4, wide: 0, jaw: .06 + .14 * pant }, scream: { brow: .3, pain: 1, squint: .1, grim: 0, wide: 1, jaw: .95 },

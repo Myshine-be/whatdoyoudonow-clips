@@ -1,0 +1,3179 @@
+{
+ "episode": 4,
+ "title": "She Fell 2 Miles",
+ "series": {
+  "name": "TRUE STORY",
+  "label": "JULIANE KOEPCKE · 1971",
+  "file": "True_Story_04_Juliane_60"
+ },
+ "parts": [
+  {
+   "tt_hook": "SHE FELL 2 MILES.",
+   "tt2": {
+    "hook": "SHE FELL 2 MILES.",
+    "tag": "BASED ON A TRUE STORY",
+    "beats": []
+   },
+   "end_card": "WOULD YOU STAY\\NOR WALK?",
+   "beats": [
+    {
+     "text": "You fall out of a *plane*. Two miles *up*. Still strapped to your *seat*.",
+     "s3d": {
+      "set": "freefall",
+      "time": "day",
+      "look": {
+       "dof": 0.15,
+       "particles": "none"
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "id": "j",
+        "at": [
+         0,
+         0,
+         -0.05
+        ],
+        "face": 0,
+        "act": "sit",
+        "scale": 0.92,
+        "show": "n",
+        "girl": {
+         "hair": "#8f6b45",
+         "len": 0.3,
+         "skin": "#e8b797",
+         "dress": "#efe3c8",
+         "print": "#c8553a",
+         "up": true
+        },
+        "z": {
+         "slim": 0.9,
+         "medieval": {
+          "tunic": "#efe3c8",
+          "hose": "#e8b797",
+          "long": "knee"
+         },
+         "hair": "#8f6b45",
+         "hairStyle": "long",
+         "beardStyle": "none",
+         "skin": "#e8b797",
+         "width": 0.9,
+         "nose": 0.64,
+         "age": -0.6,
+         "gaunt": -0.35,
+         "dirt": 0,
+         "eyes": "#4f7f9a"
+        },
+        "mood": "scream",
+        "grip": true,
+        "tilt": -0.2,
+        "seat": false,
+        "upright": true
+       }
+      ],
+      "props": [
+       {
+        "type": "seat_row",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "belt": 1
+       }
+      ],
+      "cam": {
+       "from": [
+        0.8,
+        2.4,
+        3.0
+       ],
+       "look": [
+        0,
+        1.0,
+        0.1
+       ],
+       "to": [
+        -0.4,
+        2.6,
+        2.4
+       ],
+       "fov": 56,
+       "on": "j"
+      },
+      "fall": {
+       "from": 190,
+       "to": 165,
+       "spin": 0.7,
+       "clouds": 0.3
+      }
+     },
+     "cuts": [
+      {
+       "at": "Two",
+       "s3d": {
+        "set": "freefall",
+        "time": "day",
+        "look": {
+         "dof": 0.15,
+         "particles": "none"
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           -0.05
+          ],
+          "face": 0,
+          "act": "sit",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.3,
+           "skin": "#e8b797",
+           "dress": "#efe3c8",
+           "print": "#c8553a",
+           "up": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0,
+           "eyes": "#4f7f9a"
+          },
+          "mood": "scream",
+          "grip": true,
+          "tilt": -0.2,
+          "seat": false,
+          "upright": true
+         }
+        ],
+        "props": [
+         {
+          "type": "seat_row",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "belt": 1
+         }
+        ],
+        "cam": {
+         "from": [
+          2.6,
+          7.6,
+          3.4
+         ],
+         "look": [
+          0.2,
+          -1.2,
+          0.3
+         ],
+         "to": [
+          1.4,
+          9.6,
+          2.6
+         ],
+         "fov": 66,
+         "on": "j"
+        },
+        "fall": {
+         "from": 260,
+         "to": 215,
+         "spin": 0.9,
+         "clouds": 0.2
+        }
+       }
+      },
+      {
+       "at": "strapped",
+       "s3d": {
+        "set": "freefall",
+        "time": "day",
+        "look": {
+         "dof": 0.15,
+         "particles": "none"
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           -0.05
+          ],
+          "face": 0,
+          "act": "sit",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.3,
+           "skin": "#e8b797",
+           "dress": "#efe3c8",
+           "print": "#c8553a",
+           "up": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0,
+           "eyes": "#4f7f9a"
+          },
+          "mood": "scream",
+          "grip": true,
+          "tilt": -0.2,
+          "seat": false,
+          "upright": true
+         }
+        ],
+        "props": [
+         {
+          "type": "seat_row",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "belt": 1
+         }
+        ],
+        "cam": {
+         "from": [
+          0.75,
+          1.35,
+          1.75
+         ],
+         "look": [
+          0,
+          0.72,
+          0.15
+         ],
+         "to": [
+          0.6,
+          1.3,
+          1.5
+         ],
+         "fov": 44,
+         "on": [
+          0,
+          0.8,
+          0.3
+         ]
+        },
+        "fall": {
+         "from": 170,
+         "to": 155,
+         "spin": 1.1,
+         "clouds": 0.3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "It's Christmas Eve, nineteen seventy-*one*. You're *Juliane*. You're *seventeen*. And your *mom* was sitting right next to you.",
+     "s3d": {
+      "set": "map",
+      "time": "day",
+      "look": {
+       "dof": 0.2,
+       "particles": "none"
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        0,
+        9.6,
+        3.2
+       ],
+       "look": [
+        0,
+        0,
+        0.1
+       ],
+       "to": [
+        0,
+        8.2,
+        2.7
+       ],
+       "fov": 40,
+       "on": [
+        0,
+        0,
+        0.1
+       ]
+      },
+      "map": {
+       "view": [
+        -75.1,
+        -10.2,
+        13
+       ],
+       "places": [
+        {
+         "n": "LIMA",
+         "at": [
+          -77.04,
+          -12.05
+         ],
+         "t": 0.15,
+         "big": true,
+         "side": "b"
+        },
+        {
+         "n": "PUCALLPA",
+         "at": [
+          -74.53,
+          -8.38
+         ],
+         "t": 1.1,
+         "big": true,
+         "side": "t"
+        }
+       ],
+       "lands": [
+        {
+         "n": "PERU",
+         "at": [
+          -75.6,
+          -10.6
+         ],
+         "s": 104
+        }
+       ],
+       "route": {
+        "pts": [
+         [
+          -77.04,
+          -12.05
+         ],
+         [
+          -76.0,
+          -10.1
+         ],
+         [
+          -74.53,
+          -8.38
+         ]
+        ],
+        "t0": 0.4,
+        "t1": 1.8
+       }
+      }
+     },
+     "cuts": [
+      {
+       "at": "Juliane",
+       "s3d": {
+        "set": "cabin",
+        "time": "day",
+        "look": {
+         "dof": 0.4,
+         "particles": "none"
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           1.86,
+           0,
+           -0.52
+          ],
+          "face": -6,
+          "act": "sit",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#efe3c8",
+           "print": "#c8553a"
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0,
+           "eyes": "#4f7f9a"
+          },
+          "turn": 0.0,
+          "seat": false,
+          "upright": true
+         },
+         {
+          "kind": "lord_z",
+          "id": "mom",
+          "at": [
+           1.28,
+           0,
+           -0.52
+          ],
+          "face": 0,
+          "act": "sit",
+          "scale": 0.95,
+          "show": "n",
+          "girl": {
+           "hair": "#6a4a30",
+           "len": 0.12,
+           "skin": "#e2ad8c",
+           "dress": "#5f7f8f",
+           "print": false
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#6a4a30",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.72,
+           "age": 0.15,
+           "gaunt": -0.35,
+           "dirt": 0,
+           "eyes": "#5a5040"
+          },
+          "seat": false,
+          "upright": true
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          1.35,
+          1.8,
+          1.35
+         ],
+         "look": [
+          1.82,
+          1.66,
+          -0.5
+         ],
+         "to": [
+          1.42,
+          1.78,
+          1.05
+         ],
+         "fov": 38,
+         "on": "j"
+        },
+        "cabin": {
+         "flash": [
+          1.1
+         ]
+        }
+       }
+      },
+      {
+       "at": "mom",
+       "s3d": {
+        "set": "cabin",
+        "time": "day",
+        "look": {
+         "dof": 0.4,
+         "particles": "none"
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           1.86,
+           0,
+           -0.52
+          ],
+          "face": -10,
+          "act": "sit",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#efe3c8",
+           "print": "#c8553a"
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0,
+           "eyes": "#4f7f9a"
+          },
+          "turn": -0.5,
+          "seat": false,
+          "upright": true
+         },
+         {
+          "kind": "lord_z",
+          "id": "mom",
+          "at": [
+           1.28,
+           0,
+           -0.52
+          ],
+          "face": 8,
+          "act": "sit",
+          "scale": 0.95,
+          "show": "n",
+          "girl": {
+           "hair": "#6a4a30",
+           "len": 0.12,
+           "skin": "#e2ad8c",
+           "dress": "#5f7f8f",
+           "print": false
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#6a4a30",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.72,
+           "age": 0.15,
+           "gaunt": -0.35,
+           "dirt": 0,
+           "eyes": "#5a5040"
+          },
+          "turn": 0.45,
+          "seat": false,
+          "upright": true
+         },
+         {
+          "kind": "lord_z",
+          "id": "p2",
+          "at": [
+           0.7,
+           0,
+           -1.8
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "z": {
+           "medieval": {
+            "tunic": "#c9b98a",
+            "hose": "#4a4438",
+            "long": "short"
+           },
+           "hair": "#17110d",
+           "hairStyle": "messy",
+           "beardStyle": "stubble",
+           "beard": "#17110d",
+           "skin": "#9a6644",
+           "age": 0.4,
+           "eyes": "#2a1a10",
+           "hat": "none"
+          },
+          "seat": false,
+          "upright": true
+         },
+         {
+          "kind": "lord_z",
+          "id": "p3",
+          "at": [
+           1.86,
+           0,
+           -1.8
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "z": {
+           "medieval": {
+            "tunic": "#6a7a4a",
+            "hose": "#4a4438",
+            "long": "short"
+           },
+           "hair": "#17110d",
+           "hairStyle": "messy",
+           "beardStyle": "stubble",
+           "beard": "#17110d",
+           "skin": "#9a6644",
+           "age": 0.4,
+           "eyes": "#2a1a10",
+           "hat": "none"
+          },
+          "seat": false,
+          "upright": true
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          1.05,
+          1.8,
+          2.15
+         ],
+         "look": [
+          1.55,
+          1.25,
+          -0.5
+         ],
+         "to": [
+          1.2,
+          1.75,
+          1.75
+         ],
+         "fov": 40,
+         "on": "j"
+        },
+        "cabin": {
+         "flash": [
+          0.7
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "*Lightning* hits the plane. It breaks *apart*. And the *jungle* is coming *closer*.",
+     "s3d": {
+      "set": "storm",
+      "time": "day",
+      "look": {
+       "dof": 0.1,
+       "particles": "none"
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        25,
+        9,
+        41
+       ],
+       "look": [
+        2,
+        0,
+        -2
+       ],
+       "to": [
+        22,
+        7,
+        36
+       ],
+       "fov": 50,
+       "on": [
+        0,
+        0,
+        0
+       ]
+      },
+      "storm": {
+       "hit": 0.12
+      }
+     },
+     "cuts": [
+      {
+       "at": "breaks",
+       "s3d": {
+        "set": "storm",
+        "time": "day",
+        "look": {
+         "dof": 0.1,
+         "particles": "none"
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          22,
+          9,
+          -44
+         ],
+         "look": [
+          3,
+          0,
+          0
+         ],
+         "to": [
+          20,
+          7,
+          -50
+         ],
+         "lookTo": [
+          6,
+          -3,
+          -3
+         ],
+         "fov": 52,
+         "on": [
+          0,
+          0,
+          0
+         ]
+        },
+        "storm": {
+         "hit": -1.2,
+         "break": 0.15,
+         "roll": 0.9
+        }
+       }
+      },
+      {
+       "at": "jungle",
+       "s3d": {
+        "set": "freefall",
+        "time": "day",
+        "look": {
+         "dof": 0.15,
+         "particles": "none"
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          0,
+          1,
+          0.6
+         ],
+         "look": [
+          0,
+          -20,
+          0
+         ],
+         "to": [
+          0,
+          1,
+          0.5
+         ],
+         "fov": 62,
+         "on": [
+          0,
+          -20,
+          0
+         ]
+        },
+        "fall": {
+         "from": 190,
+         "to": 26,
+         "spin": 0.8,
+         "clouds": 0,
+         "rain": false,
+         "fog": 1500
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "Then, *nothing*.",
+     "s3d": {
+      "set": "jungle",
+      "time": "night",
+      "look": {
+       "dof": 0.35,
+       "particles": "none",
+       "vignette": 1.4,
+       "vol": 0
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        0,
+        0.35,
+        0
+       ],
+       "look": [
+        0.5,
+        12,
+        -2.4
+       ],
+       "to": [
+        0.05,
+        0.37,
+        0
+       ],
+       "fov": 60,
+       "on": [
+        0.4,
+        9,
+        -2
+       ]
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 1.6,
+       "crown": 4200,
+       "fill": 0
+      }
+     }
+    },
+    {
+     "text": "You open your *eyes*. It's *morning*. You're *alive*. You *yell* for your mom. Only the *jungle* answers.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35,
+       "vol": 0.05
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        0,
+        0.35,
+        0
+       ],
+       "look": [
+        0.6,
+        12,
+        -2.6
+       ],
+       "to": [
+        0.1,
+        0.5,
+        0.2
+       ],
+       "lookTo": [
+        0.2,
+        9,
+        -4
+       ],
+       "fov": 58,
+       "on": [
+        0.4,
+        9,
+        -2
+       ]
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 1.6,
+       "gap": [
+        0.6,
+        -2.4,
+        2.2
+       ]
+      }
+     },
+     "cuts": [
+      {
+       "at": "alive",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           1.1
+          ],
+          "face": 0,
+          "act": "lie",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "mood": "fear"
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.75,
+          2.1,
+          0.55
+         ],
+         "look": [
+          0,
+          0.25,
+          -0.05
+         ],
+         "to": [
+          0.6,
+          1.75,
+          0.4
+         ],
+         "fov": 40,
+         "on": [
+          0,
+          0.3,
+          -0.05
+         ]
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.6,
+         "gap": [
+          0,
+          0,
+          3
+         ],
+         "fill": 0.5
+        }
+       }
+      },
+      {
+       "at": "yell",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 6,
+          "act": "look",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "turn": 0.35,
+          "tilt": -0.12,
+          "mood": "scream"
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.5,
+          1.85,
+          2.15
+         ],
+         "look": [
+          0,
+          1.86,
+          0
+         ],
+         "to": [
+          0.4,
+          1.85,
+          1.85
+         ],
+         "fov": 40,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.2
+        }
+       }
+      },
+      {
+       "at": "Only",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 20,
+          "act": "look",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "turn": 0.5
+         }
+        ],
+        "props": [
+         {
+          "type": "seat_row",
+          "at": [
+           0.2,
+           0.28,
+           -1.2
+          ],
+          "rot": [
+           -38,
+           24,
+           14
+          ]
+         },
+         {
+          "type": "log",
+          "at": [
+           -3.2,
+           0.1,
+           -3.4
+          ],
+          "l": 3.4
+         }
+        ],
+        "cam": {
+         "from": [
+          1.3,
+          5.2,
+          9.2
+         ],
+         "look": [
+          0,
+          2.0,
+          0
+         ],
+         "to": [
+          1.6,
+          7.6,
+          13
+         ],
+         "fov": 50,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.4,
+         "open": 0.3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "Your collarbone is *broken*. Your glasses are *gone*. And all you have to *eat* is a bag of *candy*.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "id": "j",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 14,
+        "act": "idle",
+        "scale": 0.92,
+        "show": "n",
+        "girl": {
+         "hair": "#8f6b45",
+         "len": 0.27,
+         "skin": "#e8b797",
+         "dress": "#d9ccb0",
+         "print": "#c8553a",
+         "dirt": true,
+         "one": true
+        },
+        "z": {
+         "slim": 0.9,
+         "medieval": {
+          "tunic": "#efe3c8",
+          "hose": "#e8b797",
+          "long": "knee"
+         },
+         "hair": "#8f6b45",
+         "hairStyle": "long",
+         "beardStyle": "none",
+         "skin": "#e8b797",
+         "width": 0.9,
+         "nose": 0.64,
+         "age": -0.6,
+         "gaunt": -0.35,
+         "dirt": 0.9,
+         "eyes": "#4f7f9a"
+        },
+        "mood": "pain",
+        "hold": "shoulder"
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.7,
+        1.9,
+        2.7
+       ],
+       "look": [
+        0,
+        1.5,
+        0
+       ],
+       "to": [
+        0.6,
+        1.85,
+        2.3
+       ],
+       "fov": 40,
+       "on": "j"
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 2.4
+      }
+     },
+     "cuts": [
+      {
+       "at": "glasses",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "glasses",
+          "at": [
+           0,
+           0.02,
+           0
+          ],
+          "face": 25
+         }
+        ],
+        "cam": {
+         "from": [
+          0.2,
+          0.85,
+          0.8
+         ],
+         "look": [
+          0,
+          0.04,
+          -0.03
+         ],
+         "to": [
+          0.1,
+          0.68,
+          0.62
+         ],
+         "fov": 40,
+         "on": [
+          0,
+          0.05,
+          0
+         ]
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 1.4
+        }
+       }
+      },
+      {
+       "at": "eat",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "candy",
+          "at": [
+           0,
+           0.02,
+           0
+          ],
+          "face": -15
+         }
+        ],
+        "cam": {
+         "from": [
+          0.42,
+          0.95,
+          0.8
+         ],
+         "look": [
+          0,
+          0.08,
+          0
+         ],
+         "to": [
+          0.26,
+          0.68,
+          0.56
+         ],
+         "fov": 40,
+         "on": [
+          0,
+          0.06,
+          0
+         ]
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 1.4,
+         "seed": 8
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "You hear *planes*. They're *looking* for you. But the trees *hide* you. Then, the planes stop *coming*.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35,
+       "vol": 0.03
+      },
+      "cast": [],
+      "props": [
+       {
+        "type": "search_plane",
+        "at": [
+         -16,
+         46,
+         -20
+        ],
+        "face": 90,
+        "to": [
+         16,
+         47,
+         -16
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        0,
+        1.7,
+        0
+       ],
+       "look": [
+        0.4,
+        14,
+        -5
+       ],
+       "to": [
+        0,
+        1.7,
+        0.1
+       ],
+       "fov": 52,
+       "on": [
+        0.4,
+        14,
+        -5
+       ]
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 1.6,
+       "gap": [
+        0.3,
+        -4.2,
+        3.4
+       ]
+      }
+     },
+     "cuts": [
+      {
+       "at": "looking",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 0,
+          "act": "wave",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "tilt": -0.45,
+          "mood": "fear"
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.7,
+          1.0,
+          2.9
+         ],
+         "look": [
+          0,
+          1.95,
+          0
+         ],
+         "to": [
+          0.6,
+          1.0,
+          2.6
+         ],
+         "fov": 48,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.4,
+         "gap": [
+          0,
+          0,
+          3
+         ]
+        }
+       }
+      },
+      {
+       "at": "trees",
+       "s3d": {
+        "set": "freefall",
+        "time": "day",
+        "look": {
+         "dof": 0.15,
+         "particles": "none"
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "search_plane",
+          "at": [
+           -9,
+           5,
+           2
+          ],
+          "face": 100,
+          "to": [
+           2,
+           5.5,
+           0
+          ]
+         }
+        ],
+        "cam": {
+         "from": [
+          -3,
+          30,
+          34
+         ],
+         "look": [
+          0,
+          2,
+          -6
+         ],
+         "to": [
+          3,
+          29,
+          32
+         ],
+         "fov": 48,
+         "on": [
+          0,
+          6,
+          0
+         ]
+        },
+        "fall": {
+         "from": 34,
+         "to": 34,
+         "spin": 0,
+         "clouds": 0,
+         "storm": false,
+         "rain": false
+        }
+       }
+      },
+      {
+       "at": "Then",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 12,
+          "act": "look_down",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "mood": "sad"
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.75,
+          1.85,
+          2.5
+         ],
+         "look": [
+          0,
+          1.5,
+          0
+         ],
+         "to": [
+          0.95,
+          1.9,
+          3.1
+         ],
+         "fov": 40,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.4
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "Your dad taught you one *rule*. Find *water*, and *follow* it. So you *walk*. *Day* after day.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "id": "j",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 10,
+        "act": "look",
+        "scale": 0.92,
+        "show": "n",
+        "girl": {
+         "hair": "#8f6b45",
+         "len": 0.27,
+         "skin": "#e8b797",
+         "dress": "#d9ccb0",
+         "print": "#c8553a",
+         "dirt": true,
+         "one": true
+        },
+        "z": {
+         "slim": 0.9,
+         "medieval": {
+          "tunic": "#efe3c8",
+          "hose": "#e8b797",
+          "long": "knee"
+         },
+         "hair": "#8f6b45",
+         "hairStyle": "long",
+         "beardStyle": "none",
+         "skin": "#e8b797",
+         "width": 0.9,
+         "nose": 0.64,
+         "age": -0.6,
+         "gaunt": -0.35,
+         "dirt": 0.9,
+         "eyes": "#4f7f9a"
+        },
+        "turn": 0.55,
+        "tilt": 0.1
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.35,
+        1.9,
+        2.2
+       ],
+       "look": [
+        0,
+        1.86,
+        0
+       ],
+       "to": [
+        0.3,
+        1.9,
+        1.95
+       ],
+       "fov": 40,
+       "on": "j"
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 2.2,
+       "seed": 12
+      }
+     },
+     "cuts": [
+      {
+       "at": "water",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          0.5,
+          0.75,
+          3.6
+         ],
+         "look": [
+          0,
+          -0.1,
+          0
+         ],
+         "to": [
+          0.2,
+          0.6,
+          2.4
+         ],
+         "fov": 48,
+         "on": [
+          0,
+          0,
+          0.4
+         ]
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "stream": {
+          "x": 0,
+          "w": 1.5,
+          "winding": 0.8
+         },
+         "clear": 0,
+         "seed": 12
+        }
+       }
+      },
+      {
+       "at": "walk",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0.1,
+           -0.34,
+           -2.2
+          ],
+          "face": 0,
+          "act": "walk",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "to": [
+           0.1,
+           -0.34,
+           0.9
+          ]
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.6,
+          1.6,
+          6.2
+         ],
+         "look": [
+          0.1,
+          1.15,
+          0
+         ],
+         "to": [
+          0.5,
+          1.6,
+          6.6
+         ],
+         "fov": 44,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "stream": {
+          "x": 0,
+          "w": 2.4,
+          "winding": 1.1
+         },
+         "clear": 0
+        }
+       }
+      },
+      {
+       "at": "Day",
+       "s3d": {
+        "set": "jungle",
+        "time": "sunset",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0.2,
+           -0.34,
+           0.6
+          ],
+          "face": 180,
+          "act": "limp",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "to": [
+           0.0,
+           -0.34,
+           -1.5
+          ]
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.7,
+          2.1,
+          5.2
+         ],
+         "look": [
+          0.1,
+          1.2,
+          -1
+         ],
+         "to": [
+          -0.6,
+          2.2,
+          5.0
+         ],
+         "fov": 46,
+         "on": "j"
+        },
+        "sun": [
+         -22,
+         26,
+         -60
+        ],
+        "jungle": {
+         "stream": {
+          "x": 0,
+          "w": 2.4,
+          "winding": 1.1
+         },
+         "clear": 0,
+         "seed": 5,
+         "open": 1.9
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "The candy runs *out*. And in your *arm*, something is *moving*. *Maggots*.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35
+      },
+      "cast": [],
+      "props": [
+       {
+        "type": "candy",
+        "at": [
+         0,
+         0.02,
+         0
+        ],
+        "face": -15,
+        "n": 1,
+        "out": 0
+       }
+      ],
+      "cam": {
+       "from": [
+        0.36,
+        0.8,
+        0.66
+       ],
+       "look": [
+        0,
+        0.06,
+        0
+       ],
+       "to": [
+        0.24,
+        0.6,
+        0.48
+       ],
+       "fov": 40,
+       "on": [
+        0,
+        0.05,
+        0
+       ]
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 1.4,
+       "seed": 8
+      }
+     },
+     "cuts": [
+      {
+       "at": "arm",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 24,
+          "act": "look_down",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "turn": -0.45,
+          "mood": "fear",
+          "wounds": [
+           {
+            "j": "rSh",
+            "p": [
+             -0.043,
+             -0.17,
+             0.012
+            ],
+            "rot": [
+             0,
+             -1.25,
+             0
+            ],
+            "r": 0.026,
+            "dry": true,
+            "curve": 0.04,
+            "seed": 5
+           }
+          ]
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.9,
+          1.9,
+          2.3
+         ],
+         "look": [
+          0.05,
+          1.72,
+          0
+         ],
+         "to": [
+          -0.8,
+          1.85,
+          2.0
+         ],
+         "fov": 40,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.2,
+         "seed": 5
+        }
+       }
+      },
+      {
+       "at": "moving",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.5
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 60,
+          "act": "idle",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "mood": "fear",
+          "wounds": [
+           {
+            "j": "rSh",
+            "p": [
+             -0.043,
+             -0.17,
+             0.012
+            ],
+            "rot": [
+             0,
+             -1.25,
+             0
+            ],
+            "r": 0.026,
+            "dry": true,
+            "curve": 0.04,
+            "seed": 5,
+            "grubs": 11
+           }
+          ]
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.55,
+          1.72,
+          1.0
+         ],
+         "look": [
+          -0.09,
+          1.54,
+          0.2
+         ],
+         "to": [
+          -0.34,
+          1.63,
+          0.66
+         ],
+         "fov": 24,
+         "on": [
+          -0.09,
+          1.54,
+          0.21
+         ]
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.2,
+         "seed": 5
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "Day *ten*. You can barely *stand*. Then you see a *boat*. You think you're *imagining* it.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "id": "j",
+        "at": [
+         0,
+         0,
+         1.4
+        ],
+        "face": 35,
+        "act": "crawl",
+        "scale": 0.92,
+        "show": "n",
+        "girl": {
+         "hair": "#8f6b45",
+         "len": 0.27,
+         "skin": "#e8b797",
+         "dress": "#d9ccb0",
+         "print": "#c8553a",
+         "dirt": true,
+         "one": true
+        },
+        "z": {
+         "slim": 0.9,
+         "medieval": {
+          "tunic": "#efe3c8",
+          "hose": "#e8b797",
+          "long": "knee"
+         },
+         "hair": "#8f6b45",
+         "hairStyle": "long",
+         "beardStyle": "none",
+         "skin": "#e8b797",
+         "width": 0.9,
+         "nose": 0.64,
+         "age": -0.6,
+         "gaunt": 0.25,
+         "dirt": 0.9,
+         "eyes": "#4f7f9a"
+        },
+        "to": [
+         0.7,
+         0,
+         2.3
+        ],
+        "mood": "pain"
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        1.9,
+        1.15,
+        5.0
+       ],
+       "look": [
+        0.5,
+        0.5,
+        1.9
+       ],
+       "to": [
+        2.1,
+        1.1,
+        5.1
+       ],
+       "fov": 44,
+       "on": "j"
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 3.4,
+       "stream": {
+        "x": 9.5,
+        "w": 12,
+        "winding": 0.7
+       },
+       "river": true
+      }
+     },
+     "cuts": [
+      {
+       "at": "boat",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "boat_z",
+          "at": [
+           5.3,
+           -0.1,
+           -1.0
+          ],
+          "face": 8
+         },
+         {
+          "type": "outboard",
+          "at": [
+           5.62,
+           -0.12,
+           1.55
+          ],
+          "face": 188,
+          "scale": 0.8
+         }
+        ],
+        "cam": {
+         "from": [
+          3.0,
+          2.3,
+          6.4
+         ],
+         "look": [
+          5.3,
+          0.1,
+          -0.3
+         ],
+         "to": [
+          3.3,
+          2.0,
+          5.0
+         ],
+         "fov": 48,
+         "on": [
+          5.2,
+          0.1,
+          -1
+         ]
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 3,
+         "stream": {
+          "x": 9.5,
+          "w": 12,
+          "winding": 0.7
+         },
+         "river": true
+        }
+       }
+      },
+      {
+       "at": "think",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0,
+           0,
+           0
+          ],
+          "face": 24,
+          "act": "look",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": 0.25,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "turn": 0.15,
+          "mood": "fear"
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.75,
+          1.85,
+          1.95
+         ],
+         "look": [
+          0.02,
+          1.88,
+          0
+         ],
+         "to": [
+          0.6,
+          1.85,
+          1.65
+         ],
+         "fov": 40,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.6,
+         "stream": {
+          "x": 9.5,
+          "w": 12,
+          "winding": 0.7
+         },
+         "river": true
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "The next day, *men* walk out of the forest. *Ninety-two* people were on that plane. *Only* you make it *home*.",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "id": "j",
+        "at": [
+         -0.9,
+         0.74,
+         -1.2
+        ],
+        "face": 20,
+        "act": "sit",
+        "scale": 0.92,
+        "show": "n",
+        "girl": {
+         "hair": "#8f6b45",
+         "len": 0.27,
+         "skin": "#e8b797",
+         "dress": "#d9ccb0",
+         "print": "#c8553a",
+         "dirt": true,
+         "one": true
+        },
+        "z": {
+         "slim": 0.9,
+         "medieval": {
+          "tunic": "#efe3c8",
+          "hose": "#e8b797",
+          "long": "knee"
+         },
+         "hair": "#8f6b45",
+         "hairStyle": "long",
+         "beardStyle": "none",
+         "skin": "#e8b797",
+         "width": 0.9,
+         "nose": 0.64,
+         "age": -0.6,
+         "gaunt": 0.25,
+         "dirt": 0.9,
+         "eyes": "#4f7f9a"
+        },
+        "seat": false,
+        "mood": "fear"
+       },
+       {
+        "kind": "lord_z",
+        "id": "m1",
+        "at": [
+         2.4,
+         0,
+         -4.6
+        ],
+        "face": -40,
+        "act": "walk",
+        "show": "n",
+        "z": {
+         "medieval": {
+          "tunic": "#b9a27a",
+          "hose": "#4a4438",
+          "long": "short"
+         },
+         "hair": "#17110d",
+         "hairStyle": "messy",
+         "beardStyle": "stubble",
+         "beard": "#17110d",
+         "skin": "#9a6644",
+         "age": 0.4,
+         "eyes": "#2a1a10",
+         "hat": "brim"
+        },
+        "to": [
+         1.1,
+         0,
+         -1.4
+        ]
+       },
+       {
+        "kind": "lord_z",
+        "id": "m2",
+        "at": [
+         3.9,
+         0,
+         -5.4
+        ],
+        "face": -25,
+        "act": "walk",
+        "show": "n",
+        "z": {
+         "medieval": {
+          "tunic": "#7f8f9a",
+          "hose": "#4a4438",
+          "long": "short"
+         },
+         "hair": "#17110d",
+         "hairStyle": "messy",
+         "beardStyle": "none",
+         "beard": "#17110d",
+         "skin": "#9a6644",
+         "age": 0.4,
+         "eyes": "#2a1a10",
+         "hat": "none"
+        },
+        "to": [
+         2.3,
+         0,
+         -2.6
+        ]
+       },
+       {
+        "kind": "lord_z",
+        "id": "m3",
+        "at": [
+         2.6,
+         0,
+         -7.4
+        ],
+        "face": 0,
+        "act": "walk",
+        "show": "n",
+        "z": {
+         "medieval": {
+          "tunic": "#a35a40",
+          "hose": "#4a4438",
+          "long": "short"
+         },
+         "hair": "#17110d",
+         "hairStyle": "messy",
+         "beardStyle": "stubble",
+         "beard": "#17110d",
+         "skin": "#9a6644",
+         "age": 0.4,
+         "eyes": "#2a1a10",
+         "hat": "none"
+        },
+        "to": [
+         2.9,
+         0,
+         -4.4
+        ]
+       }
+      ],
+      "props": [
+       {
+        "type": "hut",
+        "at": [
+         -1.2,
+         0,
+         -1.8
+        ],
+        "face": 8
+       }
+      ],
+      "cam": {
+       "from": [
+        3.0,
+        2.2,
+        5.8
+       ],
+       "look": [
+        0.9,
+        1.35,
+        -1.8
+       ],
+       "to": [
+        2.9,
+        2.1,
+        5.2
+       ],
+       "fov": 58,
+       "on": [
+        0.6,
+        1.3,
+        -1.4
+       ]
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 4.6,
+       "keep": [
+        [
+         3,
+         -4,
+         2.2
+        ]
+       ]
+      }
+     },
+     "cuts": [
+      {
+       "at": "Ninety-two",
+       "s3d": {
+        "set": "cabin",
+        "time": "day",
+        "look": {
+         "dof": 0.4,
+         "particles": "none"
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          0,
+          2.75,
+          -8.0
+         ],
+         "look": [
+          0,
+          1.25,
+          -1
+         ],
+         "to": [
+          0,
+          2.65,
+          -7.2
+         ],
+         "fov": 60,
+         "on": [
+          0,
+          1.4,
+          -3.5
+         ]
+        },
+        "cabin": {
+         "full": true,
+         "flash": [
+          0.4
+         ],
+         "dark": 1.0
+        }
+       }
+      },
+      {
+       "at": "Only",
+       "s3d": {
+        "set": "jungle",
+        "time": "sunset",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           8.6,
+           0.02,
+           0.3
+          ],
+          "face": 200,
+          "act": "sit",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": 0.2,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "seat": false,
+          "upright": true,
+          "turn": 0.0
+         },
+         {
+          "kind": "lord_z",
+          "id": "m1",
+          "at": [
+           8.75,
+           0.02,
+           -1.2
+          ],
+          "face": 196,
+          "act": "sit",
+          "show": "n",
+          "z": {
+           "medieval": {
+            "tunic": "#b9a27a",
+            "hose": "#4a4438",
+            "long": "short"
+           },
+           "hair": "#17110d",
+           "hairStyle": "messy",
+           "beardStyle": "stubble",
+           "beard": "#17110d",
+           "skin": "#9a6644",
+           "age": 0.4,
+           "eyes": "#2a1a10",
+           "hat": "brim"
+          },
+          "seat": false
+         }
+        ],
+        "props": [
+         {
+          "type": "boat_z",
+          "at": [
+           8.7,
+           -0.12,
+           -0.5
+          ],
+          "face": 6
+         }
+        ],
+        "cam": {
+         "from": [
+          5.6,
+          2.2,
+          5.6
+         ],
+         "look": [
+          8.6,
+          0.9,
+          -1.2
+         ],
+         "to": [
+          5.0,
+          3.4,
+          8.4
+         ],
+         "fov": 44,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         24,
+         -70
+        ],
+        "jungle": {
+         "clear": 2,
+         "stream": {
+          "x": 8.7,
+          "w": 12,
+          "winding": 0.7
+         },
+         "river": true
+        }
+       }
+      }
+     ]
+    },
+    {
+     "text": "So what would *you* do? *Stay* by the wreck, or *walk*?",
+     "s3d": {
+      "set": "jungle",
+      "time": "day",
+      "look": {
+       "dof": 0.35
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "id": "j",
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "face": 4,
+        "act": "idle",
+        "scale": 0.92,
+        "show": "n",
+        "girl": {
+         "hair": "#8f6b45",
+         "len": 0.27,
+         "skin": "#e8b797",
+         "dress": "#d9ccb0",
+         "print": "#c8553a",
+         "dirt": true,
+         "one": true
+        },
+        "z": {
+         "slim": 0.9,
+         "medieval": {
+          "tunic": "#efe3c8",
+          "hose": "#e8b797",
+          "long": "knee"
+         },
+         "hair": "#8f6b45",
+         "hairStyle": "long",
+         "beardStyle": "none",
+         "skin": "#e8b797",
+         "width": 0.9,
+         "nose": 0.64,
+         "age": -0.6,
+         "gaunt": -0.35,
+         "dirt": 0.9,
+         "eyes": "#4f7f9a"
+        },
+        "mood": "calm"
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.3,
+        1.9,
+        2.3
+       ],
+       "look": [
+        0,
+        1.86,
+        0
+       ],
+       "to": [
+        0.25,
+        1.9,
+        1.95
+       ],
+       "fov": 40,
+       "on": "j"
+      },
+      "sun": [
+       30,
+       44,
+       58
+      ],
+      "jungle": {
+       "clear": 2.4,
+       "seed": 12
+      }
+     },
+     "cuts": [
+      {
+       "at": "Stay",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           -0.5,
+           0,
+           0.5
+          ],
+          "face": 40,
+          "act": "crouch",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "mood": "sad"
+         }
+        ],
+        "props": [
+         {
+          "type": "seat_row",
+          "at": [
+           0.2,
+           0.28,
+           -1.2
+          ],
+          "rot": [
+           -38,
+           24,
+           14
+          ]
+         },
+         {
+          "type": "log",
+          "at": [
+           -3.2,
+           0.1,
+           -3.4
+          ],
+          "l": 3.4
+         }
+        ],
+        "cam": {
+         "from": [
+          1.9,
+          1.9,
+          5.2
+         ],
+         "look": [
+          0,
+          0.7,
+          -0.6
+         ],
+         "to": [
+          1.7,
+          1.8,
+          4.8
+         ],
+         "fov": 46,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "clear": 2.8
+        }
+       }
+      },
+      {
+       "at": "walk",
+       "s3d": {
+        "set": "jungle",
+        "time": "day",
+        "look": {
+         "dof": 0.35
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "id": "j",
+          "at": [
+           0.1,
+           -0.34,
+           1.2
+          ],
+          "face": 180,
+          "act": "walk",
+          "scale": 0.92,
+          "show": "n",
+          "girl": {
+           "hair": "#8f6b45",
+           "len": 0.27,
+           "skin": "#e8b797",
+           "dress": "#d9ccb0",
+           "print": "#c8553a",
+           "dirt": true,
+           "one": true
+          },
+          "z": {
+           "slim": 0.9,
+           "medieval": {
+            "tunic": "#efe3c8",
+            "hose": "#e8b797",
+            "long": "knee"
+           },
+           "hair": "#8f6b45",
+           "hairStyle": "long",
+           "beardStyle": "none",
+           "skin": "#e8b797",
+           "width": 0.9,
+           "nose": 0.64,
+           "age": -0.6,
+           "gaunt": -0.35,
+           "dirt": 0.9,
+           "eyes": "#4f7f9a"
+          },
+          "to": [
+           0,
+           -0.34,
+           -3.4
+          ]
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.4,
+          2.0,
+          5.4
+         ],
+         "look": [
+          0.1,
+          1.2,
+          -1
+         ],
+         "to": [
+          -0.4,
+          2.1,
+          4.9
+         ],
+         "fov": 46,
+         "on": "j"
+        },
+        "sun": [
+         30,
+         44,
+         58
+        ],
+        "jungle": {
+         "stream": {
+          "x": 0,
+          "w": 2.4,
+          "winding": 1.1
+         },
+         "clear": 0
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

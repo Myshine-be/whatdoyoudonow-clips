@@ -213,3 +213,11 @@ Additive: regression ep08 ×3 + Hugh Glass ×3 + Marshal `_z` ×1 pixel-identica
 - **Kinds**: `astronaut_z` (off-white in-flight coverall, no space suit — give Lovell/Swigert/Haise each a `z` override: hair colour, age), `controller_z`
   (white shirt, dark trousers), `kranz_z` (flight director, short dark hair). zfig option `nopack` = modern jacket without the backpack.
 - Never show anyone hurt. Examples: episodes/examples/s3d_apollo_13.json (8 shots).
+
+## Rainforest, airliner, storm, free fall (jungle.js, 25/12/2026, True Story #4)
+- `set: "jungle"` + `jungle: {clear, stream: {x, w, winding}, river: true, gap: [x, z, r], seed, open, fill, keep: [[x, z, r]]}`. Plants stay out of the camera's view by themselves. `gap` = hole in the canopy for shots that look up. `time`: day, sunset, night.
+- `set: "cabin"` + `cabin: {flash: [seconds], dark: second the lights fail, full: true}` (window seat 1.86, middle 1.28, z -.52; `full` = passengers seen from BEHIND only).
+- `set: "storm"` + `storm: {hit, break, roll}` (lightning strike, wing tears off). `set: "freefall"` + `fall: {from, to, spin, clouds, rain, fog}`.
+- Props: `seat_row` (`belt`: seat number), `candy` (`n`, `out`), `glasses`, `hut`, `outboard`, `fuelcan`, `boat_z`, `search_plane`.
+- Woman/girl: any `lord_z` with `girl: {hair, len, dress, print, dirt, one, up}` (see episodes/true04-juliane-koepcke-60/make.py). `act: "sit"` with `seat: false, upright: true` for a chair, `grip: true` holds the armrests; `hold: "shoulder"`.
+- `window.probe(id, joint, [x,y,z])` gives the world position of a spot on the body, to aim a close-up.

@@ -305,7 +305,7 @@ const WATERC = ['3a6a8a', '5a8aa8', '2a4a6a'];
 
 export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}, cam = null) {
   const L = Object.assign({}, typeof spec.look === 'object' ? spec.look : {});
-  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery', 'round_church', 'map', 'mission_control', 'lm_inside'].includes(spec.set);
+  const time_ = spec.time || 'sunset', inside = ['room', 'silo_inside', 'barn_inside', 'hallway', 'gallery', 'round_church', 'map', 'mission_control', 'lm_inside', 'cabin'].includes(spec.set);
   // Soft Shadows: sharper map + softer edge, tight frustum around the action
   if (sun && sun.castShadow) { sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; Object.assign(sun.shadow.camera, {left: -14, right: 14, top: 14, bottom: -14}); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; }
   // PBR + image-based light from this shot's own sky
