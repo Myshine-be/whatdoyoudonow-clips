@@ -17,6 +17,7 @@ Playwright + Chromium and ffmpeg are pre-installed. Fonts are in `engine/fonts`.
 
 > ## ⚠️ ONE SCHEDULE FOR ALL CHANNELS (Mo, 24/12/2026 — overrides every older rule in this file)
 > - From True Story #2 (Ötzi) on: TikTok, Instagram, Facebook and YouTube Shorts get the **same video (the full `_V.mp4` part), the same part, at the same time**.
+> - **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 >   **MAX 2 PARTS PER DAY per channel (Mo, 24/12 12:55: more posts pull the views down). Slots 15:00 and 22:00 Europe/Brussels.** (No 02:00 any more.)
 >   Build a new episode only when fewer than 3 future parts are queued. No network runs ahead or behind; "FACEBOOK RUNS AHEAD" is cancelled.
 > - **No separate TikTok cut any more**: skip `tt2` and `_TTV.mp4` (no writing, no rendering). Captions stay per platform (PLATFORMS.md).
@@ -82,6 +83,7 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)
 - (Old rule "Facebook runs ahead" is cancelled. Facebook Ep 8 Part 2–4 were set to draft on purpose: never publish them.)
 - **SYNC RULE:** the same part goes to TikTok, Instagram, Facebook and YouTube Shorts at the same time, **max 2 parts per day: 15:00 and 22:00** Europe/Brussels (box at the top of this file). The long YouTube video goes out at 21:00 on the day of the last part.
+- **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
 - Parts in order per network, continuing after the last scheduled part on that network.
 - **CAPTIONS (Mo, 20/12/2026): write every caption, hashtag set and title with the per-platform templates in `PLATFORMS.md`** — they override the older caption/hashtag notes in this file (e.g. Facebook gets its own SHORT caption with max 3 hashtags, not the Instagram text).

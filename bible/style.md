@@ -36,6 +36,7 @@ Keep faces in close-ups below y 290 (of 1920). The end card keeps saying "episod
 
 ## Posting (Metricool, brand 8832947, Europe/Brussels)
 - TikTok, Instagram, Facebook, YouTube Shorts: the same part at the same time, max 2 per day, 15:00 and 22:00 Europe/Brussels (Mo, 24/12/2026).
+- **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - Accounts: TikTok @whatdoyoudonoww, Instagram @whatdoyoudonowshorts.
 - YouTube (channel UCpvcOeWqT2blDvbyWajV3vg): the long episode video at 21:00 on the day the episode's last part goes out.
 - Each network posts the parts in order, continuing from the last part scheduled on that network.

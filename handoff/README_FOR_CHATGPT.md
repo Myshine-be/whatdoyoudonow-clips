@@ -21,5 +21,6 @@ shows the latest state, even if a run stops suddenly.
 - Posting is done by Claude via Metricool (brand 8832947). If you cannot post, leave the finished clips in `clips/` and write in
   `handoff/CURRENT.md` under "Ready to post" what is ready; Claude schedules it on the next run. Never post the same part twice.
 - Max 2 parts per day, the same part on TikTok, Instagram, Facebook and YouTube Shorts at the same time (15:00 and 22:00 Brussels).
+- **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - This repo is public: no passwords, tokens or personal data.
 - When you stop, update `handoff/CURRENT.md` (what you did, what is left) so Claude can continue.

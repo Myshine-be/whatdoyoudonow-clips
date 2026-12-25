@@ -61,5 +61,6 @@ Numbers below come from those sources; treat them as guidance, our own analytics
 
 ## Decision 24/12/2026 (Mo) — newest, overrides the above
 - From True Story #2 (Ötzi) on, TikTok, Instagram and Facebook get the same full video at the same time, **max 2 per day: 15:00 and 22:00** (Mo, 24/12 12:55). No separate TikTok cut.
+- **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - YouTube: the same part as a Short at the same time (Mo, 24/12 12:19), plus the long video of every story. No other Shorts.
 - Captions: never say "Part N is on my page" for a part that is not online yet; write "Part N is coming next".
