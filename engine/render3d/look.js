@@ -4,6 +4,7 @@
 // Water Shader (ripples + fresnel), Instanced Foliage (wind), Particle System (dust / fireflies / snow / embers),
 // Volumetric Light (god rays), Soft Shadows, Bloom + Color Grading + Vignette + Film Grain.
 import * as THREE from 'three';
+import {moviePost, makeWater} from './movie.js';
 
 const NOISE = `
 float lk_h(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
@@ -13,14 +14,36 @@ float lk_n(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
 float lk_fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*lk_n(p);p*=2.03;a*=.5;}return s;}`;
 
 let S = null;  // per-shot state
-const time = {value: 0}, rimCol = {value: new THREE.Color('#ffe0b8')};
+const time = {value: 0}, rimCol = {value: new THREE.Color('#ffe0b8')}, sunDir = {value: new THREE.Vector3(0, 1, 0)}, sunCol = {value: new THREE.Color('#fff')};
+
+// ---------- movie-look snippets (25/12/2026) ----------
+// Wind Simulation on trees and bushes: a slow push for the whole crown, a quick flutter for the leaves
+const WIND = `#include <begin_vertex>
+  { vec4 wp = modelMatrix * vec4(transformed, 1.); float hk = clamp((wp.y - .4) * .22, 0., 1.4), g = sin(lkTime * .9 + wp.x * .13 + wp.z * .09) * .6 + sin(lkTime * 1.7 + wp.x * .31) * .4;
+    vec3 wd = vec3(.055, .012, .03) * hk * (g + .5) + vec3(sin(lkTime * 5.3 + wp.x * 3.1 + wp.y * 4.), sin(lkTime * 6.1 + wp.z * 3.7), cos(lkTime * 4.7 + wp.y * 3.)) * .011 * hk; transformed += (transpose(mat3(modelMatrix)) * wd) / dot(modelMatrix[0].xyz, modelMatrix[0].xyz); }`;
+// Subsurface Scattering: the sun shines through leaves and canvas when it stands behind them
+const THIN = k => `
+    { float bk = pow(max(0., dot(-Vw, lkSun)), 2.) * .8 + .2 * max(0., -dot(normalize(lkN), lkSun)); totalEmissiveRadiance += pow(diffuseColor.rgb, vec3(.8)) * vec3(1.05, 1.1, .55) * lkSunC * bk * ${k.toFixed(2)}; }`;
+const SKIN = `
+    { float wr = dot(normalize(lkN), lkSun); totalEmissiveRadiance += diffuseColor.rgb * vec3(1., .28, .16) * lkSunC * smoothstep(-.45, .05, wr) * (1. - smoothstep(.05, .5, wr)) * .13; }`;   // red glow where light turns into shadow
+// Weathering: rain streaks, worn dirt at the foot, green moss on top and in damp spots
+const OLD = (outside, gy) => `
+    { vec3 on = normalize(lkN); float ver = 1. - abs(on.y), st = lk_n(vec3(lkW.x * 7., lkW.y * .55, lkW.z * 7.)) * lk_n(vec3(lkW.x * 2.3, lkW.y * .3, lkW.z * 2.3)); diffuseColor.rgb *= 1. - ver * smoothstep(.22, .6, st) * .34;
+      float wear = smoothstep(.62, .8, lk_fbm(lkW * 2.7 + 5.)); diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.28 + .015, wear * .5);
+      ${outside ? `float foot = 1. - smoothstep(.05, 1.1, lkW.y - ${gy.toFixed(2)} + .5 * lk_n(lkW * 1.7)); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.085, .066, .04), foot * .42);
+      float moss = smoothstep(.5, .68, lk_fbm(lkW * 1.5 + 9.) + .22 * on.y + .1 * foot); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.09, .125, .03) * (.7 + .7 * fine), moss * .55);` : ''} }`;
+// Noise Displacement for the ground close by: bumps and hollows that catch the light
+const BUMP = `#include <normal_fragment_maps>
+  { vec3 q = lkW * vec3(1., 0., 1.); float e = .05, h0 = lk_fbm(q * .55) * 1.6 + lk_n(q * 4.7) * .16, hx = lk_fbm((q + vec3(e,0.,0.)) * .55) * 1.6 + lk_n((q + vec3(e,0.,0.)) * 4.7) * .16, hz = lk_fbm((q + vec3(0.,0.,e)) * .55) * 1.6 + lk_n((q + vec3(0.,0.,e)) * 4.7) * .16;
+    vec3 gn = normalize(vec3((h0 - hx) / e * .3, 1., (h0 - hz) / e * .3)); if (lkN.y > .9) normal = normalize((viewMatrix * vec4(gn, 0.)).xyz); }`;
 
 // ---------- material passes ----------
 function surfacePass(m, opt) {
-  if (m.userData.lk) return; m.userData.lk = 1;
+  const key_ = JSON.stringify(opt); if (m.userData.lk === key_) return; m.userData.lk = key_; const fol = m.userData.foliage, mv = opt.movie, thin = mv && (fol || m.userData.thin), old = mv && opt.old && !fol && m.metalness < .2;
   const water = opt.water;
   m.onBeforeCompile = sh => {
-    sh.uniforms.lkTime = time; sh.uniforms.lkRim = rimCol;
+    sh.uniforms.lkTime = time; sh.uniforms.lkRim = rimCol; sh.uniforms.lkSun = sunDir; sh.uniforms.lkSunC = sunCol;
+    if (mv && fol) sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nuniform float lkTime;').replace('#include <begin_vertex>', WIND);
     sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 lkW; varying vec3 lkN;')
       .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
   { vec4 lp = vec4(transformed,1.);
@@ -28,20 +51,21 @@ function surfacePass(m, opt) {
     lp = instanceMatrix * lp;
   #endif
     lkW = (modelMatrix * lp).xyz; lkN = normalize(mat3(modelMatrix) * objectNormal); }`);
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float lkTime; uniform vec3 lkRim; varying vec3 lkW; varying vec3 lkN;' + NOISE)
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float lkTime; uniform vec3 lkRim, lkSun, lkSunC; varying vec3 lkW; varying vec3 lkN;' + NOISE)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
   { vec3 Vw = normalize(cameraPosition - lkW); float fr = pow(1. - max(dot(Vw, normalize(lkN)), 0.), 3.);   // Rim Light (fresnel edge)
     totalEmissiveRadiance += lkRim * fr * ${opt.rim.toFixed(2)};
-    totalEmissiveRadiance += diffuseColor.rgb * vec3(1., .38, .26) * ${opt.sss.toFixed(2)}; }`)   // Subsurface Skin: warm light bleeding through
+    totalEmissiveRadiance += diffuseColor.rgb * vec3(1., .38, .26) * ${opt.sss.toFixed(2)};${thin ? THIN(m.userData.thin ? .3 : .5) : ''}${mv && opt.sss ? SKIN : ''} }`)   // Subsurface Skin: warm light bleeding through
       .replace('#include <color_fragment>', `#include <color_fragment>
   { float fine = lk_fbm(lkW * ${opt.fine.toFixed(2)});            // Procedural Texture (grain, grit, weave)
     float broad = lk_n(lkW * .07 + 3.1);                          // Tile Color Variation (patches)
     diffuseColor.rgb *= mix(${(1 - opt.amp).toFixed(2)}, ${(1 + opt.amp * .7).toFixed(2)}, fine);
     diffuseColor.rgb *= mix(vec3(.9,.95,.88), vec3(1.08,1.03,.96), broad);
     float up = abs(lkN.y);                                        // Ambient Occlusion: contact darkening at the ground
-    diffuseColor.rgb *= 1. - (1. - smoothstep(0., .45, lkW.y - ${opt.groundY.toFixed(2)})) * (1. - up) * .38; }`)
+    diffuseColor.rgb *= 1. - (1. - smoothstep(0., .45, lkW.y - ${opt.groundY.toFixed(2)})) * (1. - up) * .38;${old ? OLD(opt.outside, opt.groundY) : ''} }`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
   roughnessFactor = clamp(roughnessFactor * mix(.82, 1.08, lk_n(lkW * 5.)), .04, 1.);`);
+    if (mv && opt.big && opt.outside) sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_maps>', BUMP);
     if (water) sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
   { vec2 q = lkW.xz; float t = lkTime;                            // Water Shader: moving ripples
     float e = .08; float h0 = lk_fbm(vec3(q*1.3 + vec2(t*.35, t*.12), t*.2));
@@ -51,7 +75,7 @@ function surfacePass(m, opt) {
     normal = normalize((viewMatrix * vec4(wn, 0.)).xyz); }`);
   };
   if (m.userData.foliage) { const o = m.onBeforeCompile; m.onBeforeCompile = sh => { o(sh); sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n#ifdef DOUBLE_SIDED\n normal *= faceDirection;\n#endif'); }; }   // leaves: soft crown shading from both sides
-  m.customProgramCacheKey = () => 'lk' + (water ? 'w' : '') + (m.userData.foliage ? 'f' : '') + opt.fine + opt.amp + '_' + opt.rim + '_' + opt.sss;
+  m.customProgramCacheKey = () => 'lk' + (water ? 'w' : '') + (m.userData.foliage ? 'f' : '') + (mv ? 'm' : '') + (thin ? 't' : '') + (old ? 'o' : '') + (m.userData.thin ? 'T' : '') + (opt.big ? 'b' : '') + (opt.outside ? 'x' : '') + opt.fine + opt.amp + '_' + opt.rim + '_' + opt.sss;
   if (water) { m.roughness = .06; m.metalness = .15; m.envMapIntensity = 1.4; }
   else m.envMapIntensity = opt.env;
   m.needsUpdate = true;
@@ -201,10 +225,10 @@ function godRays(scene, center, sunDir, col) {
 
 // ---------- post: bloom + grade + vignette + grain ----------
 const FSV = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }';
-function post(renderer, W, H) {
+function post(renderer, W, H, opt) {
   const mk = (w, h, s = 0) => new THREE.WebGLRenderTarget(w, h, {type: THREE.HalfFloatType, samples: s, depthBuffer: s > 0});
-  const P = {main: mk(W, H, 4), a: mk(W >> 2, H >> 2), b: mk(W >> 2, H >> 2), c: mk(W >> 3, H >> 3), d: mk(W >> 3, H >> 3), e: mk(W >> 2, H >> 2), f: mk(W >> 2, H >> 2)};
-  const dRT = new THREE.WebGLRenderTarget(W >> 2, H >> 2); dRT.depthTexture = new THREE.DepthTexture(W >> 2, H >> 2); dRT.depthTexture.type = THREE.FloatType;   // depth for Depth of Field
+  const MV = opt && moviePost(renderer, W, H); const P = {main: mk(W, H, 4), a: mk(W >> 2, H >> 2), b: mk(W >> 2, H >> 2), c: mk(W >> 3, H >> 3), d: mk(W >> 3, H >> 3), e: mk(W >> 2, H >> 2), f: mk(W >> 2, H >> 2)};
+  const dRT = MV ? MV.dRT : new THREE.WebGLRenderTarget(W >> 2, H >> 2); if (!MV) { dRT.depthTexture = new THREE.DepthTexture(W >> 2, H >> 2); dRT.depthTexture.type = THREE.FloatType; }   // depth for Depth of Field
   const out = [0, 1].map(() => new THREE.WebGLRenderTarget(W, H)); let cur = 0, lastT = -1;   // previous frame for Motion Blur
   const copy = new THREE.ShaderMaterial({uniforms: {src: {value: null}}, vertexShader: FSV, toneMapped: false, fragmentShader: 'uniform sampler2D src; varying vec2 vUv; void main(){ vec4 c = texture2D(src, vUv); float s = c.r + c.g + c.b; gl_FragColor = (s >= 0. && s < 1000.) ? c : vec4(0.,0.,0.,1.); }'});
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)), qs = new THREE.Scene(); qs.add(quad); const qc = new THREE.Camera();
@@ -239,12 +263,15 @@ function post(renderer, W, H) {
   const pass = (mat, out) => { quad.material = mat; renderer.setRenderTarget(out); renderer.render(qs, qc); };
   return (scene, cam, t, look) => {
     const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping;
-    renderer.setRenderTarget(P.main); renderer.render(scene, cam);
-    if (look.dof > 0) { renderer.setRenderTarget(dRT); renderer.render(scene, cam);                       // small depth pass
-      copy.uniforms.src.value = P.main.texture; pass(copy, P.e);
+    if (look.water) look.water.render(renderer, scene, cam, t, W, H);
+    renderer.setRenderTarget(P.main); renderer.render(scene, cam); let base = P.main;
+    if (MV || look.dof > 0) { renderer.setRenderTarget(dRT); renderer.render(scene, cam); }
+    if (MV) base = MV.run(P.main, scene, cam, t, look);                                                 // Ambient Occlusion, Global Illumination, Volumetric Light
+    if (look.dof > 0) {                       // small depth pass
+      copy.uniforms.src.value = base.texture; pass(copy, P.e);
       for (const w of [1, 1.6, 1.3]) { blur.uniforms.src.value = P.e.texture; blur.uniforms.dir.value.set(w / P.e.width, 0); pass(blur, P.f);
         blur.uniforms.src.value = P.f.texture; blur.uniforms.dir.value.set(0, w / P.e.height); pass(blur, P.e); } }
-    bright.uniforms.src.value = P.main.texture; bright.uniforms.th.value = look.th; pass(bright, P.a);
+    bright.uniforms.src.value = base.texture; bright.uniforms.th.value = look.th; pass(bright, P.a);
     for (const [x, y] of [[P.a, P.b], [P.c, P.d]]) {
       if (x === P.c) { blur.uniforms.src.value = P.a.texture; blur.uniforms.dir.value.set(0, 0); pass(blur, P.c); }
       for (let k = 0; k < 2; k++) {
@@ -253,7 +280,7 @@ function post(renderer, W, H) {
       }
     }
     const U = comp.uniforms;
-    U.src.value = P.main.texture; U.b1.value = P.a.texture; U.b2.value = P.c.texture; U.exp.value = look.exp; U.t.value = t;
+    U.src.value = base.texture; U.b1.value = P.a.texture; U.b2.value = P.c.texture; U.exp.value = look.exp; U.t.value = t;
     U.bloom.value = look.bloom; U.sat.value = look.sat; U.con.value = look.con; U.sh.value.set(look.sh); U.hi.value.set(look.hi); U.tint.value = look.tint; U.vig.value = look.vig; U.grain.value = look.grain;
     const dt = t - lastT; U.prev.value = out[1 - cur].texture; U.mb.value = (dt > 0 && dt < .06) ? look.mb : 0; lastT = t;
     U.soft.value = P.e.texture; U.dep.value = dRT.depthTexture; U.near.value = cam.near; U.far.value = cam.far; U.dof.value = look.dof;
@@ -270,6 +297,8 @@ const GRADE = {
   day: [1.1, .45, 1.1, 1.06, '#2a4a5e', '#ffe2b8', .14], sunset: [.9, .75, 1.12, 1.08, '#2a2a5a', '#ffc890', .2], sunrise: [.9, .7, 1.1, 1.06, '#2a3a6a', '#ffd2a0', .18],
   dusk: [.8, .8, 1.05, 1.08, '#1a2050', '#ffb0c8', .18], night: [.7, .95, .95, 1.1, '#0e1e40', '#ffd8a0', .2], moonlit: [.75, .9, .95, 1.08, '#102248', '#ffe0b0', .2],
   predawn: [.8, .85, 1.0, 1.08, '#1a2050', '#ffc0a0', .18], polar: [1.2, .4, 1.0, 1.05, '#2a4a6e', '#fff0d8', .12], dark: [.6, 1, .9, 1.1, '#0a1020', '#ffd0a0', .15]};
+// Movie look per time of day: ambient occlusion, bounce light, light beams (gobo = how broken up the beams are)
+const MOVIE = (t, inside, snow) => ({ao: inside ? .5 : .85, gi: inside ? 1.5 : snow ? .5 : .9, gobo: inside ? 0 : .93, vol: inside ? .05 : {day: .021, sunset: .034, sunrise: .034, dusk: .02, night: .008, moonlit: .02, predawn: .02}[t] ?? .02});
 const GRASSY = {downs: 1, wilderness: 1, prairie: 1, farm: 1, fort: 1, bridge: 1};
 const WATERC = ['3a6a8a', '5a8aa8', '2a4a6a'];
 
@@ -283,13 +312,16 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   if (sky) { for (const k of ['top', 'mid', 'bot']) sky.material.uniforms[k]?.value.convertSRGBToLinear();
     const es = new THREE.Scene(); es.add(new THREE.Mesh(sky.geometry, sky.material)); const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(es, .04).texture; pm.dispose(); }
   const groundY = spec.set === 'bridge' ? -14 : 0;
+  const movie = L.movie !== false, pools = []; if (sun) { sunDir.value.copy(sun.position).sub(sun.target.position).normalize(); sunCol.value.copy(sun.color).multiplyScalar(Math.min(1.6, sun.intensity * .45)); }
   const onCast = new Set(); for (const c of Object.values(cast)) c.traverse(o => o.material && onCast.add(o.material));
   const hsl = {};
   scene.traverse(o => { if (!o.isMesh && !o.isInstancedMesh) return; const ms = Array.isArray(o.material) ? o.material : [o.material];
     for (const m of ms) { if (!m || !m.isMeshStandardMaterial || m.transparent) continue;
       const hex = m.color.getHexString(), water = WATERC.includes(hex) && m.roughness <= .25, big = o.geometry?.parameters?.width >= 100;
+      if (movie && water && spec.set !== 'map') { if (!pools.includes(o)) pools.push(o); continue; }
       const who = onCast.has(m); m.color.getHSL(hsl); const skin = m.userData.zfig ? !!m.userData.skin : who && hsl.h > .02 && hsl.h < .11 && hsl.s > .2 && hsl.s < .75 && hsl.l > .3 && hsl.l < .85;
-      surfacePass(m, {water, fine: big ? 1.6 : who ? 9 : 5.5, amp: big ? .22 : .14, groundY, env: inside ? .25 : .5, rim: who && !m.userData.noRim ? (L.rim ?? (spec.snow ? .16 : .32)) : 0, sss: skin ? .07 : 0}); } });
+      surfacePass(m, {water, fine: big ? 1.6 : who ? 9 : 5.5, amp: big ? .22 : .14, groundY, env: inside ? .25 : .5, rim: who && !m.userData.noRim ? (L.rim ?? (spec.snow ? .16 : .32)) : 0, sss: skin ? .07 : 0, movie: movie && spec.set !== 'map', old: !who && !big && !m.userData.noWeather && !spec.snow && L.weather !== false, big, outside: !inside}); } });
+  scene.updateMatrixWorld(true); const water = pools.length && sun ? makeWater(scene, pools, time, sun, {near: center, ...(L.water || {})}) : null;
   rimCol.value.set(T.sun[1] > .8 ? T.sun[0] : '#a8c0ff');
   // Rim Light: a back light opposite the camera so the cast separates from the background
   if (cam && L.rim !== 0) { const bl = new THREE.DirectionalLight(T.sun[1] > .8 ? T.sun[0] : '#b0c4ff', 1.4); const d = center.clone().sub(cam.position).setY(0).normalize();
@@ -310,9 +342,9 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   // Footprints / decals (spec.decals or look.decals)
   const dl = spec.decals || L.decals; if (dl) decals(scene, dl, groundY);
   // Volumetric Light
-  if (!inside && ['day', 'sunset', 'sunrise'].includes(time_) && L.rays !== false) godRays(scene, center, new THREE.Vector3(...T.sunPos), T.sun[0]);
+  if (!inside && ['day', 'sunset', 'sunrise'].includes(time_) && L.rays !== false && (!movie || L.rays)) godRays(scene, center, new THREE.Vector3(...T.sunPos), T.sun[0]);
   const G = GRADE[time_] || GRADE.sunset; focus = center.clone();
-  S = {render: post(renderer, W, H), look: {th: G[0], bloom: L.flash ? 1.25 : L.bloom ?? G[1], sat: L.flash ? .3 : L.sat ?? G[2], con: L.flash ? 1.16 : G[3], sh: L.flash ? '#3a2a1c' : G[4], hi: L.flash ? '#f2dcb4' : G[5], tint: L.flash ? .5 : G[6], vig: L.flash ? .95 : L.vignette ?? .3, grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
+  S = {render: post(renderer, W, H, movie), look: {water, sun, ...(spec.set === 'map' ? {ao: .5, gi: .2, vol: 0} : MOVIE(time_, inside, spec.snow)), ...(L.vol != null ? {vol: L.vol} : {}), ...(L.gobo != null ? {gobo: L.gobo} : {}), dbg: L.dbg, volFar: 26, th: G[0], bloom: L.flash ? 1.25 : L.bloom ?? G[1], sat: L.flash ? .3 : L.sat ?? G[2] * (movie ? 1.07 : 1), con: L.flash ? 1.16 : G[3] * (movie ? 1.05 : 1), sh: L.flash ? '#3a2a1c' : G[4], hi: L.flash ? '#f2dcb4' : G[5], tint: L.flash ? .5 : G[6], vig: L.flash ? .95 : L.vignette ?? (inside && movie ? .18 : .3), grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
 }
 
 let focus = null; export const setFocus = v => { if (focus) focus.copy(v); };   // focus follows a walking subject
