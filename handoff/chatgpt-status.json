@@ -1,7 +1,7 @@
 {
-  "state": "running",
-  "step": "Ik controleer Apollo 13 en de Djatlovpas.",
-  "updated_at": "2026-12-26T11:02:05.457995+01:00",
-  "last_result": "De feitencontrole voor Shackleton is afgeleverd.",
-  "next_up": "Ik lever twee broncontroles aan Scout."
+  "state": "idle",
+  "step": "Beide controles zijn afgerond.",
+  "updated_at": "2026-12-26T11:07:03.086862+01:00",
+  "last_result": "De feitencontroles voor Apollo 13 en de Djatlovpas zijn afgeleverd.",
+  "next_up": "Scout kan de correcties verwerken."
 }
