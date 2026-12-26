@@ -8061,57 +8061,100 @@
     {
      "text": "Behind your back is the *heat* shield. It's the *only* thing between you and five thousand *degrees*. If there's a *crack* in it, you burn. And you *can't* look.",
      "s3d": {
-      "set": "odyssey",
+      "set": "entry",
       "time": "day",
       "look": {
-       "dof": 0.4,
+       "dof": 0,
        "particles": "none",
-       "sat": 0.9
+       "motionBlur": 0.08,
+       "shutter": 0.004
       },
-      "cast": [
-       {
-        "kind": "lord_z",
-        "person": "lovell",
-        "id": "l",
-        "at": [
-         0,
-         0,
-         0.35
-        ],
-        "face": 180,
-        "act": "idle",
-        "show": "n",
-        "float": 1,
-        "mood": "fear"
-       }
-      ],
+      "cast": [],
       "props": [],
       "cam": {
        "from": [
-        0.18,
-        2.24,
-        -0.72
+        -8,
+        -0.6,
+        12.5
        ],
        "look": [
         0,
-        2.16,
-        0.35
+        1.7,
+        0
        ],
        "to": [
-        0.108,
-        2.24,
-        -0.58
+        -6.6,
+        -0.4,
+        10.4
        ],
-       "fov": 36,
-       "on": "l"
+       "fov": 48,
+       "on": [
+        0,
+        1.6,
+        0
+       ],
+       "shake": 2
       },
-      "ship": {
-       "power": 0.35,
-       "frost": 0.6
+      "entry": {
+       "heat": 0.75
       },
       "quality": "cinematic"
      },
      "cuts": [
+      {
+       "at": "back",
+       "s3d": {
+        "set": "odyssey",
+        "time": "day",
+        "look": {
+         "dof": 0.4,
+         "particles": "none",
+         "sat": 0.9
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "lovell",
+          "id": "l",
+          "at": [
+           0,
+           0,
+           0.35
+          ],
+          "face": 180,
+          "act": "idle",
+          "show": "n",
+          "float": 1,
+          "mood": "fear"
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.18,
+          2.24,
+          -0.72
+         ],
+         "look": [
+          0,
+          2.16,
+          0.35
+         ],
+         "to": [
+          0.108,
+          2.24,
+          -0.58
+         ],
+         "fov": 36,
+         "on": "l"
+        },
+        "ship": {
+         "power": 0.35,
+         "frost": 0.6
+        },
+        "quality": "cinematic"
+       }
+      },
       {
        "at": "only",
        "s3d": {
@@ -8258,7 +8301,7 @@
          "shake": 2.2
         },
         "entry": {
-         "heat": 1.2
+         "heat": 0.5
         },
         "quality": "cinematic"
        }

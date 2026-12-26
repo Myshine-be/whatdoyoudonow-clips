@@ -200,10 +200,11 @@ B3 = [
 ]
 B4 = [
  ("Behind your back is the *heat* shield. It's the *only* thing between you and five thousand *degrees*. If there's a *crack* in it, you burn. And you *can't* look.",
-  O([seat("l", mood="fear")], FC("l", dx=.18), power=.35, frost=.6),
+  EN(C([-8, -.6, 12.5], [0, 1.7, 0], to=[-6.6, -.4, 10.4], fov=48, on=[0, 1.6, 0], shake=2), heat=.75),      # second 1: the fire itself
+  "back", O([seat("l", mood="fear")], FC("l", dx=.18), power=.35, frost=.6),
   "only", SP(C([7, -5, -9], [0, 0, 1], to=[6, -3.4, -8], fov=46, on=[0, 0, .5]), [P("capsule", (0, 0, 0), rot=[90, 0, 0])], earth=[-120, -160, 420, 130]),
   "degrees", EN(C([11, 1, 15], [0, 1.6, 0], to=[9.5, 1.2, 12.5], fov=46, on=[0, 1.6, 0], shake=1.4), heat=1),
-  "crack", EN(C([4.4, -3.4, 7.4], [.2, 1.0, 0], to=[3.8, -3.0, 6.4], fov=44, on=[0, 1.2, 0], shake=2.2), heat=1.2),
+  "crack", EN(C([4.4, -3.4, 7.4], [.2, 1.0, 0], to=[3.8, -3.0, 6.4], fov=44, on=[0, 1.2, 0], shake=2.2), heat=.5),
   "can't", O(ALL(mood="fear"), C([.06, 2.28, -1.12], [0, 2.02, .5], to=[.02, 2.26, -1.02], fov=72, on="l"), power=.35, frost=.6)),
  ("*First*, you have to wake up a *frozen* ship. There's *water* on every panel. One *spark*, and it's *over*.",
   TUN([M("j", (0, .06, .1), 180, to=[0, .02, -1.9], mood="determined")], C([.15, 2.2, 2.2], [0, 2.05, -2], to=[.1, 2.15, 1.9], fov=56, on="j"), power=.05, torch=True, torchAt=[0, 2, -3]),
