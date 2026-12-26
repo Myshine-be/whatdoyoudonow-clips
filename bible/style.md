@@ -86,3 +86,6 @@ no calm stretch longer than two sentences, last sentence = the most dangerous mo
 4. The camera is the main person at the key moment (his hands, his view), then his face.
 5. The sound does the same as the body: breath when the air runs out, silence when nobody may hear you.
 Put it in the script on purpose and in sfx.json. Never more than one instruction to the viewer per part, otherwise it becomes a trick.
+
+## MUSIC THAT FOLLOWS THE STORY (Mo, 26/12/2026)
+Never one monotone background sound. Every episode gets a `score.py` -> `score.json` (engine/score.py): per part its own tempo, key and style, and music that turns at the exact word: quiet ticking, pulse, strings, war drums, cymbals, a rise into the reveal, sudden silence, a hit. Loud moments need quiet ones next to them. The voice always stays clearly on top; levels are checked for phone speakers (above 250 Hz).
