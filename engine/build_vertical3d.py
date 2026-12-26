@@ -118,7 +118,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # The title stands at 300 so the 3:4 profile grid (cuts off the top and bottom 240 px) shows it whole.
     # "PART 2" under the title from the very first frame, so it also shows in the profile grid (Mo, 25/12/2026). Off: "part_label": false
     if len(ep["parts"]) > 1 and pdata.get("part_label", True):
-        ev += [f"Dialogue: 4,{be.ass_time(0)},{be.ass_time(hook_end)},Part,,0,0,0,,{{\\pos(540,410)\\fs112}}PART {part}",
+        ev += [f"Dialogue: 4,{be.ass_time(0)},{be.ass_time(hook_end)},Part,,0,0,0,,{{\\pos(540,{410 + 187 * spec['hook'].count(chr(92) + 'N') // 2 + (25 if chr(92) + 'N' in spec['hook'] else 0)})\\fs112}}PART {part}",
                f"Dialogue: 2,{be.ass_time(hook_end)},{be.ass_time(total - END)},Part,,0,0,0,,{{\\pos(540,215)}}PART {part}"]
     for c in caps:
         ev.append(f"Dialogue: 3,{be.ass_time(c['s'])},{be.ass_time(c['e'])},Cap,,0,0,0,,{{\\pos(540,1440)\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}}{c['text']}")
