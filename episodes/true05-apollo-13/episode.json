@@ -1570,7 +1570,9 @@
         "look": {
          "dof": 0.4,
          "particles": "none",
-         "sat": 0.9
+         "sat": 0.9,
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [
          {
@@ -9392,7 +9394,9 @@
         "time": "day",
         "look": {
          "dof": 0,
-         "particles": "none"
+         "particles": "none",
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [],
         "props": [],

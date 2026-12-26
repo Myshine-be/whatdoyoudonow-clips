@@ -278,7 +278,7 @@ for B, hook, end in [(B1, "SOMETHING JUST\\NBLEW UP.", None), (B2, "15 MINUTES\\
             for c in s["cast"]: c.pop("act_", None)
             for q in s.get("props", []): q.setdefault("solid", False)
             s["quality"] = os.environ.get("QUALITY", "cinematic")
-            if s["cam"].get("shake", 0) >= 1: s["look"].update(motionBlur=.08, shutter=.004)       # a shaking camera with frame blending gives double faces
+            if s["cam"].get("shake", 0) > 0: s["look"].update(motionBlur=.08, shutter=.004)       # a shaking camera with frame blending gives double faces
     parts.append(dict(tt_hook=hook, tt2=dict(hook=hook, tag="BASED ON A TRUE STORY", beats=[]), beats=bs, **({"end_card": end} if end else {}))); allb += bs
 bad = check(allb); print("\n".join(bad) or "continuity ok")
 ep = dict(episode=5, title="Apollo 13", series=dict(name="TRUE STORY", label="APOLLO 13 · 1970", file="True_Story_05_Apollo13"), parts=parts,
