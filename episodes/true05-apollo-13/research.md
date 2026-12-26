@@ -49,7 +49,7 @@ D = documented, L = legend / film version (never present as real)
 | Aquarius left ~1 h before entry (N1: about three hours after the SM) | D | N1 |
 | Re-entry: blackout, no contact; longer than expected (S: "over four minutes") - exact length to verify | D | S N4 |
 | Splashdown 17 April 1970, Pacific near Samoa, ~4 miles from USS Iwo Jima, 142 h 54 min 41 s after launch | D | N1 N4 |
-| Cause: a 1965 change raised the tank heater to 65 V, the thermostat switches stayed 28 V; a pad test in March 1970 heated wiring to ~1000 °F and damaged its Teflon insulation; the tank had also been dropped in 1969 | D | N1 H |
+| Cause: a 1965 change raised the tank heater to 65 V, the thermostat switches stayed 28 V; a pad test in March 1970 heated wiring to ~1000 °F and damaged its Teflon insulation; the tank shelf had also been dropped (about two inches) in October 1968 (fixed 26/12 after review) | D | N1 H |
 | "Failure is not an option" = film line (Kranz's real words differed; later his book title) | L | AM |
 | Flight director Gene Kranz (White Team) at the consoles for re-entry | D | N4 |
 
@@ -62,3 +62,15 @@ D = documented, L = legend / film version (never present as real)
   with the trajectory; Kranz in a white vest.
 - Earth small and blue; the Moon's far side close and grey; black sky.
 - Nothing gory: nobody is hurt. Danger = cold, air, water, heat shield.
+
+## Review log (Scout, 26/12/2026) — ChatGPT review handoff/tasks/2026-12-25_review-apollo-13.result.md, checked at the sources
+Script (script_long.md) was approved by Mo 26/12 01:07 and is already built in chat: these are NOTES for the chat, Scout did not change the script.
+- FIXED in this file: the tank shelf was dropped in **October 1968**, not 1969 (nasa.gov/history/50-years-ago-apollo-13-review-board-report: "dropped about two inches ... October 1968"). Same page: about 205,000 miles; tank 1 pressure "also dropped" later. ✔
+- Checked OK (nasa.gov/missions/apollo/apollo-13-mission-details): Odyssey 38 °F with condensation on all walls; six ounces of water each per day (1/5 normal); crew lost 31.5 lb, Lovell 14 lb; "only 15 minutes of power left in the CM"; Lovell and Haise went through the tunnel, Swigert did the last chores in Odyssey. Script lines "one small cup of water a day", "Fifteen minutes", "Jack turns off the ship" are correct. ✔
+- Moon boots: Lovell in SP-350 ch. 13-5 (nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-5.html): "especially Jack Swigert, who got his feet wet and didn't have lunar overshoes" → Lovell (and Haise) wore lunar overshoes; "You put on your Moon boots" is fine. Same page: "Haise was invalided three weeks by infection" → "Fred is sick" OK; do not name a cause on screen. ✔
+- Speed: entry velocity 36,210.6 ft/s = about 24,690 mph (NASA SP-4029 entry table) → "almost twenty-five thousand miles an hour" ✔.
+- ⚠️ "Even a sock" (part 3): the Flight Journal mailbox page (apollojournals.org/afj/ap13fj/15day4-mailbox.html) lists the adapter as 2 CM LiOH canisters, gray tape, 2 LCG bags, an LM cue card (cardboard) and the hose. A sock is mentioned only ONCE, as an option to plug the bypass hole ("use a wet wipe, or cut off a piece of sock"); Swigert also says "cut a piece of your towel". Defensible, but safer: "Even a piece of a towel." Chat decides; never show a sock as a main part of the box.
+- "Houston, we've had a problem": Swigert said it first, Lovell repeated it (+ "main B bus undervolt"). Script lets Lovell (you) say it = true (he did say it). ✔
+- Blackout: predicted 3:19 (entry +19 s to +3:38), Kranz's log ~87 s overdue; "about three minutes" + "a minute and a half too long" ✔ (keep "about").
+- Not in the script, keep it that way: "Failure is not an option" (film line), "air for two" (oxygen ≠ CO2 problem), a 30-hour countdown.
+- Not verified, ignored: exact coverall colour per day (the review itself calls it unverified).
