@@ -24,7 +24,7 @@ for _n, (_a, _b, _i) in _H.items():
     _c = PEOPLE[_n]; _c["race"] = {"caucasian": 1}; _c["dress"]["sleeve"] = _c.pop("long"); _c.pop("white"); _c["look"].update(hairC=_a, brow=_a, iris=_i, hair=dict(root=_a, tip=_b))
 
 # ---- Alcatraz (1962). Prisoners in blue work shirts, a guard in grey uniform, an agent in shirt and tie. Own faces, no portraits of the real men ----
-_IN = dict(cloth=dict(print=None, color="#5d7690"), trim="#516a84", trousers="#38465c", art="denim")
+_IN = dict(cloth=dict(print=None, color="#5d7690"), trim="#516a84", trousers="#38465c", art="denim", collarColor="#6d88a6")
 _AL = {
   "morris": (41, {"head/head-rectangular": .3, "chin/chin-bones-incr": .25, "cheek/l-cheek-bones-incr": .25, "nose/nose-scale-vert-incr": .15}, .040, "#fff0e4", ("#1d140e", "#38281c", "#6d6248"), _IN),
   "john": (42, {"head/head-square": .35, "chin/chin-width-incr": .25, "nose/nose-width2-incr": .15}, .048, "#ffeee0", ("#3a2a1b", "#5e462e", "#5f7c92"), _IN),
