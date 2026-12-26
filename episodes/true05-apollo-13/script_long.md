@@ -1,4 +1,4 @@
-# TRUE STORY #5 - APOLLO 13 (one video of about 5 minutes, cut into 4 parts) - status: WAITING FOR MO
+# TRUE STORY #5 - APOLLO 13 (one video of about 5 minutes, cut into 4 parts) - status: APPROVED BY MO 26/12 01:07
 
 One danger that keeps growing: power, then air, then cold, then fire.
 One open question, answered only at the end of part 4: is the heat shield still whole?
