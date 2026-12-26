@@ -19,7 +19,7 @@ const spot = (scene, c, I, from, to, ang = .6, pen = .6, d = 14, dec = 1.3) => {
 const point = (scene, c, I, at, d = 8, dec = 1.5) => { const l = new THREE.PointLight(c, I, d, dec); l.position.set(...at); scene.add(l); return l; };
 const dim = (scene, sky, ground, I, sun = 0) => lights(scene, l => { if (l.isHemisphereLight) { l.color.set(sky); l.groundColor.set(ground); l.intensity = I; } else if (l.isDirectionalLight) l.intensity = sun; else l.intensity = I * .12; });
 
-const KEY = { cell: [.55, 1.05], block: [.75, .55], shaft: [1.15, 1.15], loft: [1.05, 1.05], roof: [.42, .42], outside: [.75, .75], shore: [.34, .25], bay: [.26, .2], rock: [.3, 0], evidence: [.75, .75] };
+const KEY = { cell: [.55, 1.05], block: [.75, .55], shaft: [1.15, 1.15], loft: [1.05, 1.05], roof: [.42, .42], outside: [.75, .75], shore: [.34, .25], bay: [.26, .2], rock: [.3, .55], evidence: [.75, .75] };
 function key(scene, spec) { const c = spec.cam || {}; if (!c.from) return; const day = spec.time === 'day' && !(spec.cell && spec.cell.light !== 'day') && !(spec.block && spec.block.light !== 'day'), a = V(...c.from), b = V(...(c.look || [0, 1, 0])), d = a.clone().sub(b).setY(0).normalize(), s = V(d.z, 0, -d.x), I = (KEY[spec.set] || [.5, .5])[day ? 0 : 1] * (spec.keyI ?? 1); const l = new THREE.DirectionalLight(spec.time === 'moonlit' ? '#c9d6f2' : '#fff4e6', I); l.position.copy(b).add(d.multiplyScalar(6)).add(s.multiplyScalar(3.4 * (spec.keyS || 1))).add(V(0, 4.2, 0)); l.target.position.copy(b); scene.add(l, l.target); }
 
 // ---------------- materials ----------------

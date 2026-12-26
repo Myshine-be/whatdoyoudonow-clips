@@ -17,7 +17,7 @@ def RF(cast, cam, props=(), **r): return S("roof", cast, cam, props, roof=r, **N
 def OU(cast, cam, props=(), **r): return S("outside", cast, cam, props, look={"vol": .008}, outside=r, **N)
 def SH(cast, cam, props=(), time="moonlit", **r): return S("shore", cast, cam, props, shore=r, time=time)
 def BA(cast, cam, props=(), time="moonlit", **r): return S("bay", cast, cam, props, look={"gobo": .35, "vol": .010}, bay=r, time=time)
-def RO(cam, time="moonlit", **r): return S("rock", [], cam, look={"dof": 0, "gobo": 0, "vol": .004}, rock=r, time=time)
+def RO(cam, time="moonlit", **r): return S("rock", [], cam, look={"dof": 0, "gobo": 0, "vol": .010}, rock=r, time=time)
 def EV(cast, cam, props=(), **r): return S("evidence", cast, cam, props, evidence=r)
 fr = lambda a, b, **k: {"from": a, "to": b, **k}
 HO = [.42, .56, -1.9]                                        # the hole under the sink
@@ -88,13 +88,13 @@ B1 = [
   BL([M("g", (-.6, 0, -1), 0, "walk", to=[-.6, 0, .8])], C([1.4, 1.5, 4.6], [-.6, 2.4, -3], to=[1.3, 1.5, 4.0], fov=56, on="g"), light="day"),
   "accordion", CE([M("m", (-.38, 0, -.35), 45, "sit", upright=True, seat=False, mood="smile", reach=dict(r=[-.42, 1.14, .22], l=[.16, 1.14, -.30], pose="flat"))], C([.85, 1.75, 1.05], [-.28, 1.45, -.25], to=[.78, 1.70, .88], fov=48, on="m"), [P("accordion", (-.13, 1.08, -.04), face=45, play=True, scale=1.0)], light="day", bed="flat"),
   "loud", CE([M("m", (-.38, 0, -.35), 45, "sit", upright=True, seat=False, mood="smile", reach=dict(r=[-.42, 1.14, .22], l=[.16, 1.14, -.30], pose="flat"))], C([.55, 1.72, .70], [-.22, 1.28, -.12], to=[.48, 1.66, .60], fov=46, on=[-.13, 1.15, 0]), [P("accordion", (-.13, 1.08, -.04), face=45, play=True, scale=1.0)], light="day", bed="flat"),
-  "drill", CE([DIG("j", mood="determined")], C([-.42, 1.02, -1.40], [.46, .76, -1.62], to=[-.32, .98, -1.44], fov=52, on=[.48, .72, -1.6]), [P("drill", (.48, .72, -1.52), face=180, scale=1.1)], hole="dig", dust=True, bed="flat", light="day")),
+  "drill", CE([DIG("j", mood="determined")], C([-.22, .70, -1.79], [.52, .74, -1.50], to=[-.16, .70, -1.78], fov=56, on=[.48, .72, -1.6]), [P("drill", (.48, .72, -1.52), face=180, scale=1.1)], hole="dig", dust=True, bed="flat", light="day")),
  ("You hide the hole behind painted *cardboard*. A *guard* walks past it. Every *single* day.",
   CE([M("m", (.38, 0, -.95), 180, "kneel", bow=True, reach=dict(r=[.66, .62, -1.72], l=[.16, .62, -1.72], pose="flat"))], C([-.55, 1.30, -1.40], [.44, .72, -1.84], to=[-.45, 1.25, -1.45], fov=54, on=HO), light="day", bed="flat", hole="card"),
   "guard", CE([M("m", (-.42, 0, -.35), 60, "sit", mood="neutral"), M("g", (-1.7, 0, 3.0), 90, "walk", to=[.6, 0, 3.0], turn=.5)], C([.55, .95, -1.55], [-.15, 1.35, 2.2], to=[.50, .95, -1.45], fov=60, on="g"), light="day", bed="flat", hole="card"),
   "single", CE([], C([.92, .70, -1.02], [.40, .56, -1.88], to=[.80, .64, -1.20], fov=44, on=HO), light="day", bed="flat", hole="card")),
  ("And then, one night, the wall *gives* way. You *crawl* through, into the *dark*. And right *behind* you, you hear *keys*.",
-  CE([DIG("m", mood="surprise")], IN(on="m"), hole="open", dust=True, bed="flat", warm=1.4),
+  CE([DIG("m", mood="surprise")], C([-.42, .92, -1.34], [.50, .60, -1.86], to=[-.26, .84, -1.42], fov=54, on=HO), hole="open", dust=True, bed="flat", warm=1.4),
   "crawl", SF([OUTC("m", 1.60, to=[1.05, 0, 0], mood="determined")], SCAM(), open=[0]),
   "dark", SF([M("m", (.05, 0, .1), 180, "look", tilt=-.5)], UP(), open=[0]),
   "behind", SF([M("m", (.0, 0, .2), 0, mood="fear", moods=[[0, "neutral"], [.3, "fear"]])], FACE("m", 0, .2, dx=-.22), open=[0]),
@@ -139,13 +139,13 @@ B2 = [
   "drown", BA([], C([0, 2.6, .5], [0, 0, -1.6], to=[0, 1.5, .1], fov=52, on=[0, 0, -1]))),
  ("You make *life* vests. You make *paddles*. And you make four *heads*, for four *beds*.",
   LO([M("c", (1.62, 0, -1.6), 90, "look_down", mood="focus", reach=dict(r=[2.36, 1.0, -1.42], pose="flat"))], C([2.75, 1.95, -.35], [2.42, 1.10, -1.6], to=[2.72, 1.88, -.50], fov=56, on=[2.55, .98, -1.6]), [P("vest", (2.55, .95, -1.6), rot=[-90, 0, 80], scale=1.1)]),
-  "paddles", LO([], C([.95, 2.05, 1.9], [.2, .05, .35], to=[.80, 1.85, 1.65], fov=50, on=[.2, .05, .35]), [P("paddle", (.0, .06, .55), rot=[90, 0, 62]), P("paddle", (.35, .06, .15), rot=[90, 0, 84])]),
-  "heads", EV([], C([.12, 1.78, 1.86], [0, 1.32, 0], to=[.04, 1.70, 1.70], fov=60, on=[0, 1.32, .1]), [P("dummyhead", (-.42, 1.335, -.02), person="morris", face=14), P("dummyhead", (-.14, 1.335, .08), person="john", face=5), P("dummyhead", (.14, 1.335, .05), person="clarence", face=-6), P("dummyhead", (.42, 1.335, -.05), person="west", face=-16)], showLamp=False, lamp=[-.7, 2.6, .9], I=7),
+  "paddles", LO([], C([1.15, 2.35, 1.9], [.36, .05, .34], to=[1.0, 2.15, 1.65], fov=58, on=[.3, .05, .35]), [P("paddle", (.0, .06, .55), rot=[90, 0, 62]), P("paddle", (.35, .06, .15), rot=[90, 0, 84])]),
+  "heads", EV([], C([.10, 1.50, 1.75], [0, 1.40, 0], to=[.04, 1.47, 1.62], fov=58, on=[0, 1.32, .1]), [P("dummyhead", (-.42, 1.335, -.02), person="morris", face=14), P("dummyhead", (-.14, 1.335, .08), person="john", face=5), P("dummyhead", (.14, 1.335, .05), person="clarence", face=-6), P("dummyhead", (.42, 1.335, -.05), person="west", face=-16)], showLamp=False, lamp=[-.7, 2.6, .9], I=7),
   "beds", EV([], C([-.30, 1.42, .62], [-.14, 1.34, .08], to=[-.02, 1.42, .58], fov=36, on=[-.14, 1.34, .1]), [P("dummyhead", (-.42, 1.335, -.02), person="morris", face=14), P("dummyhead", (-.14, 1.335, .08), person="john", face=5), P("dummyhead", (.14, 1.335, .05), person="clarence", face=-6), P("dummyhead", (.42, 1.335, -.05), person="west", face=-16)], showLamp=False, lamp=[-.7, 2.6, .9], I=7)),
  ("Then it's *tonight*. Nine thirty. The *lights* go out. You put the *head* on your pillow. You pull up the *blanket*. And you *go*.",
   CE([M("m", (.05, 0, .45), 0, moods=[[0, "neutral"], [.5, "determined"]])], C([.42, 2.18, 1.72], [.05, 2.12, .45], to=[.36, 2.18, 1.58], fov=38, on="m"), light="day", bed="flat"),
   "lights", BL([], C([-.9, 2.0, 6.2], [0, 4.0, -10], to=[-.8, 2.0, 5.2], fov=62, on=[0, 2, -4])),
-  "head", CE([M("m", (.12, 0, 1.15), -90, tilt=.45, mood="focus", reach=dict(r=[-.50, 1.08, 1.52], l=[-.50, 1.08, 1.22], at=0, pose="flat"))], C([-.62, 1.98, -.45], [-.28, 1.42, 1.35], to=[-.60, 1.92, -.28], fov=52, on=[-.6, 1.1, 1.4]), bed="head", hole="open", warm=1.6),
+  "head", CE([M("m", (.12, 0, 1.15), -90, tilt=.45, mood="focus", reach=dict(r=[-.50, 1.08, 1.52], l=[-.50, 1.08, 1.22], at=0, pose="flat"))], C([-.62, 1.98, -.55], [-.20, 1.48, 1.35], to=[-.60, 1.92, -.38], fov=60, on=[-.6, 1.1, 1.4]), bed="head", hole="open", warm=1.6),
   "blanket", CE([], C([-.05, 1.55, .35], [-.70, .92, 1.35], to=[-.12, 1.48, .52], fov=40, on=[-.72, .97, 1.4]), bed="head", hole="open", warm=1.2),
   "And", CE([M("m", (.42, 0, -.75), 180, "crawl", to=[.42, 0, -1.45])], C([-.10, 1.35, .95], [.42, .45, -1.5], to=[-.02, 1.25, .75], fov=48, on=[.42, .5, -1.4]), bed="head", hole="open", warm=1.0)),
  ("*John* is out. *Clarence* is out. But the fourth man *isn't*. His name is *Allen*.",
@@ -154,7 +154,7 @@ B2 = [
   "isn't", SF([OUTC("w", 1.86, mood="pain")], C([-.50, .82, .70], [.75, .66, 0], to=[-.42, .80, .60], fov=42, on=[.75, .66, 0]), open=[0], tight=True),
   "Allen", CE([DIG("w", mood="fear")], DCAM(on="w"), hole="open", bed="flat", warm=1.4)),
  ("He used *cement* to keep his vent in place. And it got *hard*. The hole is too *small*. He's *stuck*.",
-  CE([M("w", (.38, 0, -.95), 180, "kneel", bow=True, reach=dict(r=[.60, .78, -1.76], pose="flat"))], C([-.62, 1.40, -.90], [.28, .46, -1.66], to=[-.54, 1.34, -.98], fov=58, on=HO), [P("cement", (.0, 0, -1.30), scale=1.25)], light="day", bed="flat", hole="dig"),
+  CE([M("w", (.38, 0, -.95), 180, "kneel", bow=True, reach=dict(r=[.60, .78, -1.76], pose="flat"))], C([-.62, 1.40, -.90], [.28, .46, -1.66], to=[-.54, 1.34, -.98], fov=58, on=HO), [P("cement", (-.08, 0, -1.66), scale=1.0)], light="day", bed="flat", hole="dig"),
   "hard", SF([], C([-.05, .62, .42], [.78, .55, .02], to=[.05, .60, .34], fov=36, on=[.75, .56, .1]), open=[0], tight=True, cellI=24),
   "small", SF([OUTC("w", 1.72, mood="pain")], C([-.48, .78, -.60], [.75, .68, 0], to=[-.40, .76, -.52], fov=42, on=[.72, .66, 0]), open=[0], tight=True),
   "stuck", SF([OUTC("w", 1.60, moods=[[0, "pain"], [.4, "fear"]])], C([-.60, .74, .22], [.70, .73, 0], to=[-.48, .74, .16], fov=34, on="w"), open=[0], tight=True)),
@@ -278,8 +278,8 @@ B4 = [
   EV([M("a", (-.15, 0, -2.0), 170, "look", turn=-.4)], C([.85, 2.2, .30], [-.35, 2.72, -3.1], to=[.72, 2.2, .10], fov=45, on="a"), [P("folder", (.7, 1.12, .1), face=-14)]),
   "thirteen", EV([], C([.22, 1.95, .95], [.02, 1.14, .08], to=[.18, 1.85, .84], fov=50, on=[.05, 1.14, .05]), [ENV(face=5)]),
   "letter", EV([], C([.10, 2.40, .72], [.05, 1.12, .12], to=[.09, 2.28, .64], fov=52, on=[.05, 1.13, .15]), [LET]),
-  "signed", EV([], C([.18, 1.62, .82], [.15, 1.13, .42], to=[.17, 1.56, .76], fov=50, on=SIG), [LET]),
-  "says", EV([], C([.05, 1.92, .34], [.03, 1.13, .0], to=[.05, 1.82, .30], fov=54, on=[.03, 1.13, .0]), [LET])),
+  "signed", EV([], C([.24, 1.68, .84], [.22, 1.13, .42], to=[.23, 1.62, .78], fov=56, on=SIG), [LET]),
+  "says", EV([], C([.08, 2.02, .36], [.07, 1.13, .0], to=[.08, 1.92, .32], fov=56, on=[.03, 1.13, .0]), [LET])),
  ("The FBI *tests* it. The *handwriting*. The *fingerprints*. The DNA. The result: *inconclusive*. The agents on the case don't *believe* it.",
   EV([M("a", (0, 0, -1.42), 0, "look_down", mood="focus", reach=dict(r=[-.32, 1.17, -.62], l=[.34, 1.17, -.62], pose="flat"))], C([-.55, 2.25, .85], [0, 1.6, -.95], to=[-.46, 2.2, .68], fov=50, on="a"), [P("letter", (.02, 1.13, -.52), face=184)]),
   "handwriting", EV([], C([.30, 1.36, .52], [.0, 1.13, .02], to=[.12, 1.36, .50], fov=36, on=[0, 1.13, .02]), [LET]),
