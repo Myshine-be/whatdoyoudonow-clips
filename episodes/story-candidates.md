@@ -13,3 +13,13 @@
 12. Phineas Gage, 1848 - iron bar through the head
 13. Vesna Vulovic, 1972 - fell 10 km without a parachute (too close to Juliane: not right after her)
 14. Alcatraz, 1962 - three men, spoons and paper heads
+
+## CRIME FIRST (Mo, 26/12/2026 12:19: "meer van ontsnappingen of bankovervallen, crime trekt meer kijkcijfers aan")
+Prison breaks and heists come first; Andes and Aron Ralston stay on the list. Proposed order, Mo still has to confirm it:
+A. Alcatraz, 1962 - script draft in episodes/true07-alcatraz (waits for Mo)
+B. Banco Rio, Acassuso, 2006 - toy guns, 23 hostages, pizza; the police go in and the robbers are gone (tunnel, boats)
+C. Antwerp diamonds, 2003 - the vault, tape and hairspray, over 100 million dollars, caught through rubbish and a sandwich
+D. D.B. Cooper, 1971 - jumps out of a plane with 200,000 dollars, never found
+E. Banco Central Fortaleza, 2005 - fake grass company, 78-80 m tunnel, 3.5 tonnes of banknotes
+F. Yoshie Shiratori, 1936-47 - escaped four times; miso soup on the handcuffs (parts are folklore: say so)
+Rule: tell how it really ended (caught, sentenced, or never found); no working instructions, no hero worship, hostages with respect.

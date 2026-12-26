@@ -10,6 +10,7 @@ Every episode stands on its own (new viewers can start anywhere). Channel: WhatD
 27-28/12 anyway, unchanged. **NEW QUEUE, approved by Mo 25/12 13:21: #4 Juliane Koepcke (1971) -> #5 Apollo 13 (1970) -> #6 Dyatlov Pass (1959, online around 1 Feb).**
 **Changed by Mo 25/12 16:08: no separate short version first. Make ONE long video of a few minutes and cut it into 4 parts of 1 to 1.5 minutes** (#4: script_long.md). #4 is being made in the day chat: night agents leave it alone.
 Later, not started: Flannan lighthouse (1900), Pompeii (79), Shackleton. Eyam: only if Mo asks, it is a slow story.
+**Mo 26/12 12:19: more exciting stories, crime first (prison breaks, bank robberies, heists).** List and order: episodes/story-candidates.md.
 Rules stay: movie look + show what you talk about (bible/style.md).
 
 ### STORY TEST (permanent, from Mo's feedback) - a story must pass all five before research starts
