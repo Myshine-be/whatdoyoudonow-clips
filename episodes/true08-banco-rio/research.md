@@ -50,3 +50,14 @@ Hostages: real, living people → no names, no faces close up, never show them a
 - Underground: round concrete storm drain, dark water, torch light, two small inflatable boats (no motor details).
 - The note on a paper on the floor of the empty vault; open, empty deposit boxes.
 - Later: an ordinary flat, a woman on the phone to the police (no real face), handcuffs, a courtroom.
+
+## 3D needs list (Scout 26/12/2026) — NOT built (render rule 25/12: Scout cannot test-render in the cloud; chat/laptop builds and checks)
+Reuse: `street` set (wide avenue) as a base for Av. del Libertador; Alcatraz `raft()` style for rubber boats (but GREY/ORANGE inflatable dinghies, no motor detail);
+Alcatraz `shaft`/`loft` concrete materials for the storm drain; `evidence` desk + `folder` for the case file; `chopper` for a police helicopter (2006 colours).
+Missing (to build):
+1. `bank2006` set: corner branch, glass front with a red-white bank sign (fictional name, never the real logo), counters, waiting chairs, a round vault door, a wall of small steel deposit boxes (options `open`/`empty`), floor hole in the vault (just a dark hole, no tunnel detail).
+2. `cordon` set: avenue with blue-white 2006 Argentine police cars, tape, TV vans, a crowd, snipers on a roof (silhouettes), hot summer light.
+3. `drain`: round concrete storm drain, dark water, torch light, two inflatable boats (no motors, no dam).
+4. People: `suit_z` (grey suit + tie, the negotiator), robber in apron + wig, caps/sunglasses; police negotiator with a phone; Grupo Halcón officers (dark uniforms, helmets); hostages only from behind / far.
+5. Props: toy pistols (look real), pizza boxes + soft-drink bottles at the door, a paper note on the vault floor (the rhyme in Spanish), empty deposit boxes, jewellery spill, a 2006 mobile phone, handcuffs, courtroom.
+Never: working details of the tunnel, the tool or the locks; hostage faces; glory shots of the money.

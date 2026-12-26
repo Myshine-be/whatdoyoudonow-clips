@@ -52,3 +52,17 @@ Sources
 - Not separately verified, kept as review notes only (do not use as on-screen facts): "about 4 m of snow" in the ravine; exact order of finds on 27 Feb (from the later chronology SH, the review says it differs from the 1959 file).
 - Science (NG/SM/ETH, already in this file): label the avalanche "the most likely explanation" / "one possible explanation" — the 2021 model shows it CAN happen, not that it did. Leave out the "9 hours, while they slept" as fact; say "maybe hours later".
 - Respect rules stay: no bodies, no injuries, never blame the Mansi, no sensational theories as if they were possible answers (mention only as "rumours, never proven").
+
+## 3D needs list (Scout 26/12/2026) — NOT built yet, on purpose
+Mo's rule 25/12 ("ALLES wat beeld rendert loopt via zijn laptop, ook proefbeelden en controles") means Scout (cloud) cannot test-render any more,
+and untested sets would break the quality standard of 26/12 (Juliane = the example). So this list is for the chat / laptop to build and check.
+Reuse: `alps` (`snow`) for the bare upper slope (drop the meltwater pool, `pool:false`), nature.js pines for the forest edge, `hiker_z` base for people,
+`flashlight` act, time `night`/`dark`, `storm`-style blowing snow particles (look.js), map.js for a Northern Urals map (Sverdlovsk → Vizhay → Kholat Syakhl).
+Missing (to build):
+1. `ural_slope` set: wide, almost treeless snow slope with a low ridge; a flat shelf CUT into the snow for the tent; tracks in a line downhill (8-9 pairs, fading after ~500 m); forest edge far below.
+2. `dyatlov_tent`: long LOW ridge tent 4.33 m × ~2 m, sides 1.14 m, thick khaki/olive cotton; skis as floor (bases up), poles as supports; options `slit` (3 cuts on one roof slope 32/89/42 cm, short-long-short), `buried` (half under snow, sagging), `inside` (bags, boots, coats left behind, a map, a flask — no glowing stove).
+3. `cedar`: one big old Siberian cedar (Pinus sibirica) at the forest edge: broad, dense dark-green crown, a few broken lower branches, small fire remains under it in the snow.
+4. People `skier59_z` (7 men, 2 women): 1950s Soviet ski kit — wool sweaters, ski trousers, padded jackets, knitted hats / ushanka, big canvas rucksacks, wooden skis + bamboo poles. Night version: sweaters and socks, NO boots (not everybody barefoot).
+5. Props: wooden skis, train carriage interior 1959 (start), a truck (GAZ-style) to Settlement 41, searchers' gear (avalanche probes = long poles in a line).
+6. Part 4 science: a cut-away snow cross-section (layers, wind-drifted snow above the cut, a slab block moving) labelled "ONE POSSIBLE EXPLANATION".
+Never: bodies, injuries, Mansi people as suspects.
