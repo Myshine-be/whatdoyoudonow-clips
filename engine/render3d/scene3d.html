@@ -20,6 +20,7 @@ import * as MED from './medieval.js';
 import {worldMap} from './map.js';
 import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
 import * as JUN from './jungle.js';
+import * as ALC from './alcatraz.js';   // Alcatraz 1962
 import * as APO from './apollo.js';   // Apollo 13 at film level
 import * as PEOPLE from './people.js';   // anatomical persons (c.person = name)
 await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3', 'dad'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
@@ -1308,6 +1309,8 @@ Object.assign(SETS, {
 SETS.map = () => worldMap(scene, spec, updaters); SETS.downs = () => MED.downs(scene, ground, spec); SETS.round_church = () => MED.roundChurch(scene, spec.time);
 for (const k of ['odyssey', 'aquarius', 'tunnel', 'gaugeset', 'orbit', 'entry', 'chutes', 'splash', 'workshop', 'houston', 'lunar']) SETS[k] = () => APO[k](scene, spec, updaters);
 for (const [k, f] of Object.entries(APO.PART)) PROPS[k] = p => f(p);
+for (const [k, f] of Object.entries(ALC.SETS)) SETS[k] = () => f(scene, spec, updaters);
+for (const [k, f] of Object.entries(ALC.PART)) PROPS[k] = p => f(p, updaters);
 for (const k of ['jungle', 'cabin', 'storm', 'freefall']) SETS[k] = () => JUN[k](scene, spec, updaters);
 for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => JUN.candy(p), glasses: () => JUN.glasses(), hut: () => JUN.hut(), outboard: () => JUN.outboard(), fuelcan: () => JUN.fuelcan(), boat_z: () => JUN.boat(), search_plane: () => JUN.searchPlane()})) PROPS[k] = f;
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
@@ -1336,7 +1339,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop', 'houston'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop', 'houston', 'cell', 'block', 'shaft', 'loft', 'evidence'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
@@ -1411,6 +1414,10 @@ window.renderAt = (t, dur) => {
 };
 window.probe = (id, j, p) => { scene.updateMatrixWorld(true); const o = cast[id].userData.zh.j[j]; return o.localToWorld(new THREE.Vector3(...p)).toArray(); };   // where is this spot on the body (to aim close-ups)
 window.crowns = (t, d) => { camFn(t, d); cam.updateMatrixWorld(); const out = []; scene.traverse(o => { if (!o.userData.crown) return; const q = o.position.clone(), k = cam.position.distanceTo(q); q.y += 1.2; q.project(cam); if (q.z < 1 && Math.abs(q.x) < 1.05 && Math.abs(q.y) < 1.05) out.push([+q.x.toFixed(2), +q.y.toFixed(2), Math.round(k)]); }); return out; };   // which tree tops start inside the picture (check, no rendering)
+window.sight = (t, d) => {   // check without drawing: is the subject in the picture, and does something stand in front of it?
+  curDur = d; poseAll(t, d); scene.updateMatrixWorld(true); cam.updateMatrixWorld(); const rc = new THREE.Raycaster(), out = {}, P = {}; const on = spec.cam.on; P.on = targetOf(on); if (typeof on === 'string' && cast[on]?.userData.zh) cast[on].userData.zh.j.head.getWorldPosition(P.on);
+  for (const [k, o] of Object.entries(cast)) if (o.userData.zh) { P[k] = o.userData.zh.j.head.getWorldPosition(new THREE.Vector3()); } const objs = []; scene.traverse(o => { if (o.isMesh && o.visible && !o.material.isShaderMaterial && !o.userData.noLook && !(o.material.transparent && o.material.opacity < .5)) { let q = o, who = 0; while (q) { if (q.userData.c) who = 1; q = q.parent; } if (!who) objs.push(o); } });
+  for (const [k, v] of Object.entries(P)) { const n = v.clone().project(cam), D = cam.position.distanceTo(v), dir = v.clone().sub(cam.position).normalize(); rc.set(cam.position, dir); rc.far = D - .12; rc.near = .02; const h = D > .2 ? rc.intersectObjects(objs, false).filter(x => !(x.object.isInstancedMesh)) : []; out[k] = [+n.x.toFixed(2), +n.y.toFixed(2), +D.toFixed(2), h[0] ? +h[0].distance.toFixed(2) + ':' + h[0].object.geometry.type : '']; } return out; };
 window.ensure = s => PEOPLE.ensure(s);   // fetch the people this shot needs
 window.ready = true;
 </script></body></html>

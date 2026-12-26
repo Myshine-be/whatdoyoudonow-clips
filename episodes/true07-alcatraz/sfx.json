@@ -1,0 +1,940 @@
+{
+ "1": {
+  "0": {
+   "sfx": [
+    [
+     "keys",
+     0.0
+    ],
+    [
+     "whoosh",
+     "@And",
+     0.0
+    ],
+    [
+     "impact",
+     "@falls",
+     -0.1
+    ],
+    [
+     "boom",
+     "@off",
+     0.0
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@painted",
+     0
+    ],
+    [
+     "boom",
+     "@gone",
+     0
+    ],
+    [
+     "foghorn",
+     "@escaped",
+     0.1
+    ]
+   ]
+  },
+  "2": {
+   "sfx": [
+    [
+     "clang",
+     "@Morris",
+     0.1,
+     0.35
+    ],
+    [
+     "clang",
+     "@prisons",
+     0.3,
+     0.4
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "foghorn",
+     0.1
+    ],
+    [
+     "whoosh",
+     "@towers",
+     0
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "whoosh",
+     "@vent",
+     0
+    ],
+    [
+     "heartbeat",
+     "@spoon",
+     0
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "scrape",
+     0.1
+    ],
+    [
+     "scrape",
+     "@night",
+     0.2
+    ],
+    [
+     "scrape",
+     "@brothers",
+     0.1
+    ],
+    [
+     "scrape",
+     "@Clarence",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@man",
+     0.1
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "scrape",
+     0.1
+    ],
+    [
+     "switch",
+     "@drill",
+     0.2
+    ],
+    [
+     "drill",
+     "@works",
+     -0.1
+    ],
+    [
+     "heartbeat",
+     "@loud",
+     0.1
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "accordion",
+     "@accordion",
+     -0.1
+    ],
+    [
+     "drill",
+     "@drill",
+     0.0,
+     0.16
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "leaves",
+     0.2
+    ],
+    [
+     "step",
+     "@guard",
+     0.1,
+     0.35
+    ],
+    [
+     "step",
+     "@guard",
+     0.7,
+     0.35
+    ],
+    [
+     "heartbeat",
+     "@single",
+     0.1
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "impact",
+     "@gives",
+     0,
+     0.6
+    ],
+    [
+     "boom",
+     "@dark",
+     0
+    ],
+    [
+     "heartbeat",
+     "@behind",
+     0.1
+    ],
+    [
+     "keys",
+     "@keys",
+     -0.15
+    ],
+    [
+     "heartbeat",
+     "@keys",
+     0.5
+    ]
+   ]
+  }
+ },
+ "2": {
+  "0": {
+   "sfx": [
+    [
+     "scrape",
+     0.0
+    ],
+    [
+     "boom",
+     "@fourth",
+     0
+    ],
+    [
+     "heartbeat",
+     "@got",
+     0.1
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@move",
+     0.2
+    ],
+    [
+     "step",
+     "@guard",
+     0,
+     0.35
+    ],
+    [
+     "step",
+     "@guard",
+     0.55,
+     0.35
+    ],
+    [
+     "keys",
+     "@guard",
+     0.3,
+     0.25
+    ]
+   ]
+  },
+  "2": {
+   "sfx": [
+    [
+     "creak",
+     "@climb",
+     0.1,
+     0.25
+    ],
+    [
+     "whoosh",
+     "@up",
+     0
+    ],
+    [
+     "step",
+     "@heads",
+     0.1,
+     0.2
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "leaves",
+     "@works",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@periscope",
+     0.1
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "foghorn",
+     "@building",
+     0
+    ],
+    [
+     "boom",
+     "@water",
+     0
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "leaves",
+     "@raincoats",
+     0
+    ],
+    [
+     "leaves",
+     "@glue",
+     0.1
+    ],
+    [
+     "burn",
+     "@steam",
+     0.1,
+     0.2
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.1
+    ],
+    [
+     "splash",
+     "@drown",
+     0.1
+    ],
+    [
+     "boom",
+     "@drown",
+     0.1
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "leaves",
+     0.2
+    ],
+    [
+     "boom",
+     "@heads",
+     0
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "clang",
+     "@lights",
+     0.0,
+     0.5
+    ],
+    [
+     "powerdown",
+     "@lights",
+     0.1,
+     0.25
+    ],
+    [
+     "heartbeat",
+     "@And",
+     0.1
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ],
+    [
+     "whoosh",
+     "@Clarence",
+     0.1
+    ],
+    [
+     "scrape",
+     "@isn't",
+     0
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "scrape",
+     "@hard",
+     0.1
+    ],
+    [
+     "boom",
+     "@stuck",
+     0
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "scrape",
+     0.0
+    ],
+    [
+     "scrape",
+     0.7
+    ],
+    [
+     "heartbeat",
+     "@And",
+     0.1
+    ],
+    [
+     "step",
+     "@footsteps",
+     -0.1,
+     0.5
+    ],
+    [
+     "step",
+     "@footsteps",
+     0.4,
+     0.5
+    ],
+    [
+     "step",
+     "@footsteps",
+     0.9,
+     0.5
+    ]
+   ]
+  }
+ },
+ "3": {
+  "0": {
+   "sfx": [
+    [
+     "clang",
+     0.02
+    ],
+    [
+     "boom",
+     "@heard",
+     0
+    ],
+    [
+     "heartbeat",
+     "@And",
+     0.1
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ],
+    [
+     "scrape",
+     "@Allen",
+     0
+    ]
+   ]
+  },
+  "2": {
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "creak",
+     0.2,
+     0.25
+    ],
+    [
+     "creak",
+     "@vent",
+     0.1,
+     0.3
+    ],
+    [
+     "creak",
+     "@push",
+     0.0
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "creak",
+     0.1
+    ],
+    [
+     "clang",
+     "@And",
+     0.28
+    ],
+    [
+     "boom",
+     "@And",
+     0.3
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "step",
+     0.2,
+     0.35
+    ],
+    [
+     "heartbeat",
+     "@stop",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@move",
+     0.1
+    ],
+    [
+     "breath",
+     "@breathe",
+     -0.1,
+     0.35
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.0
+    ],
+    [
+     "heartbeat",
+     "@Two",
+     0.0
+    ],
+    [
+     "heartbeat",
+     "@Three",
+     0.0
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "breath",
+     "@comes",
+     -0.6,
+     0.5
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "foghorn",
+     0.3
+    ],
+    [
+     "whoosh",
+     "@searchlight",
+     0
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "step",
+     0.0,
+     0.4
+    ],
+    [
+     "step",
+     0.25,
+     0.4
+    ],
+    [
+     "step",
+     0.5,
+     0.4
+    ],
+    [
+     "whoosh",
+     "@slide",
+     0
+    ],
+    [
+     "creak",
+     "@fence",
+     0.1
+    ],
+    [
+     "rip",
+     "@wire",
+     0.1,
+     0.3
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "splash",
+     "@water",
+     0.0
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "whoosh",
+     "@see",
+     0
+    ],
+    [
+     "squeeze",
+     "@raft",
+     0.1
+    ],
+    [
+     "squeeze",
+     "@squeeze-box",
+     0.1
+    ],
+    [
+     "squeeze",
+     "@sound",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@sound",
+     0.3
+    ]
+   ]
+  },
+  "12": {
+   "sfx": [
+    [
+     "splash",
+     0.1
+    ],
+    [
+     "foghorn",
+     "@current",
+     0.2
+    ]
+   ]
+  },
+  "13": {
+   "sfx": [
+    [
+     "scrape",
+     0.1
+    ],
+    [
+     "creak",
+     "@climbs",
+     0.1,
+     0.3
+    ],
+    [
+     "boom",
+     "@nobody",
+     0
+    ]
+   ]
+  },
+  "14": {
+   "sfx": [
+    [
+     "splash",
+     "@push",
+     0.1
+    ],
+    [
+     "splash",
+     "@Three",
+     0.5,
+     0.3
+    ],
+    [
+     "foghorn",
+     "@sees",
+     0.2
+    ]
+   ]
+  }
+ },
+ "4": {
+  "0": {
+   "sfx": [
+    [
+     "impact",
+     0.26,
+     0.5
+    ],
+    [
+     "foghorn",
+     "@Alcatraz",
+     0
+    ],
+    [
+     "paper",
+     "@later",
+     0.2
+    ],
+    [
+     "boom",
+     "@letter",
+     0
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "keys",
+     0.2
+    ],
+    [
+     "impact",
+     "@head",
+     0.5
+    ],
+    [
+     "boom",
+     "@guard",
+     0
+    ],
+    [
+     "heartbeat",
+     "@empty",
+     0.1
+    ]
+   ]
+  },
+  "2": {
+   "sfx": [
+    [
+     "siren",
+     0.1
+    ],
+    [
+     "siren",
+     "@Sirens",
+     0.2
+    ],
+    [
+     "engine",
+     "@Boats",
+     0,
+     0.3
+    ],
+    [
+     "chopper",
+     "@Helicopters",
+     -0.1
+    ],
+    [
+     "step",
+     "@Soldiers",
+     0.2,
+     0.4
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "splash",
+     0.1,
+     0.3
+    ],
+    [
+     "leaves",
+     "@packet",
+     0.1
+    ],
+    [
+     "leaves",
+     "@Names",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@behind",
+     0.1
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "splash",
+     0.1,
+     0.3
+    ],
+    [
+     "whoosh",
+     "@another",
+     0
+    ],
+    [
+     "boom",
+     "@nobody",
+     0
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@bodies",
+     0.1
+    ],
+    [
+     "foghorn",
+     "@ever",
+     0
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "leaves",
+     0.3
+    ],
+    [
+     "impact",
+     "@close",
+     0.0,
+     0.6
+    ],
+    [
+     "splash",
+     "@drowned",
+     0
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "paper",
+     "@thirteen",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@signed",
+     0.1
+    ],
+    [
+     "boom",
+     "@says",
+     0.0
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "leaves",
+     0.1
+    ],
+    [
+     "impact",
+     "@inconclusive",
+     0,
+     0.6
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "splash",
+     "@ocean",
+     0.1,
+     0.4
+    ],
+    [
+     "foghorn",
+     "@names",
+     0
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@So",
+     0.2
+    ],
+    [
+     "foghorn",
+     "@Did",
+     0.1
+    ]
+   ]
+  }
+ }
+}

@@ -30,7 +30,7 @@ _AL = {
   "john": (42, {"head/head-square": .35, "chin/chin-width-incr": .25, "nose/nose-width2-incr": .15}, .048, "#ffeee0", ("#3a2a1b", "#5e462e", "#5f7c92"), _IN),
   "clarence": (43, {"head/head-oval": .3, "nose/nose-scale-horiz-incr": .15, "mouth/mouth-scale-horiz-incr": .2, "chin/chin-width-incr": .1}, .036, "#ffece0", ("#33241a", "#543d2a", "#5a7488"), _IN),
   "west": (44, {"head/head-round": .35, "cheek/l-cheek-volume-incr": .2, "nose/nose-hump-incr": .25}, .030, "#fff0e6", ("#15100c", "#2c221a", "#4c4030"), _IN),
-  "guard": (45, {"head/head-square": .4, "head/head-age-incr": .2, "chin/chin-width-incr": .25, "nose/nose-scale-vert-incr": .2}, .018, "#ffece0", ("#43382c", "#6a5a48", "#5a6c7c"), dict(cloth=dict(print=None, color="#70757a"), trim="#666b70", trousers="#3b3f46", art="tie", cap=True)),
+  "guard": (45, {"head/head-square": .4, "head/head-age-incr": .2, "chin/chin-width-incr": .25, "nose/nose-scale-vert-incr": .2}, .018, "#ffece0", ("#43382c", "#6a5a48", "#5a6c7c"), dict(cloth=dict(print=None, color="#70757a"), trim="#666b70", trousers="#3b3f46", art="guard", cap=True)),
   "agent": (46, {"head/head-rectangular": .4, "head/head-age-incr": .3, "chin/chin-bones-incr": .2}, .026, "#fff0e4", ("#4a443e", "#7d746a", "#66747e"), dict(cloth=dict(print=None, color="#b4b2aa"), trim="#b4b2aa", trousers="#2c2e34", art="tie")),
 }
 for _n, (_s, _d, _l, _t, (_a, _b, _i), _k) in _AL.items():
