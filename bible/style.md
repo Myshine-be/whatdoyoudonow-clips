@@ -68,3 +68,12 @@ Keep faces in close-ups below y 290 (of 1920). The end card keeps saying "episod
 ## PACING (Mo, 25/12/2026 - permanent)
 Every story passes the STORY TEST in bible/true-stories.md. In every part: danger in second 1, something gets worse at least every 15 seconds,
 no calm stretch longer than two sentences, last sentence = the most dangerous moment or an unanswered question. Cut every sentence the story works without.
+
+## FIRST 4 SECONDS (Mo, 26/12/2026 - permanent, the most important rule)
+"In die eerste 4 seconden vang je je kijker." Every part (1, 2, 3 AND 4) opens with its own hook, as if the viewer never saw another part:
+1. One or two short sentences, at most 12 words, done within 4 seconds. No date, no name introduction, no build-up.
+2. The most shocking TRUE thing of that part comes first ("his head falls off", "he's gone", "nobody went to look", "you never knew this about ..."). Rewind after it.
+3. It leaves a question open; the answer comes late in the part. Never give the answer in the hook.
+4. Second 0-1 shows exactly that, moving. At least 3 shots in the first 4 seconds. A sound in the first frame.
+5. The text on screen says it in at most 6 words and adds to the voice, it does not repeat the title of the story.
+6. Write at least 5 hooks per part, keep the best one. Never clickbait: it has to be true and the video has to show it.

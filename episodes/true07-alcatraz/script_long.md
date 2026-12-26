@@ -3,12 +3,15 @@
 One danger that keeps growing: one sound, one look, one minute too late, and it's over.
 One open question, answered only at the end of part 4: did they make it?
 
-## PART 1 - hook on screen: THAT'S NOT YOUR FACE.
-A flashlight slides over your bed. The guard sees your face. And he walks on. But that's not your face.
+Hook rule: every part has its own first 4 seconds. Notes in brackets are not spoken.
 
-It's plaster and paint. The hair is real. It comes from the prison barbershop. And you? You're behind the wall.
+## PART 1 - hook on screen: HIS HEAD FELL OFF.
+[FIRST 4 SECONDS] A guard wakes up a prisoner. And his head falls off.
+(Picture: second 0 a hand through the bars, second 1 the head rolls, second 2-3 it lies on the floor, looking at us.)
 
-It's June eleventh, nineteen sixty-two. You're Frank Morris. You rob banks, and you break out of prisons. So they put you in the one place they say nobody gets out of. Alcatraz.
+It's fake. Plaster, paint and real hair. The man is gone. He just escaped from Alcatraz.
+
+And that man is you. Frank Morris. It's nineteen sixty-two. You rob banks, and you break out of prisons. So they put you in the one place they say nobody gets out of. Alcatraz.
 
 A rock, in ice-cold water. And the men in the towers have guns.
 
@@ -24,8 +27,11 @@ You hide the hole behind painted cardboard. A guard walks past it. Every single 
 
 And then, one night, the wall gives way. You crawl through, into the dark. And right behind you, you hear keys.
 
-## PART 2 - hook on screen: 50 STOLEN RAINCOATS.
-Don't move. You're standing behind your own cell. And on the other side of that wall, a guard is walking.
+## PART 2 - hook on screen: THE 4TH MAN\NNEVER GOT OUT.
+[FIRST 4 SECONDS] You never knew this about Alcatraz. There was a fourth man.
+(Picture: second 0 fingers claw through a hole in the wall, second 1 half a face behind it, second 2-3 he pushes and he's stuck.)
+
+But first, don't move. You're standing behind your own cell. And on the other side of that wall, a guard is walking.
 
 It's a narrow, dark shaft, full of pipes. No guards in here. You climb. Three floors up, on top of the cell block, you find an empty space. Right above their heads.
 
@@ -47,8 +53,11 @@ He used cement to keep his vent in place. And it got hard. The hole is too small
 
 He's digging as fast as he can. And you hear footsteps.
 
-## PART 3 - hook on screen: YOU LEAVE HIM BEHIND.
-You can wait for Allen. Or you can go. You can't do both.
+## PART 3 - hook on screen: THE GUARDS\NHEARD IT.
+[FIRST 4 SECONDS] The guards heard them escape. And nobody went to look.
+(Picture: second 0 the vent cap smashes on the roof, second 1 a guard's head snaps up, second 2-3 three men flat on the roof, frozen.)
+
+But first, you have to choose. You can wait for Allen. Or you can go.
 
 You go.
 
@@ -74,8 +83,11 @@ Back inside, Allen finally gets through his hole. He climbs all the way up to th
 
 You push off. Three men, in the dark. And nobody ever sees you again.
 
-## PART 4 - hook on screen: THE HEAD ROLLS.
-Seven in the morning. A guard reaches through the bars, to wake one of you up. And a head rolls onto the floor.
+## PART 4 - hook on screen: THEN A LETTER CAME.
+[FIRST 4 SECONDS] They escaped Alcatraz. Fifty-one years later, the police get a letter.
+(Picture: second 0 an envelope lands on a desk, second 1 hands tear it open, second 2-3 the name at the bottom: John Anglin.)
+
+But first, that morning. Seven o'clock. The head hits the floor. And the guard sees three empty beds.
 
 The whole island goes crazy. Sirens. Boats. Helicopters. Soldiers search the island across the water, step by step.
 
@@ -87,7 +99,7 @@ But no raft, and no stolen car, that anyone can prove. And no bodies. Not one. N
 
 For seventeen years, the FBI looks for you. Then they close the case. They say you drowned.
 
-But another team never stops looking. And in twenty thirteen, the police get a letter. It's signed: John Anglin. And it says: "Yes, we all made it that night, but barely."
+But another team never stops looking. And then, in twenty thirteen, there's that letter. It's signed: John Anglin. And it says: "Yes, we all made it that night, but barely."
 
 The FBI tests it. The handwriting. The fingerprints. The DNA. The result: inconclusive. The agents on the case don't believe it.
 

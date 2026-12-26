@@ -267,7 +267,7 @@ SFX = {
 }
 json.dump({str(p): {str(b): {"sfx": x} for b, x in q.items()} for p, q in SFX.items()}, open(os.path.join(H, "sfx.json"), "w"), indent=1)
 parts, allb = [], []
-for B, hook, end in [(B1, "200,000 MILES\\NFROM HOME.", None), (B2, "BUILT FOR TWO.", None), (B3, "THE AIR IS POISON.", None), (B4, "IS THE SHIELD\\NBROKEN?", "WOULD YOU GO\\NUP AGAIN?")]:
+for B, hook, end in [(B1, "SOMETHING JUST\\NBLEW UP.", None), (B2, "15 MINUTES\\NOF POWER LEFT.", None), (B3, "THEIR OWN BREATH\\NIS KILLING THEM.", None), (B4, "ONE CRACK.\\NTHEY BURN.", "WOULD YOU GO\\NUP AGAIN?")]:
     bs = []
     for b in B:
         for w in b[2::2]: assert w in b[0].replace("*", " ").replace(".", " ").replace(",", " ").replace('"', " ").replace(":", " ").replace("?", " ").split(), (w, b[0])
