@@ -1,0 +1,6267 @@
+{
+ "episode": 8,
+ "title": "The Knock at Sixty Feet",
+ "series": {
+  "name": "100 DAYS UNDER THE OCEAN",
+  "label": "60 FEET DOWN",
+  "file": "Story_008_The_Knock_at_Sixty_Feet",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "100 DAYS"
+ },
+ "youtube": {
+  "title": "Something Knocks on My Underwater Station Every Night at 2 AM | 100 Days Under the Ocean",
+  "description": "You are alone in an underwater station, sixty feet down in the Pacific, for one hundred days. On day nineteen, at two in the morning, something knocks on the outside of the hull. Three times. Every night. A fictional animated survival story with real ocean science: the bends, ghost nets and the giant Pacific octopus.\n\nWould you have gone out into the black water to cut her free? 👇\n\n100 Days Under the Ocean is part of our 100 Days series: one person, one remote base, one day counter. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "100 days under the ocean",
+   "underwater station",
+   "giant pacific octopus",
+   "octopus story",
+   "animated story",
+   "survival story",
+   "ghost net",
+   "deep sea",
+   "storytime",
+   "what would you do"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 6,
+   "t": 0.6,
+   "text": "WHO'S KNOCKING?",
+   "scene": {
+    "elements": [
+     {
+      "night": 1,
+      "floor": false,
+      "seed": 5,
+      "kelp": 7,
+      "snow": 40,
+      "rays": false,
+      "type": "ocean_bg"
+     },
+     {
+      "x": 1340,
+      "y": 470,
+      "scale": 0.78,
+      "type": "octo_eye"
+     },
+     {
+      "cx": 1340,
+      "cy": 470,
+      "r": 440,
+      "wall": "#3a3e46",
+      "type": "porthole"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.15
+   }
+  }
+ },
+ "summary": "Fiction. Alone for 100 days in Deep Lantern, a station 60 ft down in the Pacific (storm, sub has 3 seats, you stay; can't swim up: the bends). Day 1 leak patched. Day 19, 2 AM: three knocks on the hull every night. Night 26: a giant Pacific octopus (Ink) taps the glass; she opens a crab jar and steals a wrench, a glove, your flashlight. Day 47 power cable pulled, cold; day 52 radio dies; Ink pounds — she is caught in a ghost net that is also wrapped around the cable. Night dive, you cut her free; the net catches your air hose, knife lost; Ink lights the sand with your stolen flashlight; you cut free and clear the cable. Day 99 she doesn't come; day 100 rescue; the new crew is knocked three times and led to her den full of eggs, with your lost things lined up in front.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Sixty feet under the Pacific Ocean, something is knocking on your *window*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 700,
+        "y": 360,
+        "text": "KNOCK",
+        "size": 170,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.06,
+          "ease": "inout"
+         },
+         {
+          "prop": "scale",
+          "from": 1.4,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.2,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       },
+       {
+        "x": 1260,
+        "y": 600,
+        "scale": 0.9,
+        "reach": 0.35,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 660,
+          "to": 580,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "octopus"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 470,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "Three knocks. Every night. And you are the only human being down *here*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": 930,
+        "seed": 5,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 0.9,
+        "night": true,
+        "floods": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1500,
+        "y": 880,
+        "scale": 0.35,
+        "eye": "open",
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        650
+       ]
+      },
+      "overlay": "3 KNOCKS.",
+      "overlayAt": 0.25
+     }
+    },
+    {
+     "text": "Day one. The storm hits the surface at *noon*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "x": 400,
+        "y": 160,
+        "w": 420,
+        "color": "#5a6068",
+        "type": "cloud"
+       },
+       {
+        "x": 1400,
+        "y": 120,
+        "w": 360,
+        "color": "#5a6068",
+        "type": "cloud"
+       },
+       {
+        "top": 620,
+        "color": "#2f5a76",
+        "type": "sea"
+       },
+       {
+        "x": 1560,
+        "y": 640,
+        "storm": true,
+        "type": "buoy"
+       },
+       {
+        "x": 760,
+        "y": 640,
+        "scale": 0.8,
+        "storm": true,
+        "type": "support_ship"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 3
+      },
+      "label": "DAY 1"
+     }
+    },
+    {
+     "text": "Your support ship has to run for the harbor. And the little sub can only carry three *people*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.2,
+        "floor": 930,
+        "seed": 8,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "scale": 1.1,
+        "crew": 3,
+        "lights": true,
+        "type": "minisub"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "3 SEATS.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Your three crewmates squeeze inside. You *stay*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.25,
+        "floor": 930,
+        "seed": 9,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1500,
+        "y": 360,
+        "scale": 0.6,
+        "crew": 3,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 560,
+          "to": 120,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "x",
+          "from": 1350,
+          "to": 1650,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "minisub"
+       },
+       {
+        "x": 760,
+        "y": 980,
+        "scale": 0.75,
+        "night": false,
+        "type": "sea_station"
+       },
+       {
+        "x": 1260,
+        "y": 820,
+        "scale": 0.6,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "item": "torchlight",
+        "type": "person",
+        "rot": -40
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Somebody has to keep Deep Lantern alive. That's your station. A steel tube on four legs, on the bottom of the *sea*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0,
+        "floor": 930,
+        "seed": 2,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "count": 10,
+        "x0": 0,
+        "x1": 1920,
+        "y0": 150,
+        "y1": 350,
+        "seed": 2,
+        "type": "fish_school"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "scale": 1.0,
+        "night": false,
+        "type": "sea_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "label": "DEEP LANTERN"
+     }
+    },
+    {
+     "text": "The ship will come back for you in one hundred *days*.",
+     "scene": {
+      "elements": [
+       {
+        "tally": 1,
+        "bunk": true,
+        "window": true,
+        "view": "fish",
+        "type": "station_in"
+       },
+       {
+        "x": 1060,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "phone",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "100 DAYS.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "Four people used to live in a space the size of a school bus. Now it's just you, and the hum of the *machines*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.15,
+        "floor": 930,
+        "seed": 40,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "count": 8,
+        "x0": 0,
+        "x1": 1920,
+        "y0": 120,
+        "y1": 320,
+        "seed": 12,
+        "dir": -1,
+        "type": "fish_school"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "scale": 1.1,
+        "night": false,
+        "type": "sea_station"
+       },
+       {
+        "x": 1560,
+        "y": 760,
+        "scale": 0.55,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "type": "person",
+        "rot": -60
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "And here's the thing about living this deep. You can't just swim *up*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.1,
+        "floor": 930,
+        "seed": 11,
+        "kelp": 4,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": -300,
+        "angle": 90,
+        "spread": 10,
+        "len": 1400,
+        "opacity": 0.12,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "scale": 1.2,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "type": "person",
+        "rot": -10
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        300
+       ]
+      }
+     }
+    },
+    {
+     "text": "At sixty feet, the water presses on you almost three times harder than the air at the *surface*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 10,
+        "label": "PRESSURE",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 10,
+          "to": 92,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "ALMOST 3X",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Your body is full of that pressure now. Go up too fast, and the gas in your blood can fizz into *bubbles*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#6a1a1c",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 380,
+        "w": 2520,
+        "h": 330,
+        "color": "#a5262a",
+        "type": "rect"
+       },
+       {
+        "x0": 0,
+        "y0": 420,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.0,
+          "t1": 0.2,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 0,
+          "to": 160,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 211,
+        "y0": 473,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.03333333333333333,
+          "t1": 0.23333333333333334,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 211,
+          "to": 371,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 422,
+        "y0": 526,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.06666666666666667,
+          "t1": 0.26666666666666666,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 422,
+          "to": 582,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 633,
+        "y0": 579,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.1,
+          "t1": 0.30000000000000004,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 633,
+          "to": 793,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 844,
+        "y0": 632,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.13333333333333333,
+          "t1": 0.33333333333333337,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 844,
+          "to": 1004,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1055,
+        "y0": 445,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.16666666666666666,
+          "t1": 0.3666666666666667,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1055,
+          "to": 1215,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1266,
+        "y0": 498,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.2,
+          "t1": 0.4,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1266,
+          "to": 1426,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1477,
+        "y0": 551,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.23333333333333334,
+          "t1": 0.43333333333333335,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1477,
+          "to": 1637,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1688,
+        "y0": 604,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.26666666666666666,
+          "t1": 0.4666666666666667,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1688,
+          "to": 1848,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1899,
+        "y0": 657,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.3,
+          "t1": 0.5,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1899,
+          "to": 2059,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 210,
+        "y0": 470,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.3333333333333333,
+          "t1": 0.5333333333333333,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 210,
+          "to": 370,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 421,
+        "y0": 523,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.36666666666666664,
+          "t1": 0.5666666666666667,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 421,
+          "to": 581,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 632,
+        "y0": 576,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.4,
+          "t1": 0.6000000000000001,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 632,
+          "to": 792,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 843,
+        "y0": 629,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.43333333333333335,
+          "t1": 0.6333333333333333,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 843,
+          "to": 1003,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1054,
+        "y0": 442,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.4666666666666667,
+          "t1": 0.6666666666666667,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1054,
+          "to": 1214,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1265,
+        "y0": 495,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.5,
+          "t1": 0.7,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1265,
+          "to": 1425,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1476,
+        "y0": 548,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.5333333333333333,
+          "t1": 0.7333333333333334,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1476,
+          "to": 1636,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1687,
+        "y0": 601,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.5666666666666667,
+          "t1": 0.7666666666666666,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1687,
+          "to": 1847,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1898,
+        "y0": 654,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.6,
+          "t1": 0.8,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1898,
+          "to": 2058,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 209,
+        "y0": 467,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.6333333333333333,
+          "t1": 0.8333333333333333,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 209,
+          "to": 369,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 520,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.6666666666666666,
+          "t1": 0.8666666666666667,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 420,
+          "to": 580,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 631,
+        "y0": 573,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.7,
+          "t1": 0.8999999999999999,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 631,
+          "to": 791,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 842,
+        "y0": 626,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.7333333333333333,
+          "t1": 0.9333333333333333,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 842,
+          "to": 1002,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 1053,
+        "y0": 439,
+        "w": 34,
+        "h": 34,
+        "rx": 17,
+        "color": "#ffd2c8",
+        "opacity": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.9,
+          "t0": 0.7666666666666667,
+          "t1": 0.9666666666666668,
+          "ease": "inout"
+         },
+         {
+          "prop": "x0",
+          "from": 1053,
+          "to": 1213,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "LIKE A SHAKEN SODA.",
+      "overlayAt": 0.65
+     }
+    },
+    {
+     "text": "Divers call it the *bends*. And it can kill you.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "overlay": "THE BENDS.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "So the only way home is slow. A sealed ride up, and days of careful *waiting*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.15,
+        "floor": 930,
+        "seed": 14,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 760,
+        "y": 600,
+        "scale": 0.9,
+        "crew": 1,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 640,
+          "to": 420,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "minisub"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "That first night, the pipes tick, the lights hum, and outside, the ocean is *black*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "bunk": true,
+        "view": "empty",
+        "type": "station_in"
+       },
+       {
+        "x": 110,
+        "y": 652,
+        "scale": 1.15,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "type": "person",
+        "flip": true
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        700,
+        600
+       ]
+      },
+      "label": "NIGHT 1"
+     }
+    },
+    {
+     "text": "Then, at two in the morning, a sound wakes you *up*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#101a2e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 530,
+        "hour": 2,
+        "minute": 0,
+        "scale": 2.3,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      },
+      "label": "2:00 AM"
+     }
+    },
+    {
+     "text": "Drip. Drip. *Dripping*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x0": 950,
+        "y0": 200,
+        "w": 22,
+        "h": 34,
+        "rx": 11,
+        "color": "#8fd0f0",
+        "anim": [
+         {
+          "prop": "y0",
+          "from": 200,
+          "to": 900,
+          "t0": 0.0,
+          "t1": 0.3,
+          "ease": "in"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 950,
+        "y0": 200,
+        "w": 22,
+        "h": 34,
+        "rx": 11,
+        "color": "#8fd0f0",
+        "anim": [
+         {
+          "prop": "y0",
+          "from": 200,
+          "to": 900,
+          "t0": 0.3333333333333333,
+          "t1": 0.6333333333333333,
+          "ease": "in"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 950,
+        "y0": 200,
+        "w": 22,
+        "h": 34,
+        "rx": 11,
+        "color": "#8fd0f0",
+        "anim": [
+         {
+          "prop": "y0",
+          "from": 200,
+          "to": 900,
+          "t0": 0.6666666666666666,
+          "t1": 0.9666666666666666,
+          "ease": "in"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x0": 700,
+        "y0": 900,
+        "w": 520,
+        "h": 24,
+        "rx": 12,
+        "color": "#8fd0f0",
+        "opacity": 0.6,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "A thin line of water is running down the wall above your *bunk*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "bunk": true,
+        "bunkX": 240,
+        "leak": true,
+        "leakX": 320,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        400,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "A leak. Sixty feet of ocean, pushing on a crack as thin as a *hair*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.6,
+        "floor": 930,
+        "seed": 4,
+        "kelp": 0,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1600,
+        "scale": 2.0,
+        "night": true,
+        "leak": true,
+        "cable": false,
+        "type": "sea_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        560,
+        500
+       ]
+      },
+      "overlay": "A CRACK.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "You grab the patch kit with shaking hands. You scrape. You glue. You press with all your *weight*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "leak": true,
+        "leakX": 780,
+        "window": false,
+        "bunk": false,
+        "type": "station_in"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "scale": 1.35,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "patch",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        820,
+        500
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "One hour later, the dripping *stops*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "window": false,
+        "radio": true,
+        "type": "station_in"
+       },
+       {
+        "x": 1300,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "item": "mug",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "3:10 AM"
+     }
+    },
+    {
+     "text": "You don't sleep again. You just *listen*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "dark": true,
+        "bunk": true,
+        "view": "empty",
+        "type": "station_in"
+       },
+       {
+        "x": 110,
+        "y": 652,
+        "scale": 1.15,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "type": "person",
+        "flip": true
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        300,
+        600
+       ]
+      },
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "Every sound down here is loud. The pipes. The pumps. Your own *heartbeat*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2233",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.3,
+        "value": 88,
+        "label": "HEART",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 70,
+          "to": 96,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 1
+      }
+     }
+    },
+    {
+     "text": "The days fall into a rhythm. Check the air. Check the walls. Talk to the ship on the *radio*.",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 560,
+        "tally": 9,
+        "tallyX": 1000,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 1000,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "tablet",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 9"
+     }
+    },
+    {
+     "text": "Outside the big window, fish drift past like silver *coins*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.1,
+        "floor": false,
+        "seed": 6,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "count": 26,
+        "x0": 300,
+        "x1": 1600,
+        "y0": 250,
+        "y1": 800,
+        "seed": 6,
+        "type": "fish_school"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "By day eighteen, it almost feels like *home*.",
+     "scene": {
+      "elements": [
+       {
+        "tally": 18,
+        "tallyX": 600,
+        "bunk": true,
+        "bunkX": 1700,
+        "view": "fish",
+        "windowX": 1250,
+        "type": "station_in"
+       },
+       {
+        "x": 500,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "item": "mug",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 18"
+     }
+    },
+    {
+     "text": "You talk to the fish. You give them names. You sing, very badly, and nobody *complains*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.05,
+        "floor": false,
+        "seed": 41,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "count": 18,
+        "x0": 300,
+        "x1": 1600,
+        "y0": 300,
+        "y1": 760,
+        "seed": 9,
+        "dir": -1,
+        "type": "fish_school"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "And on day nineteen, at two in the morning, it *starts*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": 930,
+        "seed": 12,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 0.85,
+        "night": true,
+        "lit": false,
+        "type": "sea_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "DAY 19 · 2:00 AM",
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "Knock.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "dark": true,
+        "bunk": true,
+        "view": "empty",
+        "type": "station_in"
+       },
+       {
+        "x": 110,
+        "y": 652,
+        "scale": 1.15,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "type": "person",
+        "flip": true
+       },
+       {
+        "x": 1100,
+        "y": 300,
+        "text": "KNOCK",
+        "size": 150,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.1,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "Knock.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "dark": true,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 360,
+        "text": "KNOCK",
+        "size": 170,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.1,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "Knock. From the outside of the hull. Sixty feet down. Where nobody can *be*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": 930,
+        "seed": 13,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1150,
+        "scale": 1.3,
+        "night": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 960,
+        "y": 200,
+        "text": "KNOCK",
+        "size": 200,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.08,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 4
+      },
+      "overlay": "WHO IS OUT THERE?",
+      "overlayAt": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "You press your face against the cold glass, and you switch on the outside *lights*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "view": "empty",
+        "windowX": 1100,
+        "type": "station_in"
+       },
+       {
+        "x": 1380,
+        "y": 1500,
+        "scale": 2.6,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "item": "torchlight",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1150,
+        450
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nothing. Just water, and tiny white flakes drifting down like *snow*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.7,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 140,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "angle": -90,
+        "spread": 22,
+        "len": 1500,
+        "opacity": 0.18,
+        "type": "light_cone"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "NOTHING.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "You check the cameras. Empty. You ask the ship. They say it's just the metal *cooling*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "CAMERAS 1-4",
+        "lines": [
+         "CAM 1  ...  NO MOTION",
+         "CAM 2  ...  NO MOTION",
+         "CAM 3  ...  NO MOTION",
+         "CAM 4  ...  NO MOTION",
+         "",
+         {
+          "t": "SHIP: METAL COOLING",
+          "red": true
+         }
+        ],
+        "size": 56,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "But metal doesn't knock three times. Every night. At exactly two *o'clock*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "tally": 23,
+        "tallyX": 300,
+        "window": false,
+        "radio": true,
+        "radioX": 1400,
+        "type": "station_in"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "angry": true,
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "DAY 23"
+     }
+    },
+    {
+     "text": "On night twenty-six, you wait at the window with a *flashlight*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "dark": true,
+        "view": "empty",
+        "windowX": 1300,
+        "type": "station_in"
+       },
+       {
+        "x": 980,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "torchlight",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1150,
+        520
+       ]
+      },
+      "label": "NIGHT 26"
+     }
+    },
+    {
+     "text": "Knock. Knock. *Knock*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "dark": true,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 420,
+        "y": 320,
+        "text": "KNOCK",
+        "size": 160,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.1,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "text": "KNOCK",
+        "size": 180,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.3,
+          "t1": 0.38,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       },
+       {
+        "x": 1500,
+        "y": 800,
+        "text": "KNOCK",
+        "size": 200,
+        "color": "#ff5a4a",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.6,
+          "t1": 0.68,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "You switch it on. And an *eye* stares back at you.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.9,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 30,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.9,
+        "type": "octo_eye"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 470,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.0
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "It's as big as your hand. Gold. With a black bar across the *middle*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.9,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 30,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.9,
+        "type": "octo_eye",
+        "animProps": [
+         "blink"
+        ],
+        "anim": [
+         {
+          "prop": "blink",
+          "from": 0,
+          "to": 1,
+          "t0": 0.7,
+          "t1": 0.85,
+          "ease": "inout"
+         }
+        ]
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 470,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then the rock behind it *moves*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1200,
+        "angle": -90,
+        "spread": 20,
+        "len": 1500,
+        "opacity": 0.18,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "scale": 1.0,
+        "color": "#6a6a62",
+        "anim": [
+         {
+          "prop": "scale",
+          "from": 0.95,
+          "to": 1.05,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "octopus"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "It isn't a rock. It's an *octopus*. A giant one. Each arm is as long as you are tall.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.55,
+        "floor": 930,
+        "seed": 16,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1150,
+        "y": 520,
+        "scale": 1.0,
+        "type": "octopus"
+       },
+       {
+        "x": 500,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "A GIANT OCTOPUS.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "And she's tapping on your glass with the tip of one *arm*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "view": "arm",
+        "windowX": 960,
+        "window": true,
+        "type": "station_in"
+       },
+       {
+        "x": 1400,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "You name her *Ink*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.6,
+        "floor": 930,
+        "seed": 17,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 600,
+        "y": 1000,
+        "scale": 0.7,
+        "night": true,
+        "floods": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1400,
+        "y": 640,
+        "scale": 0.7,
+        "eye": "open",
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1300,
+        600
+       ]
+      },
+      "overlay": "INK.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "Because when she gets scared, she blows a cloud of black ink into the water, and she *vanishes*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.4,
+        "floor": 930,
+        "seed": 42,
+        "kelp": 3,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 460,
+        "scale": 0.8,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 1,
+          "to": 0,
+          "t0": 0.4,
+          "t1": 0.7,
+          "ease": "inout"
+         }
+        ],
+        "type": "octopus"
+       },
+       {
+        "x": 760,
+        "y": 420,
+        "w": 320,
+        "color": "#0c0d10",
+        "opacity": 0.9,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.95,
+          "t0": 0.3,
+          "t1": 0.55,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       },
+       {
+        "x": 900,
+        "y": 510,
+        "w": 320,
+        "color": "#0c0d10",
+        "opacity": 0.9,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.95,
+          "t0": 0.35,
+          "t1": 0.6000000000000001,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       },
+       {
+        "x": 1040,
+        "y": 420,
+        "w": 320,
+        "color": "#0c0d10",
+        "opacity": 0.9,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.95,
+          "t0": 0.4,
+          "t1": 0.65,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       },
+       {
+        "x": 1180,
+        "y": 510,
+        "w": 320,
+        "color": "#0c0d10",
+        "opacity": 0.9,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.95,
+          "t0": 0.45,
+          "t1": 0.7000000000000001,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every night, she comes back. Every night, the same three *knocks*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "tally": 31,
+        "tallyX": 200,
+        "view": "eye",
+        "windowX": 1300,
+        "type": "station_in"
+       },
+       {
+        "x": 860,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 31"
+     }
+    },
+    {
+     "text": "You read everything the station computer has about octopuses. Three hearts. Blue blood. Smart enough to open a *jar*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "GIANT PACIFIC OCTOPUS",
+        "lines": [
+         "3 HEARTS",
+         "BLUE BLOOD",
+         "CHANGES COLOR",
+         {
+          "t": "CAN OPEN JARS",
+          "red": true
+         }
+        ],
+        "size": 72,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you leave a jar outside the hatch with a crab inside. In the morning, the lid is off, and the crab is *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.2,
+        "floor": 930,
+        "seed": 18,
+        "kelp": 3,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x0": 860,
+        "y0": 700,
+        "w": 200,
+        "h": 240,
+        "rx": 30,
+        "color": "#bfe6f0",
+        "opacity": 0.6,
+        "type": "rect"
+       },
+       {
+        "x0": 850,
+        "y0": 660,
+        "w": 220,
+        "h": 50,
+        "rx": 10,
+        "color": "#e8b23a",
+        "anim": [
+         {
+          "prop": "x0",
+          "from": 850,
+          "to": 1250,
+          "t0": 0.2,
+          "t1": 0.6,
+          "ease": "inout"
+         },
+         {
+          "prop": "y0",
+          "from": 660,
+          "to": 900,
+          "t0": 0.2,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       },
+       {
+        "x": 1300,
+        "y": 560,
+        "scale": 0.55,
+        "reach": 0.5,
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "label": "DAY 33"
+     }
+    },
+    {
+     "text": "Then, one by one, things start to go *missing*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "radio": true,
+        "radioX": 1500,
+        "type": "station_in"
+       },
+       {
+        "x0": 300,
+        "y0": 560,
+        "w": 560,
+        "h": 300,
+        "color": "#a5423a",
+        "type": "rect"
+       },
+       {
+        "x0": 320,
+        "y0": 580,
+        "w": 520,
+        "h": 260,
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x": 1060,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "point",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "DAY 38"
+     }
+    },
+    {
+     "text": "A wrench from the outside tool box. A glove. Your best *flashlight*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a1a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "MISSING",
+        "lines": [
+         "WRENCH",
+         "GLOVE",
+         {
+          "t": "FLASHLIGHT",
+          "red": true
+         }
+        ],
+        "size": 86,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ink is a *thief*. And honestly, you love her for it.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.5,
+        "floor": 930,
+        "seed": 19,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 480,
+        "scale": 0.9,
+        "light": 160,
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "THIEF.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Every morning, you check the tool box. Every morning, something else is gone. And every night, three *knocks*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.15,
+        "floor": 930,
+        "seed": 43,
+        "kelp": 4,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x0": 700,
+        "y0": 760,
+        "w": 520,
+        "h": 200,
+        "rx": 14,
+        "color": "#a5423a",
+        "type": "rect"
+       },
+       {
+        "x0": 660,
+        "y0": 560,
+        "w": 40,
+        "h": 220,
+        "rx": 10,
+        "color": "#7a2a26",
+        "type": "rect"
+       },
+       {
+        "x": 1400,
+        "y": 700,
+        "scale": 0.9,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "facing": "left",
+        "shock": true,
+        "type": "person",
+        "rot": -30
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 44"
+     }
+    },
+    {
+     "text": "Then, on day forty-seven, the lights *flicker*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "tally": 47,
+        "tallyX": 300,
+        "window": false,
+        "bunk": true,
+        "bunkX": 1700,
+        "type": "station_in"
+       },
+       {
+        "x": 960,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      },
+      "label": "DAY 47"
+     }
+    },
+    {
+     "text": "Your power comes down a thick cable from a buoy on the surface. And something is *pulling* on it.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.4,
+        "floor": 930,
+        "seed": 20,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1495,
+        "y": -40,
+        "scale": 0.6,
+        "type": "buoy"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 0.65,
+        "night": false,
+        "type": "sea_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "pan": [
+        [
+         0,
+         -120
+        ],
+        [
+         0,
+         60
+        ]
+       ],
+       "focus": [
+        1300,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "The heaters slow down. The walls turn *cold*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2a3a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 70,
+        "label": "HEAT",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 70,
+          "to": 18,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You can see your own breath, *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "night": true,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#a5423a",
+        "belt": "#7a2a26",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "type": "person"
+       },
+       {
+        "x": 1080,
+        "y": 520,
+        "w": 120,
+        "color": "#ffffff",
+        "opacity": 0.35,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.4,
+          "t0": 0.0,
+          "t1": 0.2,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       },
+       {
+        "x": 1080,
+        "y": 480,
+        "w": 150,
+        "color": "#ffffff",
+        "opacity": 0.35,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.4,
+          "t0": 0.2,
+          "t1": 0.4,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       },
+       {
+        "x": 1080,
+        "y": 440,
+        "w": 180,
+        "color": "#ffffff",
+        "opacity": 0.35,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.4,
+          "t0": 0.4,
+          "t1": 0.6000000000000001,
+          "ease": "inout"
+         }
+        ],
+        "type": "cloud"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "On day fifty-two, the radio *dies*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "night": true,
+        "radio": "dead",
+        "radioX": 960,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 1450,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#a5423a",
+        "belt": "#7a2a26",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "label": "DAY 52"
+     }
+    },
+    {
+     "text": "You try the backup radio. Static. You try again. *Static*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "scale": 2.0,
+        "wave": false,
+        "night": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 960,
+        "y": 200,
+        "text": "SSSHHHHH",
+        "size": 110,
+        "color": "#9aa1a9",
+        "loop": {
+         "shake": 3
+        },
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "No voice from the ship. No weather. Nobody who knows if you're still *alive*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 600,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "top": 620,
+        "color": "#3f7fa0",
+        "type": "sea"
+       },
+       {
+        "x": 1560,
+        "y": 640,
+        "storm": false,
+        "type": "buoy"
+       },
+       {
+        "x": 700,
+        "y": 640,
+        "scale": 0.55,
+        "type": "support_ship"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "NO SIGNAL.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "And that night, Ink doesn't knock three times. She *pounds*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "night": true,
+        "dark": true,
+        "view": "arm",
+        "windowX": 1200,
+        "type": "station_in"
+       },
+       {
+        "x": 560,
+        "y": 990,
+        "scale": 1.3,
+        "tunic": "#a5423a",
+        "belt": "#7a2a26",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 150,
+        "text": "KNOCK",
+        "size": 120,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.1,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 8
+      }
+     }
+    },
+    {
+     "text": "Over and over. Like she's *panicking*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.9,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 30,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.9,
+        "type": "octo_eye",
+        "animProps": [
+         "blink"
+        ],
+        "anim": [
+         {
+          "prop": "blink",
+          "from": 0,
+          "to": 0.6,
+          "t0": 0.1,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ]
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 470,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "shake": 6
+      },
+      "overlay": "PANIC.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Then she stops. And through the glass, you see something wrapped all around *her*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "night": true,
+        "dark": true,
+        "view": "net",
+        "windowX": 1100,
+        "type": "station_in"
+       },
+       {
+        "x": 1600,
+        "y": 1500,
+        "scale": 2.6,
+        "tunic": "#a5423a",
+        "belt": "#7a2a26",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.3
+       ],
+       "focus": [
+        1100,
+        420
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "A net. A huge, torn fishing net, as green as *seaweed*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "angle": -90,
+        "spread": 22,
+        "len": 1500,
+        "opacity": 0.2,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 0.9,
+        "netted": true,
+        "type": "octopus"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "shake": 2
+      },
+      "overlay": "A NET.",
+      "overlayAt": 0.25
+     }
+    },
+    {
+     "text": "Divers call it a ghost net. Lost by a fishing boat, and still *catching* things.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.3,
+        "floor": 930,
+        "seed": 21,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "w": 1300,
+        "h": 700,
+        "seed": 4,
+        "type": "ghost_net"
+       },
+       {
+        "count": 6,
+        "x0": 500,
+        "x1": 1400,
+        "y0": 400,
+        "y1": 650,
+        "seed": 8,
+        "dir": 0.0001,
+        "type": "fish_school"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "GHOST NET.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Fish. A crab. And now, *Ink*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.6,
+        "floor": 930,
+        "seed": 22,
+        "kelp": 2,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 500,
+        "scale": 1.0,
+        "netted": true,
+        "flash": true,
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "And the net has wrapped itself around your power *cable* too.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.6,
+        "floor": 930,
+        "seed": 23,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 0.8,
+        "night": true,
+        "net": true,
+        "type": "sea_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1000,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every wave up on the surface jerks the cable. And every jerk pulls Ink a little *tighter*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "x": 400,
+        "y": 160,
+        "w": 420,
+        "color": "#5a6068",
+        "type": "cloud"
+       },
+       {
+        "x": 1400,
+        "y": 120,
+        "w": 360,
+        "color": "#5a6068",
+        "type": "cloud"
+       },
+       {
+        "top": 620,
+        "color": "#2f5a76",
+        "type": "sea"
+       },
+       {
+        "x": 1560,
+        "y": 640,
+        "storm": true,
+        "type": "buoy"
+       },
+       {
+        "x0": -300,
+        "y0": 640,
+        "w": 2520,
+        "h": 60,
+        "color": "#2f5a76",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1560,
+        600
+       ],
+       "shake": 3
+      },
+      "overlay": "TIGHTER.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "You know the rules. Never dive alone. Never dive at *night*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "DIVE RULES",
+        "lines": [
+         "1. NEVER DIVE ALONE",
+         "2. NEVER DIVE AT NIGHT",
+         "",
+         {
+          "t": "TIME NOW: 2:40 AM",
+          "red": true
+         }
+        ],
+        "size": 66,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You put on your *suit*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "night": true,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 960,
+        "y": 990,
+        "scale": 1.35,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "torchlight",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your hands shake so badly, it takes you three tries to lock the *helmet*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2d34",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1600,
+        "scale": 2.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "loop": {
+         "shake": 3
+        },
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 300,
+        "text": "CLICK?",
+        "size": 100,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.6,
+          "t1": 0.7,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Helmet. Air hose. A knife strapped to your *leg*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3e46",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1600,
+        "scale": 2.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "type": "person"
+       },
+       {
+        "x": 1240,
+        "y": 760,
+        "scale": 1.8,
+        "kr": 80,
+        "type": "knife"
+       },
+       {
+        "x": 1180,
+        "y": 980,
+        "x2": 500,
+        "y2": -900,
+        "sag": 200,
+        "type": "hose"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You drop through the round hatch in the floor, into the black *water*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 0,
+        "angle": 90,
+        "spread": 16,
+        "len": 1200,
+        "opacity": 0.22,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 120,
+        "scale": 1.2,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "y",
+          "from": -100,
+          "to": 500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person",
+        "rot": 180
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The water is so cold, it *burns*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 80,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1600,
+        "scale": 2.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ],
+       "shake": 3
+      },
+      "tint": [
+       "#1a4a7a",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "Your headlamp makes one small white circle. Outside of it, there is *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 90,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#000",
+        "opacity": 0.4,
+        "type": "rect"
+       },
+       {
+        "x": 400,
+        "y": 700,
+        "angle": -10,
+        "spread": 12,
+        "len": 1500,
+        "opacity": 0.3,
+        "type": "light_cone"
+       },
+       {
+        "x": 400,
+        "y": 760,
+        "scale": 0.9,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "type": "person",
+        "rot": -80
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "vignette": 0.7
+     }
+    },
+    {
+     "text": "You follow the cable down, one hand on the steel, into the cold *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x0": 1100,
+        "y0": -300,
+        "w": 26,
+        "h": 1700,
+        "color": "#1d1f24",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 420,
+        "angle": 90,
+        "spread": 14,
+        "len": 900,
+        "opacity": 0.25,
+        "type": "light_cone"
+       },
+       {
+        "x": 1060,
+        "y": 360,
+        "scale": 0.9,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 200,
+          "to": 520,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person",
+        "rot": 180
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then your light finds *her*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 0,
+        "y": 900,
+        "angle": -25,
+        "spread": 14,
+        "len": 1600,
+        "opacity": 0.3,
+        "type": "light_cone"
+       },
+       {
+        "x": 1300,
+        "y": 450,
+        "scale": 0.7,
+        "netted": true,
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1300,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ink is pressed against one leg of the station, wrapped in green *rope*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.8,
+        "floor": 930,
+        "seed": 24,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 400,
+        "y": 1050,
+        "scale": 1.3,
+        "night": true,
+        "floods": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1150,
+        "y": 650,
+        "scale": 0.75,
+        "netted": true,
+        "type": "octopus"
+       },
+       {
+        "x": 1650,
+        "y": 700,
+        "scale": 0.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "facing": "left",
+        "type": "person",
+        "rot": 80
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "When she sees you, her skin flashes white. Then *red*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 480,
+        "scale": 1.15,
+        "netted": true,
+        "flash": true,
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        460
+       ]
+      }
+     }
+    },
+    {
+     "text": "You don't know if that means help me, or stay *away*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 60,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 0.9,
+        "netted": true,
+        "eye": "open",
+        "type": "octopus"
+       },
+       {
+        "hud": "AIR OK",
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You start to cut. One rope. Two. *Ten*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "w": 1500,
+        "h": 900,
+        "seed": 6,
+        "type": "ghost_net"
+       },
+       {
+        "x": 900,
+        "y": 560,
+        "scale": 2.4,
+        "kr": -30,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "kr",
+          "from": -30,
+          "to": 20,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knife"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      },
+      "overlay": "10.",
+      "overlayAt": 0.75
+     }
+    },
+    {
+     "text": "Her arm curls around your wrist. Not pulling. Just *holding*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#0a1a2e",
+        "opacity": 0.5,
+        "type": "rect"
+       },
+       {
+        "x": 560,
+        "y": 1650,
+        "scale": 2.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 500,
+        "scale": 1.0,
+        "reach": 1,
+        "eye": "open",
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Through your mask, you can see her eye. Gold. Calm. Watching every move of the *knife*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.9,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 30,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 0.9,
+        "type": "octo_eye"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 470,
+        "type": "porthole"
+       },
+       {
+        "hud": "AIR OK",
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ]
+      }
+     }
+    },
+    {
+     "text": "One more rope, and she slides free like *smoke*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.75,
+        "floor": 930,
+        "seed": 25,
+        "kelp": 3,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 700,
+        "y": 700,
+        "w": 700,
+        "h": 500,
+        "seed": 8,
+        "opacity": 0.8,
+        "type": "ghost_net"
+       },
+       {
+        "x": 1100,
+        "y": 500,
+        "scale": 0.8,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1000,
+          "to": 1700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 520,
+          "to": 200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "opacity",
+          "from": 1,
+          "to": 0,
+          "t0": 0.5,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "She's gone. Into the dark. Without even looking *back*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 70,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 300,
+        "y": 800,
+        "angle": -20,
+        "spread": 14,
+        "len": 1600,
+        "opacity": 0.25,
+        "type": "light_cone"
+       },
+       {
+        "x": 300,
+        "y": 860,
+        "scale": 0.9,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "type": "person",
+        "rot": -75
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "overlay": "GONE.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "You laugh into your helmet. Then you turn to the *cable*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.8,
+        "floor": 930,
+        "seed": 26,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 500,
+        "y": 1050,
+        "scale": 1.0,
+        "night": true,
+        "floods": true,
+        "net": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1250,
+        "y": 520,
+        "scale": 0.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "type": "person",
+        "rot": -60
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "And sixty feet above you, a big wave hits the *surface*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "x": 400,
+        "y": 160,
+        "w": 420,
+        "color": "#5a6068",
+        "type": "cloud"
+       },
+       {
+        "x": 1400,
+        "y": 120,
+        "w": 360,
+        "color": "#5a6068",
+        "type": "cloud"
+       },
+       {
+        "top": 620,
+        "color": "#2f5a76",
+        "type": "sea"
+       },
+       {
+        "x": 1560,
+        "y": 640,
+        "storm": true,
+        "type": "buoy"
+       },
+       {
+        "x0": -300,
+        "y0": 560,
+        "w": 2520,
+        "h": 80,
+        "color": "#e6f0f4",
+        "opacity": 0.7,
+        "anim": [
+         {
+          "prop": "x0",
+          "from": -2400,
+          "to": 400,
+          "t0": 0,
+          "t1": 0.7,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "The cable jerks. The net jumps. And it wraps around your *air hose*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 400,
+        "y": -100,
+        "x2": 500,
+        "y2": 900,
+        "sag": -200,
+        "kink": true,
+        "type": "hose"
+       },
+       {
+        "x": 760,
+        "y": 420,
+        "w": 600,
+        "h": 500,
+        "seed": 10,
+        "type": "ghost_net"
+       },
+       {
+        "x": 950,
+        "y": 840,
+        "scale": 1.0,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "shock": true,
+        "type": "person",
+        "rot": -90
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 5
+      },
+      "overlay": "YOUR AIR.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "You pull. It holds. You pull *harder*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1650,
+        "scale": 2.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 650,
+        "x2": 900,
+        "y2": -700,
+        "kink": true,
+        "type": "hose"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "And the net only pulls *tighter*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "w": 1100,
+        "h": 760,
+        "seed": 16,
+        "anim": [
+         {
+          "prop": "scale",
+          "from": 1.2,
+          "to": 0.9,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "ghost_net"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "scale": 0.9,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "shock": true,
+        "type": "person",
+        "rot": -90
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "Your knife slips out of your glove and spins away into the *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 300,
+        "scale": 1.6,
+        "kr": 0,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 300,
+          "to": 950,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "kr",
+          "from": 0,
+          "to": 540,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "opacity",
+          "from": 1,
+          "to": 0.2,
+          "t0": 0.6,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knife"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The hose kinks. The air in your helmet starts to taste *wrong*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a0a0a",
+        "opacity": 0.3,
+        "type": "rect"
+       },
+       {
+        "hud": "AIR LOW",
+        "hudRed": true,
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Your head starts to spin. Your fingers go numb. Your own light starts to look very far *away*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 30,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "angle": -90,
+        "spread": 8,
+        "len": 500,
+        "opacity": 0.2,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "scale": 0.7,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "eyesClosed": true,
+        "type": "person",
+        "rot": -90
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ]
+      },
+      "tint": [
+       "#000",
+       0.35
+      ],
+      "vignette": 0.85
+     }
+    },
+    {
+     "text": "You can't swim up. Up means the bends. And down means the *net*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 200,
+        "text": "UP = BENDS",
+        "size": 110,
+        "color": "#ff5a4a",
+        "type": "bigtext"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "text": "DOWN = NET",
+        "size": 110,
+        "color": "#ff5a4a",
+        "type": "bigtext"
+       },
+       {
+        "x": 960,
+        "y": 620,
+        "scale": 0.9,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "shock": true,
+        "type": "person",
+        "rot": 0
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And then, in the black water, a light switches *on*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 60,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1400,
+        "y": 300,
+        "angle": 150,
+        "spread": 14,
+        "len": 1600,
+        "opacity": 0.35,
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.35,
+          "t0": 0.3,
+          "t1": 0.4,
+          "ease": "inout"
+         }
+        ],
+        "type": "light_cone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1400,
+        300
+       ]
+      },
+      "vignette": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "A flashlight. *Your* flashlight.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1300,
+        "y": 300,
+        "scale": 0.7,
+        "light": 150,
+        "eye": "open",
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ],
+       "focus": [
+        1300,
+        350
+       ]
+      },
+      "overlay": "YOUR FLASHLIGHT.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Held in the curled arm of a giant *octopus*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 400,
+        "scale": 1.1,
+        "light": 120,
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "The beam swings across the sand, and there, half buried, is your *knife*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.9,
+        "floor": 930,
+        "seed": 27,
+        "kelp": 2,
+        "snow": 50,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1500,
+        "y": -100,
+        "angle": 125,
+        "spread": 10,
+        "len": 1300,
+        "opacity": 0.3,
+        "type": "light_cone"
+       },
+       {
+        "x": 760,
+        "y": 980,
+        "scale": 1.4,
+        "kr": -15,
+        "type": "knife"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        760,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "You kick down. You grab it. You *cut*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 40,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 500,
+        "w": 1200,
+        "h": 800,
+        "seed": 12,
+        "type": "ghost_net"
+       },
+       {
+        "x": 960,
+        "y": 520,
+        "scale": 2.6,
+        "kr": -40,
+        "anim": [
+         {
+          "prop": "kr",
+          "from": -40,
+          "to": 40,
+          "t0": 0,
+          "t1": 0.5,
+          "ease": "inout"
+         },
+         {
+          "prop": "x",
+          "from": 800,
+          "to": 1200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "knife"
+       },
+       {
+        "x": 200,
+        "y": 1100,
+        "x2": 1600,
+        "y2": -1300,
+        "type": "hose"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "The hose goes loose. Cold, clean air rushes into your *helmet*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.6,
+        "floor": false,
+        "seed": 28,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "hud": "AIR OK",
+        "type": "helmet_view"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      },
+      "overlay": "AIR.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Then you saw through the net around the cable, rope by rope, until it drifts away like a dead *jellyfish*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.7,
+        "floor": 930,
+        "seed": 29,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1400,
+        "y": 400,
+        "w": 600,
+        "h": 450,
+        "seed": 14,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 500,
+          "to": 150,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "x",
+          "from": 1300,
+          "to": 1700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "ghost_net"
+       },
+       {
+        "x": 600,
+        "y": 1000,
+        "scale": 0.8,
+        "night": true,
+        "floods": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1000,
+        "y": 620,
+        "scale": 0.7,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#e8b23a",
+        "packColor": "#e8b23a",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "type": "person",
+        "rot": -50
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "When you climb back up through the hatch, the lights are bright. The heaters *roar*.",
+     "scene": {
+      "elements": [
+       {
+        "tally": 58,
+        "tallyX": 300,
+        "bunk": true,
+        "bunkX": 1700,
+        "view": "fish",
+        "windowX": 1250,
+        "type": "station_in"
+       },
+       {
+        "x": 760,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 58"
+     }
+    },
+    {
+     "text": "Ten minutes later, the radio crackles. Deep Lantern, do you *copy*?",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 960,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 1450,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      },
+      "overlay": "DO YOU COPY?",
+      "overlayAt": 0.45
+     }
+    },
+    {
+     "text": "You do. You answer, and you start crying, and you can't *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "bunk": false,
+        "radio": true,
+        "radioX": 500,
+        "type": "station_in"
+       },
+       {
+        "x": 1100,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "eyesClosed": true,
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1100,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "You tell them everything. The knocks. The net. The octopus with your flashlight. There's a long silence. Then somebody on the ship starts to *laugh*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 600,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "top": 620,
+        "color": "#3f7fa0",
+        "type": "sea"
+       },
+       {
+        "x": 1560,
+        "y": 640,
+        "storm": false,
+        "type": "buoy"
+       },
+       {
+        "x": 900,
+        "y": 640,
+        "scale": 0.75,
+        "type": "support_ship"
+       },
+       {
+        "x": 1300,
+        "y": 600,
+        "scale": 0.5,
+        "tunic": "#e8763a",
+        "belt": "#1f4a7a",
+        "legs": "#2a2d34",
+        "hair": "#2a1a14",
+        "smile": true,
+        "item": "phone",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "From that night on, Ink is back. Three knocks. Two in the *morning*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "view": "arm",
+        "windowX": 1300,
+        "bunk": true,
+        "bunkX": 160,
+        "type": "station_in"
+       },
+       {
+        "x": 130,
+        "y": 652,
+        "scale": 1.15,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "smile": true,
+        "type": "person",
+        "flip": true
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "2:00 AM"
+     }
+    },
+    {
+     "text": "Day sixty. Day seventy. Day ninety. The marks on the wall slowly fill *up*.",
+     "scene": {
+      "elements": [
+       {
+        "tally": 90,
+        "tallyX": 200,
+        "window": false,
+        "type": "station_in"
+       },
+       {
+        "x": 1500,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "item": "patch",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        700,
+        400
+       ]
+      },
+      "label": "DAY 90"
+     }
+    },
+    {
+     "text": "You tell her about Earth. About pizza. About rain. She *listens*. Or she pretends to.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.5,
+        "floor": false,
+        "seed": 30,
+        "kelp": 7,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 500,
+        "scale": 1.0,
+        "eye": "open",
+        "type": "octopus"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "On day ninety-nine, she doesn't *come*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "tally": 99,
+        "tallyX": 200,
+        "view": "empty",
+        "windowX": 1300,
+        "type": "station_in"
+       },
+       {
+        "x": 900,
+        "y": 990,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1200,
+        500
+       ]
+      },
+      "label": "DAY 99"
+     }
+    },
+    {
+     "text": "You wait at the window all night, with the lights off and one hand on the glass. *Nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 1,
+        "floor": false,
+        "seed": 5,
+        "kelp": 7,
+        "snow": 120,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "cx": 960,
+        "cy": 544,
+        "r": 430,
+        "type": "porthole"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "NOTHING.",
+      "overlayAt": 0.5,
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "And you remember what the computer said. Her kind only lives a few years. And at the end, a mother hides in a den and guards her eggs until they *hatch*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#22262e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "GIANT PACIFIC OCTOPUS",
+        "lines": [
+         "LIVES: A FEW YEARS",
+         "MOTHER GUARDS HER EGGS",
+         {
+          "t": "UNTIL THEY HATCH",
+          "red": true
+         }
+        ],
+        "size": 66,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day one hundred. The sub comes down through the blue, right on *time*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.1,
+        "floor": 930,
+        "seed": 31,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 1350,
+        "y": 300,
+        "scale": 0.8,
+        "crew": 2,
+        "lights": true,
+        "moving": true,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 100,
+          "to": 420,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "minisub"
+       },
+       {
+        "x": 650,
+        "y": 990,
+        "scale": 0.7,
+        "night": false,
+        "type": "sea_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 100"
+     }
+    },
+    {
+     "text": "You lie in a sealed chamber for days, while the pressure slowly lets you *go*.",
+     "scene": {
+      "elements": [
+       {
+        "window": false,
+        "bunk": true,
+        "bunkX": 960,
+        "type": "station_in"
+       },
+       {
+        "x": 930,
+        "y": 652,
+        "scale": 1.15,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "smile": true,
+        "type": "person",
+        "flip": true
+       },
+       {
+        "x": 1600,
+        "y": 380,
+        "scale": 0.6,
+        "value": 60,
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 60,
+          "to": 12,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "label": "PRESSURE",
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then sunlight. Real sunlight. On your *face*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 200,
+        "r": 80,
+        "type": "sun"
+       },
+       {
+        "top": 760,
+        "color": "#3f7fa0",
+        "type": "sea"
+       },
+       {
+        "x": 900,
+        "y": 780,
+        "scale": 0.5,
+        "type": "support_ship"
+       },
+       {
+        "x": 700,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        800,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "The new crew goes down to take your place. And that night, they call the *ship*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 600,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "top": 620,
+        "color": "#3f7fa0",
+        "type": "sea"
+       },
+       {
+        "x": 1560,
+        "y": 640,
+        "storm": false,
+        "type": "buoy"
+       },
+       {
+        "x": 820,
+        "y": 640,
+        "scale": 0.7,
+        "type": "support_ship"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "NIGHT 100"
+     }
+    },
+    {
+     "text": "Something knocked on our window, they say. Three times. Then it led us to a den under the *station*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.7,
+        "floor": 930,
+        "seed": 32,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.8,
+        "night": true,
+        "floods": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1500,
+        "y": 1010,
+        "scale": 0.8,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#5fd08a",
+        "packColor": "#5fd08a",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "item": "torchlight",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 150,
+        "text": "KNOCK KNOCK KNOCK",
+        "size": 90,
+        "color": "#f5c842",
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's full of eggs. Thousands of them. Tiny and white, like grains of *rice*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.8,
+        "floor": 930,
+        "seed": 33,
+        "kelp": 7,
+        "snow": 50,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.15,
+        "strands": 16,
+        "type": "egg_den"
+       },
+       {
+        "x": 1800,
+        "y": 200,
+        "angle": 150,
+        "spread": 14,
+        "len": 1400,
+        "opacity": 0.22,
+        "type": "light_cone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        620
+       ]
+      },
+      "overlay": "EGGS.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "And lined up in front of the den, like a gift, is everything you ever lost. A wrench. A glove. Your *flashlight*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.8,
+        "floor": 930,
+        "seed": 34,
+        "kelp": 2,
+        "snow": 50,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 0.8,
+        "strands": 12,
+        "type": "egg_den"
+       },
+       {
+        "x0": 520,
+        "y0": 900,
+        "w": 220,
+        "h": 36,
+        "rx": 10,
+        "color": "#8a929c",
+        "type": "rect"
+       },
+       {
+        "x0": 860,
+        "y0": 890,
+        "w": 160,
+        "h": 60,
+        "rx": 20,
+        "color": "#e8b23a",
+        "type": "rect"
+       },
+       {
+        "kind": "flashlight",
+        "x": 1260,
+        "y": 930,
+        "scale": 1.5,
+        "type": "item"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        880
+       ]
+      }
+     }
+    },
+    {
+     "text": "And there's Ink. Old. Pale. Still *guarding*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.85,
+        "floor": 930,
+        "seed": 35,
+        "kelp": 7,
+        "snow": 50,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.3,
+        "strands": 14,
+        "type": "egg_den"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 0.7,
+        "pale": true,
+        "eye": "open",
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "She lifts one arm, and she taps the new diver's helmet. Three *times*.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.85,
+        "floor": 930,
+        "seed": 36,
+        "kelp": 1,
+        "snow": 50,
+        "rays": false,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 600,
+        "y": 1600,
+        "scale": 2.6,
+        "tunic": "#2a2d34",
+        "belt": "#e8b23a",
+        "legs": "#2a2d34",
+        "hat": "astro",
+        "suit": true,
+        "capColor": "#5fd08a",
+        "packColor": "#5fd08a",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "type": "person"
+       },
+       {
+        "x": 1400,
+        "y": 500,
+        "scale": 0.9,
+        "pale": true,
+        "reach": 0.8,
+        "type": "octopus"
+       },
+       {
+        "x": 1000,
+        "y": 200,
+        "text": "KNOCK  KNOCK  KNOCK",
+        "size": 90,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.4,
+          "t1": 0.5,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "And sixty feet above them, on the deck of the ship, you finally *smile*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 160,
+        "r": 50,
+        "type": "moon"
+       },
+       {
+        "top": 760,
+        "color": "#1f3a52",
+        "type": "sea"
+       },
+       {
+        "x0": -300,
+        "y0": 830,
+        "w": 2520,
+        "h": 400,
+        "color": "#3a4048",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 820,
+        "w": 2520,
+        "h": 20,
+        "color": "#a5423a",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 1050,
+        "scale": 1.6,
+        "tunic": "#3f6fa0",
+        "belt": "#e8b23a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "item": "mug",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "night": 0.3,
+        "floor": 930,
+        "seed": 37,
+        "kelp": 6,
+        "snow": 50,
+        "type": "ocean_bg"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "scale": 0.8,
+        "night": false,
+        "floods": true,
+        "type": "sea_station"
+       },
+       {
+        "x": 1550,
+        "y": 700,
+        "scale": 0.45,
+        "eye": "open",
+        "type": "octopus"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

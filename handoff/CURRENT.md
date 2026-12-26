@@ -1,5 +1,13 @@
 # Current state (updated by every run — newest first)
 
+<!--story008-->
+## 2026-12-26 05:25 — nightly STORIES run (Claude): Story 008 "The Knock at Sixty Feet" (100 Days Under the Ocean) — IN PROGRESS
+- Written + QC'd: stories/008-the-knock-at-sixty-feet (make.py, episode.json, sources.md), 1,464 words, 119 beats. New undersea assets in engine/render/renderer.js (documented in SCENES.md).
+- Left: `python3 engine/pretts.py stories/008-the-knock-at-sixty-feet/episode.json && python3 engine/build_youtube.py stories/008-the-knock-at-sixty-feet/episode.json`, check frames + thumb, commit clips/youtube/Story_008_*, schedule YouTube 28/12 01:00 Europe/Brussels (brand 8832947), update stories/state.json.
+- Ready to post: —
+
+<!--/story008-->
+
 <!--scout1225-->
 ## 2026-12-25 14:20 — daytime asset prep (Claude Scout): #5 Apollo 13 researched + 3D in the NEW LOOK; #6 Dyatlov Pass researched — DONE (Dyatlov 3D left)
 - New queue (Mo 25/12 13:21): #4 Juliane Koepcke is made in the DAY CHAT — Scout did not touch it.
