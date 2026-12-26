@@ -6,13 +6,13 @@ cp = lambda x: json.loads(json.dumps(x)); P = lambda type, at=(0, 0, 0), **k: di
 def C(a, look, to=None, lookTo=None, fov=42, on=None, **k): return {**{q: v for q, v in dict([("from", a), ("look", look), ("to", to), ("lookTo", lookTo), ("fov", fov), ("on", on or look)]).items() if v is not None}, **k}
 NAMES = dict(l="lovell", f="haise", j="swigert", k="flight", c="ctrl1", d="ctrl2")
 def M(w, at, f=180, act="idle", fl=1, id=None, **k): return dict(kind="lord_z", person=NAMES[w], id=id or w, at=list(at), face=f, act=act, show=k.pop("show", "n"), **({"float": fl} if fl else {}), **k)
-def S(set, cast, cam, props=(), look=None, **k): return dict(set=set, time=k.pop("time", "day"), look={"dof": .4, "particles": "none", **(look or {})}, cast=cast, props=list(props), cam=cam, **k)
+def S(set, cast, cam, props=(), look=None, **k): return dict(set=set, time=k.pop("time", "day"), look={"dof": .4, "particles": "none", **({"sat": .9} if set in ("odyssey", "aquarius") else {}), **(look or {})}, cast=cast, props=list(props), cam=cam, **k)
 def O(cast, cam, props=(), look=None, **ship): return S("odyssey", cast, cam, props, look, ship=dict({"power": 1}, **ship))
 def Q(cast, cam, props=(), look=None, **ship): return S("aquarius", cast, cam, props, look, ship=dict({"power": .6}, **ship))
 def TUN(cast, cam, **ship): return S("tunnel", cast, cam, ship=dict({"power": .8}, **ship))
 def G(kind, a, b, dur=2.0, cam=None, **ship): return S("gaugeset", [], cam or C([.25, 1.75, 2.75], [0, 1.6, 0], to=[.12, 1.68, 2.35], fov=40, on=[0, 1.6, 0]), gauge={"kind": kind, "from": a, "to": b, "dur": dur}, ship=dict({"power": 1}, **ship))
 def SUN(cam, side=1, up=.55):   # the sun stands beside the camera, so the ship is lit and still has a shadow side
-    a, b = cam["from"], cam["look"]; f = [a[i] - b[i] for i in range(3)]; h = (f[0] ** 2 + f[2] ** 2) ** .5 or 1; n = (h * h + f[1] ** 2) ** .5; return [round(80 * (f[0] / n * .62 + side * f[2] / h * .75), 1), round(80 * (f[1] / n * .4 + up), 1), round(80 * (f[2] / n * .62 - side * f[0] / h * .75), 1)]
+    a, b = cam["from"], cam["look"]; f = [a[i] - b[i] for i in range(3)]; h = (f[0] ** 2 + f[2] ** 2) ** .5 or 1; n = (h * h + f[1] ** 2) ** .5; return [round(80 * (f[0] / n * .85 + side * f[2] / h * .5), 1), round(80 * (f[1] / n * .4 + up), 1), round(80 * (f[2] / n * .85 - side * f[0] / h * .5), 1)]
 def SP(cam, props, look=None, side=1, up=.55, **o): return S("orbit", [], cam, props, look, orbit=o, sun=SUN(cam, side, up))
 def HO(cast, cam, light=24, **k): return S("houston", cast, cam, houston=dict(light=light, **k))
 def WS(cast, cam, props): return S("workshop", cast, cam, props)
