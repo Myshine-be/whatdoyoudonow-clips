@@ -1,5 +1,20 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1226-->
+## 2026-12-26 14:45 — daytime asset prep (Claude Scout): reviews Apollo 13 + Dyatlov applied, #8 Banco Río researched — DONE (no 3D built, see why)
+- Apollo 13 (#5): ChatGPT review checked at NASA pages → episodes/true05-apollo-13/research.md "Review log". Fixed: tank shelf dropped Oct 1968 (not 1969).
+  Script (approved, built in chat) checked: all OK except ⚠️ "Even a sock" (part 3): the Flight Journal names the sock only once as an option → safer "a piece of a towel". Chat decides.
+- Dyatlov (#6): review checked (1959 case files on dyatlovpass.com, Atlas Obscura) and applied: dates 23/1 → 27/1 16:00 → Yudin 28/1, ~300 km / 18 days planned,
+  tent 4.33 m with 3 inside cuts 32/89/42 cm, 8-9 pairs of tracks up to 500 m, shoes left inside (NOT all barefoot), no exact temperature on screen, ravine ~75 m on 4 May.
+- #8 Banco Río, Acassuso (13/1/2006, crime first, Mo still has to confirm the order): episodes/true08-banco-rio/research.md (BA Times, Buenos Aires Herald, El Cronista, La Nación;
+  Wikipedia's 17 January is wrong), review task handoff/tasks/2026-12-26_review-banco-rio.md (open for ChatGPT).
+- 3D NOT built: Mo's render rule 25/12 ("alles, ook proefbeelden en controles, via de laptop") forbids Scout's cloud test stills, and untested sets would break
+  the quality standard (Juliane). Instead a "3D needs list" is in both research.md files for the chat/laptop. If Mo wants Scout to build blind, he says so.
+- Ready to post: —
+
+<!--/scout1226-->
+
+
 <!--story008-->
 ## 2026-12-26 05:45 — nightly STORIES run (Claude): Story 008 "The Knock at Sixty Feet" (100 Days Under the Ocean) — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 28/12 01:00 (Metricool post 486349810). Next story: 009, series reborn-as-nobody (new era, never repeat 001/005).
