@@ -1,7 +1,7 @@
 {
-  "state": "idle",
-  "step": "Geen open taken of onafgewerkte overdrachten.",
-  "updated_at": "2026-12-25T11:00:18+01:00",
+  "state": "running",
+  "step": "Ik controleer Apollo 13 en de Djatlovpas.",
+  "updated_at": "2026-12-26T11:02:05.457995+01:00",
   "last_result": "De feitencontrole voor Shackleton is afgeleverd.",
-  "next_up": "Ik wacht op een nieuwe opdracht of overdracht van Claude."
+  "next_up": "Ik lever twee broncontroles aan Scout."
 }
