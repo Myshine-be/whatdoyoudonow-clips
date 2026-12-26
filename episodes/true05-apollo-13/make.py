@@ -45,7 +45,7 @@ B1 = [
   "miles", SP(C([15, 7, 34], [0, 0, -2], to=[22, 10, 48], fov=44, on=[0, 0, 0]), [SH(face=70, **BL, vent=1)], **EARTH),
   "behind", SP(C([13, 9, -15], [0, 0, -2], to=[15, 10, -18], fov=50, on=[0, 0, 0], shake=2.5), [SH(face=20, **BL, vent=1.6)], burst=[2.5, 2.5, -4.5], at=.12, dir=[.8, .7, -.2])),
  ("It's April *thirteenth*, nineteen seventy. You're Jim *Lovell*. You're the *commander* of Apollo 13. And in two days, you're supposed to *walk* on the Moon.",
-  SP(C([26, 8, 30], [2, 0, 0], to=[20, 6, 26], fov=42, on=[0, 0, 0]), [SH(face=62)], **EARTH),
+  SP(C([26, 8, 30], [2, 0, 0], to=[20, 6, 26], fov=42, on=[0, 0, 0]), [SH(face=62)], side=-1, up=.2, **EARTH),
   "Lovell", O([seat("l", mood="smile")], FC("l")),
   "commander", O([M("l", (-.30, 0, .1), 180)], C([.35, 2.45, 1.25], [0, 1.65, -1.2], to=[.28, 2.42, 1.05], fov=60, on=[0, 1.7, -1.1]), couch=False),
   "walk", S("lunar", [], sun=[60, 34, 62], cam=C([9, 1.7, 15], [-3, 4.2, -8], to=[7, 1.8, 12], fov=52, on=[-3, 3.4, -8]), props=[P("apollo", (-3, 7.35, -9), rot=[90, 0, 20], csm=False)], look={"dof": 0})),
