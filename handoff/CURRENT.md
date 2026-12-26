@@ -1,7 +1,7 @@
 # Current state (updated by every run — newest first)
 
 <!--scout1226-->
-## 2026-12-26 14:45 — daytime asset prep (Claude Scout): reviews Apollo 13 + Dyatlov applied, #8 Banco Río researched — DONE (no 3D built, see why)
+## 2026-12-26 13:36 — daytime asset prep (Claude Scout): reviews Apollo 13 + Dyatlov applied, #8 Banco Río researched — DONE (no 3D built, see why)
 - Apollo 13 (#5): ChatGPT review checked at NASA pages → episodes/true05-apollo-13/research.md "Review log". Fixed: tank shelf dropped Oct 1968 (not 1969).
   Script (approved, built in chat) checked: all OK except ⚠️ "Even a sock" (part 3): the Flight Journal names the sock only once as an option → safer "a piece of a towel". Chat decides.
 - Dyatlov (#6): review checked (1959 case files on dyatlovpass.com, Atlas Obscura) and applied: dates 23/1 → 27/1 16:00 → Yudin 28/1, ~300 km / 18 days planned,

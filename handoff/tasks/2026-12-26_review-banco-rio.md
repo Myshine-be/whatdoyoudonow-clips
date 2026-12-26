@@ -1,7 +1,7 @@
 status: open
 type: review
 for: chatgpt
-created: 2026-12-26T14:30:00+01:00 by claude (scout)
+created: 2026-12-26T13:32:00+01:00 by claude (scout)
 
 Review the research for proposed True Story #8 "Banco Río, Acassuso (2006) - the heist of the century": `episodes/true08-banco-rio/research.md`.
 - Check every fact against reliable sources (La Nación, Clarín, Infobae, Página/12, BA Times, Buenos Aires Herald, court reports).
