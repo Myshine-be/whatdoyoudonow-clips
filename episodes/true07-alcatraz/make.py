@@ -303,6 +303,7 @@ SFX = {
  4: {0: [["impact", .26, .5], ["foghorn", "@Alcatraz", 0], ["paper", "@later", .2], ["boom", "@letter", 0]], 1: [["keys", .2], ["impact", "@head", .5], ["boom", "@guard", 0], ["heartbeat", "@empty", .1]], 2: [["siren", .1], ["siren", "@Sirens", .2], ["engine", "@Boats", 0, .3], ["chopper", "@Helicopters", -.1], ["step", "@Soldiers", .2, .4]], 3: [["splash", .1, .3], ["leaves", "@packet", .1], ["leaves", "@Names", .1], ["heartbeat", "@behind", .1]], 4: [["splash", .1, .3], ["whoosh", "@another", 0], ["boom", "@nobody", 0]], 5: [["heartbeat", "@bodies", .1], ["foghorn", "@ever", 0]], 6: [["leaves", .3], ["impact", "@close", .0, .6], ["splash", "@drowned", 0]], 7: [["paper", "@thirteen", .1], ["heartbeat", "@signed", .1], ["boom", "@says", .0]], 8: [["leaves", .1], ["impact", "@inconclusive", 0, .6]], 9: [["splash", "@ocean", .1, .4], ["foghorn", "@names", 0]], 10: [["heartbeat", .1], ["heartbeat", "@So", .2], ["foghorn", "@Did", .1]]},
 }
 json.dump({str(p): {str(b): {"sfx": x} for b, x in q.items()} for p, q in SFX.items()}, open(os.path.join(H, "sfx.json"), "w"), indent=1)
+NS = 0; hash_ = lambda q: sum(map(ord, q))
 parts, allb = [], []
 for B, hook, end in [(B1, "HIS HEAD FELL OFF.", None), (B2, "THE 4TH MAN\\NNEVER GOT OUT.", None), (B3, "THE GUARDS\\NHEARD IT.", None), (B4, "THEN A LETTER\\NCAME.", "DID THEY\\NMAKE IT?")]:
     bs = []
@@ -319,6 +320,8 @@ for B, hook, end in [(B1, "HIS HEAD FELL OFF.", None), (B2, "THE 4TH MAN\\NNEVER
             for k in ("bay",):
                 if k in s: s[k] = {a: v for a, v in s[k].items() if v is not None}
             s["quality"] = os.environ.get("QUALITY", "cinematic")
+            NS += 1
+            for c in s["cast"]: c["blinkAt"] = round(NS * 1.618 % 2.7 + (hash_(c["id"]) % 9) * .3, 2)      # every shot starts at 0 s: without this the same man blinks at the same moment of every shot
     parts.append(dict(tt_hook=hook, tt2=dict(hook=hook, tag="BASED ON A TRUE STORY", beats=[]), beats=bs, **({"end_card": end} if end else {}))); allb += bs
 for p, q in SFX.items():
     for b, L in q.items():

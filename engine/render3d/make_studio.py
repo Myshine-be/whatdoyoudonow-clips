@@ -52,6 +52,7 @@ async function video(it, fps, prog) {
 async function board(items, fracs, cols = 8) {
   const w = 270, h = Math.round(w * H / W), n = items.length * fracs.length, c = document.createElement('canvas'); c.width = w * cols; c.height = h * Math.ceil(n / cols); const g = c.getContext('2d'); let k = 0; g.font = 'bold 26px sans-serif';
   for (const [i, it] of items.entries()) { HB.t = performance.now(); HB.first = true; HB.at = `proefbeelden ${it.id ?? i} (${i + 1}/${items.length})`; $('log').textContent = `shot ${i + 1} van ${items.length}`; $('pr').value = i / items.length; try { await window.ensure(it.s3d); setup(it.s3d); for (const f of fracs) { renderAt(it.dur * f, it.dur); g.drawImage(renderer.domElement, k % cols * w, Math.floor(k / cols) * h, w, h); g.fillStyle = '#fd3'; g.fillText(it.id ?? i, k % cols * w + 8, Math.floor(k / cols) * h + 28); k++; await tick(); } } catch (e) { g.fillStyle = '#f00'; g.fillText((it.id ?? i) + ' ' + String(e.message).slice(0, 40), k % cols * w + 8, Math.floor(k / cols) * h + 60); k += fracs.length; } }
+  HB.first = false; HB.t = performance.now(); HB.at = 'proefbeelden versturen';   // sending hangs when the connection drops: reload after 60 s
   return new Promise(r => c.toBlob(r, 'image/jpeg', .85));
 }
 // all shots of a job in a few files of at most ~28 MB (fewer downloads than one file per shot)

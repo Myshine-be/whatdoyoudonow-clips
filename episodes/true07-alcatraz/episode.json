@@ -50,7 +50,8 @@
           1.52
          ],
          "pose": "flat"
-        }
+        },
+        "blinkAt": 2.82
        }
       ],
       "props": [],
@@ -120,7 +121,8 @@
             1.52
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.74
          }
         ],
         "props": [],
@@ -193,7 +195,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "surprise"
+          "mood": "surprise",
+          "blinkAt": 3.35
          }
         ],
         "props": [],
@@ -270,7 +273,8 @@
             "fear"
            ]
           ],
-          "tilt": 0.25
+          "tilt": 0.25,
+          "blinkAt": 2.27
          }
         ],
         "props": [],
@@ -608,7 +612,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 1.9
        }
       ],
       "props": [],
@@ -665,7 +670,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 0.82
          }
         ],
         "props": [],
@@ -726,7 +732,8 @@
            1.4,
            0,
            -2.2
-          ]
+          ],
+          "blinkAt": 3.33
          }
         ],
         "props": [],
@@ -847,7 +854,8 @@
            0,
            -1.4
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 2.97
          },
          {
           "kind": "lord_z",
@@ -869,7 +877,8 @@
            -0.95,
            0,
            -2.2
-          ]
+          ],
+          "blinkAt": 3.87
          },
          {
           "kind": "lord_z",
@@ -891,7 +900,8 @@
            0.95,
            0,
            -2.4
-          ]
+          ],
+          "blinkAt": 2.67
          }
         ],
         "props": [],
@@ -1190,7 +1200,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "neutral"
+        "mood": "neutral",
+        "blinkAt": 1.88
        }
       ],
       "props": [],
@@ -1289,7 +1300,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "bow": true
+          "bow": true,
+          "blinkAt": 2.41
          }
         ],
         "props": [],
@@ -1398,7 +1410,8 @@
             0.2
            ],
            "pose": "grip"
-          }
+          },
+          "blinkAt": 2.95
          }
         ],
         "props": [
@@ -1486,7 +1499,8 @@
          ],
          "pose": "grip"
         },
-        "mood": "focus"
+        "mood": "focus",
+        "blinkAt": 1.87
        }
       ],
       "props": [
@@ -1573,7 +1587,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 0.79
          }
         ],
         "props": [
@@ -1657,7 +1672,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 4.2
          }
         ],
         "props": [
@@ -1741,7 +1757,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 1.02
          }
         ],
         "props": [
@@ -1825,7 +1842,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 3.24
          }
         ],
         "props": [
@@ -1909,7 +1927,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 2.16
          }
         ],
         "props": [
@@ -2000,7 +2019,8 @@
          ],
          "pose": "grip"
         },
-        "mood": "exhausted"
+        "mood": "exhausted",
+        "blinkAt": 0.78
        }
       ],
       "props": [
@@ -2146,7 +2166,8 @@
             0.22
            ],
            "pose": "point"
-          }
+          },
+          "blinkAt": 1.31
          }
         ],
         "props": [
@@ -2226,7 +2247,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "surprise"
+          "mood": "surprise",
+          "blinkAt": 2.93
          }
         ],
         "props": [
@@ -2298,7 +2320,8 @@
            "flush": 0.15
           },
           "turn": -0.7,
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 2.75
          }
         ],
         "props": [],
@@ -2360,7 +2383,8 @@
          -0.6,
          0,
          0.8
-        ]
+        ],
+        "blinkAt": 1.67
        }
       ],
       "props": [],
@@ -2431,7 +2455,8 @@
             -0.3
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 2.38
          }
         ],
         "props": [
@@ -2516,7 +2541,8 @@
             -0.3
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.3
          }
         ],
         "props": [
@@ -2599,7 +2625,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 4.72
          }
         ],
         "props": [
@@ -2685,7 +2712,8 @@
           -1.72
          ],
          "pose": "flat"
-        }
+        },
+        "blinkAt": 1.84
        }
       ],
       "props": [],
@@ -2747,7 +2775,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "neutral"
+          "mood": "neutral",
+          "blinkAt": 0.76
          },
          {
           "kind": "lord_z",
@@ -2770,7 +2799,8 @@
            0,
            3.0
           ],
-          "turn": 0.5
+          "turn": 0.5,
+          "blinkAt": 1.66
          }
         ],
         "props": [],
@@ -2882,7 +2912,8 @@
          ],
          "pose": "grip"
         },
-        "mood": "surprise"
+        "mood": "surprise",
+        "blinkAt": 1.29
        }
       ],
       "props": [],
@@ -2963,7 +2994,8 @@
            0.24,
            0
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 2.91
          }
         ],
         "props": [],
@@ -3025,7 +3057,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "tilt": -0.5
+          "tilt": -0.5,
+          "blinkAt": 1.83
          }
         ],
         "props": [],
@@ -3097,7 +3130,8 @@
             0.3,
             "fear"
            ]
-          ]
+          ],
+          "blinkAt": 0.75
          }
         ],
         "props": [],
@@ -3160,7 +3194,8 @@
            0,
            -1.4
           ],
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 3.26
          }
         ],
         "props": [],
@@ -3260,7 +3295,8 @@
          ],
          "pose": "claw"
         },
-        "mood": "pain"
+        "mood": "pain",
+        "blinkAt": 1.58
        }
       ],
       "props": [],
@@ -3336,7 +3372,8 @@
            ],
            "pose": "claw"
           },
-          "mood": "pain"
+          "mood": "pain",
+          "blinkAt": 3.2
          }
         ],
         "props": [],
@@ -3412,7 +3449,8 @@
            ],
            "pose": "claw"
           },
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 2.12
          }
         ],
         "props": [],
@@ -3471,7 +3509,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "sad"
+          "mood": "sad",
+          "blinkAt": 1.04
          }
         ],
         "props": [],
@@ -3531,7 +3570,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "fear"
+        "mood": "fear",
+        "blinkAt": 2.35
        }
       ],
       "props": [],
@@ -3589,7 +3629,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 1.27
          }
         ],
         "props": [],
@@ -3653,7 +3694,8 @@
            0.4,
            0,
            3.0
-          ]
+          ],
+          "blinkAt": 3.79
          }
         ],
         "props": [],
@@ -3733,7 +3775,8 @@
            0,
            0.5
           ],
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 2.71
          }
         ],
         "props": [],
@@ -3858,7 +3901,8 @@
            1.7,
            0
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 2.34
          }
         ],
         "props": [],
@@ -3921,7 +3965,8 @@
            4.4,
            -1
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 1.26
          }
         ],
         "props": [],
@@ -3983,7 +4028,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "turn": 0.5
+          "turn": 0.5,
+          "blinkAt": 2.88
          }
         ],
         "props": [],
@@ -4044,7 +4090,8 @@
            -6.6,
            -9,
            -0.2
-          ]
+          ],
+          "blinkAt": 2.7
          }
         ],
         "props": [],
@@ -4107,7 +4154,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "focus"
+        "mood": "focus",
+        "blinkAt": 2.52
        },
        {
         "kind": "lord_z",
@@ -4126,7 +4174,8 @@
          "flush": 0.15
         },
         "bow": true,
-        "mood": "focus"
+        "mood": "focus",
+        "blinkAt": 0.42
        }
       ],
       "props": [
@@ -4204,7 +4253,8 @@
             -1.82
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 4.13
          }
         ],
         "props": [
@@ -4287,7 +4337,8 @@
             0.92
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.25
          }
         ],
         "props": [
@@ -4357,7 +4408,8 @@
            -6.0,
            -9,
            -1.2
-          ]
+          ],
+          "blinkAt": 3.77
          }
         ],
         "props": [],
@@ -4543,7 +4595,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "confused"
+          "mood": "confused",
+          "blinkAt": 1.24
          }
         ],
         "props": [],
@@ -4599,7 +4652,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "tilt": -0.1
+        "tilt": -0.1,
+        "blinkAt": 2.56
        }
       ],
       "props": [],
@@ -4669,7 +4723,8 @@
             -2.82
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.48
          }
         ],
         "props": [],
@@ -4775,7 +4830,8 @@
             1.46
            ],
            "pose": "grip"
-          }
+          },
+          "blinkAt": 2.01
          }
         ],
         "props": [
@@ -4862,7 +4918,8 @@
             -0.55
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 3.03
          },
          {
           "kind": "lord_z",
@@ -4889,7 +4946,8 @@
             -1.72
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 0.93
          }
         ],
         "props": [
@@ -4968,7 +5026,8 @@
             0.74
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 2.85
          }
         ],
         "props": [
@@ -5142,7 +5201,8 @@
           -1.42
          ],
          "pose": "flat"
-        }
+        },
+        "blinkAt": 2.0
        }
       ],
       "props": [
@@ -5479,7 +5539,8 @@
           0.5,
           "determined"
          ]
-        ]
+        ],
+        "blinkAt": 0.68
        }
       ],
       "props": [],
@@ -5590,7 +5651,8 @@
            ],
            "at": 0,
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.21
          }
         ],
         "props": [],
@@ -5699,7 +5761,8 @@
            0.42,
            0,
            -1.45
-          ]
+          ],
+          "blinkAt": 1.75
          }
         ],
         "props": [],
@@ -5781,7 +5844,8 @@
          0.24,
          0
         ],
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 2.47
        }
       ],
       "props": [],
@@ -5861,7 +5925,8 @@
            0.24,
            0
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 1.98
          }
         ],
         "props": [],
@@ -5936,7 +6001,8 @@
            ],
            "pose": "claw"
           },
-          "mood": "pain"
+          "mood": "pain",
+          "blinkAt": 1.5
          }
         ],
         "props": [],
@@ -6008,7 +6074,8 @@
            ],
            "pose": "grip"
           },
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 3.12
          }
         ],
         "props": [],
@@ -6076,7 +6143,8 @@
           -1.76
          ],
          "pose": "flat"
-        }
+        },
+        "blinkAt": 2.04
        }
       ],
       "props": [
@@ -6207,7 +6275,8 @@
            ],
            "pose": "claw"
           },
-          "mood": "pain"
+          "mood": "pain",
+          "blinkAt": 2.57
          }
         ],
         "props": [],
@@ -6292,7 +6361,8 @@
             0.4,
             "fear"
            ]
-          ]
+          ],
+          "blinkAt": 1.49
          }
         ],
         "props": [],
@@ -6362,7 +6432,8 @@
          ],
          "pose": "grip"
         },
-        "mood": "fear"
+        "mood": "fear",
+        "blinkAt": 3.11
        }
       ],
       "props": [
@@ -6447,7 +6518,8 @@
             0.35,
             "fear"
            ]
-          ]
+          ],
+          "blinkAt": 1.73
          }
         ],
         "props": [],
@@ -6510,7 +6582,8 @@
            0,
            -0.6
           ],
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 1.55
          }
         ],
         "props": [],
@@ -6644,7 +6717,8 @@
           },
           "turn": 0.001,
           "tilt": -0.55,
-          "mood": "surprise"
+          "mood": "surprise",
+          "blinkAt": 2.08
          }
         ],
         "props": [],
@@ -6703,7 +6777,8 @@
            1.4,
            0,
            2.198
-          ]
+          ],
+          "blinkAt": 2.8
          },
          {
           "kind": "lord_z",
@@ -6726,7 +6801,8 @@
            2.7,
            0,
            1.698
-          ]
+          ],
+          "blinkAt": 4.6
          },
          {
           "kind": "lord_z",
@@ -6749,7 +6825,8 @@
            0.1,
            0,
            2.598
-          ]
+          ],
+          "blinkAt": 2.5
          }
         ],
         "props": [],
@@ -6847,7 +6924,8 @@
          "flush": 0.15
         },
         "mood": "sad",
-        "tilt": 0.2
+        "tilt": 0.2,
+        "blinkAt": 0.64
        }
       ],
       "props": [],
@@ -6918,7 +6996,8 @@
            ],
            "pose": "claw"
           },
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 2.55
          }
         ],
         "props": [],
@@ -6977,7 +7056,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "tilt": -0.6
+          "tilt": -0.6,
+          "blinkAt": 1.17
          }
         ],
         "props": [],
@@ -7046,7 +7126,8 @@
          1.6,
          0
         ],
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 2.79
        }
       ],
       "props": [],
@@ -7109,7 +7190,8 @@
          6.2,
          -1
         ],
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 1.71
        },
        {
         "kind": "lord_z",
@@ -7131,7 +7213,8 @@
          -0.16,
          3.6,
          -0.9
-        ]
+        ],
+        "blinkAt": 3.51
        },
        {
         "kind": "lord_z",
@@ -7153,7 +7236,8 @@
          -0.16,
          1.4,
          -1.0
-        ]
+        ],
+        "blinkAt": 1.41
        }
       ],
       "props": [],
@@ -7227,7 +7311,8 @@
             0.58
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 2.43
          },
          {
           "kind": "lord_z",
@@ -7245,7 +7330,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 0.33
          }
         ],
         "props": [
@@ -7317,7 +7403,8 @@
           },
           "turn": 0.001,
           "tilt": -0.7,
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 2.24
          }
         ],
         "props": [],
@@ -7388,7 +7475,8 @@
             1.0
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.16
          }
         ],
         "props": [],
@@ -7536,7 +7624,8 @@
          0.2,
          0,
          0.1
-        ]
+        ],
+        "blinkAt": 1.52
        }
       ],
       "props": [],
@@ -7592,7 +7681,8 @@
           },
           "turn": 0.001,
           "tilt": -0.5,
-          "mood": "surprise"
+          "mood": "surprise",
+          "blinkAt": 3.13
          }
         ],
         "props": [],
@@ -7648,7 +7738,8 @@
           },
           "turn": 0.9,
           "tilt": -0.2,
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 2.05
          }
         ],
         "props": [],
@@ -7707,7 +7798,8 @@
            1.4,
            0,
            2.198
-          ]
+          ],
+          "blinkAt": 2.77
          },
          {
           "kind": "lord_z",
@@ -7730,7 +7822,8 @@
            2.7,
            0,
            1.698
-          ]
+          ],
+          "blinkAt": 4.57
          },
          {
           "kind": "lord_z",
@@ -7753,7 +7846,8 @@
            0.1,
            0,
            2.598
-          ]
+          ],
+          "blinkAt": 2.47
          }
         ],
         "props": [],
@@ -7814,7 +7908,8 @@
            1.4,
            0,
            2.198
-          ]
+          ],
+          "blinkAt": 1.69
          }
         ],
         "props": [],
@@ -7877,7 +7972,8 @@
          1.4,
          0,
          2.198
-        ]
+        ],
+        "blinkAt": 0.61
        }
       ],
       "props": [],
@@ -7935,7 +8031,8 @@
           },
           "turn": -0.6,
           "tilt": -0.4,
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 3.12
          }
         ],
         "props": [],
@@ -7994,7 +8091,8 @@
            2.7,
            0,
            1.698
-          ]
+          ],
+          "blinkAt": 2.94
          }
         ],
         "props": [],
@@ -8056,7 +8154,8 @@
          0.6,
          0,
          -3.0
-        ]
+        ],
+        "blinkAt": 3.66
        }
       ],
       "props": [],
@@ -8115,7 +8214,8 @@
            1.4,
            0,
            2.198
-          ]
+          ],
+          "blinkAt": 1.68
          }
         ],
         "props": [],
@@ -8173,7 +8273,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "surprise"
+        "mood": "surprise",
+        "blinkAt": 0.6
        }
       ],
       "props": [],
@@ -8232,7 +8333,8 @@
            "flush": 0.15
           },
           "mood": "relief",
-          "tilt": -0.4
+          "tilt": -0.4,
+          "blinkAt": 2.21
          }
         ],
         "props": [],
@@ -8289,7 +8391,8 @@
            "flush": 0.15
           },
           "turn": 0.001,
-          "tilt": -0.5
+          "tilt": -0.5,
+          "blinkAt": 1.13
          }
         ],
         "props": [],
@@ -8345,7 +8448,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 2.75
          }
         ],
         "props": [],
@@ -8421,7 +8525,8 @@
          0,
          -8.5
         ],
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 1.67
        },
        {
         "kind": "lord_z",
@@ -8443,7 +8548,8 @@
          1.0,
          0,
          -6.4
-        ]
+        ],
+        "blinkAt": 3.47
        },
        {
         "kind": "lord_z",
@@ -8465,7 +8571,8 @@
          -0.5,
          0,
          -5.0
-        ]
+        ],
+        "blinkAt": 1.37
        }
       ],
       "props": [],
@@ -8545,7 +8652,8 @@
            8.6,
            1.02
           ],
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 0.59
          }
         ],
         "props": [],
@@ -8609,7 +8717,8 @@
            0,
            5.0,
            1.02
-          ]
+          ],
+          "blinkAt": 2.2
          },
          {
           "kind": "lord_z",
@@ -8631,7 +8740,8 @@
            0,
            11.0,
            1.02
-          ]
+          ],
+          "blinkAt": 4.0
          }
         ],
         "props": [],
@@ -8695,7 +8805,8 @@
            2.3,
            10.45
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 1.12
          },
          {
           "kind": "lord_z",
@@ -8717,7 +8828,8 @@
            1.6,
            1.4,
            10.45
-          ]
+          ],
+          "blinkAt": 2.92
          }
         ],
         "props": [],
@@ -8779,7 +8891,8 @@
            3.4,
            10.45
           ],
-          "mood": "pain"
+          "mood": "pain",
+          "blinkAt": 2.74
          }
         ],
         "props": [],
@@ -8844,7 +8957,8 @@
            -0.6,
            2.2,
            16.45
-          ]
+          ],
+          "blinkAt": 1.36
          },
          {
           "kind": "lord_z",
@@ -8866,7 +8980,8 @@
            1.2,
            0,
            15.6
-          ]
+          ],
+          "blinkAt": 1.66
          }
         ],
         "props": [],
@@ -8921,7 +9036,8 @@
         "state": {
          "tone": "#ecebe5",
          "flush": 0.15
-        }
+        },
+        "blinkAt": 0.58
        },
        {
         "kind": "lord_z",
@@ -8938,7 +9054,8 @@
         "state": {
          "tone": "#ecebe5",
          "flush": 0.15
-        }
+        },
+        "blinkAt": 2.38
        },
        {
         "kind": "lord_z",
@@ -8955,7 +9072,8 @@
         "state": {
          "tone": "#ecebe5",
          "flush": 0.15
-        }
+        },
+        "blinkAt": 0.28
        }
       ],
       "props": [],
@@ -9009,7 +9127,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "focus"
+        "mood": "focus",
+        "blinkAt": 2.19
        },
        {
         "kind": "lord_z",
@@ -9026,7 +9145,8 @@
         "state": {
          "tone": "#ecebe5",
          "flush": 0.15
-        }
+        },
+        "blinkAt": 3.99
        },
        {
         "kind": "lord_z",
@@ -9043,7 +9163,8 @@
         "state": {
          "tone": "#ecebe5",
          "flush": 0.15
-        }
+        },
+        "blinkAt": 1.89
        }
       ],
       "props": [],
@@ -9166,7 +9287,8 @@
             2.35
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 2.73
          },
          {
           "kind": "lord_z",
@@ -9184,7 +9306,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "bow": true
+          "bow": true,
+          "blinkAt": 4.53
          }
         ],
         "props": [
@@ -9280,7 +9403,8 @@
             2.35
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.65
          }
         ],
         "props": [
@@ -9379,7 +9503,8 @@
             2.35
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 0.57
          }
         ],
         "props": [
@@ -9463,7 +9588,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "mood": "pain"
+        "mood": "pain",
+        "blinkAt": 2.18
        }
       ],
       "props": [],
@@ -9562,7 +9688,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "bow": true
+          "bow": true,
+          "blinkAt": 4.52
          },
          {
           "kind": "lord_z",
@@ -9580,7 +9707,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "bow": true
+          "bow": true,
+          "blinkAt": 2.42
          }
         ],
         "props": [],
@@ -9669,7 +9797,8 @@
          0.24,
          0
         ],
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 1.94
        }
       ],
       "props": [],
@@ -9737,7 +9866,8 @@
            5.2,
            0
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 0.86
          }
         ],
         "props": [],
@@ -9808,7 +9938,8 @@
             0.5,
             "surprise"
            ]
-          ]
+          ],
+          "blinkAt": 2.47
          }
         ],
         "props": [],
@@ -9865,7 +9996,8 @@
            "flush": 0.15
           },
           "turn": 0.7,
-          "mood": "sad"
+          "mood": "sad",
+          "blinkAt": 1.39
          }
         ],
         "props": [],
@@ -9924,7 +10056,8 @@
          "flush": 0.15
         },
         "raft": true,
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 2.71
        },
        {
         "kind": "lord_z",
@@ -9943,7 +10076,8 @@
          "flush": 0.15
         },
         "raft": true,
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 4.51
        },
        {
         "kind": "lord_z",
@@ -9962,7 +10096,8 @@
          "flush": 0.15
         },
         "raft": true,
-        "mood": "determined"
+        "mood": "determined",
+        "blinkAt": 2.41
        }
       ],
       "props": [],
@@ -10043,7 +10178,8 @@
            "flush": 0.15
           },
           "raft": true,
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 1.63
          },
          {
           "kind": "lord_z",
@@ -10062,7 +10198,8 @@
            "flush": 0.15
           },
           "raft": true,
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 3.43
          },
          {
           "kind": "lord_z",
@@ -10081,7 +10218,8 @@
            "flush": 0.15
           },
           "raft": true,
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 1.33
          }
         ],
         "props": [],
@@ -10157,7 +10295,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 0.55
          },
          {
           "kind": "lord_z",
@@ -10175,7 +10314,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 2.35
          },
          {
           "kind": "lord_z",
@@ -10193,7 +10333,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 0.25
          }
         ],
         "props": [],
@@ -10267,7 +10408,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 2.16
          },
          {
           "kind": "lord_z",
@@ -10285,7 +10427,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 3.96
          },
          {
           "kind": "lord_z",
@@ -10303,7 +10446,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 1.86
          }
         ],
         "props": [],
@@ -10494,7 +10638,8 @@
             -0.6
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 3.42
          }
         ],
         "props": [
@@ -10619,7 +10764,8 @@
          -2.0,
          0,
          0.2
-        ]
+        ],
+        "blinkAt": 3.05
        }
       ],
       "props": [],
@@ -10683,7 +10829,8 @@
             1.52
            ],
            "pose": "flat"
-          }
+          },
+          "blinkAt": 1.97
          }
         ],
         "props": [],
@@ -10756,7 +10903,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "fear"
+          "mood": "fear",
+          "blinkAt": 3.59
          }
         ],
         "props": [],
@@ -10907,7 +11055,8 @@
            0,
            -0.8
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 3.04
          },
          {
           "kind": "lord_z",
@@ -10930,7 +11079,8 @@
            0,
            -2.2
           ],
-          "mood": "determined"
+          "mood": "determined",
+          "blinkAt": 1.84
          }
         ],
         "props": [],
@@ -11118,7 +11268,8 @@
            -2.4,
            0.28,
            2.8999999999999995
-          ]
+          ],
+          "blinkAt": 3.7
          },
          {
           "kind": "lord_z",
@@ -11140,7 +11291,8 @@
            -0.8,
            0.28,
            2.3
-          ]
+          ],
+          "blinkAt": 1.3
          },
          {
           "kind": "lord_z",
@@ -11162,7 +11314,8 @@
            0.8,
            0.28,
            2.8
-          ]
+          ],
+          "blinkAt": 1.6
          },
          {
           "kind": "lord_z",
@@ -11184,7 +11337,8 @@
            2.4,
            0.28,
            2.3999999999999995
-          ]
+          ],
+          "blinkAt": 1.9
          }
         ],
         "props": [],
@@ -11244,7 +11398,8 @@
            -0.4,
            0.28,
            1.9000000000000001
-          ]
+          ],
+          "blinkAt": 2.62
          }
         ],
         "props": [],
@@ -11509,7 +11664,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "confused"
+          "mood": "confused",
+          "blinkAt": 2.31
          }
         ],
         "props": [
@@ -11629,7 +11785,8 @@
            "flush": 0.15
           },
           "bow": true,
-          "mood": "focus"
+          "mood": "focus",
+          "blinkAt": 1.94
          }
         ],
         "props": [
@@ -11847,7 +12004,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "turn": 0.3
+          "turn": 0.3,
+          "blinkAt": 3.91
          }
         ],
         "props": [
@@ -12011,7 +12169,8 @@
           -0.6
          ],
          "pose": "flat"
-        }
+        },
+        "blinkAt": 3.37
        }
       ],
       "props": [
@@ -12190,7 +12349,8 @@
          "tone": "#ecebe5",
          "flush": 0.15
         },
-        "turn": -0.4
+        "turn": -0.4,
+        "blinkAt": 2.82
        }
       ],
       "props": [
@@ -12470,7 +12630,8 @@
           -0.62
          ],
          "pose": "flat"
-        }
+        },
+        "blinkAt": 2.81
        }
       ],
       "props": [
@@ -12592,7 +12753,8 @@
             -0.5
            ],
            "pose": "point"
-          }
+          },
+          "blinkAt": 3.35
          }
         ],
         "props": [
@@ -12712,7 +12874,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "mood": "confused"
+          "mood": "confused",
+          "blinkAt": 3.88
          }
         ],
         "props": [
@@ -12884,7 +13047,8 @@
            "flush": 0.15
           },
           "raft": true,
-          "mood": "relief"
+          "mood": "relief",
+          "blinkAt": 1.54
          },
          {
           "kind": "lord_z",
@@ -12903,7 +13067,8 @@
            "flush": 0.15
           },
           "raft": true,
-          "mood": "relief"
+          "mood": "relief",
+          "blinkAt": 3.34
          },
          {
           "kind": "lord_z",
@@ -12922,7 +13087,8 @@
            "flush": 0.15
           },
           "raft": true,
-          "mood": "relief"
+          "mood": "relief",
+          "blinkAt": 1.24
          }
         ],
         "props": [],
@@ -13142,7 +13308,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 2.61
          },
          {
           "kind": "lord_z",
@@ -13160,7 +13327,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 4.41
          },
          {
           "kind": "lord_z",
@@ -13178,7 +13346,8 @@
            "tone": "#ecebe5",
            "flush": 0.15
           },
-          "raft": true
+          "raft": true,
+          "blinkAt": 2.31
          }
         ],
         "props": [],
