@@ -49,7 +49,7 @@ export function apollo(p = {}, updaters = []) {
     bell = std({ color: '#3a3836', roughness: .45, metalness: .6, side: THREE.DoubleSide }), foil = std({ map: foilTex(), roughness: .32, metalness: .55 }), grey = std({ color: '#8a8c88', roughness: .55, metalness: .4 }), black = std({ color: '#141414', roughness: .7 });
   // Service module: cylinder r 1.95, z -7.5..0
   if (p.csm !== false) {
-    const sm = add(S, new THREE.CylinderGeometry(1.95, 1.95, 7.4, 64, 1, true), silver, 0, 0, -3.7, F, 0, 0);
+    if (p.sm !== false) { const sm = add(S, new THREE.CylinderGeometry(1.95, 1.95, 7.4, 64, 1, true), silver, 0, 0, -3.7, F, 0, 0);
     for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; add(S, new THREE.BoxGeometry(.05, .05, 7.4), white, Math.cos(a) * 1.96, Math.sin(a) * 1.96, -3.7); }   // bay seams
     for (const z of [-.05, -7.38]) add(S, new THREE.CylinderGeometry(1.97, 1.97, .1, 64), white, 0, 0, z, F, 0, 0);
     add(S, new THREE.CircleGeometry(1.95, 64), dark, 0, 0, -7.4, 0, Math.PI, 0);
@@ -74,12 +74,13 @@ export function apollo(p = {}, updaters = []) {
       const r = rng(4); for (let i = 0; i < 30; i++) { const a = (r() - .5) * 1.1, z = -r() * 7.4; const w = add(hole, new THREE.BoxGeometry(.015, .03 + r() * .06, .1 + r() * .25), std({ color: r() < .5 ? '#2a2420' : '#8a8478', metalness: .4 }), Math.cos(a) * 1.96, Math.sin(a) * 1.96, z, r(), r(), r()); }   // torn skin + wires
       for (let i = 0; i < 26; i++) { const a = (r() - .5) * 1.25, z = -r() * 7.4; { const sc = add(hole, new THREE.CircleGeometry(.1 + r() * .18, 10), std({ color: '#1a1614', roughness: 1, transparent: true, opacity: .7, side: THREE.DoubleSide }), Math.cos(a) * 1.97, Math.sin(a) * 1.97, z); sc.lookAt(Math.cos(a) * 9, Math.sin(a) * 9, z); } }   // scorch
     }
+    }
     // command module (cone) z 0..3.2, heat shield at z=0
-    const cm = add(S, new THREE.CylinderGeometry(.42, 1.96, 3.2, 64, 1, true), std({ color: '#dfe1e4', roughness: .25, metalness: .45 }), 0, 0, 1.6, F, 0, 0);
+    if (p.cm !== false) { const cm = add(S, new THREE.CylinderGeometry(.42, 1.96, 3.2, 64, 1, true), std({ color: '#dfe1e4', roughness: .25, metalness: .45 }), 0, 0, 1.6, F, 0, 0);
     add(S, new THREE.CylinderGeometry(1.98, 1.98, .18, 64), std({ color: '#b07a3a', roughness: .6, metalness: .3 }), 0, 0, .05, F, 0, 0);
     add(S, new THREE.CylinderGeometry(.42, .5, .35, 32), white, 0, 0, 3.35, F, 0, 0);   // forward tunnel / probe
     for (const a of [.6, -.6, Math.PI - .6, Math.PI + .6]) { const w = add(S, new THREE.CircleGeometry(.17, 20), std({ color: '#0d1218', roughness: .05, metalness: .9 }), Math.cos(a) * 1.35, Math.sin(a) * 1.35, 1.2); w.lookAt(V(Math.cos(a) * 9, Math.sin(a) * 9, 1.2 + 3.4)); w.position.multiplyScalar(1); }   // windows
-    add(S, new THREE.BoxGeometry(.5, .02, .8), black, 0, 1.25, 1.35, -.53, 0, 0);
+    add(S, new THREE.BoxGeometry(.5, .02, .8), black, 0, 1.25, 1.35, -.53, 0, 0); }
   }
   // LM Aquarius docked ahead (+z), upside-down: ascent stage at the CM tunnel
   if (p.lm !== false) {
@@ -97,6 +98,7 @@ export function apollo(p = {}, updaters = []) {
     const des = new THREE.Group(); des.position.z = 4.1; L.add(des);
     add(des, new THREE.CylinderGeometry(2.1, 2.1, 1.7, 8), foil, 0, 0, 0, F, Math.PI / 8, 0);
     add(des, new THREE.CylinderGeometry(1.1, 1.1, .3, 8), std({ color: '#1e1e1c', metalness: .3, roughness: .8 }), 0, 0, .95, F, 0, 0);
+    if (p.burn) { const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, uniforms: { t: { value: 0 } }, vertexShader: 'varying float k; varying vec3 n, w; void main(){ k = uv.y; vec4 q = modelViewMatrix * vec4(position,1.); n = normalize(normalMatrix * normal); w = -normalize(q.xyz); gl_Position = projectionMatrix * q; }', fragmentShader: 'varying float k; varying vec3 n, w; uniform float t; void main(){ float e = pow(abs(dot(n, w)), 1.6); float a = pow(k, 2.4) * e * (.85 + .15 * sin(t * 41.)); gl_FragColor = vec4(mix(vec3(.35,.5,1.), vec3(1.6,1.3,1.1), pow(k, 5.)) * a * .8, 1.); }' }); m.userData = { own: true, zfig: true }; for (const [r1, L_] of [[2.6, 9], [1.3, 6]]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(.62, r1, L_, 48, 1, true), m); c.rotation.x = -F; c.position.z = 1.1 + L_ / 2; c.userData.noLook = true; des.add(c); } const l = new THREE.PointLight('#cfdcff', 60, 20, 1.4); l.position.z = 2.2; des.add(l); updaters.push(t => { m.uniforms.t.value = t; }); add(des, new THREE.CylinderGeometry(.4, .75, .9, 32, 1, true), bell, 0, 0, 1.2, -F, 0, 0); }   // the engine of the lander burns
     for (let i = 0; i < 4; i++) { const a = i * F + Math.PI / 4, q = new THREE.Group(); q.rotation.z = a; des.add(q);
       add(q, new THREE.CylinderGeometry(.08, .08, 2.6, 12), foil, 2.35, 0, .2, F * .15, 0, 0); add(q, new THREE.CylinderGeometry(.05, .05, 1.6, 10), silver, 2.0, 0, -.6, .9, 0, F); add(q, new THREE.CylinderGeometry(.45, .3, .12, 24), foil, 2.5, 0, 1.5, F, 0, 0); }
   }

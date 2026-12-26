@@ -182,6 +182,55 @@ def fx_heart(rng):
     o[:len(k)] += k; i = _n(.27); o[i:i + len(k)] += .7 * k; return _norm(o)
 
 
+def fx_bang(rng):   # the tank bursts: heard through the metal of the ship
+    x = _t(2.6); n = len(x); b = np.sin(2 * np.pi * (38 * x + 5 * (1 - np.exp(-x / .06)))) * np.exp(-x / .5) + .7 * _f(rng.standard_normal(n), 60, 900) * np.exp(-x / .09); m = sum(np.sin(2 * np.pi * f * x + f) * np.exp(-x / t) * a for f, a, t in ((93, .5, .9), (171, .4, .7), (263, .25, .5), (418, .16, .35))); r = _f(rng.standard_normal(n), 200, 2600) * np.exp(-x / .7) * _slow(rng, n, 22) ** 3
+    return _norm(np.tanh(2.2 * (_norm(b) + .6 * m + .5 * _norm(r))))
+
+
+def fx_alarm(rng):   # master alarm: two tones, eight times a second changing
+    x = _t(1.7); f = np.where((x * 2.5) % 1 < .5, 750, 2000) * 1.0; f = _f(f - 1375, None, 60) + 1375; o = np.sin(2 * np.pi * np.cumsum(f) / SR); return _norm(_f(o + .25 * np.sign(o), 500, 5000) * np.minimum(1, np.minimum(x / .01, (1.7 - x) / .25)))
+
+
+def fx_switch(rng):   # toggle switch: two tiny clicks
+    x = _t(.12); o = np.zeros(len(x)); y = _t(.03)
+    for i, g in ((0, .6), (_n(.035), 1)): o[i:i + len(y)] += g * (_f(rng.standard_normal(len(y)), 1500, 8000) * np.exp(-y / .003) + .6 * np.sin(2 * np.pi * 2300 * y) * np.exp(-y / .006))
+    return _norm(o)
+
+
+def fx_powerdown(rng):
+    x = _t(1.8); f = 40 + 260 * np.exp(-x / .6); return _norm(sum(np.sin(2 * np.pi * np.cumsum(f * h) / SR) / h for h in (1, 2, 3, 5)) * np.exp(-x / .8))
+
+
+def fx_powerup(rng):
+    x = _t(1.8); f = 60 + 260 * (1 - np.exp(-x / .6)); return _norm(sum(np.sin(2 * np.pi * np.cumsum(f * h) / SR) / h for h in (1, 2, 3, 5)) * np.minimum(1, x / .8) * np.minimum(1, (1.8 - x) / .5))
+
+
+def fx_static(rng):   # radio noise with a beep in front
+    x = _t(1.5); n = len(x); o = _f(rng.standard_normal(n), 700, 2900) * (.5 + .7 * _slow(rng, n, 30)) * np.minimum(1, np.minimum(x / .02, (1.5 - x) / .3)); y = _t(.16); o = _norm(o, .6); o[:len(y)] = .8 * np.sin(2 * np.pi * 2525 * y) * np.minimum(1, np.minimum(y, .16 - y) / .01); return _norm(o)
+
+
+def fx_tape(rng):   # a strip pulled off the roll
+    x = _t(.75); n = len(x); p = np.maximum(0, np.sin(2 * np.pi * np.cumsum(70 + 90 * x / .75) / SR)) ** 4; return _norm(_f(rng.standard_normal(n), 900, 7500) * (.35 + p) * np.sin(np.pi * x / .75) ** .6)
+
+
+def fx_engine(rng):   # rocket engine felt through the walls
+    x = _t(3.2); n = len(x); return _norm(np.tanh(1.8 * _norm(_f(rng.standard_normal(n), 32, 170) + .25 * _f(rng.standard_normal(n), 170, 900))) * np.minimum(1, x / .35) * np.minimum(1, (3.2 - x) / .9))
+
+
+def shiphum(rng, d, p=1.0):   # fans and pumps of a small ship
+    x = _t(d); n = len(x); return p * (sum(np.sin(2 * np.pi * f * x + f) * a for f, a in ((60, .5), (120, .4), (400, .16), (800, .05))) * (.9 + .1 * _slow(rng, n, .7)) + .9 * _f(rng.standard_normal(n), 180, 1700) * .5) + .12 * _f(rng.standard_normal(n), 60, 400)
+
+
+def roomtone(rng, d):   # control room: air, faint typing
+    n = _n(d); o = _f(rng.standard_normal(n), 90, 900); y = _t(.02); k = np.zeros(n)
+    for _ in range(int(d * 5)): i = rng.integers(0, max(1, n - len(y))); k[i:i + len(y)] += _f(rng.standard_normal(len(y)), 1800, 7000)[:n - i] * np.exp(-y / .004) * rng.uniform(.3, 1)
+    return _norm(o) * .5 + _norm(k + 1e-9 * rng.standard_normal(n)) * .35
+
+
+def reentry(rng, d):
+    n = _n(d); w = rng.standard_normal(n); return _norm(_f(w, 35, 260)) * .8 + _norm(_f(w, 260, 1900) * (.4 + .9 * _slow(rng, n, 9))) * .5
+
+
 def fx_step(rng, ground="gravel"):
     L = .2; x = _t(L); lo, hi, dc = {"snow": (700, 4500, .06), "grass": (1200, 6000, .045)}.get(ground, (500, 5000, .035)); s = _f(rng.standard_normal(len(x)), lo, hi) * np.exp(-x / dc) * np.minimum(1, x / .008)
     return _norm(s * (.4 + (rng.random(len(x)) > .6)) + .5 * np.sin(2 * np.pi * 75 * x) * np.exp(-x / .03))
@@ -211,8 +260,8 @@ def fx_coins(rng):   # a handful of silver coins on wood
     return _norm(o)
 
 
-FX = {"thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
-GAIN = {"thunder": .75, "drip": .5, "splash": .45, "wings": .55, "plane": .5, "rip": .8, "leaves": .4, "burn": .4, "pour": .35, "bags": .6, "anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
+FX = {"bang": fx_bang, "alarm": fx_alarm, "switch": fx_switch, "powerdown": fx_powerdown, "powerup": fx_powerup, "static": fx_static, "tape": fx_tape, "engine": fx_engine, "thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
+GAIN = {"bang": 1.0, "alarm": .17, "switch": .4, "powerdown": .4, "powerup": .4, "static": .22, "tape": .4, "engine": .75, "thunder": .75, "drip": .5, "splash": .45, "wings": .55, "plane": .5, "rip": .8, "leaves": .4, "burn": .4, "pour": .35, "bags": .6, "anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
 
 
 def _reverb(rng, x, d=2.6, wet=.35):
@@ -255,6 +304,13 @@ def _amb(rng, s, d, extra=()):
         elif st == "freefall":
             if (s.get("fall") or {}).get("spin", 1): o += rms(fallwind(rng, d), -20)
             else: o += rms(wind(rng, d, .6), -29) + rms(jungle(rng, d), -36)
+        elif st in ("odyssey", "aquarius", "tunnel", "gaugeset"):
+            k = s.get("ship") or {}; p = k.get("power", 1); fire_ = k.get("window") == "fire"; o += rms(shiphum(rng, d, max(.05, p)), -30 if p > .5 else -34 if p > .1 else -41) + (rms(reentry(rng, d), -19) if fire_ else 0)
+        elif st in ("houston", "workshop"): o += rms(roomtone(rng, d), -34)
+        elif st in ("orbit", "lunar"): o += rms(_f(rng.standard_normal(len(o)), 40, 180), -39)
+        elif st == "entry": o += rms(reentry(rng, d), -17 if (s.get("entry") or {}).get("heat", 1) > .3 else -32)
+        elif st == "chutes": o += rms(wind(rng, d, .8), -25)
+        elif st == "splash": o += rms(river(rng, d), -28) + rms(wind(rng, d, .6), -30)
         elif st == "underwater": o += rms(under(rng, d), -22)
         else:
             nt = tm == "night"; o += rms(jungle(rng, d, nt), -36 if s.get("rain") else -33) + rms(wind(rng, d, .5), -37)
@@ -273,7 +329,7 @@ def _amb(rng, s, d, extra=()):
     return o
 
 
-NEWSETS = ("map", "cabin", "storm", "freefall", "underwater", "jungle")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
+NEWSETS = ("map", "cabin", "storm", "freefall", "underwater", "jungle", "odyssey", "aquarius", "tunnel", "gaugeset", "houston", "workshop", "orbit", "lunar", "entry", "chutes", "splash")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
 
 
 def make_bed(beats, total, out, seed=7):
@@ -283,7 +339,7 @@ def make_bed(beats, total, out, seed=7):
         if i < 0: s = s[-i:]; i = 0
         e = min(n, i + len(s)); g = GAIN[name] if g is None else g
         if e > i: fx[0, i:e] += s[:e - i] * g * (1 - pan); fx[1, i:e] += s[:e - i] * g * (1 + pan)
-    split = any((q.get("s3d") or {}).get("set") in ("jungle", "cabin", "freefall") for b in beats for q in [b])
+    split = any((q.get("s3d") or {}).get("set") in ("jungle", "cabin", "freefall", "odyssey", "aquarius", "houston", "orbit") for b in beats for q in [b])
     amb = []
     for b in beats:
         if not split: amb.append(b); continue

@@ -1306,7 +1306,7 @@ Object.assign(SETS, {
 });
 // Middle Ages in the new look (medieval.js)
 SETS.map = () => worldMap(scene, spec, updaters); SETS.downs = () => MED.downs(scene, ground, spec); SETS.round_church = () => MED.roundChurch(scene, spec.time);
-for (const k of ['odyssey', 'aquarius', 'tunnel', 'gaugeset', 'orbit', 'entry', 'chutes', 'splash', 'workshop']) SETS[k] = () => APO[k](scene, spec, updaters);
+for (const k of ['odyssey', 'aquarius', 'tunnel', 'gaugeset', 'orbit', 'entry', 'chutes', 'splash', 'workshop', 'houston', 'lunar']) SETS[k] = () => APO[k](scene, spec, updaters);
 for (const [k, f] of Object.entries(APO.PART)) PROPS[k] = p => f(p);
 for (const k of ['jungle', 'cabin', 'storm', 'freefall']) SETS[k] = () => JUN[k](scene, spec, updaters);
 for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => JUN.candy(p), glasses: () => JUN.glasses(), hut: () => JUN.hut(), outboard: () => JUN.outboard(), fuelcan: () => JUN.fuelcan(), boat_z: () => JUN.boat(), search_plane: () => JUN.searchPlane()})) PROPS[k] = f;
@@ -1336,7 +1336,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop', 'houston'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
