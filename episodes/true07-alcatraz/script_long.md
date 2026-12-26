@@ -1,4 +1,4 @@
-# TRUE STORY - ALCATRAZ, 1962 (one video of about 5 minutes, cut into 4 parts) - status: WAITS FOR MO'S YES
+# TRUE STORY - ALCATRAZ, 1962 (one video of about 5 minutes, cut into 4 parts) - status: APPROVED BY MO 26/12 12:49
 
 One danger that keeps growing: one sound, one look, one minute too late, and it's over.
 One open question, answered only at the end of part 4: did they make it?
