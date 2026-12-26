@@ -395,7 +395,10 @@ def _amb(rng, s, d, extra=()):
 NEWSETS = ("map", "cabin", "storm", "freefall", "underwater", "jungle", "odyssey", "aquarius", "tunnel", "gaugeset", "houston", "workshop", "orbit", "lunar", "entry", "chutes", "splash", "cell", "block", "shaft", "loft", "roof", "outside", "shore", "bay", "rock", "evidence")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
 
 
-def make_bed(beats, total, out, seed=7):
+SCORE_DB = -17.0   # film score under the voice (rms of the loud half)
+
+
+def make_bed(beats, total, out, seed=7, score_=None):
     rng = np.random.default_rng(seed); n = _n(total); bed = np.zeros((2, n)); fx = np.zeros((2, n)); X = .25
     def put(name, t, g=None, pan=0.0):
         s, pre = fx_arrow(rng) if name == "arrow" else (FX[name](rng), 0); i = _n(t) - _n(pre)
@@ -427,8 +430,12 @@ def make_bed(beats, total, out, seed=7):
             gr = "snow" if s.get("snow") else "grass" if s.get("set") in ("wilderness", "downs", "jungle") else "gravel"; t0 = .15
             while t0 < b["dur"] - .15:
                 st = fx_step(rng, gr); i = _n(b["t0"] + t0); e = min(n, i + len(st)); fx[:, i:e] += st[:e - i] * GAIN["step"] * rng.uniform(.7, 1); t0 += .56
-    fx = _reverb(rng, fx, 1.4, .16); mu = music(rng, total)
-    o = (bed + mu * 10 ** (-2 / 20) * .55) * 10 ** (BACK_DB / 20) + fx * .8; o *= np.minimum(1, (total - _t(total)[:n]) / .9).clip(0, 1)
+    fx = _reverb(rng, fx, 1.4, .16)
+    if score_:   # music that turns with the picture (engine/score.py); the hum of the room steps back
+        import score
+        mu = score.make(total, **score_); e = np.sqrt(np.convolve((mu ** 2).mean(0)[::48], np.ones(400) / 400, "same")); mu *= 10 ** (SCORE_DB / 20) / (np.percentile(e, 80) + 1e-9); o = bed * 10 ** ((BACK_DB - 5) / 20) + mu + fx * .7
+    else: mu = music(rng, total); o = (bed + mu * 10 ** (-2 / 20) * .55) * 10 ** (BACK_DB / 20) + fx * .8
+    o *= np.minimum(1, (total - _t(total)[:n]) / .9).clip(0, 1)
     o = np.tanh(o * 1.1) / 1.1; w = wave.open(out, "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(o, -1, 1).T * 32000).astype("<i2").tobytes()); w.close()
 
 

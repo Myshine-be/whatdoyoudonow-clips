@@ -16,6 +16,18 @@ import cuts
 FPS = 30
 
 
+def plan_score(sfx, part, rb):
+    """score.json next to sfx.json: which music starts at which word (engine/score.py). Without it: the old quiet bed."""
+    p = os.path.join(os.path.dirname(sfx), "score.json")
+    if not os.path.exists(p): return None
+    q = json.load(open(p)).get(str(part))
+    if not q: return None
+    out = []
+    for b, at, cue in q["plan"]:
+        x = rb[b]; s = at if not isinstance(at, str) else x["cut_sfx"]([["x", at]])[0][1]; out.append((x["t0"] + s, cue))
+    return {**{k: v for k, v in q.items() if k != "plan"}, "plan": out}
+
+
 def build(epjson, part, out, mode="short"):
     ep = json.load(open(epjson)); pdata = ep["parts"][part - 1]
     spec = pdata["tt2"] if mode == "short" else {"hook": pdata.get("tt_hook") or "THE SILENT CITY", "beats": list(range(len(pdata["beats"])))}
@@ -65,8 +77,9 @@ def build(epjson, part, out, mode="short"):
     if mode == "full" and os.path.exists(sfx):
         import sound
         fx = json.load(open(sfx)).get(str(part), {}); bed, mixed = wav[:-4] + "_bed.wav", wav[:-4] + "_mix.wav"
-        sound.make_bed([{**b, **fx.get(str(i), {}), "sfx": b.get("cut_sfx", lambda l: l or [])(fx.get(str(i), {}).get("sfx"))} for i, b in enumerate(rb)], total, bed); sound.mix(wav, bed, mixed, total); wav = mixed
+        sound.make_bed([{**b, **fx.get(str(i), {}), "sfx": b.get("cut_sfx", lambda l: l or [])(fx.get(str(i), {}).get("sfx"))} for i, b in enumerate(rb)], total, bed, score_=plan_score(sfx, part, rb)); sound.mix(wav, bed, mixed, total); wav = mixed
 
+    if os.environ.get("WDYDN_SOUND_ONLY"): print(wav); return   # quick test of the sound
     vid = os.path.join(work, f"p{part}_{mode}_3d.mp4")
     sig = json.dumps([{"s3d": b.get("sub") or b["s3d"], "dur": round(b["dur"], 3)} for b in rb], sort_keys=True) + open(os.path.join(HERE, "render3d", "scene3d.html")).read()
     if os.environ.get("WDYDN_SHOTS") or not (os.path.exists(vid) and   # shots from the laptop: always join again (the sig does not see changed .js files)

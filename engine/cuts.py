@@ -15,9 +15,19 @@ def sfx(lst, b, words, dur):
         if isinstance(x[1], str):
             ks = [str(c["at"]) for c in b.get("cuts") or []]; T, t = [0.0], 0.0
             for q in expand(b, words, dur): t += q["dur"]; T.append(t)
-            x = [x[0], round(T[ks.index(x[1][1:]) + 1] + (x[2] if len(x) > 2 else 0), 3)]
+            x = [x[0], round(moment(x[1], b, words, dur, ks, T) + (x[2] if len(x) > 2 else 0), 3), *x[3:]]
         out.append(x)
     return out
+def moment(at, b, words, dur, ks=None, T=None):
+    """Seconds inside the beat at which "@word" starts: the picture that starts there, otherwise the spoken word itself."""
+    if ks is None:
+        ks = [str(c["at"]) for c in b.get("cuts") or []]; T, t = [0.0], 0.0
+        for q in expand(b, words, dur): t += q["dur"]; T.append(t)
+    w = at.lstrip("@")
+    if w in ks: return T[ks.index(w) + 1]
+    n = lambda q: re.sub(r"[^\w']", "", q).lower(); k = next((q for q in words if n(w) in [n(z) for z in q["w"].split()]), None)
+    if k is None: raise SystemExit(f"sound word not found: {at!r} in {b['text']!r}")
+    return k["s"]
 def expand(b, words, dur):
     n = lambda w: re.sub(r"[^\w']", "", w).lower(); T, S, i = [0.0], [b["s3d"]], 0
     for c in b.get("cuts") or []:
