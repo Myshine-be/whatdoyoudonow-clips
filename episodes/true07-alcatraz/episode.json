@@ -8360,6 +8360,8 @@
         "roof": {
          "cap": "off"
         },
+        "keyI": 2.2,
+        "keyS": 1,
         "quality": "cinematic"
        }
       },

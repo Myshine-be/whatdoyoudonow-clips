@@ -199,7 +199,7 @@ B3 = [
   "comes", RF([M("m", (1.4, 0, 2.2), 180, "crawl", mood="relief", to=[1.4, 0, 2.198])], C([1.10, .50, .12], [1.4, .57, 1.30], to=[1.14, .50, .22], fov=36, on="m"), cap="off")),
  ("Now you're *outside*. For the first time in *years*, there's nothing *above* you. Except the *searchlight*.",
   KI(RF([M("m", (.6, 0, 2.4), 180, "crouch", mood="surprise")], C([1.9, 2.2, 7.4], [.2, 2.4, -8], to=[1.7, 2.1, 6.8], fov=58, on="m"), cap="off"), 1.2, 1),
-  "years", RF([M("m", (.6, 0, 1.4), 0, "crouch", mood="relief", tilt=-.4)], C([1.0, .95, 3.0], [.62, 1.38, 1.6], to=[.95, .95, 2.85], fov=38, on="m"), cap="off"),
+  "years", KI(RF([M("m", (.6, 0, 1.4), 0, "crouch", mood="relief", tilt=-.4)], C([1.0, .95, 3.0], [.62, 1.38, 1.6], to=[.95, .95, 2.85], fov=38, on="m"), cap="off"), 2.2),
   "above", RF([M("m", (.6, 0, 1.4), 180, "look", turn=.001, tilt=-.5)], C([.9, .6, 3.6], [.4, 5.0, -8], to=[.85, .6, 3.4], fov=62, on="m"), cap="off"),
   "searchlight", RF([M("m", (.6, 0, 1.6), 200, "crouch", mood="fear")], C([2.2, 1.3, 5.6], [-3, 3.2, -8], to=[2.1, 1.3, 5.2], fov=58, on="m"), cap="off", beam=fr([-9, 0, -14], [3, 0, -1.5], dur=1.4))),
  ("You *run*, flat and low, over the roof. You *slide* down a pipe. *Fifty* feet. Then a *fence*, twelve feet high, with barbed *wire* on top. And then *another* one.",

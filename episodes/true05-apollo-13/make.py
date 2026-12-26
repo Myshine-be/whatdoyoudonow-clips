@@ -42,7 +42,7 @@ EARTH = dict(earth=[-160, 46, -420, 52]); MOONB = dict(moon=[-130, -190, -260, 2
 B1 = [
  ("A *bang* shakes your whole ship. You're two hundred thousand *miles* from Earth. And something *behind* you just blew up.",
   SP(C([17, 5, -11], [1.5, 1.2, -3.5], to=[18.5, 5.6, -12.5], fov=42, on=[0, 0, 0], shake=1.2), [SH(face=20, **BL, vent=1.4)], burst=[2.5, 2.5, -4.5], at=.04, dir=[.8, .7, -.2]),      # second 1: the explosion itself
-  "whole", O(ALL(mood="surprise"), C([.06, 2.28, -1.12], [0, 2.02, .5], to=[.02, 2.26, -1.02], fov=72, on="l", shake=1.7), flicker=True, alarm=True, alarmAt=.2),
+  "whole", O(ALL(mood="surprise"), C([.06, 2.28, -1.12], [0, 2.02, .5], to=[.02, 2.26, -1.02], fov=72, on="l", shake=2, calm=1.1), flicker=True, alarm=True, alarmAt=.2),
   "miles", SP(C([15, 7, 34], [0, 0, -2], to=[22, 10, 48], fov=44, on=[0, 0, 0]), [SH(face=70, **BL, vent=1)], **EARTH),
   "behind", SP(C([13, 9, -15], [0, 0, -2], to=[15, 10, -18], fov=50, on=[0, 0, 0], shake=2.5), [SH(face=20, **BL, vent=1.6)], burst=[2.5, 2.5, -4.5], at=.12, dir=[.8, .7, -.2])),
  ("It's April *thirteenth*, nineteen seventy. You're Jim *Lovell*. You're the *commander* of Apollo 13. And in two days, you're supposed to *walk* on the Moon.",
@@ -64,7 +64,7 @@ B1 = [
   "fan", O([seat("j", z=-.32, mood="focus", reach=dict(r=[1.02, 1.38, -1.0], at=.15, pose="point"))], C([.35, 2.05, -.35], [1.0, 1.42, -1.05], to=[.45, 1.98, -.45], fov=50, on=[1.0, 1.4, -1.0]), couch=False),
   "routine", O([seat("j", mood="neutral")], FC("j", dx=-.2, zf=-.66))),
  ("*Bang*.",
-  O(ALL(mood="surprise"), C([.06, 2.28, -1.12], [0, 2.02, .5], to=[.02, 2.26, -1.02], fov=72, on="l", shake=2), flicker=True, alarm=True, alarmAt=.25)),
+  O(ALL(mood="surprise"), C([.06, 2.28, -1.12], [0, 2.02, .5], to=[.02, 2.26, -1.02], fov=72, on="l", shake=2.4, calm=1.6), flicker=True, alarm=True, alarmAt=.25)),
  ("*Lights* flash. The *alarm* goes off. And you *say*: \"Houston, we've had a *problem*.\"",
   O([], PANEL(shake=1.4), **AL),
   "alarm", O([M("f", (-.34, .02, .55), 184, mood="fear"), M("l", (.26, 0, .25), 180, mood="fear", turn=.4)], C([.04, 2.3, -1.12], [0, 2.08, .4], to=[.02, 2.28, -1.0], fov=62, on="l", shake=1.2), **AL),
@@ -278,7 +278,7 @@ for B, hook, end in [(B1, "SOMETHING JUST\\NBLEW UP.", None), (B2, "15 MINUTES\\
             for c in s["cast"]: c.pop("act_", None)
             for q in s.get("props", []): q.setdefault("solid", False)
             s["quality"] = os.environ.get("QUALITY", "cinematic")
-            if s["cam"].get("shake", 0) >= 1: s["look"]["motionBlur"] = .08       # a shaking camera with frame blending gives double faces
+            if s["cam"].get("shake", 0) >= 1: s["look"].update(motionBlur=.08, shutter=.004)       # a shaking camera with frame blending gives double faces
     parts.append(dict(tt_hook=hook, tt2=dict(hook=hook, tag="BASED ON A TRUE STORY", beats=[]), beats=bs, **({"end_card": end} if end else {}))); allb += bs
 bad = check(allb); print("\n".join(bad) or "continuity ok")
 ep = dict(episode=5, title="Apollo 13", series=dict(name="TRUE STORY", label="APOLLO 13 · 1970", file="True_Story_05_Apollo13"), parts=parts,

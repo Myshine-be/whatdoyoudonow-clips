@@ -23,7 +23,8 @@
       "look": {
        "dof": 0.4,
        "particles": "none",
-       "motionBlur": 0.08
+       "motionBlur": 0.08,
+       "shutter": 0.004
       },
       "cast": [],
       "props": [
@@ -96,7 +97,8 @@
          "dof": 0.4,
          "particles": "none",
          "sat": 0.9,
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [
          {
@@ -164,7 +166,8 @@
          ],
          "fov": 72,
          "on": "l",
-         "shake": 1.7
+         "shake": 2,
+         "calm": 1.1
         },
         "ship": {
          "power": 1,
@@ -248,7 +251,8 @@
         "look": {
          "dof": 0.4,
          "particles": "none",
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [],
         "props": [
@@ -1359,7 +1363,8 @@
        "dof": 0.4,
        "particles": "none",
        "sat": 0.9,
-       "motionBlur": 0.08
+       "motionBlur": 0.08,
+       "shutter": 0.004
       },
       "cast": [
        {
@@ -1427,7 +1432,8 @@
        ],
        "fov": 72,
        "on": "l",
-       "shake": 2
+       "shake": 2.4,
+       "calm": 1.6
       },
       "ship": {
        "power": 1,
@@ -1447,7 +1453,8 @@
        "dof": 0.4,
        "particles": "none",
        "sat": 0.9,
-       "motionBlur": 0.08
+       "motionBlur": 0.08,
+       "shutter": 0.004
       },
       "cast": [],
       "props": [],
@@ -1491,7 +1498,8 @@
          "dof": 0.4,
          "particles": "none",
          "sat": 0.9,
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [
          {
@@ -4146,7 +4154,8 @@
        "dof": 0.4,
        "particles": "none",
        "sat": 0.9,
-       "motionBlur": 0.08
+       "motionBlur": 0.08,
+       "shutter": 0.004
       },
       "cast": [
        {
@@ -4213,7 +4222,8 @@
         "look": {
          "dof": 0.4,
          "particles": "none",
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [],
         "props": [
@@ -4280,7 +4290,8 @@
          "dof": 0.4,
          "particles": "none",
          "sat": 0.9,
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [
          {
@@ -8172,7 +8183,8 @@
         "look": {
          "dof": 0,
          "particles": "none",
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [],
         "props": [],
@@ -8214,7 +8226,8 @@
         "look": {
          "dof": 0,
          "particles": "none",
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [],
         "props": [],
@@ -9424,7 +9437,8 @@
        "dof": 0.4,
        "particles": "none",
        "sat": 0.9,
-       "motionBlur": 0.08
+       "motionBlur": 0.08,
+       "shutter": 0.004
       },
       "cast": [
        {
@@ -9598,7 +9612,8 @@
          "dof": 0.4,
          "particles": "none",
          "sat": 0.9,
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [
          {
@@ -9683,7 +9698,8 @@
         "look": {
          "dof": 0,
          "particles": "none",
-         "motionBlur": 0.08
+         "motionBlur": 0.08,
+         "shutter": 0.004
         },
         "cast": [],
         "props": [],
