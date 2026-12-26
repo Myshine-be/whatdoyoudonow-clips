@@ -103,11 +103,12 @@ export function apollo(p = {}, updaters = []) {
       add(q, new THREE.CylinderGeometry(.08, .08, 2.6, 12), foil, 2.35, 0, .2, F * .15, 0, 0); add(q, new THREE.CylinderGeometry(.05, .05, 1.6, 10), silver, 2.0, 0, -.6, .9, 0, F); add(q, new THREE.CylinderGeometry(.45, .3, .12, 24), foil, 2.5, 0, 1.5, F, 0, 0); }
   }
   // venting oxygen: a white cloud streaming out of bay 4
-  if (p.vent) { const r = rng(9), N = 420, pos = new Float32Array(N * 3), base = [], ang = (p.bay ?? 0) * Math.PI / 180; for (let i = 0; i < N; i++) base.push([r(), r() - .5, r() - .5, r()]);
+  if (p.vent) { const r = rng(9), N = 900, pos = new Float32Array(N * 3), base = [], ang = (p.bay ?? 0) * Math.PI / 180; for (let i = 0; i < N; i++) base.push([r(), r() - .5, r() - .5, r()]);
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-    const pt = new THREE.Points(g, new THREE.PointsMaterial({ color: '#f2f6ff', size: 3.2, transparent: true, opacity: .16, depthWrite: false, sizeAttenuation: true, map: once('puff', () => tex(64, 64, (q) => { const k = q.createRadialGradient(32, 32, 0, 32, 32, 32); k.addColorStop(0, 'rgba(255,255,255,1)'); k.addColorStop(1, 'rgba(255,255,255,0)'); q.fillStyle = k; q.fillRect(0, 0, 64, 64); })) })); pt.frustumCulled = false; S.add(pt);
+    const pt = new THREE.Points(g, new THREE.PointsMaterial({ color: '#f2f6ff', size: 4.2, transparent: true, opacity: .075, depthWrite: false, sizeAttenuation: true, map: once('puff', () => tex(64, 64, (q) => { const k = q.createRadialGradient(32, 32, 0, 32, 32, 32); k.addColorStop(0, 'rgba(255,255,255,1)'); k.addColorStop(1, 'rgba(255,255,255,0)'); q.fillStyle = k; q.fillRect(0, 0, 64, 64); })) })); pt.frustumCulled = false; S.add(pt);
     const up = t => { for (let i = 0; i < N; i++) { const [a, b, c, d] = base[i], k = (a + t * .35 * (p.vent === true ? 1 : p.vent)) % 1, rad = 2 + k * 9, spread = .2 + k * 2.4; const x = rad, y = b * spread * 2, z = -3.7 + c * 5 + d * k * 3; pos[i * 3] = x * Math.cos(ang) - y * Math.sin(ang); pos[i * 3 + 1] = x * Math.sin(ang) + y * Math.cos(ang); pos[i * 3 + 2] = z; } g.attributes.position.needsUpdate = true; }; up(0); updaters.push(up); }
-  if (p.tumble) updaters.push(t => { S.rotation.z = t * .05 * p.tumble; S.rotation.x = Math.sin(t * .3) * .02 * p.tumble; });
+  if (p.tilt) S.rotation.x = -p.tilt * Math.PI / 180;   // nose up: the long ship fills a tall picture
+  if (p.tumble) updaters.push(t => { S.rotation.z = t * .05 * p.tumble; S.rotation.x = -(p.tilt || 0) * Math.PI / 180 + Math.sin(t * .3) * .02 * p.tumble; });
   return G;
 }
 
