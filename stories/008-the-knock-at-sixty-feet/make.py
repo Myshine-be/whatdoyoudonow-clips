@@ -62,7 +62,7 @@ def KNOCK(x, y, size=150): return E("bigtext", x=x, y=y, text="KNOCK", size=size
 # ===================== CHAPTER 1 =====================
 P1 = [
     B("Sixty feet under the Pacific Ocean, something is knocking on your *window*.",
-      S(*port(dark_water([E("bigtext", x=700, y=360, text="KNOCK", size=170, color="#f5c842", anim=[mv("opacity", 0, 1, 0, .06), mv("scale", 1.4, 1, 0, .2)]),
+      S(*port(dark_water([E("bigtext", x=720, y=770, text="KNOCK", size=170, color="#f5c842", anim=[mv("opacity", 0, 1, 0, .06), mv("scale", 1.4, 1, 0, .2)]),
                           E("octopus", x=1260, y=600, scale=.9, reach=.35, anim=[mv("y", 660, 580)])]), r=470), zoom=(1.15, 1.0), shake=4)),
     B("Three knocks. Every night. And you are the only human being down *here*.",
       S(*station(1, x=960, y=1010, sc=.9, floods=True, front=[octo(1500, 880, .35, eye="open")]), overlay="3 KNOCKS.", overlayAt=.25, zoom=(1.0, 1.1), focus=[1100, 650])),
