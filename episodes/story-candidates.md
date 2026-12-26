@@ -1,0 +1,15 @@
+# Stories for 2 January - 1 February (Mo picks; 26/12/2026). Every fact is checked in research.md before a script is written.
+1. Andes, 1972 - 16 of 45 survive 72 days on a glacier (cannibalism: told with respect, never shown)
+2. Aron Ralston, 2003 - arm stuck under a rock for 5 days
+3. Tham Luang, 2018 - 12 boys in a flooded cave (minors: no faces close up, no names)
+4. The 33 miners, Chile, 2010 - 69 days underground
+5. Poon Lim, 1942-43 - 133 days alone on a raft
+6. Tsutomu Yamaguchi, 1945 - survived both atomic bombs
+7. Hiroo Onoda, 1944-74 - kept fighting for 29 years after the war was over
+8. Pompeii, 79 - the last day (Pliny the Younger's letters)
+9. Flannan lighthouse, 1900 - three keepers gone
+10. Shackleton, 1914-16 - ship crushed, everybody came home
+11. Titanic, 1912 - the baker who survived the water
+12. Phineas Gage, 1848 - iron bar through the head
+13. Vesna Vulovic, 1972 - fell 10 km without a parachute (too close to Juliane: not right after her)
+14. Alcatraz, 1962 - three men, spoons and paper heads
