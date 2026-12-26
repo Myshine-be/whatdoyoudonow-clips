@@ -44,7 +44,6 @@ B1 = [
  ("A *guard* wakes up a prisoner. And his *head* falls off.",
   CE([GR(z=2.20, mood="neutral", **WAKE)], C([.45, 1.66, .36], [-.62, 1.18, 1.52], to=[.30, 1.54, .54], fov=54, on=[-.72, 1.0, 1.4]), bed="head", light="day", hole="gap"),
   "And", CE([GR(z=2.20, mood="neutral", **WAKE)], C([.78, .50, .20], [-.22, .62, 1.42], to=[.80, .40, .10], lookTo=[.20, .22, 1.28], fov=56, on=[0, .3, 1.35]), bed="roll", t0=.02, light="day", hole="gap", faceTo=[.80, .5, .10]),
-  "falls", CE([GR(x=-.2, mood="surprise")], C([.62, .16, .40], [.28, .30, 1.35], to=[.55, .15, .55], fov=46, on=HEAD), bed="floor", light="day", hole="gap", faceTo=[.60, .28, .30]),
   "off", CE([GR(x=-.10, z=2.55, moods=[[0, "surprise"], [.4, "fear"]], tilt=.25)], C([.22, 2.26, .95], [-.10, 2.12, 2.55], to=[.16, 2.25, 1.15], fov=38, on="g"), bed="floor", light="day", hole="gap")),
  ("Look at the *eyes*. They're *painted*. It's *plaster*, and real *hair*. The man is *gone*. He just *escaped* from Alcatraz.",
   CE([], C([.52, .30, .62], HEAD, to=[.46, .27, .80], fov=30, on=HEAD), bed="floor", light="day", faceTo=[.55, .32, .50], hole="gap"),
