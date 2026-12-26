@@ -9,7 +9,7 @@ Hook rule: every part has its own first 4 seconds. Notes in brackets are not spo
 [FIRST 4 SECONDS] A guard wakes up a prisoner. And his head falls off.
 (Picture: second 0 a hand through the bars, second 1 the head rolls, second 2-3 it lies on the floor, looking at us.)
 
-It's fake. Plaster, paint and real hair. The man is gone. He just escaped from Alcatraz.
+Look at the eyes. They're painted. It's plaster, and real hair. The man is gone. He just escaped from Alcatraz.
 
 And that man is you. Frank Morris. It's nineteen sixty-two. You rob banks, and you break out of prisons. So they put you in the one place they say nobody gets out of. Alcatraz.
 
@@ -17,7 +17,7 @@ A rock, in ice-cold water. And the men in the towers have guns.
 
 It started six months ago, with an air vent under your sink. It's smaller than your shoulders. But the concrete around it is old. And you have a spoon.
 
-So you dig. Every night. Next to you, two brothers are digging too. John and Clarence. And a fourth man. Allen.
+So you dig. Every night. Next to you, two brothers are digging too. John and Clarence. And one more man. Remember him.
 
 It's too slow. So you build a drill, from the motor of a broken vacuum cleaner. It works. But it's loud.
 
@@ -28,7 +28,7 @@ You hide the hole behind painted cardboard. A guard walks past it. Every single 
 And then, one night, the wall gives way. You crawl through, into the dark. And right behind you, you hear keys.
 
 ## PART 2 - hook on screen: THE 4TH MAN\NNEVER GOT OUT.
-[FIRST 4 SECONDS] You never knew this about Alcatraz. There was a fourth man.
+[FIRST 4 SECONDS] You never knew this about Alcatraz. There was a fourth man. And he never got out.
 (Picture: second 0 fingers claw through a hole in the wall, second 1 half a face behind it, second 2-3 he pushes and he's stuck.)
 
 But first, don't move. You're standing behind your own cell. And on the other side of that wall, a guard is walking.
@@ -47,7 +47,7 @@ You make life vests. You make paddles. And you make four heads, for four beds.
 
 Then it's tonight. Nine thirty. The lights go out. You put the head on your pillow. You pull up the blanket. And you go.
 
-John is out. Clarence is out. But Allen isn't.
+John is out. Clarence is out. But the fourth man isn't. His name is Allen.
 
 He used cement to keep his vent in place. And it got hard. The hole is too small. He's stuck.
 
@@ -66,6 +66,8 @@ Thirty feet up, along the pipes. The raft goes with you. Above you is the last v
 It breaks loose. And it crashes.
 
 Down below, the guards hear it. They stop. They listen. You don't move. You don't even breathe.
+
+One second. Two. Three.
 
 And nobody comes to look.
 

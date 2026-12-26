@@ -77,3 +77,12 @@ no calm stretch longer than two sentences, last sentence = the most dangerous mo
 4. Second 0-1 shows exactly that, moving. At least 3 shots in the first 4 seconds. A sound in the first frame.
 5. The text on screen says it in at most 6 words and adds to the voice, it does not repeat the title of the story.
 6. Write at least 5 hooks per part, keep the best one. Never clickbait: it has to be true and the video has to show it.
+
+## PULL THE VIEWER IN (Mo, 26/12/2026 - permanent)
+"Je moet de kijker meetrekken in het verhaal": the viewer has to feel it in his own body, not just watch. In every part at least two of these:
+1. Give the viewer something to DO: hold your breath, look closer, listen, count along, choose.
+2. Hold the answer back: first the hand, the shadow, the sound; the face or the name later ("who is the fourth man?").
+3. Real-time tension: three to five seconds in which nothing is said except a count ("One second. Two. Three."). Ambience out, only heartbeat or breath.
+4. The camera is the main person at the key moment (his hands, his view), then his face.
+5. The sound does the same as the body: breath when the air runs out, silence when nobody may hear you.
+Put it in the script on purpose and in sfx.json. Never more than one instruction to the viewer per part, otherwise it becomes a trick.
