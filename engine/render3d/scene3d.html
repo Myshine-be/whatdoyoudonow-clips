@@ -20,6 +20,7 @@ import * as MED from './medieval.js';
 import {worldMap} from './map.js';
 import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
 import * as JUN from './jungle.js';
+import * as APO from './apollo.js';   // Apollo 13 at film level
 import * as PEOPLE from './people.js';   // anatomical persons (c.person = name)
 await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3', 'dad'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
 import * as NAT from './nature.js';   // detailed props for look shots only
@@ -1305,6 +1306,8 @@ Object.assign(SETS, {
 });
 // Middle Ages in the new look (medieval.js)
 SETS.map = () => worldMap(scene, spec, updaters); SETS.downs = () => MED.downs(scene, ground, spec); SETS.round_church = () => MED.roundChurch(scene, spec.time);
+for (const k of ['odyssey', 'aquarius', 'tunnel', 'gaugeset', 'orbit', 'entry', 'chutes', 'splash', 'workshop']) SETS[k] = () => APO[k](scene, spec, updaters);
+for (const [k, f] of Object.entries(APO.PART)) PROPS[k] = p => f(p);
 for (const k of ['jungle', 'cabin', 'storm', 'freefall']) SETS[k] = () => JUN[k](scene, spec, updaters);
 for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => JUN.candy(p), glasses: () => JUN.glasses(), hut: () => JUN.hut(), outboard: () => JUN.outboard(), fuelcan: () => JUN.fuelcan(), boat_z: () => JUN.boat(), search_plane: () => JUN.searchPlane()})) PROPS[k] = f;
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
@@ -1333,7 +1336,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
@@ -1385,6 +1388,7 @@ function poseAll(t, dur) {
     const k = (c.ease === false ? Math.min(1, t / dur) : ease(t / dur)) * (c.dist_frac || 1);
     if (u.to) o.position.copy(u.from).lerp(u.to, ['walk', 'run', 'sneak', 'slide', 'climb', 'fall', 'carried', 'bearer_front', 'bearer_back'].includes(c.act) || (u.zh && ['crawl', 'limp'].includes(c.act)) ? Math.min(1, t / dur) : k);
     const AC = u.hz ? {idle() {}} : u.quad ? QACTS : ACTS; (AC[u.zh ? ({carried: 'lie', bearer_front: 'walk', bearer_back: 'walk', push_through: 'walk', treat: 'sit', wake: 'lie'}[c.act] || c.act || 'idle') : c.act || 'idle'] || AC.idle)(o, t + u.ph * (c.n ? 1 : 0), c, dur);
+    if (c.float) { const q = t + u.ph * 3 + (c.seed || 0) * 7, y0 = (c.at || [0, 0, 0])[1]; o.position.y = (u.to ? o.position.y : y0) + c.float * .05 * Math.sin(q * .62); o.rotation.z = c.float * .045 * Math.sin(q * .47 + 1) + (c.roll || 0); }   // no weight: people drift
     if (u.hz) { const d = u.to ? u.from.distanceTo(o.position) : null; MED.horsePose(u, {act: c.act || 'idle', t, dist: d == null ? null : d, seed: (c.seed || 0) + u.ph}); if (!u.riddenBy) MED.tackPose(u, null); }
     if(u.courser)courserPose(u,t+u.ph);
     if (u.sculpt) { if (['rear', 'swipe'].includes(c.act)) { u.body.position.y -= .15 * ease(t / .7); if (c.act === 'rear') for (const l of u.legs) if (l.front) { const e = ease(t / .7); l.hp.rotation.x = (.12 + .16 * Math.sin(t * 5 + l.hp.position.x * 4)) * e; l.kn.rotation.x = (.5 + .22 * Math.sin(t * 5 + 1 + l.hp.position.x * 4)) * e; } } else if (c.act !== 'lie') u.body.position.y -= .02; }
@@ -1407,5 +1411,6 @@ window.renderAt = (t, dur) => {
 };
 window.probe = (id, j, p) => { scene.updateMatrixWorld(true); const o = cast[id].userData.zh.j[j]; return o.localToWorld(new THREE.Vector3(...p)).toArray(); };   // where is this spot on the body (to aim close-ups)
 window.crowns = (t, d) => { camFn(t, d); cam.updateMatrixWorld(); const out = []; scene.traverse(o => { if (!o.userData.crown) return; const q = o.position.clone(), k = cam.position.distanceTo(q); q.y += 1.2; q.project(cam); if (q.z < 1 && Math.abs(q.x) < 1.05 && Math.abs(q.y) < 1.05) out.push([+q.x.toFixed(2), +q.y.toFixed(2), Math.round(k)]); }); return out; };   // which tree tops start inside the picture (check, no rendering)
+window.ensure = s => PEOPLE.ensure(s);   // fetch the people this shot needs
 window.ready = true;
 </script></body></html>

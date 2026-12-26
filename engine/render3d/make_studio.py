@@ -6,7 +6,7 @@ Result = db docs out/<job>-<item>: {"asset": id, "bytes": n, "sha": sha256}. Fin
 import os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]
 os.makedirs(os.path.join(out, "zfig"), exist_ok=True)
-for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "map.js", "geo.js", "people.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js", "wild.js"): shutil.copy(os.path.join(HERE, f), out)
+for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "apollo.js", "world.js", "map.js", "geo.js", "people.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js", "wild.js"): shutil.copy(os.path.join(HERE, f), out)
 shutil.copytree(os.path.join(HERE, "people"), os.path.join(out, "people"), dirs_exist_ok=True)   # anatomical persons + skin textures
 for f in ("human.js", "materials.js", "textures.js", "sculpt.js", "motion.js", "bear.js"): shutil.copy(os.path.join(HERE, "zfig", f), os.path.join(out, "zfig"))
 h = open(os.path.join(HERE, "scene3d.html")).read()
@@ -35,7 +35,7 @@ const tick = () => new Promise(r => { const c = new MessageChannel(); c.port1.on
 const size = (w, h) => { if (w === W && h === H) return; W = w; H = h; renderer.setSize(W, H); };
 const hex = async b => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await b.arrayBuffer()))].map(x => x.toString(16).padStart(2, '0')).join('');
 async function video(it, fps, prog) {
-  setup(it.s3d); const target = new Mp4Muxer.ArrayBufferTarget(); let err = null;
+  await window.ensure(it.s3d); setup(it.s3d); const target = new Mp4Muxer.ArrayBufferTarget(); let err = null;
   const base = {width: W, height: H, bitrate: it.rate || 7e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'};   // HEVC when the card has it: half the size, same picture
   const hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
   const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'});
@@ -51,7 +51,7 @@ async function video(it, fps, prog) {
 // one contact sheet of all shots (checking): a column per moment pair, 6 shots per row
 async function board(items, fracs, cols = 8) {
   const w = 270, h = Math.round(w * H / W), n = items.length * fracs.length, c = document.createElement('canvas'); c.width = w * cols; c.height = h * Math.ceil(n / cols); const g = c.getContext('2d'); let k = 0; g.font = 'bold 26px sans-serif';
-  for (const [i, it] of items.entries()) { HB.t = performance.now(); HB.first = true; HB.at = `proefbeelden ${it.id ?? i} (${i + 1}/${items.length})`; $('log').textContent = `shot ${i + 1} van ${items.length}`; $('pr').value = i / items.length; try { setup(it.s3d); for (const f of fracs) { renderAt(it.dur * f, it.dur); g.drawImage(renderer.domElement, k % cols * w, Math.floor(k / cols) * h, w, h); g.fillStyle = '#fd3'; g.fillText(it.id ?? i, k % cols * w + 8, Math.floor(k / cols) * h + 28); k++; await tick(); } } catch (e) { g.fillStyle = '#f00'; g.fillText((it.id ?? i) + ' ' + String(e.message).slice(0, 40), k % cols * w + 8, Math.floor(k / cols) * h + 60); k += fracs.length; } }
+  for (const [i, it] of items.entries()) { HB.t = performance.now(); HB.first = true; HB.at = `proefbeelden ${it.id ?? i} (${i + 1}/${items.length})`; $('log').textContent = `shot ${i + 1} van ${items.length}`; $('pr').value = i / items.length; try { await window.ensure(it.s3d); setup(it.s3d); for (const f of fracs) { renderAt(it.dur * f, it.dur); g.drawImage(renderer.domElement, k % cols * w, Math.floor(k / cols) * h, w, h); g.fillStyle = '#fd3'; g.fillText(it.id ?? i, k % cols * w + 8, Math.floor(k / cols) * h + 28); k++; await tick(); } } catch (e) { g.fillStyle = '#f00'; g.fillText((it.id ?? i) + ' ' + String(e.message).slice(0, 40), k % cols * w + 8, Math.floor(k / cols) * h + 60); k += fracs.length; } }
   return new Promise(r => c.toBlob(r, 'image/jpeg', .85));
 }
 // all shots of a job in a few files of at most ~28 MB (fewer downloads than one file per shot)
@@ -60,13 +60,13 @@ async function reel(j, id, db, assets, fps) {
   while (i < j.items.length) { const from = i, target = new Mp4Muxer.ArrayBufferTarget(), t0 = performance.now(); let err = null, bytes = 0, fr = 0;
     const base = {width: W, height: H, bitrate: j.rate || 6e6, framerate: fps, latencyMode: 'quality'}, hv = {...base, codec: 'hvc1.1.6.L123.B0'}, hevc = await VideoEncoder.isConfigSupported(hv).then(r => r.supported, () => false);
     const mux = new Mp4Muxer.Muxer({target, video: {codec: hevc ? 'hevc' : 'avc', width: W, height: H, frameRate: fps}, fastStart: 'in-memory'}), enc = new VideoEncoder({output: (c, m) => { bytes += c.byteLength; mux.addVideoChunk(c, m); }, error: e => { err = e; }}); enc.configure(hevc ? hv : {...base, codec: 'avc1.640033', bitrate: 9e6});
-    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 7e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); HB.first = true; HB.t = performance.now(); HB.at = `${id} shot ${i + 1}/${j.items.length} voorbereiden`; $('log').textContent = 'voorbereiden'; setup(it.s3d); await new Promise(r => setTimeout(r, 300));
+    while (i < j.items.length && (i === from || bytes + j.items[i].dur * 1e6 < 7e6)) { const it = j.items[i], n = Math.max(1, Math.round(it.dur * fps)); say(`Bezig met ${j.name || id}: shot ${i + 1} van ${j.items.length}`); HB.first = true; HB.t = performance.now(); HB.at = `${id} shot ${i + 1}/${j.items.length} voorbereiden`; $('log').textContent = 'voorbereiden'; await window.ensure(it.s3d); setup(it.s3d); await new Promise(r => setTimeout(r, 300));
       for (let k = 0; k < n; k++) { renderAt(k / fps, it.dur); const f = new VideoFrame(renderer.domElement, {timestamp: Math.round(fr * 1e6 / fps), duration: Math.round(1e6 / fps)}); enc.encode(f, {keyFrame: k % 60 === 0}); f.close(); fr++; while (enc.encodeQueueSize > 4) { await tick(); if (err) throw err; } if (err) throw err; HB.at = `${id} shot ${i + 1}/${j.items.length} beeld ${k}/${n}`; HB.t = performance.now(); HB.first = false; if (k % 10 === 0) { $('pr').value = (i + k / n) / j.items.length; $('log').textContent = `beeld ${k} van ${n}`; } await tick(); } i++; }
     HB.t = performance.now(); await enc.flush(); enc.close(); mux.finalize(); const b = new Blob([target.buffer], {type: 'video/mp4'}), up = await assets.upload(b); await db.doc('out/' + id + '-r' + part).set({job: id, part, from, to: i, frames: fr, asset: up.id, bytes: b.size, sha: await hex(b), ms: Math.round(performance.now() - t0)}); part++; HB.t = performance.now(); HB.done = (HB.done || 0) + 1;
     if (HB.done >= 1 && i < j.items.length) { say('Even verversen, daarna gaat hij verder…'); renderer.dispose(); renderer.forceContextLoss(); await new Promise(r => setTimeout(r, 1500)); location.reload(); await new Promise(() => {}); } }   // a fresh page after every piece keeps the graphics card memory low (the Claude app froze after ~10 pieces, 24/12/2026)
 }
 async function sheet(it, fracs) {
-  setup(it.s3d); const w = 540, h = Math.round(w * H / W), c = document.createElement('canvas'); c.width = w * fracs.length; c.height = h; const g = c.getContext('2d');
+  await window.ensure(it.s3d); setup(it.s3d); const w = 540, h = Math.round(w * H / W), c = document.createElement('canvas'); c.width = w * fracs.length; c.height = h; const g = c.getContext('2d');
   for (let i = 0; i < fracs.length; i++) { renderAt(it.dur * fracs[i], it.dur); g.drawImage(renderer.domElement, i * w, 0, w, h); await tick(); }
   return new Promise(r => c.toBlob(r, 'image/jpeg', .88));
 }

@@ -32,7 +32,7 @@ class _Page:
         return self
 
     def setup(self, s3d):
-        self.pg.evaluate("s => window.setup(s)", s3d)
+        self.pg.evaluate("async s => { await window.ensure?.(s); window.setup(s); }", s3d)
         if self.errors: raise RuntimeError("scene3d error: " + "; ".join(self.errors))
 
     def frame(self, t, dur):

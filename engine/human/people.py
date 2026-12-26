@@ -11,4 +11,14 @@ PEOPLE = {
   "m1": man(11, {"head/head-square": .4, "nose/nose-width2-incr": .3, "chin/chin-bones-incr": .2}, dict(len=.045), dict(cloth=dict(print=None, color="#b39a6e"), trim="#a48c62")),
   "m2": man(12, {"head/head-round": .45, "nose/nose-scale-horiz-incr": .25, "cheek/l-cheek-bones-incr": .3}, dict(len=.06), dict(cloth=dict(print=None, color="#6f8590"), trim="#647a85")),
   "m3": man(13, {"head/head-rectangular": .4, "nose/nose-hump-incr": .35, "mouth/mouth-scale-horiz-incr": .2}, dict(len=.035), dict(cloth=dict(print=None, color="#9a5238"), trim="#8a4830")),
+  # ---- Apollo 13 (1970). Long sleeves; art = what is sewn or worn on the shirt (people.js, shirtArt) ----
+  "lovell": man(31, {"head/head-rectangular": .35, "head/head-age-incr": .25, "nose/nose-scale-vert-incr": .2, "forehead/forehead-scale-vert-incr": .25, "chin/chin-width-incr": .15}, dict(len=.034), dict(tone="#fff0e6", art="astro", cloth=dict(print=None, color="#d9d8d2"), trim="#cfcec8", trousers="#d4d3cd"), long=.485, white=1),
+  "haise": man(32, {"head/head-round": .3, "nose/nose-scale-horiz-incr": .15, "cheek/l-cheek-volume-incr": .2, "chin/chin-bones-decr": .1}, dict(len=.030), dict(tone="#fff2e8", art="astro", cloth=dict(print=None, color="#d9d8d2"), trim="#cfcec8", trousers="#d4d3cd"), long=.485, white=1),
+  "swigert": man(33, {"head/head-square": .45, "chin/chin-width-incr": .3, "chin/chin-bones-incr": .25, "mouth/mouth-scale-horiz-incr": .15}, dict(len=.042), dict(tone="#ffeee2", art="astro", cloth=dict(print=None, color="#d9d8d2"), trim="#cfcec8", trousers="#d4d3cd"), long=.485, white=1),
+  "flight": man(34, {"head/head-square": .35, "head/head-age-incr": .15, "chin/chin-bones-incr": .3, "nose/nose-width2-incr": .15}, dict(len=.016), dict(tone="#ffeee4", art="vest", cloth=dict(print=None, color="#efece2"), trim="#e8e5da", trousers="#2c2e36"), long=.485, white=1),
+  "ctrl1": man(35, {"head/head-oval": .3, "head/head-age-incr": .1, "nose/nose-hump-incr": .2}, dict(len=.040), dict(tone="#fff2ea", art="tie", glasses=True, cloth=dict(print=None, color="#eceade"), trim="#e4e1d4", trousers="#33363e"), long=.485, white=1),
+  "ctrl2": man(36, {"head/head-round": .4, "chin/chin-width-incr": .2, "cheek/l-cheek-volume-incr": .3}, dict(len=.028), dict(tone="#ffece0", art="tie2", cloth=dict(print=None, color="#e6e3d6"), trim="#dcd9cc", trousers="#4a4238"), long=.485, white=1),
 }
+_H = {"lovell": ("#4a3626", "#7a5c42", "#5a7086"), "haise": ("#3e2c1e", "#6e5238", "#5c6a58"), "swigert": ("#5a4128", "#94703f", "#54788c"), "flight": ("#6a5236", "#a08254", "#66808e"), "ctrl1": ("#1e1510", "#3a2a1e", "#4a3a2a"), "ctrl2": ("#55483a", "#857560", "#6a7a80")}
+for _n, (_a, _b, _i) in _H.items():
+    _c = PEOPLE[_n]; _c["race"] = {"caucasian": 1}; _c["dress"]["sleeve"] = _c.pop("long"); _c.pop("white"); _c["look"].update(hairC=_a, brow=_a, iris=_i, hair=dict(root=_a, tip=_b))
