@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "100-days-on-mars",
-  "next_n": 8,
+  "next_series": "reborn-as-nobody",
+  "next_n": 9,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -78,6 +78,16 @@
       "file": "Story_007_The_Light_That_Never_Goes_Off",
       "scheduled": "2026-12-27 01:00 Europe/Brussels",
       "post_id": 485134963
+    },
+    {
+      "n": 8,
+      "series": "100-days-on-mars",
+      "slug": "008-the-knock-at-sixty-feet",
+      "title": "The Knock at Sixty Feet",
+      "premise": "100 Days UNDER THE OCEAN variant: alone in Deep Lantern, a station 60 ft down in the Pacific (sub has 3 seats, can't swim up: the bends); leak day 1; day 19 three knocks every night at 2 AM; a giant Pacific octopus (Ink) steals a wrench, glove, flashlight; power cable pulled, radio dies; she's caught in a ghost net also wrapped on the cable; night dive, you cut her free, net snags your air hose, she lights your lost knife with your stolen flashlight; day 100 rescue; new crew finds her den full of eggs with your lost things lined up.",
+      "file": "Story_008_The_Knock_at_Sixty_Feet",
+      "scheduled": "2026-12-28 01:00 Europe/Brussels",
+      "post_id": 486349810
     }
   ]
 }

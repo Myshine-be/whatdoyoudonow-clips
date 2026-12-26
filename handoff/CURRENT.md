@@ -1,9 +1,8 @@
 # Current state (updated by every run — newest first)
 
 <!--story008-->
-## 2026-12-26 05:25 — nightly STORIES run (Claude): Story 008 "The Knock at Sixty Feet" (100 Days Under the Ocean) — IN PROGRESS
-- Written + QC'd: stories/008-the-knock-at-sixty-feet (make.py, episode.json, sources.md), 1,464 words, 119 beats. New undersea assets in engine/render/renderer.js (documented in SCENES.md).
-- Left: `python3 engine/pretts.py stories/008-the-knock-at-sixty-feet/episode.json && python3 engine/build_youtube.py stories/008-the-knock-at-sixty-feet/episode.json`, check frames + thumb, commit clips/youtube/Story_008_*, schedule YouTube 28/12 01:00 Europe/Brussels (brand 8832947), update stories/state.json.
+## 2026-12-26 05:45 — nightly STORIES run (Claude): Story 008 "The Knock at Sixty Feet" (100 Days Under the Ocean) — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 28/12 01:00 (Metricool post 486349810). Next story: 009, series reborn-as-nobody (new era, never repeat 001/005).
 - Ready to post: —
 
 <!--/story008-->
