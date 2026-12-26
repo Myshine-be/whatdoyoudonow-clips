@@ -10946,7 +10946,7 @@
        "at": "alive",
        "s3d": {
         "set": "splash",
-        "time": "sunset",
+        "time": "day",
         "look": {
          "dof": 0,
          "particles": "none"
@@ -10977,6 +10977,11 @@
          ]
         },
         "splash": {},
+        "sun": [
+         -50,
+         40,
+         40
+        ],
         "quality": "cinematic"
        }
       },

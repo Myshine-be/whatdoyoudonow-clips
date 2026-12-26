@@ -256,7 +256,7 @@ B4 = [
   "never", S("lunar", [], sun=[-70, 20, -24], cam=C([0, 1.6, 9], [-1, 1.4, -20], to=[0, 2.6, 13], fov=54, on=[0, 1, -10]), look={"dof": 0}, lunar=dict(earth=[-30, 150, -420]))),
  ("So, what would *you* do? You made it back *alive*. Would you *ever* go up again?",
   O([seat("l", mood="determined")], FC("l", dx=.04, fov=32), window="blue", power=.8),
-  "alive", S("splash", [], C([-9, 2.4, 13], [0, 1.6, 0], to=[-8, 2.2, 11.5], fov=44, on=[0, 1.5, 0]), splash={}, look={"dof": 0}, time="sunset"),
+  "alive", S("splash", [], C([-9, 2.4, 13], [0, 1.6, 0], to=[-8, 2.2, 11.5], fov=44, on=[0, 1.5, 0]), splash={}, look={"dof": 0}, sun=[-50, 40, 40]),
   "ever", SP(C([5, 3, 26], [0, 0, 0], to=[7, 4, 34], fov=46, on=[0, 0, 0]), [SH(face=150)], moon=[-60, 60, -520, 70])),
 ]
 SFX = {
