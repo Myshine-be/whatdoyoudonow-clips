@@ -1,5 +1,14 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1227-->
+## 2026-12-27 13:40 — daytime asset prep (Claude Scout): Banco Río review applied — IN PROGRESS (next: research #9 Antwerp diamonds)
+- #8 Banco Río: ChatGPT review checked (Cadena 3, La Nación, Perfil, Tiempo Argentino; the verdict PDF could not be opened from the cloud) → episodes/true08-banco-rio/research.md "Review log".
+  3 notes for the chat on script_long.md (Scout did not edit it): pizza ordered but never shown handed over; "only a small part" recovered; Di Tullio tip = "police say".
+- Next: research #9 Antwerp Diamond Centre (2003, crime order C) + review task for ChatGPT. 3D not built (render rule 25/12).
+- Ready to post: —
+
+<!--/scout1227-->
+
 <!--story009-->
 ## 2026-12-27 05:15 — nightly STORIES run (Claude): Story 009 "The Pyramid Secret" (Reborn as Nobody, Egypt) — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 29/12 01:00 (Metricool post 487693856). Next story: 010, series could-you-survive (real disaster, every fact WebSearch-checked).
