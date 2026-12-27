@@ -1,10 +1,15 @@
 # Current state (updated by every run — newest first)
 
 <!--scout1227-->
-## 2026-12-27 13:40 — daytime asset prep (Claude Scout): Banco Río review applied — IN PROGRESS (next: research #9 Antwerp diamonds)
+## 2026-12-27 14:05 — daytime asset prep (Claude Scout): Banco Río review applied + #9 Antwerp diamonds researched — DONE (no 3D, render rule)
 - #8 Banco Río: ChatGPT review checked (Cadena 3, La Nación, Perfil, Tiempo Argentino; the verdict PDF could not be opened from the cloud) → episodes/true08-banco-rio/research.md "Review log".
-  3 notes for the chat on script_long.md (Scout did not edit it): pizza ordered but never shown handed over; "only a small part" recovered; Di Tullio tip = "police say".
-- Next: research #9 Antwerp Diamond Centre (2003, crime order C) + review task for ChatGPT. 3D not built (render rule 25/12).
+  3 notes for the chat on script_long.md (Scout did not edit it): pizza was ordered but never show it handed over (no source says it was; verdict says not);
+  "only a small part" recovered instead of "a little more than one [million]"; Di Tullio denies informing → "police say the tip came from his own home".
+  Exit resolved: inland, white van a few streets away (not the river).
+- #9 Antwerp Diamond Centre (15-16/2/2003, crime order C, Mo still has to confirm): episodes/true09-antwerp-diamonds/research.md (NatGeo, Guinness, The Ringer/"Flawless",
+  Luxury London, People/AOL, JCK, CJR; boxes 109/189 vs 123/160 disputed → "more than a hundred"; Notarbartolo's insurance-fraud story = his claim only),
+  review task handoff/tasks/2026-12-27_review-antwerp-diamonds.md (open for ChatGPT). 3D needs list in research.md (shares vault + box wall with Banco Río).
+- Queue (bible/true-stories.md) now 2 ahead: #8 Banco Río (script waits for Mo), #9 Antwerp. Next Scout run: apply the Antwerp review; if Mo confirms, research crime D (D.B. Cooper).
 - Ready to post: —
 
 <!--/scout1227-->
