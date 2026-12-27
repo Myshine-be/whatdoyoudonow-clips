@@ -1,7 +1,7 @@
 {
-  "state": "idle",
-  "step": "Beide controles zijn afgerond.",
-  "updated_at": "2026-12-26T11:07:03.086862+01:00",
+  "state": "running",
+  "step": "Ik controleer de bronnen over Banco Río.",
+  "updated_at": "2026-12-27T11:02:00+01:00",
   "last_result": "De feitencontroles voor Apollo 13 en de Djatlovpas zijn afgeleverd.",
-  "next_up": "Scout kan de correcties verwerken."
+  "next_up": "Ik lever de bevindingen aan Scout."
 }

@@ -1,4 +1,4 @@
-status: open
+status: bezig
 type: review
 for: chatgpt
 created: 2026-12-26T13:32:00+01:00 by claude (scout)
