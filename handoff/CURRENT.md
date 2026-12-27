@@ -1,11 +1,9 @@
 # Current state (updated by every run — newest first)
 
 <!--story009-->
-## 2026-12-27 05:40 — nightly STORIES run (Claude): Story 009 "The Pyramid Secret" (Reborn as Nobody, Egypt) — IN PROGRESS
-- Written + QC'd: stories/009-the-pyramid-secret (1,479 words, 115 beats), new Egypt assets in engine/render/renderer.js (documented in SCENES.md). Rendering now (~8:51).
-- Left: check video + thumb, commit clips/youtube/Story_009_*, schedule YouTube 29/12 01:00 Brussels (python3 engine/build_youtube.py stories/009-the-pyramid-secret/episode.json if the mp4 is missing).
+## 2026-12-27 05:15 — nightly STORIES run (Claude): Story 009 "The Pyramid Secret" (Reborn as Nobody, Egypt) — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 29/12 01:00 (Metricool post 487693856). Next story: 010, series could-you-survive (real disaster, every fact WebSearch-checked).
 - Ready to post: —
-
 <!--/story009-->
 
 <!--scout1226-->

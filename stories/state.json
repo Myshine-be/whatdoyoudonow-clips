@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "reborn-as-nobody",
-  "next_n": 9,
+  "next_series": "could-you-survive",
+  "next_n": 10,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -88,6 +88,16 @@
       "file": "Story_008_The_Knock_at_Sixty_Feet",
       "scheduled": "2026-12-28 01:00 Europe/Brussels",
       "post_id": 486349810
+    },
+    {
+      "n": 9,
+      "series": "reborn-as-nobody",
+      "slug": "009-the-pyramid-secret",
+      "title": "The Pyramid Secret",
+      "premise": "Tourist dies in the Great Pyramid's passage after seeing a tiny scratched drawing (jar, sledge, man pouring water); wakes c. 2560 BC as Ini, 14, water boy of the gang Friends of Khufu; wet sand frees a stuck sledge, foreman Kenu steals the credit; boiled water + honey save old Meru; a lever frees Meru's son Tef; vizier Hemiunu, Kenu calls him a sorcerer; 12-knot 3-4-5 rope + north from circling stars -> Overseer of the Water; Kenu cuts a ramp rope, dry sand + lever stop the block; twist: Ini scratches the same drawing on the last day — it was always his; fact: 2014 wet-sand lab test.",
+      "file": "Story_009_The_Pyramid_Secret",
+      "scheduled": "2026-12-29 01:00 Europe/Brussels",
+      "post_id": 487693856
     }
   ]
 }
