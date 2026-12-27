@@ -5,6 +5,7 @@
 // Volumetric Light (god rays), Soft Shadows, Bloom + Color Grading + Vignette + Film Grain.
 import * as THREE from 'three';
 import {moviePost, makeWater} from './movie.js';
+import {inkPost} from './anime.js';
 
 const NOISE = `
 float lk_h(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
@@ -308,11 +309,12 @@ function post(renderer, W, H, opt) {
     const dt = t - lastT; U.prev.value = out[1 - cur].texture; U.mb.value = (dt > 0 && dt < .06) && N < 2 ? look.mb : 0; lastT = t;
     U.soft.value = P.e.texture; U.dep.value = dRT.depthTexture; U.near.value = cam.near; U.far.value = cam.far; U.dof.value = bok ? 0 : look.dof;
     const f = look.focusOf ? look.focusOf(cam) : 5; U.focus.value = f; U.frange.value = Math.max(2.6, f * 1.15);
-    pass(comp, out[cur]); copy.uniforms.src.value = out[cur].texture; pass(copy, null); cur = 1 - cur;
+    pass(comp, out[cur]); if (look.anime) { INK ||= inkPost(renderer, W, H); INK.gbuf(scene, cam); INK.draw(out[cur].texture, null, cam, look.anime); } else { copy.uniforms.src.value = out[cur].texture; pass(copy, null); } cur = 1 - cur;
     renderer.toneMapping = tm;
   };
 }
 
+let INK = null;
 function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
 // grade per time of day [threshold, bloom, sat, contrast, shadow tint, highlight tint, tint amount]
@@ -367,7 +369,7 @@ export function applyLook(scene, renderer, spec, T, sun, center, W, H, cast = {}
   // Volumetric Light
   if (!inside && ['day', 'sunset', 'sunrise'].includes(time_) && L.rays !== false && (!movie || L.rays)) godRays(scene, center, new THREE.Vector3(...T.sunPos), T.sun[0]);
   const G = GRADE[time_] || GRADE.sunset; focus = center.clone();
-  S = {render: post(renderer, W, H, movie), look: {water, sun, ...(spec.set === 'map' ? {ao: .5, gi: .2, vol: 0} : MOVIE(time_, inside, spec.snow)), ...(L.vol != null ? {vol: L.vol} : {}), ...(L.gobo != null ? {gobo: L.gobo} : {}), dbg: L.dbg, volFar: 26, th: G[0], bloom: L.flash ? 1.25 : L.bloom ?? G[1], sat: L.flash ? .3 : L.sat ?? G[2] * (movie ? 1.07 : 1), con: L.flash ? 1.16 : G[3] * (movie ? 1.05 : 1), sh: L.flash ? '#3a2a1c' : G[4], hi: L.flash ? '#f2dcb4' : G[5], tint: L.flash ? .5 : G[6], vig: L.flash ? .95 : L.vignette ?? (inside && movie ? .18 : .3), grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, shut: L.shutter, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
+  S = {render: post(renderer, W, H, movie), look: {water, sun, ...(spec.set === 'map' ? {ao: .5, gi: .2, vol: 0} : MOVIE(time_, inside, spec.snow)), ...(L.vol != null ? {vol: L.vol} : {}), ...(L.gobo != null ? {gobo: L.gobo} : {}), dbg: L.dbg, volFar: 26, anime: L.anime ? (L.anime === true ? {} : L.anime) : null, th: G[0], bloom: L.flash ? 1.25 : L.bloom ?? G[1], sat: L.flash ? .3 : L.sat ?? G[2] * (movie ? 1.07 : 1), con: L.flash ? 1.16 : G[3] * (movie ? 1.05 : 1), sh: L.flash ? '#3a2a1c' : G[4], hi: L.flash ? '#f2dcb4' : G[5], tint: L.flash ? .5 : G[6], vig: L.flash ? .95 : L.vignette ?? (inside && movie ? .18 : .3), grain: L.grain ?? .03, exp: renderer.toneMappingExposure, dof: L.dof ?? .8, mb: L.motionBlur ?? .35, shut: L.shutter, focusOf: c => c.position.distanceTo(focus)}, noPost: L.post === false};
 }
 
 let focus = null; export const setFocus = v => { if (focus) focus.copy(v); };   // focus follows a walking subject
