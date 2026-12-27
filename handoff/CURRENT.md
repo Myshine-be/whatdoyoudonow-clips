@@ -1,5 +1,13 @@
 # Current state (updated by every run — newest first)
 
+<!--story009-->
+## 2026-12-27 05:40 — nightly STORIES run (Claude): Story 009 "The Pyramid Secret" (Reborn as Nobody, Egypt) — IN PROGRESS
+- Written + QC'd: stories/009-the-pyramid-secret (1,479 words, 115 beats), new Egypt assets in engine/render/renderer.js (documented in SCENES.md). Rendering now (~8:51).
+- Left: check video + thumb, commit clips/youtube/Story_009_*, schedule YouTube 29/12 01:00 Brussels (python3 engine/build_youtube.py stories/009-the-pyramid-secret/episode.json if the mp4 is missing).
+- Ready to post: —
+
+<!--/story009-->
+
 <!--scout1226-->
 ## 2026-12-26 13:36 — daytime asset prep (Claude Scout): reviews Apollo 13 + Dyatlov applied, #8 Banco Río researched — DONE (no 3D built, see why)
 - Apollo 13 (#5): ChatGPT review checked at NASA pages → episodes/true05-apollo-13/research.md "Review log". Fixed: tank shelf dropped Oct 1968 (not 1969).
