@@ -18,7 +18,7 @@ B1 = [
   "moving", R(C([2.7, .34, .2], [.9, .50, 2.3], to=[2.5, .36, .6], fov=50, shake=.8), brake=.4, speed=26, key=1.6, keyAt=[8, 4, -3])),
  ("Your *hands* are *taped*. Your *head* hurts. You're still wearing your red *coat*.",
   T(C([.40, .38, .62], [.06, .50, .05], to=[.32, .40, .56], fov=56, shake=.4), [YOU(reach=dict(r=[.08, .58, .10], l=[.08, .58, .015], pose="fist", hit=.09))], brake=.35, amb=1.0, handle=False, moon=3),
-  "head", T(FC((.12, .44, .24), (.07, .38, .20), 44, (-.05, 0, .05), shake=.3), [YOU(mood="pain")], brake=.14, amb=.9, handle=False, moon=1.6),
+  "head", T(FC((.17, .50, .27), (.12, .43, .23), 46, (-.01, 0, .03), shake=.3), [YOU(mood="pain")], brake=.14, amb=.9, handle=False, moon=1.6),
   "coat", T(C([.12, .70, .22], [-.10, .24, -.02], to=[-.10, .68, .20], lookTo=[-.34, .22, -.02], fov=66, shake=.3), [YOU(reach=dict(r=[.10, .33, .14], l=[.10, .33, .02], pose="relax"))], brake=.35, amb=1.1, handle=False, moon=3)),
  ("Don't *scream*. *Listen*.",
   T(FC((.24, .40, .10), (.21, .36, .09), 46, (.03, 0, 0), shake=.3), [YOU(moods=[[0, "fear"], [.3, "determined"]])], brake=.5, amb=1.4, handle=False),
