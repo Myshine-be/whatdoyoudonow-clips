@@ -6,7 +6,7 @@ Result = db docs out/<job>-<item>: {"asset": id, "bytes": n, "sha": sha256}. Fin
 import os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]
 os.makedirs(os.path.join(out, "zfig"), exist_ok=True)
-for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "apollo.js", "alcatraz.js", "world.js", "map.js", "geo.js", "people.js", "anime.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js", "wild.js"): shutil.copy(os.path.join(HERE, f), out)
+for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "apollo.js", "alcatraz.js", "kidnap.js", "world.js", "map.js", "geo.js", "people.js", "anime.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js", "wild.js"): shutil.copy(os.path.join(HERE, f), out)
 shutil.copytree(os.path.join(HERE, "people"), os.path.join(out, "people"), dirs_exist_ok=True, copy_function=lambda a, b: (os.path.exists(b) and os.remove(b), os.link(a, b)))   # anatomical persons + skin textures
 for f in ("human.js", "materials.js", "textures.js", "sculpt.js", "motion.js", "bear.js"): shutil.copy(os.path.join(HERE, "zfig", f), os.path.join(out, "zfig"))
 h = open(os.path.join(HERE, "scene3d.html")).read()
@@ -28,7 +28,7 @@ rep("const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), 
 rep("  return renderer.domElement.toDataURL('image/jpeg', 0.92);\n", "  return true;\n")
 rep("window.ready = true;\n", r"""window.ready = true;
 // ---- job runner ----
-const HB = {at: '', t: performance.now()};
+const HB = {at: '', t: performance.now()}, BUILD = '1228b';   // a job with state 'todo:<BUILD>' waits for a page that has this version (28/12/2026: an open page keeps its old files)
 const GPU = (() => { try { const g = renderer.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); return String(g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER)); } catch (e) { return '?'; } })();   // which graphics card draws (shown in state/now)
 const $ = i => document.getElementById(i), say = (s, l) => { $('st').textContent = s; if (l !== undefined) $('log').textContent = l; };
 const tick = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); });   // not slowed down in a hidden tab
@@ -86,12 +86,12 @@ async function sheet(it, fracs) {
   document.addEventListener('visibilitychange', () => { if (!document.hidden && busy) wake(); });
   renderer.domElement.addEventListener('webglcontextlost', () => { if (!(HB.done >= 1)) HB.lost = true; });
   const beat = new Worker(URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 20000)'], {type: 'text/javascript'})));
-  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { const w = db.doc('state/now').set({at: HB.at, idle, busy, gpu: GPU, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); Promise.resolve(w).then(() => { sent = performance.now(); }, () => {}); } catch (e) {} if (navigator.onLine !== false && ((busy && HB.lost) || performance.now() - sent > 150000 || (busy && idle > (HB.first ? 300 : 60)))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
+  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { const w = db.doc('state/now').set({at: HB.at, idle, busy, gpu: GPU, build: BUILD, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); Promise.resolve(w).then(() => { sent = performance.now(); }, () => {}); } catch (e) {} if (navigator.onLine !== false && ((busy && HB.lost) || performance.now() - sent > 150000 || (busy && idle > (HB.first ? 300 : 60)))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
   async function run() {
     if (busy) { again = true; return; } busy = true; HB.t = performance.now(); wake();
     try {
       do { again = false;
-        const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo').sort((a, b) => a.data().n - b.data().n);
+        const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo' || d.data().state === 'todo:' + BUILD).sort((a, b) => a.data().n - b.data().n);
         for (const d of js) { const j = structuredClone(d.data()), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
           let ok = true;
           if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;

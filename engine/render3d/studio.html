@@ -28,6 +28,7 @@ import {worldMap} from './map.js';
 import * as SPACE from './space.js';   // True Story #5 Apollo 13 (look shots)
 import * as JUN from './jungle.js';
 import * as ALC from './alcatraz.js';   // Alcatraz 1962
+import * as KID from './kidnap.js';   // the trunk (WHAT WOULD YOU DO #1)
 import * as APO from './apollo.js';   // Apollo 13 at film level
 import * as PEOPLE from './people.js';   // anatomical persons (c.person = name)
 await PEOPLE.preload(['juliane', 'maria', 'm1', 'm2', 'm3', 'dad'], {skin: 'skin.jpg', mother: 'skin_mother.jpg', man: 'skin_man.jpg'});
@@ -1318,6 +1319,7 @@ for (const k of ['odyssey', 'aquarius', 'tunnel', 'gaugeset', 'orbit', 'entry', 
 for (const [k, f] of Object.entries(APO.PART)) PROPS[k] = p => f(p);
 for (const [k, f] of Object.entries(ALC.SETS)) SETS[k] = () => f(scene, spec, updaters);
 for (const [k, f] of Object.entries(ALC.PART)) PROPS[k] = p => f(p, updaters);
+for (const [k, f] of Object.entries(KID.SETS)) SETS[k] = () => f(scene, spec, updaters); for (const [k, f] of Object.entries(KID.PART)) PROPS[k] = p => f(p, updaters);
 for (const k of ['jungle', 'cabin', 'storm', 'freefall']) SETS[k] = () => JUN[k](scene, spec, updaters);
 for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => JUN.candy(p), glasses: () => JUN.glasses(), hut: () => JUN.hut(), outboard: () => JUN.outboard(), fuelcan: () => JUN.fuelcan(), boat_z: () => JUN.boat(), search_plane: () => JUN.searchPlane()})) PROPS[k] = f;
 for (const [k, f] of Object.entries({pavilion: p => MED.pavilion(p), banner: p => MED.banner(p, updaters), trebuchet: p => MED.trebuchet(p, updaters), hedge: p => MED.hedge(p), sword: () => { const g = MED.sword(); g.scale.setScalar(1.3); return g; }, lance: p => { const g = MED.lance(); if (p && p.bare) g.userData.pen.visible = false; g.scale.setScalar(1.3); return g; }, shield: p => { const g = new THREE.Group(), s = MED.shield(p.arms); s.scale.setScalar(1.3); s.position.y = .78; g.add(s); return g; }})) { const old = PROPS[k]; PROPS[k] = p => DET() ? f(p) : old(p); }
@@ -1346,7 +1348,7 @@ window.setup = (s) => {
   if (window.__look && spec.sun) T.sunPos = spec.sun;   // where the sun stands in this shot (light on the faces)
   renderer.toneMappingExposure = T.exp;
   scene.fog = new THREE.Fog(T.fog, spec.fogNear || (spec.set === 'downs' ? 90 : 60), spec.fogFar || (spec.set === 'downs' ? 620 : 260));
-  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop', 'houston', 'cell', 'block', 'shaft', 'loft', 'evidence'].includes(spec.set);
+  const inside = ['map', 'room', 'silo_inside', 'barn_inside', 'hallway', 'mission_control', 'lm_inside', 'cabin', 'underwater', 'odyssey', 'aquarius', 'tunnel', 'gaugeset', 'workshop', 'houston', 'cell', 'block', 'shaft', 'loft', 'evidence', 'trunk'].includes(spec.set);
   if (!inside) makeSky(T); else scene.background = new THREE.Color(spec.time === 'day' ? '#2a2620' : '#08080c');
   const sunL = lights(inside ? Object.assign({}, T, {sun: [T.sun[0], T.sun[1] * .25], hemi: [T.hemi[0], T.hemi[1], T.hemi[2] * .6]}) : T);
   solids=[];
@@ -1428,7 +1430,7 @@ window.sight = (t, d) => {   // check without drawing: is the subject in the pic
 window.ensure = s => PEOPLE.ensure(s);   // fetch the people this shot needs
 window.ready = true;
 // ---- job runner ----
-const HB = {at: '', t: performance.now()};
+const HB = {at: '', t: performance.now()}, BUILD = '1228b';   // a job with state 'todo:<BUILD>' waits for a page that has this version (28/12/2026: an open page keeps its old files)
 const GPU = (() => { try { const g = renderer.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); return String(g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER)); } catch (e) { return '?'; } })();   // which graphics card draws (shown in state/now)
 const $ = i => document.getElementById(i), say = (s, l) => { $('st').textContent = s; if (l !== undefined) $('log').textContent = l; };
 const tick = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); });   // not slowed down in a hidden tab
@@ -1486,12 +1488,12 @@ async function sheet(it, fracs) {
   document.addEventListener('visibilitychange', () => { if (!document.hidden && busy) wake(); });
   renderer.domElement.addEventListener('webglcontextlost', () => { if (!(HB.done >= 1)) HB.lost = true; });
   const beat = new Worker(URL.createObjectURL(new Blob(['setInterval(() => postMessage(0), 20000)'], {type: 'text/javascript'})));
-  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { const w = db.doc('state/now').set({at: HB.at, idle, busy, gpu: GPU, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); Promise.resolve(w).then(() => { sent = performance.now(); }, () => {}); } catch (e) {} if (navigator.onLine !== false && ((busy && HB.lost) || performance.now() - sent > 150000 || (busy && idle > (HB.first ? 300 : 60)))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
+  beat.onmessage = async () => { const idle = Math.round((performance.now() - HB.t) / 1000); try { const w = db.doc('state/now').set({at: HB.at, idle, busy, gpu: GPU, build: BUILD, hidden: document.hidden, lost: !!HB.lost, born, time: new Date().toISOString()}); Promise.resolve(w).then(() => { sent = performance.now(); }, () => {}); } catch (e) {} if (navigator.onLine !== false && ((busy && HB.lost) || performance.now() - sent > 150000 || (busy && idle > (HB.first ? 300 : 60)))) location.reload(); else if (!busy && ++quiet % 3 === 0) run(); };   // the database listener can fall silent after hours: look for work every minute
   async function run() {
     if (busy) { again = true; return; } busy = true; HB.t = performance.now(); wake();
     try {
       do { again = false;
-        const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo').sort((a, b) => a.data().n - b.data().n);
+        const js = (await db.collection('jobs').get()).docs.filter(d => d.data().state === 'todo' || d.data().state === 'todo:' + BUILD).sort((a, b) => a.data().n - b.data().n);
         for (const d of js) { const j = structuredClone(d.data()), t0 = performance.now(); size(j.w || 1080, j.h || 1920);
           let ok = true;
           if (j.kind === 'reel' || j.kind === 'board') { if (failed[d.id] > 2) continue;
