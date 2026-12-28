@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "could-you-survive",
-  "next_n": 10,
+  "next_series": "the-neighbor",
+  "next_n": 11,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -98,6 +98,16 @@
       "file": "Story_009_The_Pyramid_Secret",
       "scheduled": "2026-12-29 01:00 Europe/Brussels",
       "post_id": 487693856
+    },
+    {
+      "n": 10,
+      "series": "could-you-survive",
+      "slug": "010-the-day-the-lake-fell",
+      "title": "The Day the Lake Fell",
+      "premise": "Fictional 16-year-old telegraph messenger in the Johnstown Flood (31 May 1889): warnings over the wire (1:00, 1:52, 2:45 'may possibly go') ignored after years of false alarms; Hess's train whistle; South Fork Dam breaks just after 3, 20 million tons, hits at 4:07; house becomes a roof raft, barbed wire, mom swept away, seven-arch Stone Bridge, 30-acre pile catches fire ~6 PM; rescued by rope with brother Sam, mom alive at Alma Hall; facts: 2,209 dead, 777 unidentified, Clara Barton, no compensation; Victor Heiser became a doctor credited with saving up to 2 million lives.",
+      "file": "Story_010_The_Day_the_Lake_Fell",
+      "scheduled": "2026-12-30 01:00 Europe/Brussels",
+      "post_id": 489308759
     }
   ]
 }

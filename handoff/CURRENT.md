@@ -1,9 +1,8 @@
 # Current state (updated by every run — newest first)
 
 <!--story010-->
-## 2026-12-28 04:45 — nightly STORIES run (Claude): Story 010 "The Day the Lake Fell" (Could You Survive, Johnstown Flood 1889) — IN PROGRESS
-- Written + QC'd: stories/010-the-day-the-lake-fell/make.py (1,492 words, 4 chapters), sources.md (every fact checked), new assets in renderer.js (SCENES.md "1889 flood").
-- Left: `python3 engine/pretts.py stories/010-the-day-the-lake-fell/episode.json` → `python3 engine/build_youtube.py stories/010-the-day-the-lake-fell/episode.json` → check → commit clips/youtube/Story_010_* → schedule YouTube 30/12 01:00 Europe/Brussels.
+## 2026-12-28 05:45 — nightly STORIES run (Claude): Story 010 "The Day the Lake Fell" (Could You Survive, Johnstown Flood 1889) — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 30/12 01:00 (Metricool post 489308759). Next story: 011, series the-neighbor (new premise, never repeat 003/007).
 - Ready to post: —
 <!--/story010-->
 
