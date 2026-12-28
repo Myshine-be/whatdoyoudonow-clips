@@ -35,6 +35,7 @@ Keep faces in close-ups below y 290 (of 1920). The end card keeps saying "episod
 - **YouTube long-form** (Mo's goal: monetisation needs 1,000 subs + 4,000 watch hours from long videos): every episode also becomes one 16:9 1920x1080 video, full episode in one piece, title card + end card "EPISODE N+1 IS COMING / SUBSCRIBE", own thumbnail. Same quality as the Shorts (rendered natively in HD, not upscaled).
 
 ## Posting (Metricool, brand 8832947, Europe/Brussels)
+- **NEW since 28/12/2026 (Mo), for every post planned from now on, overrides the lines below: TRUE STORIES twice a day, 12:00 and 22:00. The new series WHAT WOULD YOU DO? once a day at 16:00. So 3 posts per day. Same part, same time on TikTok, Instagram, Facebook and YouTube Shorts.** Posts that were already planned (Marshal, Apollo 13) stay as they are until Mo says yes to moving them.
 - TikTok, Instagram, Facebook, YouTube Shorts: the same part at the same time, max 2 per day, 15:00 and 22:00 Europe/Brussels (Mo, 24/12/2026).
 - **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - Accounts: TikTok @whatdoyoudonoww, Instagram @whatdoyoudonowshorts.
