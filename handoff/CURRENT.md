@@ -1,5 +1,13 @@
 # Current state (updated by every run — newest first)
 
+<!--story010-->
+## 2026-12-28 04:45 — nightly STORIES run (Claude): Story 010 "The Day the Lake Fell" (Could You Survive, Johnstown Flood 1889) — IN PROGRESS
+- Written + QC'd: stories/010-the-day-the-lake-fell/make.py (1,492 words, 4 chapters), sources.md (every fact checked), new assets in renderer.js (SCENES.md "1889 flood").
+- Left: `python3 engine/pretts.py stories/010-the-day-the-lake-fell/episode.json` → `python3 engine/build_youtube.py stories/010-the-day-the-lake-fell/episode.json` → check → commit clips/youtube/Story_010_* → schedule YouTube 30/12 01:00 Europe/Brussels.
+- Ready to post: —
+<!--/story010-->
+
+
 <!--scout1227-->
 ## 2026-12-27 14:05 — daytime asset prep (Claude Scout): Banco Río review applied + #9 Antwerp diamonds researched — DONE (no 3D, render rule)
 - #8 Banco Río: ChatGPT review checked (Cadena 3, La Nación, Perfil, Tiempo Argentino; the verdict PDF could not be opened from the cloud) → episodes/true08-banco-rio/research.md "Review log".

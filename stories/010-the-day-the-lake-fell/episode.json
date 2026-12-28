@@ -1,0 +1,7009 @@
+{
+ "episode": 10,
+ "title": "The Day the Lake Fell",
+ "series": {
+  "name": "COULD YOU SURVIVE",
+  "label": "JOHNSTOWN · 1889",
+  "file": "Story_010_The_Day_the_Lake_Fell",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "COULD YOU SURVIVE"
+ },
+ "youtube": {
+  "title": "A Lake Is About to Fall on Your Town. You Have 1 Hour | Could You Survive?",
+  "description": "May 31, 1889. Fourteen miles above Johnstown, Pennsylvania, an old earthen dam holds back a huge lake owned by a club of rich men, and the warnings start coming over the telegraph wire. Nobody listens. Then, just after 3 PM, the South Fork Dam breaks and 20 million tons of water roar down the valley. The Johnstown Flood, minute by minute: the train whistle, the wall of wreckage, the roof that becomes a raft, the Stone Bridge and the fire. An animated survival story. A fictional survivor in a real disaster: the events, times and numbers are real (sources checked).\n\nWhen that third warning came, would YOU have run? Tell me in the comments 👇\n\nCould You Survive: you, inside a real historical disaster, minute by minute. A new animated story every day. Subscribe so you don't miss the next one.\n\n#johnstownflood #history #animatedstory",
+  "tags": [
+   "johnstown flood",
+   "johnstown flood 1889",
+   "could you survive",
+   "south fork dam",
+   "dam break",
+   "flood story",
+   "history story",
+   "animated story",
+   "victor heiser",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 2,
+   "beat": 17,
+   "t": 0.6,
+   "text": "1 HOUR TO LIVE",
+   "scene": {
+    "elements": [
+     {
+      "sky": "storm",
+      "type": "sky"
+     },
+     {
+      "top": 520,
+      "color": "#3a5030",
+      "type": "hills"
+     },
+     {
+      "x": 1400,
+      "y": 900,
+      "seed": 8,
+      "count": 4,
+      "dark": true,
+      "type": "storefronts"
+     },
+     {
+      "front": 1150,
+      "dir": 1,
+      "top": 200,
+      "type": "flood_wall"
+     },
+     {
+      "x": 1550,
+      "y": 1500,
+      "scale": 2.7,
+      "tunic": "#6a5a48",
+      "hat": "cap",
+      "capColor": "#3a3a44",
+      "hair": "#6b4226",
+      "legs": "#3a3a42",
+      "belt": "#2a2a30",
+      "skin": "#efd2b4",
+      "shock": true,
+      "facing": "left",
+      "pose": "scared",
+      "item": "letter",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.2
+   }
+  }
+ },
+ "summary": "Fictional 16-year-old telegraph messenger in Johnstown PA, 31 May 1889. Rain all night, rivers rise ~18 in/hour, schools close 10 AM. Lake Conemaugh 14 miles up the valley, owned by the South Fork Fishing and Hunting Club (Pittsburgh rich men, Carnegie, Frick), held by an earthen dam. Warnings over the wire at 1:00, 1:52 (water running over the dam), 2:45 ('may possibly go'); earlier false alarms, the town waits 'with its hands in its pockets'. Engineer John Hess's whistle. Dam breaks just after 3 (~3:10), 20 million tons, 'like a mountain coming', 80-ton locomotives, ~1 hour for 14 miles, hits at 4:07, ~10 minutes to destroy the city. House torn off, roof raft, barbed wire from the wire works, mom lost in the current, the seven-arch Stone Bridge holds, 30-acre pile, fire ~6 PM burns all night (~80 dead). Rescue by rope, mom found alive at Alma Hall. Facts: 2,209 dead, 777 never identified, Clara Barton arrives June 5 and stays 5+ months, the club called it an act of God, no legal compensation. Fact: Victor Heiser (16) rode a barn roof to the Stone Bridge, lost his parents, became a doctor credited with saving up to 2 million lives.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "In one hour, a lake is going to fall on your *town*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "seed": 8,
+        "count": 3,
+        "dark": true,
+        "type": "storefronts"
+       },
+       {
+        "front": 600,
+        "dir": 1,
+        "top": 330,
+        "type": "flood_wall",
+        "anim": [
+         {
+          "prop": "front",
+          "from": 300,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "front"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 3
+      },
+      "overlay": "A LAKE IS COMING.",
+      "overlayAt": 0.25
+     }
+    },
+    {
+     "text": "And the only warning is a piece of paper in your *pocket*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2118",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "TELEGRAM",
+         "THE DAM MAY",
+         {
+          "t": "POSSIBLY GO",
+          "red": true
+         }
+        ],
+        "size": 78,
+        "lh": 120,
+        "tilt": -3,
+        "type": "parchment"
+       },
+       {
+        "count": 60,
+        "seed": 2,
+        "opacity": 0.25,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.18,
+        1.0
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Johnstown, Pennsylvania. Friday, May thirty-first, eighteen eighty-*nine*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 4,
+        "count": 6,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 700,
+        "y": 990,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "MAY 31, 1889"
+     }
+    },
+    {
+     "text": "It has rained all night. And the rivers are rising about a foot and a half every *hour*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "y0": 760,
+        "color": "#6a573c",
+        "type": "river"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "w": 1500,
+        "scale": 0.6,
+        "type": "bridge"
+       },
+       {
+        "count": 150,
+        "seed": 4,
+        "opacity": 0.6,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "7:00 AM"
+     }
+    },
+    {
+     "text": "At the Cambria Iron Works, the morning shift shows up. And gets sent straight back *home*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 1100,
+        "y": 900,
+        "scale": 0.8,
+        "dark": true,
+        "type": "waterworks"
+       },
+       {
+        "dark": true,
+        "type": "plank_street"
+       },
+       {
+        "count": 7,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.9,
+        "x0": 200,
+        "x1": 900,
+        "facing": "left",
+        "pose": "walk",
+        "type": "crowd"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "7:00 AM"
+     }
+    },
+    {
+     "text": "At ten o'clock, the schools close early. The kids are sent *home*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 12,
+        "count": 5,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 600,
+        "y": 990,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 400,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 0.66,
+        "tunic": "#4a6a7a",
+        "hair": "#4a3324",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 560,
+          "to": 1080,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 985,
+        "scale": 0.7,
+        "tunic": "#6b7a4a",
+        "hair": "#8a5a2a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "walk",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "10:00 AM"
+     }
+    },
+    {
+     "text": "By noon, brown water fills the streets. You wade through it up to your *knees*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 19,
+        "count": 6,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 1060,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 760,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x0": -300,
+        "y0": 930,
+        "w": 2600,
+        "h": 600,
+        "color": "#6a573c",
+        "opacity": 0.9,
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "You're sixteen. You run messages for the telegraph *office*.",
+     "scene": {
+      "elements": [
+       {
+        "hour": 12,
+        "minute": 10,
+        "water": 0,
+        "dark": 0,
+        "type": "telegraph_in"
+       },
+       {
+        "x": 1280,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#3a4a5a",
+        "hair": "#5a3a24",
+        "longHair": false,
+        "pose": "sit",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "And today, the wires are buzzing with bad *news*.",
+     "scene": {
+      "elements": [
+       {
+        "hour": 12,
+        "minute": 40,
+        "water": 0,
+        "dark": 0,
+        "type": "telegraph_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "dress": true,
+        "tunic": "#3a4a5a",
+        "hair": "#5a3a24",
+        "longHair": false,
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "Fourteen miles up the valley, there's a huge lake. Lake *Conemaugh*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1612",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "flood": 0,
+        "pin": "lake",
+        "miles": true,
+        "bridge": false,
+        "scale": 1.05,
+        "type": "valley_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1300,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "It belongs to a private club of rich Pittsburgh *men*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#5f7a86",
+        "type": "sea"
+       },
+       {
+        "x": 520,
+        "y": 780,
+        "scale": 0.8,
+        "seed": 3,
+        "color": "#e0d6c4",
+        "roof": "#6b4038",
+        "porch": true,
+        "type": "home"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "beard": true,
+        "hair": "#3a2a20",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 1000,
+        "scale": 1.1,
+        "hat": "bowler",
+        "tunic": "#2a2a3a",
+        "legs": "#2a2a30",
+        "beard": false,
+        "hair": "#3a2a20",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Andrew Carnegie and Henry Clay Frick are *members*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "SOUTH FORK FISHING",
+         "& HUNTING CLUB",
+         {
+          "t": "CARNEGIE · FRICK",
+          "red": true
+         }
+        ],
+        "size": 84,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And the only thing holding that lake back is an old dam. Made of *dirt*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 430,
+        "color": "#34482c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "overflow": 0,
+        "breach": 0,
+        "scale": 0.6,
+        "type": "earth_dam"
+       },
+       {
+        "x0": -300,
+        "y0": 795,
+        "w": 2600,
+        "h": 600,
+        "color": "#4a5a34",
+        "type": "rect"
+       },
+       {
+        "x0": 900,
+        "y0": 795,
+        "w": 120,
+        "h": 600,
+        "color": "#5f7a86",
+        "type": "rect"
+       },
+       {
+        "count": 90,
+        "seed": 7,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Years ago, the club even lowered the top of that dam by about three *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 430,
+        "color": "#34482c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "overflow": 0,
+        "breach": 0,
+        "scale": 0.6,
+        "type": "earth_dam"
+       },
+       {
+        "x0": -300,
+        "y0": 795,
+        "w": 2600,
+        "h": 600,
+        "color": "#4a5a34",
+        "type": "rect"
+       },
+       {
+        "x0": 900,
+        "y0": 795,
+        "w": 120,
+        "h": 600,
+        "color": "#5f7a86",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "text": "-3 FT",
+        "size": 150,
+        "color": "#f5c842",
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "At one o'clock, the first warning about that dam comes over the *wire*.",
+     "scene": {
+      "elements": [
+       {
+        "hour": 1,
+        "minute": 0,
+        "water": 0,
+        "dark": 0,
+        "type": "telegraph_in"
+       },
+       {
+        "x": 560,
+        "y": 1000,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#3a4a5a",
+        "hair": "#5a3a24",
+        "longHair": false,
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "1:00 PM"
+     }
+    },
+    {
+     "text": "The operator taps the key faster and faster. Her face goes *white*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2118",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "dress": true,
+        "tunic": "#3a4a5a",
+        "hair": "#5a3a24",
+        "longHair": false,
+        "shock": true,
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody *moves*. People just shrug, and go back to *work*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 27,
+        "count": 6,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 600,
+        "y": 1000,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "beard": true,
+        "hair": "#3a2a20",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.1,
+        "hat": "bowler",
+        "tunic": "#4a3a2a",
+        "legs": "#2a2a30",
+        "beard": false,
+        "hair": "#3a2a20",
+        "type": "person"
+       },
+       {
+        "count": 4,
+        "y0": 990,
+        "y1": 1000,
+        "size": 0.9,
+        "x0": 1250,
+        "x1": 1750,
+        "type": "crowd"
+       },
+       {
+        "x0": -300,
+        "y0": 950,
+        "w": 2600,
+        "h": 600,
+        "color": "#6a573c",
+        "opacity": 0.9,
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Because people in Johnstown have heard this before. Many *times*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "\"THE DAM",
+         "WILL BREAK!\"",
+         {
+          "t": "...AND IT NEVER DID",
+          "red": true
+         }
+        ],
+        "size": 90,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "At one fifty-two, another message. Water is running over the top of the *dam*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 430,
+        "color": "#34482c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "overflow": 1,
+        "breach": 0,
+        "scale": 0.6,
+        "type": "earth_dam"
+       },
+       {
+        "x0": -300,
+        "y0": 795,
+        "w": 2600,
+        "h": 600,
+        "color": "#4a5a34",
+        "type": "rect"
+       },
+       {
+        "x0": 900,
+        "y0": 795,
+        "w": 120,
+        "h": 600,
+        "color": "#5f7a86",
+        "type": "rect"
+       },
+       {
+        "count": 90,
+        "seed": 7,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        700
+       ],
+       "shake": 1
+      },
+      "label": "1:52 PM"
+     }
+    },
+    {
+     "text": "Then, at two forty-five, a third *message*.",
+     "scene": {
+      "elements": [
+       {
+        "hour": 2,
+        "minute": 45,
+        "water": 0,
+        "dark": 0,
+        "type": "telegraph_in"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#3a4a5a",
+        "hair": "#5a3a24",
+        "longHair": false,
+        "pose": "point",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 1
+      },
+      "label": "2:45 PM"
+     }
+    },
+    {
+     "text": "The operator shoves it into your hand. *Run*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2118",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shock": true,
+        "item": "letter",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You read it as you run. The dam is becoming dangerous. And may possibly *go*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2118",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "TELEGRAM",
+         "THE DAM IS BECOMING",
+         "DANGEROUS AND MAY",
+         {
+          "t": "POSSIBLY GO",
+          "red": true
+         }
+        ],
+        "size": 70,
+        "lh": 120,
+        "tilt": -3,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "MAY POSSIBLY GO.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "You bang on doors. You shout it down the *street*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 33,
+        "count": 6,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "point",
+        "shout": true,
+        "item": "letter",
+        "type": "person"
+       },
+       {
+        "x0": -300,
+        "y0": 950,
+        "w": 2600,
+        "h": 600,
+        "color": "#6a573c",
+        "opacity": 0.9,
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You run past the hardware store. The bakery. The hotel. Nobody even looks *up*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 37,
+        "count": 5,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "run",
+        "item": "letter",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 1600,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "beard": true,
+        "hair": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x0": -300,
+        "y0": 950,
+        "w": 2600,
+        "h": 600,
+        "color": "#6a573c",
+        "opacity": 0.9,
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.1
+       ],
+       "pan": [
+        [
+         120,
+         0
+        ],
+        [
+         -120,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "A man in a bowler hat just laughs. That dam has been breaking for years, *kid*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 41,
+        "count": 4,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "beard": true,
+        "hair": "#3a2a20",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "A newspaper editor later wrote that the town waited with its hands in its *pockets*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "\"WITH ITS HANDS",
+         "IN ITS POCKETS\"",
+         {
+          "t": "3:00 PM",
+          "red": true
+         }
+        ],
+        "size": 88,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you stop. And you go home, to your mom and your little brother, *Sam*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.08,
+        "dark": 0,
+        "type": "parlor_in"
+       },
+       {
+        "x": 760,
+        "y": 1000,
+        "scale": 1.1,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mom is carrying the rugs upstairs, just in case. Sam thinks it's all a big *adventure*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.1,
+        "dark": 0,
+        "type": "parlor_in"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.1,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "bundle",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "pose": "cheer",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "You show her the telegram. She reads it twice. Then she puts it down and keeps *working*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c30",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "item": "letter",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your house is on the low side of town. Right by the *river*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 760,
+        "y": 880,
+        "style": "gable",
+        "seed": 5,
+        "color": "#c9b48a",
+        "roof": "#6a3a30",
+        "type": "house"
+       },
+       {
+        "x": 1250,
+        "y": 885,
+        "style": "siding",
+        "seed": 9,
+        "dark": true,
+        "scale": 0.9,
+        "type": "house"
+       },
+       {
+        "y0": 880,
+        "color": "#6a573c",
+        "type": "river"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look out the window at the rain. And you almost *laugh*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.1,
+        "dark": 0,
+        "type": "parlor_in"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, from far up the valley, you hear a *train*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2600,
+        "h": 400,
+        "color": "#4a4a40",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 872,
+        "w": 2600,
+        "h": 8,
+        "color": "#5a5a60",
+        "type": "rect"
+       },
+       {
+        "x": 1300,
+        "y": 870,
+        "scale": 0.55,
+        "moving": true,
+        "whistle": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1600,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "locomotive"
+       },
+       {
+        "count": 80,
+        "seed": 2,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Its whistle is screaming. And it won't *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a2a30",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 1020,
+        "scale": 1.35,
+        "whistle": true,
+        "type": "locomotive"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        400
+       ],
+       "shake": 2
+      },
+      "overlay": "IT WON'T STOP.",
+      "overlayAt": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "That whistle means one thing. Something is coming down the *valley*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2600,
+        "h": 400,
+        "color": "#4a4a40",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 880,
+        "scale": 0.7,
+        "moving": true,
+        "whistle": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1500,
+          "to": 600,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "locomotive"
+       },
+       {
+        "count": 80,
+        "seed": 3,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Fourteen miles away, just after three o'clock, the dam *broke*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 430,
+        "color": "#34482c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "overflow": 0,
+        "breach": 0,
+        "scale": 0.9,
+        "type": "earth_dam",
+        "anim": [
+         {
+          "prop": "breach",
+          "from": 0,
+          "to": 1,
+          "t0": 0.1,
+          "t1": 0.9,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "breach",
+         "overflow"
+        ]
+       },
+       {
+        "x0": -300,
+        "y0": 955,
+        "w": 2600,
+        "h": 600,
+        "color": "#4a5a34",
+        "type": "rect"
+       },
+       {
+        "x0": 400,
+        "y0": 955,
+        "w": 1120,
+        "h": 600,
+        "color": "#6a573c",
+        "type": "rect"
+       },
+       {
+        "count": 90,
+        "seed": 7,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ],
+       "shake": 3
+      },
+      "label": "~3:10 PM"
+     }
+    },
+    {
+     "text": "A whole lake, about two miles long, starts to *move*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1612",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "flood": 0.08,
+        "pin": "lake",
+        "miles": false,
+        "bridge": false,
+        "scale": 1.05,
+        "type": "valley_map",
+        "anim": [
+         {
+          "prop": "flood",
+          "from": 0,
+          "to": 0.12,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "flood"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1300,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "About twenty million tons of water burst through the *gap*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 430,
+        "color": "#34482c",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "overflow": 0,
+        "breach": 1,
+        "scale": 1.1,
+        "type": "earth_dam"
+       },
+       {
+        "x0": -300,
+        "y0": 1035,
+        "w": 2600,
+        "h": 600,
+        "color": "#4a5a34",
+        "type": "rect"
+       },
+       {
+        "x0": 400,
+        "y0": 1035,
+        "w": 1120,
+        "h": 600,
+        "color": "#6a573c",
+        "type": "rect"
+       },
+       {
+        "count": 90,
+        "seed": 7,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "focus": [
+        960,
+        760
+       ],
+       "shake": 4
+      },
+      "overlay": "20 MILLION TONS.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "A woman at the South Fork station watched it come. She said it just seemed like a mountain *coming*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "style": "cottage",
+        "seed": 3,
+        "scale": 0.7,
+        "type": "house"
+       },
+       {
+        "front": 900,
+        "dir": 1,
+        "top": 260,
+        "type": "flood_wall",
+        "anim": [
+         {
+          "prop": "front",
+          "from": 600,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "front"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "About twenty homes in the little village of South Fork are *destroyed*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 11,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 600,
+        "y": 800,
+        "seed": 4,
+        "scale": 0.6,
+        "rot": -18,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 400,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "cottage"
+       },
+       {
+        "x": 1400,
+        "y": 820,
+        "seed": 9,
+        "scale": 0.55,
+        "rot": 24,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1300,
+          "to": 1700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "cottage"
+       },
+       {
+        "count": 80,
+        "seed": 14,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      },
+      "label": "SOUTH FORK"
+     }
+    },
+    {
+     "text": "The water tears trees out by the roots. It lifts houses off their *foundations*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 700,
+        "seed": 12,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 900,
+        "y": 760,
+        "style": "gable",
+        "seed": 7,
+        "scale": 0.7,
+        "rot": -14,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "house"
+       },
+       {
+        "x": 1500,
+        "y": 760,
+        "seed": 4,
+        "size": 1.3,
+        "rot": 70,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1700,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "tree"
+       },
+       {
+        "count": 80,
+        "seed": 15,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "It even picks up locomotives that weigh eighty *tons*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 720,
+        "seed": 14,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "scale": 0.6,
+        "rot": -22,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1400,
+          "to": 700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "rot",
+          "from": -10,
+          "to": -35,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "locomotive"
+       },
+       {
+        "count": 80,
+        "seed": 17,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      },
+      "overlay": "80-TON TRAINS.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "In East Conemaugh, engineer John Hess hears it coming. He says it sounds like a hurricane through the *woods*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2600,
+        "h": 400,
+        "color": "#4a4a40",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 880,
+        "scale": 0.75,
+        "type": "locomotive"
+       },
+       {
+        "x": 1250,
+        "y": 1480,
+        "scale": 2.7,
+        "hat": "cap",
+        "capColor": "#2a3a5a",
+        "tunic": "#2a3a5a",
+        "legs": "#22222a",
+        "beard": true,
+        "beardColor": "#5a4a3a",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 70,
+        "seed": 9,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "So he pulls his whistle wide open, and races into town, screaming a *warning*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1612",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "flood": 0.25,
+        "pin": null,
+        "miles": false,
+        "bridge": false,
+        "scale": 1.05,
+        "type": "valley_map",
+        "anim": [
+         {
+          "prop": "flood",
+          "from": 0.15,
+          "to": 0.45,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "flood"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Hess survives. But about twenty-five passengers on trains stuck at East Conemaugh are *killed*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2600,
+        "h": 400,
+        "color": "#4a4a40",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 880,
+        "scale": 0.5,
+        "rot": -6,
+        "type": "locomotive"
+       },
+       {
+        "front": 1300,
+        "dir": -1,
+        "top": 420,
+        "type": "flood_wall"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "The water took about an hour to travel those fourteen *miles*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1612",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "flood": 0.6,
+        "pin": null,
+        "miles": true,
+        "bridge": false,
+        "scale": 1.05,
+        "type": "valley_map",
+        "anim": [
+         {
+          "prop": "flood",
+          "from": 0.45,
+          "to": 0.9,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "flood"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        700,
+        600
+       ]
+      },
+      "label": "~1 HOUR"
+     }
+    },
+    {
+     "text": "You grab Sam's hand. Upstairs. *Now*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.25,
+        "dark": 0,
+        "type": "parlor_in"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "run",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 800,
+          "to": 1400,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 650,
+          "to": 1250,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Sam doesn't understand. He asks if he can bring his wooden *horse*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a2c30",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1290,
+        "scale": 2.0,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mom wants to save the family photographs. The silver. The *Bible*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.3,
+        "dark": 0,
+        "type": "parlor_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "bundle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Water pours in under the front door. Then through the *windows*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.35,
+        "dark": 0.15,
+        "type": "parlor_in",
+        "anim": [
+         {
+          "prop": "water",
+          "from": 0.3,
+          "to": 0.42,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "water"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        600
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "There's no time. Leave it all. *Go*.",
+     "scene": {
+      "elements": [
+       {
+        "water": 0.45,
+        "dark": 0.2,
+        "type": "parlor_in",
+        "anim": [
+         {
+          "prop": "water",
+          "from": 0.35,
+          "to": 0.6,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "water"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "shake": 3
+      },
+      "overlay": "NO TIME.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You climb into the attic and open the little window under the *roof*.",
+     "scene": {
+      "elements": [
+       {
+        "attic": true,
+        "water": 0,
+        "dark": 0.25,
+        "type": "parlor_in"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "scale": 1.1,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "x": 780,
+        "y": 760,
+        "scale": 0.7,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 560,
+        "y": 760,
+        "scale": 1.05,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        300
+       ]
+      }
+     }
+    },
+    {
+     "text": "From up here, you see the whole street. People are running for the *hills*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 61,
+        "count": 6,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "count": 8,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.9,
+        "x0": 200,
+        "x1": 1700,
+        "pose": "run",
+        "facing": "left",
+        "type": "crowd"
+       },
+       {
+        "x0": -300,
+        "y0": 940,
+        "w": 2600,
+        "h": 600,
+        "color": "#6a573c",
+        "opacity": 0.9,
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Up the valley, a dark cloud is rolling toward the town. Low. *Fast*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "seed": 51,
+        "count": 5,
+        "dark": true,
+        "type": "storefronts"
+       },
+       {
+        "front": 200,
+        "dir": 1,
+        "top": 360,
+        "type": "flood_wall",
+        "anim": [
+         {
+          "prop": "front",
+          "from": 0,
+          "to": 400,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "front"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And under that cloud, a wall of *wreckage*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "seed": 52,
+        "count": 4,
+        "dark": true,
+        "type": "storefronts"
+       },
+       {
+        "front": 700,
+        "dir": 1,
+        "top": 300,
+        "type": "flood_wall",
+        "anim": [
+         {
+          "prop": "front",
+          "from": 450,
+          "to": 950,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "front"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Houses. Trees. Railroad cars. Rolling over and over at the front of the *water*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "front": 1700,
+        "top": -100,
+        "ground": 1200,
+        "mist": false,
+        "type": "flood_wall"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.3
+       ],
+       "focus": [
+        1200,
+        540
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "Hold your breath. And count with me. One. Two. *Three*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.9,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shock": true,
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "vignette": 0.7
+     }
+    },
+    {
+     "text": "It's four oh seven PM. The flood hits *Johnstown*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 1200,
+        "y": 900,
+        "seed": 55,
+        "count": 6,
+        "dark": true,
+        "type": "storefronts"
+       },
+       {
+        "front": 1500,
+        "dir": 1,
+        "top": 240,
+        "type": "flood_wall",
+        "anim": [
+         {
+          "prop": "front",
+          "from": 900,
+          "to": 1900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "front"
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      },
+      "label": "4:07 PM",
+      "overlay": "4:07 PM.",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "The noise is so loud, you can't hear yourself *scream*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.9,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shout": true,
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        520
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "It will take about ten minutes to destroy the whole *city*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "seed": 4,
+        "count": 8,
+        "type": "ruins"
+       },
+       {
+        "top": 640,
+        "seed": 17,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 26,
+        "type": "flood_water"
+       },
+       {
+        "count": 80,
+        "seed": 20,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "10 MINUTES.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Your whole house shakes. Glass flies across the *attic*.",
+     "scene": {
+      "elements": [
+       {
+        "attic": true,
+        "water": 0.1,
+        "dark": 0.3,
+        "type": "parlor_in"
+       },
+       {
+        "x": 960,
+        "y": 760,
+        "scale": 1.1,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 760,
+        "y": 760,
+        "scale": 0.7,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "count": 40,
+        "seed": 7,
+        "opacity": 0.6,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 8
+      }
+     }
+    },
+    {
+     "text": "Then the floor tilts under your *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "attic": true,
+        "water": 0.2,
+        "dark": 0.35,
+        "type": "parlor_in"
+       },
+       {
+        "x": 980,
+        "y": 760,
+        "scale": 1.1,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "scared",
+        "rot": -14,
+        "type": "person"
+       },
+       {
+        "x": 600,
+        "y": 760,
+        "scale": 1.05,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "rot": -14,
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "Sam screams. Mom grabs a rafter and holds on with both *hands*.",
+     "scene": {
+      "elements": [
+       {
+        "attic": true,
+        "water": 0.25,
+        "dark": 0.35,
+        "type": "parlor_in"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "And with a crack like a gunshot, your house rips off its *foundation*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 21,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 840,
+        "style": "gable",
+        "seed": 5,
+        "color": "#c9b48a",
+        "roof": "#6a3a30",
+        "rot": -8,
+        "anim": [
+         {
+          "prop": "rot",
+          "from": 0,
+          "to": -12,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 900,
+          "to": 830,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "house"
+       },
+       {
+        "count": 80,
+        "seed": 24,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "You're not in a house anymore. You're on a *boat*. A boat made of your own *home*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 740,
+        "seed": 23,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 850,
+        "style": "gable",
+        "seed": 5,
+        "color": "#c9b48a",
+        "roof": "#6a3a30",
+        "rot": 6,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 800,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "house"
+       },
+       {
+        "count": 80,
+        "seed": 26,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "And it's heading straight for the stone *bridge*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#1a1612",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "flood": 1,
+        "pin": "bridge",
+        "miles": false,
+        "bridge": true,
+        "scale": 1.05,
+        "type": "valley_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        500,
+        800
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Your house is floating. And it's breaking *apart*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 31,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 850,
+        "style": "gable",
+        "seed": 5,
+        "color": "#c9b48a",
+        "roof": "#6a3a30",
+        "rot": -10,
+        "loop": {
+         "bob": 6
+        },
+        "type": "house"
+       },
+       {
+        "count": 80,
+        "seed": 34,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "The attic wall cracks open. Brown water pours *in*.",
+     "scene": {
+      "elements": [
+       {
+        "attic": true,
+        "water": 0.35,
+        "dark": 0.4,
+        "type": "parlor_in",
+        "anim": [
+         {
+          "prop": "water",
+          "from": 0.25,
+          "to": 0.5,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "animProps": [
+         "water"
+        ]
+       },
+       {
+        "x": 900,
+        "y": 760,
+        "scale": 0.7,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "You push Sam out through the hole, onto the *roof*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 33,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "w": 620,
+        "tilt": 0,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 900,
+        "y": 700,
+        "scale": 0.7,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 790,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 36,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The roof is wet and steep. Your shoes slide on the *shingles*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#6a3a30",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 40,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 160,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 280,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 400,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 520,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 640,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 760,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 1000,
+        "w": 2600,
+        "h": 10,
+        "color": "#4a2a22",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1420,
+        "scale": 2.6,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "count": 70,
+        "seed": 13,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then you pull Mom up after *you*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a3024",
+        "type": "rect"
+       },
+       {
+        "x": 760,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "shout": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1700,
+        "scale": 2.8,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 50,
+        "seed": 5,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You dig your fingers between the boards. And you hang *on*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 800,
+        "seed": 34,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "w": 640,
+        "tilt": -6,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 820,
+        "y": 770,
+        "scale": 0.95,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 0.65,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 790,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 37,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "All around you, other roofs are floating by. With people on *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 720,
+        "seed": 35,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 500,
+        "y": 800,
+        "w": 380,
+        "tilt": 6,
+        "color": "#4a4a52",
+        "type": "roof_raft"
+       },
+       {
+        "x": 500,
+        "y": 700,
+        "scale": 0.7,
+        "pose": "crouch",
+        "tunic": "#4a5a6a",
+        "type": "person"
+       },
+       {
+        "x": 560,
+        "y": 712,
+        "scale": 0.55,
+        "pose": "crouch",
+        "tunic": "#7a4a3a",
+        "dress": true,
+        "type": "person"
+       },
+       {
+        "x": 1400,
+        "y": 860,
+        "w": 460,
+        "tilt": -5,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 1360,
+        "y": 740,
+        "scale": 0.85,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 750,
+        "scale": 0.6,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 38,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.06,
+        1.06
+       ],
+       "pan": [
+        [
+         -60,
+         0
+        ],
+        [
+         60,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "Some people will ride roofs like this for hours before anyone can reach *them*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 36,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 700,
+        "y": 860,
+        "w": 420,
+        "tilt": 4,
+        "color": "#3a4a5a",
+        "type": "roof_raft"
+       },
+       {
+        "x": 700,
+        "y": 750,
+        "scale": 0.75,
+        "pose": "sit",
+        "tunic": "#6a4a5a",
+        "dress": true,
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 220,
+        "w": 500,
+        "color": "#8a8e92",
+        "opacity": 0.6,
+        "type": "cloud"
+       },
+       {
+        "count": 80,
+        "seed": 39,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "HOURS"
+     }
+    },
+    {
+     "text": "A man on a barn roof waves at you. Then he's gone behind the *wreckage*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 740,
+        "seed": 37,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 900,
+        "y": 820,
+        "scale": 0.6,
+        "rot": 12,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "barn"
+       },
+       {
+        "x": 980,
+        "y": 760,
+        "scale": 0.8,
+        "pose": "raise",
+        "tunic": "#5a6a4a",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1180,
+          "to": 780,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 40,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The water is full of barbed *wire*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 620,
+        "seed": 39,
+        "fire": 0,
+        "wire": true,
+        "night": false,
+        "count": 10,
+        "type": "flood_water"
+       },
+       {
+        "count": 80,
+        "seed": 42,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        800
+       ]
+      }
+     }
+    },
+    {
+     "text": "Miles of it, from the Gautier wire works in town. It wraps around everything it *touches*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "cy": 560,
+        "seed": 4,
+        "rust": true,
+        "type": "barbed_wire"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ]
+      },
+      "overlay": "MILES OF BARBED WIRE.",
+      "overlayAt": 0.45
+     }
+    },
+    {
+     "text": "Your roof spins. Something huge hits it from *below*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 41,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "w": 620,
+        "tilt": -12,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 820,
+        "y": 760,
+        "scale": 0.95,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 740,
+        "scale": 0.65,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 800,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 44,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 7
+      }
+     }
+    },
+    {
+     "text": "Mom slips. She's in the *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 43,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 700,
+        "y": 840,
+        "scale": 1.4,
+        "shock": true,
+        "belt": false,
+        "tunic": "#5a5a78",
+        "hair": "#4a3324",
+        "type": "floater"
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "w": 560,
+        "tilt": -6,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 1180,
+        "y": 800,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "point",
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 46,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        700
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "You reach for her. Your fingers touch *hers*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#5a4a34",
+        "type": "rect"
+       },
+       {
+        "top": 600,
+        "seed": 45,
+        "count": 4,
+        "type": "flood_water"
+       },
+       {
+        "x": 1150,
+        "y": 1100,
+        "scale": 2.6,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "point",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 640,
+        "y": 820,
+        "scale": 2.4,
+        "shock": true,
+        "belt": false,
+        "tunic": "#5a5a78",
+        "hair": "#4a3324",
+        "type": "floater"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "And then the current pulls her *away*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 47,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 600,
+        "y": 840,
+        "scale": 1.0,
+        "belt": false,
+        "tunic": "#5a5a78",
+        "hair": "#4a3324",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "opacity",
+          "from": 1,
+          "to": 0,
+          "t0": 0.6,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "floater"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "w": 560,
+        "tilt": 0,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 1260,
+        "y": 800,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "scared",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 50,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "overlay": "SHE'S GONE.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "You scream her name. The roar of the water swallows *it*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 700,
+        "seed": 48,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 26,
+        "type": "flood_water"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "w": 520,
+        "tilt": 0,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 1060,
+        "y": 780,
+        "scale": 0.95,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "point",
+        "shout": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 80,
+        "seed": 51,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Sam is crying. You hold him tight. And you don't let *go*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a3024",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "hold",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 1260,
+        "scale": 1.8,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 60,
+        "seed": 9,
+        "opacity": 0.4,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ahead of you, the water is slowing down. And piling *up*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 800,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "pile": 0.3,
+        "burning": 0,
+        "night": false,
+        "scale": 0.7,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's the stone railroad bridge. Seven arches of solid *stone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "pile": 0,
+        "burning": 0,
+        "night": false,
+        "scale": 0.75,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "THE STONE BRIDGE"
+     }
+    },
+    {
+     "text": "And that bridge doesn't break. It holds like a *wall*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 940,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "pile": 0.2,
+        "burning": 0,
+        "night": false,
+        "scale": 1.2,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Normally, the river flows right under those arches. Today, wreckage blocks every single *one*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "pile": 0.4,
+        "burning": 0,
+        "night": false,
+        "scale": 0.8,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Everything the flood carried slams into it. Houses. Trains. *Trees*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "pile": 0.55,
+        "burning": 0,
+        "night": false,
+        "scale": 0.85,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 500,
+        "y": 760,
+        "style": "siding",
+        "seed": 3,
+        "scale": 0.55,
+        "rot": 20,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 200,
+          "to": 600,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "house"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "The pile grows and grows. In the end, it covers about thirty *acres*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 820,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 840,
+        "pile": 1,
+        "burning": 0,
+        "night": false,
+        "scale": 0.7,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      },
+      "overlay": "30 ACRES OF WRECKAGE.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "A mountain of houses, trees, rail cars and *wire*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 1250,
+        "pile": 1,
+        "scale": 2.0,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your roof jams into the pile. And it *stops*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "pile": 0.85,
+        "burning": 0,
+        "night": false,
+        "scale": 0.9,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 1300,
+        "y": 860,
+        "w": 420,
+        "tilt": 14,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 1280,
+        "y": 760,
+        "scale": 0.8,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "crouch",
+        "type": "person"
+       },
+       {
+        "x": 1360,
+        "y": 770,
+        "scale": 0.55,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "crouch",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        700
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "You check Sam. Scratched. Soaked. Shaking. But *alive*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#3a3024",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1350,
+        "scale": 2.2,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "People are trapped all around you. In the wreckage. You can hear them *calling*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 1080,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 1100,
+        "pile": 1,
+        "burning": 0,
+        "night": false,
+        "scale": 1.4,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 500,
+        "y": 830,
+        "scale": 0.8,
+        "pose": "raise",
+        "tunic": "#4a5a6a",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 800,
+        "scale": 0.8,
+        "pose": "raise",
+        "tunic": "#6a4a5a",
+        "dress": true,
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 860,
+        "scale": 0.7,
+        "pose": "crouch",
+        "tunic": "#5a6a4a",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "A woman is stuck under a beam just below you. You pull. And pull. And she's *free*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1450,
+        "pile": 1,
+        "scale": 1.8,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 760,
+        "y": 1200,
+        "scale": 2.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "pose": "raise",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 1200,
+        "scale": 2.2,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "The rain eases off. It's getting *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "pile": 1,
+        "burning": 0,
+        "night": false,
+        "scale": 0.8,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "EVENING"
+     }
+    },
+    {
+     "text": "And then you smell *it*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.9,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "*Smoke*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 1030,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.1,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 1050,
+        "pile": 1,
+        "burning": 0.2,
+        "night": false,
+        "scale": 1.3,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "SMOKE.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Around six o'clock, the giant pile of wreckage catches *fire*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 33,
+        "count": 8,
+        "night": true,
+        "fire": 0.35,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "pile": 1,
+        "burning": 0.7,
+        "night": true,
+        "scale": 0.8,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 2
+      },
+      "label": "6:00 PM"
+     }
+    },
+    {
+     "text": "The flames climb through the broken houses like they're made of *paper*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 560,
+        "seed": 57,
+        "fire": 1,
+        "wire": false,
+        "night": true,
+        "count": 26,
+        "type": "flood_water"
+       },
+       {
+        "count": 90,
+        "seed": 21,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "And you and Sam are stuck right in the middle of *it*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 880,
+        "seed": 33,
+        "count": 8,
+        "night": true,
+        "fire": 0.5,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "pile": 1,
+        "burning": 1,
+        "night": true,
+        "scale": 1.0,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "w": 380,
+        "tilt": 10,
+        "color": "#6a3a30",
+        "type": "roof_raft"
+       },
+       {
+        "x": 930,
+        "y": 610,
+        "scale": 0.75,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 1010,
+        "y": 620,
+        "scale": 0.5,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        600
+       ],
+       "shake": 3
+      },
+      "overlay": "IT'S ON FIRE.",
+      "overlayAt": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "The wreckage under your feet is burning. And the water around it is a trap of *wire*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 700,
+        "seed": 51,
+        "fire": 0.7,
+        "wire": true,
+        "night": true,
+        "count": 22,
+        "type": "flood_water"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "The fire jumps from roof to roof. The smoke turns the whole sky *black*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 840,
+        "seed": 33,
+        "count": 8,
+        "night": true,
+        "fire": 0.5,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "pile": 1,
+        "burning": 1,
+        "night": true,
+        "scale": 0.75,
+        "type": "stone_bridge"
+       },
+       {
+        "count": 80,
+        "seed": 4,
+        "dir": 1,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You put Sam on your back. And you *climb*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "h": 200,
+        "ground": "#1d1418",
+        "type": "firestorm"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1200,
+        "scale": 1.6,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "count": 60,
+        "seed": 7,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You pull your wet shirt up over Sam's face, to keep out the *smoke*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1a14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1350,
+        "scale": 2.2,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "x": 600,
+        "y": 500,
+        "scale": 2,
+        "type": "smoke"
+       },
+       {
+        "x": 1400,
+        "y": 420,
+        "scale": 2,
+        "type": "smoke"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Over broken walls. Over smashed rail cars. Over *wire*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 1130,
+        "seed": 33,
+        "count": 8,
+        "night": true,
+        "fire": 0.3,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 1150,
+        "pile": 1,
+        "burning": 0.6,
+        "night": true,
+        "scale": 1.5,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 700,
+        "y": 820,
+        "scale": 0.9,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 780,
+        "y": 790,
+        "scale": 0.55,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 580,
+          "to": 980,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The barbed wire cuts your hands. You keep *going*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1a14",
+        "type": "rect"
+       },
+       {
+        "cy": 620,
+        "seed": 9,
+        "type": "barbed_wire"
+       },
+       {
+        "count": 40,
+        "seed": 12,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "On the riverbank, men are throwing *ropes*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "top": 820,
+        "h": 160,
+        "ground": "#1d1418",
+        "type": "firestorm"
+       },
+       {
+        "top": 760,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 400,
+        "color": "#2a3a22",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 920,
+        "scale": 1.0,
+        "pose": "raise",
+        "tunic": "#4a4a52",
+        "item": "pole",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 920,
+        "scale": 1.0,
+        "pose": "point",
+        "tunic": "#5a4a3a",
+        "hat": "bowler",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 920,
+        "scale": 1.0,
+        "pose": "hold",
+        "tunic": "#3a4a5a",
+        "type": "person"
+       },
+       {
+        "count": 70,
+        "seed": 41,
+        "opacity": 0.35,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Twenty more feet. Ten. *Five*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 53,
+        "fire": 0.5,
+        "wire": false,
+        "night": true,
+        "count": 18,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "run",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1400,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 800,
+        "scale": 0.55,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1440,
+          "to": 940,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "A rope lands right in front of *you*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#2a1a14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "cut": 0,
+        "tight": true,
+        "bg": "#3a2a20",
+        "rot": -12,
+        "type": "rope_fray"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You tie it around Sam. They pull him to *shore*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "top": 820,
+        "h": 160,
+        "ground": "#1d1418",
+        "type": "firestorm"
+       },
+       {
+        "top": 760,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 400,
+        "color": "#2a3a22",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 930,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "raise",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 920,
+        "scale": 1.0,
+        "pose": "hold",
+        "tunic": "#4a4a52",
+        "type": "person"
+       },
+       {
+        "count": 70,
+        "seed": 41,
+        "opacity": 0.35,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then they pull you. Hand over hand, through the *smoke*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "top": 820,
+        "h": 160,
+        "ground": "#1d1418",
+        "type": "firestorm"
+       },
+       {
+        "top": 760,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 400,
+        "color": "#2a3a22",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "crouch",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 930,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "count": 70,
+        "seed": 41,
+        "opacity": 0.35,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.14
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your legs give out. You lie in the mud. And you breathe. *Breathe*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 760,
+        "w": 2600,
+        "h": 600,
+        "color": "#3a3024",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 780,
+        "scale": 1.6,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "count": 50,
+        "seed": 44,
+        "opacity": 0.3,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      },
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "Behind you, the fire burns all night *long*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "top": 800,
+        "seed": 33,
+        "count": 8,
+        "night": true,
+        "fire": 0.5,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 820,
+        "pile": 1,
+        "burning": 1,
+        "night": true,
+        "scale": 0.6,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "ALL NIGHT"
+     }
+    },
+    {
+     "text": "About eighty people die in that *fire*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "THE STONE BRIDGE FIRE",
+         {
+          "t": "ABOUT 80 DEAD",
+          "red": true
+         }
+        ],
+        "size": 88,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You spend the night on a hillside, in the rain, holding *Sam*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "top": 820,
+        "h": 160,
+        "ground": "#1d1418",
+        "type": "firestorm"
+       },
+       {
+        "top": 760,
+        "color": "#26341f",
+        "type": "hills"
+       },
+       {
+        "x0": -300,
+        "y0": 900,
+        "w": 2600,
+        "h": 400,
+        "color": "#2a3a22",
+        "type": "rect"
+       },
+       {
+        "x": 940,
+        "y": 930,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "sit",
+        "item": "blanket",
+        "type": "person"
+       },
+       {
+        "x": 1040,
+        "y": 930,
+        "scale": 0.72,
+        "tunic": "#7a4a3a",
+        "hair": "#b9873a",
+        "legs": "#3a3a42",
+        "skin": "#f1d9bf",
+        "pose": "sit",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "count": 70,
+        "seed": 41,
+        "opacity": 0.35,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "In the morning, the rain stops. And Johnstown is *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#4a5a3a",
+        "type": "hills"
+       },
+       {
+        "color": "#5a4a3a",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 23,
+        "smoke": true,
+        "type": "ruins"
+       },
+       {
+        "x": 1600,
+        "y": 990,
+        "scale": 1.0,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "JUNE 1, 1889"
+     }
+    },
+    {
+     "text": "Where your street used to be, there's nothing. Just mud, and *silence*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "color": "#5a4a3a",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "top": 980,
+        "seed": 71,
+        "count": 6,
+        "color": "#5a4a3a",
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 990,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You search for hours. Then, at a building called Alma Hall, you hear your *name*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#4a5a3a",
+        "type": "hills"
+       },
+       {
+        "color": "#5a4a3a",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.6,
+        "color": "#a5523e",
+        "type": "courthouse"
+       },
+       {
+        "count": 6,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.9,
+        "x0": 300,
+        "x1": 1600,
+        "type": "crowd"
+       },
+       {
+        "x": 1600,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "About two hundred people spent the night on its upper *floors*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.0,
+        "color": "#a5523e",
+        "lit": true,
+        "type": "courthouse"
+       },
+       {
+        "count": 8,
+        "y0": 1040,
+        "y1": 1080,
+        "size": 0.9,
+        "x0": 200,
+        "x1": 1700,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "ALMA HALL"
+     }
+    },
+    {
+     "text": "It's Mom. She grabbed a floating door. And she held on until someone pulled her *in*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "color": "#5a4a3a",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "x": 800,
+        "y": 1480,
+        "scale": 2.6,
+        "dress": true,
+        "hat": "bonnet",
+        "tunic": "#5a5a78",
+        "capColor": "#b9a98a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "pose": "raise",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "More than two thousand two hundred people died in the Johnstown *Flood*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "THE JOHNSTOWN FLOOD",
+         {
+          "t": "2,209 DEAD",
+          "red": true
+         }
+        ],
+        "size": 92,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Seven hundred seventy-seven of them were never *identified*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "color": "#4a5a3a",
+        "seed": 4,
+        "type": "field"
+       },
+       {
+        "x": 200,
+        "y": 900,
+        "seed": 2,
+        "type": "headstone"
+       },
+       {
+        "x": 420,
+        "y": 940,
+        "seed": 3,
+        "type": "headstone"
+       },
+       {
+        "x": 640,
+        "y": 900,
+        "seed": 4,
+        "type": "headstone"
+       },
+       {
+        "x": 860,
+        "y": 940,
+        "seed": 5,
+        "type": "headstone"
+       },
+       {
+        "x": 1080,
+        "y": 900,
+        "seed": 6,
+        "type": "headstone"
+       },
+       {
+        "x": 1300,
+        "y": 940,
+        "seed": 7,
+        "type": "headstone"
+       },
+       {
+        "x": 1520,
+        "y": 900,
+        "seed": 8,
+        "type": "headstone"
+       },
+       {
+        "x": 1740,
+        "y": 940,
+        "seed": 9,
+        "type": "headstone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "777 NEVER IDENTIFIED.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Five days later, Clara Barton arrives with the young American Red *Cross*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#4a5a3a",
+        "type": "hills"
+       },
+       {
+        "color": "#5a4a3a",
+        "sidewalk": false,
+        "type": "ground"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 31,
+        "count": 6,
+        "type": "ruins"
+       },
+       {
+        "x": 800,
+        "y": 990,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#2a2a30",
+        "hat": "bonnet",
+        "capColor": "#2a2a30",
+        "type": "person"
+       },
+       {
+        "count": 4,
+        "y0": 990,
+        "y1": 1010,
+        "size": 0.9,
+        "x0": 1100,
+        "x1": 1700,
+        "facing": "left",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "JUNE 5, 1889"
+     }
+    },
+    {
+     "text": "It's one of the Red Cross's first big relief efforts. It takes five years to rebuild *Johnstown*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#5a7a4a",
+        "type": "hills"
+       },
+       {
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 77,
+        "count": 6,
+        "type": "storefronts"
+       },
+       {
+        "count": 6,
+        "y0": 990,
+        "y1": 1040,
+        "size": 0.9,
+        "x0": 200,
+        "x1": 1700,
+        "smile": true,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "5 YEARS"
+     }
+    },
+    {
+     "text": "She stays for more than five *months*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "CLARA BARTON",
+         {
+          "t": "MORE THAN 5 MONTHS",
+          "red": true
+         }
+        ],
+        "size": 88,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And the rich men of the club? In court, they called it an act of God. No survivor ever won a *dollar* from them.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#5f7a86",
+        "type": "sea"
+       },
+       {
+        "x": 700,
+        "y": 780,
+        "scale": 0.8,
+        "seed": 3,
+        "color": "#e0d6c4",
+        "roof": "#6b4038",
+        "type": "home"
+       },
+       {
+        "x": 1300,
+        "y": 1480,
+        "scale": 2.7,
+        "hat": "bowler",
+        "tunic": "#3a3a48",
+        "legs": "#2a2a30",
+        "beard": true,
+        "hair": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        1100,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "And here's the part that sounds *impossible*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 760,
+        "seed": 61,
+        "fire": 0,
+        "wire": false,
+        "night": false,
+        "count": 10,
+        "type": "flood_water"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "A real sixteen-year-old boy named Victor Heiser rode a barn roof all the way to that stone *bridge*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3a5030",
+        "type": "hills"
+       },
+       {
+        "top": 860,
+        "seed": 33,
+        "count": 8,
+        "night": false,
+        "fire": 0.0,
+        "type": "flood_water"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "pile": 0.7,
+        "burning": 0,
+        "night": false,
+        "scale": 0.8,
+        "type": "stone_bridge"
+       },
+       {
+        "x": 1300,
+        "y": 820,
+        "scale": 0.4,
+        "rot": -8,
+        "type": "barn"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1200,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "He lost both of his parents that *day*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "color": "#4a5a3a",
+        "seed": 7,
+        "type": "field"
+       },
+       {
+        "x": 820,
+        "y": 900,
+        "seed": 3,
+        "type": "headstone"
+       },
+       {
+        "x": 1100,
+        "y": 900,
+        "seed": 8,
+        "cross": true,
+        "type": "headstone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "He grew up to become a doctor. And he is credited with saving up to two million *lives*.",
+     "scene": {
+      "elements": [
+       {
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "DR. VICTOR HEISER",
+         {
+          "t": "UP TO 2,000,000 LIVES",
+          "red": true
+         }
+        ],
+        "size": 84,
+        "lh": 140,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "So tell me. When that third warning came, would you have *run*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "color": "#3f5a36",
+        "type": "hills"
+       },
+       {
+        "dark": false,
+        "type": "plank_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 71,
+        "count": 6,
+        "dark": false,
+        "signs": [
+         "DRY GOODS",
+         "HARDWARE",
+         "BAKERY",
+         "HOTEL",
+         "GROCER",
+         "TAILOR",
+         "DRUGS",
+         "SALOON",
+         "FEED STORE",
+         "TELEGRAPH"
+        ],
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.7,
+        "tunic": "#6a5a48",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#3a3a42",
+        "belt": "#2a2a30",
+        "skin": "#efd2b4",
+        "item": "letter",
+        "pose": "hold",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x0": -300,
+        "y0": 950,
+        "w": 2600,
+        "h": 600,
+        "color": "#6a573c",
+        "opacity": 0.9,
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 21,
+        "opacity": 0.5,
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "overlay": "WOULD YOU HAVE RUN?",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "x": 1500,
+        "y": 500,
+        "r": 70,
+        "type": "sun"
+       },
+       {
+        "top": 600,
+        "color": "#4a5a3a",
+        "type": "hills"
+       },
+       {
+        "y0": 860,
+        "color": "#7a6a50",
+        "type": "river"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "scale": 0.55,
+        "type": "stone_bridge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
