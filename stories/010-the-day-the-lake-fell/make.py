@@ -377,9 +377,9 @@ youtube = {
     "title": "A Lake Is About to Fall on Your Town. You Have 1 Hour | Could You Survive?",
     "description": "May 31, 1889. Fourteen miles above Johnstown, Pennsylvania, an old earthen dam holds back a huge lake owned by a club of rich men, and the warnings start coming over the telegraph wire. Nobody listens. Then, just after 3 PM, the South Fork Dam breaks and 20 million tons of water roar down the valley. The Johnstown Flood, minute by minute: the train whistle, the wall of wreckage, the roof that becomes a raft, the Stone Bridge and the fire. An animated survival story. A fictional survivor in a real disaster: the events, times and numbers are real (sources checked).\n\nWhen that third warning came, would YOU have run? Tell me in the comments 👇\n\nCould You Survive: you, inside a real historical disaster, minute by minute. A new animated story every day. Subscribe so you don't miss the next one.\n\n#johnstownflood #history #animatedstory",
     "tags": ["johnstown flood", "johnstown flood 1889", "could you survive", "south fork dam", "dam break", "flood story", "history story", "animated story", "victor heiser", "whatdoyoudonow"],
-    "thumb": {"part": 2, "beat": 17, "t": 0.6, "text": "1 HOUR TO LIVE",
+    "thumb": {"part": 2, "beat": 17, "t": 0.6, "text": "THE DAM BROKE",
               "scene": S(*wave(front=1150, top=200, extra_back=[E("storefronts", x=1400, y=900, seed=8, count=4, dark=True)]),
-                         you(1550, 1500, sc=2.7, shock=True, facing="left", pose="scared", item="letter"), zoom=(1.0, 1.0), vignette=.2)},
+                         you(1550, 1500, sc=2.7, shock=True, facing="left", pose="scared"), zoom=(1.0, 1.0), vignette=.2)},
 }
 
 ep = {"episode": 10, "title": "The Day the Lake Fell",
