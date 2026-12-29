@@ -1,5 +1,16 @@
 # Current state (updated by every run — newest first)
 
+<!--scout1229-->
+## 2026-12-29 13:45 — daytime asset prep (Claude Scout): Antwerp review checked + applied — DONE (no 3D, render rule)
+- #9 Antwerp: ChatGPT review checked against Wired 2009 (full text via repost), People/AOL, IDEX, Wikipedia → episodes/true09-antwerp-diamonds/research.md "Review log".
+  Fixed: Van Camp found the rubbish MONDAY 17/2 (not Sunday); loot "widely estimated at around $100 million" (no $300 m); "most of the haul never recovered" (17 stones in Turin, gems from a carpet);
+  receipt was in the apartment (separate from the woods) → Finotto on shop CCTV; detectives were called in (did not find it); arrest Fri 21/2 via guard → manager; May 2005 €1 m fine + separate €4.5 m damages;
+  no airport scene, Netflix boast dropped, videotape never shown as vault footage.
+- Queue still 2 ahead (#8 Banco Río waits for Mo, #9 Antwerp waits for Mo's crime order). Next Scout run: only if Mo confirms the order → research crime D (D.B. Cooper); else stop.
+- Ready to post: —
+
+<!--/scout1229-->
+
 <!--story011-->
 ## 2026-12-29 05:35 — nightly STORIES run (Claude): Story 011 "The Man in the Truck" (The Neighbor, sleepwalking twist) — DONE
 - Built, checked, pushed and SCHEDULED: YouTube 31/12 01:00 (Metricool post 491413708). Next story: 012, series 100-days-on-mars (new setting, never repeat 004/008).
