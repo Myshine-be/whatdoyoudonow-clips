@@ -91,3 +91,12 @@ Decals: `"decals": [{"type": "paw"|"boot"|"drag"|"blood", "from": [x,0,z], "to":
 - Each todo keyword = one small task (one pass, before/after still, QC). Never mix several passes in one task.
 - Facts stay facts: a pass only changes how things look, never adds things that weren't there (no fireflies
   or glowing water in a story where that would be wrong).
+
+## Rain, wet road, boot contents (29/12/2026, WHAT WOULD YOU DO #1, `engine/render3d/boot.js`)
+Mo: the surroundings must be full and real: things in the boot (warning triangle, tools, groceries), a car with a make and a good number plate, real rain. Use ALL keywords: the 40 above + the 15 movie-look ones + the terms in his two engine prompts.
+- `road.rain` (default on; `false` = dry): falling rain lit by head and tail lights, splashes on road and car, spray behind the wheels, beads and runs on paint, drops + two wipers on the windscreen, wet asphalt with puddles, rain rings and a real mirror (planar reflection).
+- `road.side`: power line, wire fence, road signs, letter box, ferns, wet leaves (default on). `road.z0` moves the roadside along if something stands in front of the lens.
+- `trunk.jolt: [t, ...]` = moments when the loose things jump. Contents: `bootStuff`.
+- Invented brands only: car CALDER Regent 2.4, plate KRT 4071 (TIMBER STATE), Fernhill milk, Marlow tins, Oat Loops, Hadley's Family Market. Keep them the same in every part.
+- Face close-ups: `state.brow` .4 = finer brows; `state.cut` = blood film in the skin shader.
+- Never use renderer.clippingPlanes inside onBeforeRender: it switches the calling mesh off.
