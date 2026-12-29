@@ -298,6 +298,26 @@ def lidrain(rng, d, hard=1.0):   # rain on the steel lid right above your face: 
     return o
 def wipers(rng, d, T=1.35):   # rubber over glass, twice per turn
     n = _n(d); x = _t(d); k = np.abs(np.sin(np.pi * x / (T / 2))) ** 1.5; return _f(rng.standard_normal(n), 260, 1500) * k * (1 + .5 * np.sin(2 * np.pi * 38 * x) * k)
+def fx_caroff(rng):   # the engine shakes and dies, metal ticks while it cools
+    x = _t(1.9); f = 62 * np.exp(-np.maximum(0, x - .15) * 1.6) + 6; o = sum(np.sin(2 * np.pi * np.cumsum(f * h) / SR) / h for h in (1, 2, 3, 4.5)) * np.minimum(1, (.85 - np.minimum(x, .85)) / .5) + .5 * _f(rng.standard_normal(len(x)), 100, 900) * np.exp(-x / .25)
+    for t0 in (1.05, 1.32, 1.7): u = np.arange(1200) / SR; i = _n(t0); o[i:i + 1200] += .35 * np.sin(2 * np.pi * 2600 * u) * np.exp(-u / .004)
+    return _norm(o)
+def fx_cardoor(rng):   # latch, a dry hinge, the door against its stop
+    x = _t(1.0); o = .30 * _f(rng.standard_normal(len(x)), 300, 1400) * np.exp(-((x - .35) / .16) ** 2)
+    for t0, f, g, dc in ((0, 900, 1, .012), (.035, 420, .8, .03), (.62, 130, .9, .05)): u = x[:_n(.3)]; i = _n(t0); q = (np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 1.9 * u)) * np.exp(-u / dc) + .5 * _f(rng.standard_normal(len(u)), 200, 3000) * np.exp(-u / (dc * .6)); e = min(len(o), i + len(q)); o[i:e] += g * q[:e - i]
+    k = .12 * np.sin(2 * np.pi * np.cumsum(640 + 180 * np.sin(2 * np.pi * 3 * x)) / SR) * np.exp(-((x - .33) / .13) ** 2); return _norm(o + k)
+def fx_keylock(rng):   # a key grinds in pin by pin, then the bolt turns
+    x = _t(1.0); o = np.zeros(len(x))
+    for t0, f, g in [(.02 + i * .055, 2300 + 260 * i, .45) for i in range(5)] + [(.52, 700, 1.0), (.60, 320, .9)]: u = x[:_n(.12)]; i = _n(t0); o[i:i + len(u)] += g * (np.sin(2 * np.pi * f * u) * np.exp(-u / .008) + .6 * _f(rng.standard_normal(len(u)), 1000, 7000) * np.exp(-u / .004))
+    return _norm(o + .10 * _f(rng.standard_normal(len(x)), 1500, 6000) * np.exp(-((x - .16) / .12) ** 2))
+def fx_nails(rng):   # finger nails over scratched steel
+    x = _t(.9); return _norm(_f(rng.standard_normal(len(x)), 1800, 6500) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 46 * x))) * np.sin(np.pi * x / .9) ** 1.5 + .25 * np.sin(2 * np.pi * (1500 + 300 * x) * x) * np.sin(np.pi * x / .9) ** 2)
+def fx_tick(rng):   # one second
+    u = _t(.10); return _norm(np.sin(2 * np.pi * 1900 * u) * np.exp(-u / .006) + .7 * np.sin(2 * np.pi * 640 * u) * np.exp(-u / .014))
+def fx_gravelstep(rng):   # one slow boot on wet gravel
+    x = _t(.5); o = .35 * _f(rng.standard_normal(len(x)), 500, 5000) * (np.exp(-((x - .07) / .035) ** 2) + .7 * np.exp(-((x - .24) / .05) ** 2)); 
+    for _ in range(26): i = int(rng.uniform(.02, .33) * SR); u = np.arange(500) / SR; o[i:i + 500] += rng.uniform(.1, .5) * np.sin(2 * np.pi * rng.uniform(900, 4200) * u) * np.exp(-u / .002)
+    return _norm(o + .5 * np.sin(2 * np.pi * 70 * x) * np.exp(-((x - .06) / .03) ** 2))
 def fx_clatter(rng):   # tools and a tin roll and knock together
     o = np.zeros(_n(1.1))
     for _ in range(9):
@@ -305,7 +325,7 @@ def fx_clatter(rng):   # tools and a tin roll and knock together
     return _norm(o)
 def roadside(rng, d):   # tyres on asphalt
     n = _n(d); q = rng.standard_normal(n); return _f(q, 60, 260) * 1.3 + .8 * _f(q, 500, 3200)
-FX = {"clatter": fx_clatter, "whistle6": fx_whistle6, "thump": fx_thump, "railbump": fx_railbump, "crossing": fx_crossing, "churchbell": fx_churchbell, "gravelroad": fx_gravelroad, "caraway": fx_caraway, "glowring": fx_glowring, "bang": fx_bang, "alarm": fx_alarm, "switch": fx_switch, "powerdown": fx_powerdown, "powerup": fx_powerup, "static": fx_static, "tape": fx_tape, "engine": fx_engine, "thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
+FX = {"caroff": fx_caroff, "cardoor": fx_cardoor, "keylock": fx_keylock, "nails": fx_nails, "tick": fx_tick, "gravelstep": fx_gravelstep, "clatter": fx_clatter, "whistle6": fx_whistle6, "thump": fx_thump, "railbump": fx_railbump, "crossing": fx_crossing, "churchbell": fx_churchbell, "gravelroad": fx_gravelroad, "caraway": fx_caraway, "glowring": fx_glowring, "bang": fx_bang, "alarm": fx_alarm, "switch": fx_switch, "powerdown": fx_powerdown, "powerup": fx_powerup, "static": fx_static, "tape": fx_tape, "engine": fx_engine, "thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
 def fx_breath(rng):   # one heavy breath in, held, and out again
     x = _t(2.6); n = len(x); w = rng.standard_normal(n); g = lambda a, b, p=1: np.where((x > a) & (x < b), np.sin(np.pi * np.clip((x - a) / (b - a), 0, 1)) ** p, 0)
     i = (_f(w, 700, 5200) + .5 * _f(w, 300, 900)) * g(0, .75, .8); o = (_f(w, 260, 2100) + .25 * _f(w, 2100, 5000)) * g(1.5, 2.6, .7); return _norm(_norm(i) * .8 + _norm(o))
@@ -366,7 +386,7 @@ def jail(rng, d):   # a big stone hall at night: air, far doors, a cough of the 
 
 
 FX.update({"breath": fx_breath, "keys": fx_keys, "clang": fx_clang, "scrape": fx_scrape, "drill": fx_drill, "accordion": fx_accordion, "siren": fx_siren, "chopper": fx_chopper, "foghorn": fx_foghorn, "paper": fx_paper, "squeeze": fx_squeeze})
-GAIN = {"whistle6": .16, "thump": .55, "railbump": .75, "crossing": .16, "churchbell": .30, "gravelroad": .34, "caraway": .45, "glowring": .13, "breath": .5, "keys": .42, "clang": .95, "scrape": .4, "drill": .3, "accordion": .3, "siren": .34, "chopper": .45, "foghorn": .3, "paper": .5, "squeeze": .45, "bang": 1.0, "alarm": .17, "switch": .4, "powerdown": .4, "powerup": .4, "static": .22, "tape": .4, "engine": .75, "thunder": .75, "drip": .5, "splash": .45, "wings": .55, "plane": .5, "rip": .8, "leaves": .4, "burn": .4, "pour": .35, "bags": .6, "anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
+GAIN = {"caroff": .5, "cardoor": .6, "keylock": .55, "nails": .30, "tick": .35, "gravelstep": .55, "whistle6": .16, "thump": .55, "railbump": .75, "crossing": .16, "churchbell": .30, "gravelroad": .34, "caraway": .45, "glowring": .13, "breath": .5, "keys": .42, "clang": .95, "scrape": .4, "drill": .3, "accordion": .3, "siren": .34, "chopper": .45, "foghorn": .3, "paper": .5, "squeeze": .45, "bang": 1.0, "alarm": .17, "switch": .4, "powerdown": .4, "powerup": .4, "static": .22, "tape": .4, "engine": .75, "thunder": .75, "drip": .5, "splash": .45, "wings": .55, "plane": .5, "rip": .8, "leaves": .4, "burn": .4, "pour": .35, "bags": .6, "anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
 
 
 def _reverb(rng, x, d=2.6, wet=.35):
@@ -420,11 +440,11 @@ def _amb(rng, s, d, extra=()):
         elif st in ("roof", "outside"): o += rms(wind(rng, d, .8), -27) + rms(river(rng, d), -38)
         elif st in ("shore", "bay", "rock"): o += rms(river(rng, d), -28) + rms(wind(rng, d, .7), -28)
         elif st == "underwater": o += rms(under(rng, d), -22)
-        elif st == "trunk": o += rms(boot(rng, d), -27) + (rms(lidrain(rng, d), -30) if (s.get("trunk") or {}).get("rain", True) else 0)
+        elif st == "trunk": o += rms(boot(rng, d), -60 if (s.get("trunk") or {}).get("still") else -27) + (rms(lidrain(rng, d), -30) if (s.get("trunk") or {}).get("rain", True) else 0)
         elif st == "nightroad":
-            r_ = s.get("road") or {}; wet = r_.get("rain", True)
-            if r_.get("inside"): o += rms(boot(rng, d), -31) + rms(wind(rng, d, .4), -40) + ((rms(lidrain(rng, d, .7), -33) + rms(wipers(rng, d), -37)) if wet else 0)
-            else: o += rms(roadside(rng, d), -29) + rms(wind(rng, d, .6), -34) + (rms(rain(rng, d, 1.4), -28) if wet else rms(crickets(rng, d) + 1e-9 * rng.standard_normal(len(o)), -44))
+            r_ = s.get("road") or {}; still = r_.get("speed", 20) < 1; wet = r_.get("rain", True)
+            if r_.get("inside"): o += rms(boot(rng, d), -60 if still else -31) + rms(wind(rng, d, .4), -40) + ((rms(lidrain(rng, d, .7), -33) + rms(wipers(rng, d), -37)) if wet else 0)
+            else: o += rms(roadside(rng, d), -60 if still else -29) + rms(wind(rng, d, .6), -34) + (rms(rain(rng, d, 1.4), -28) if wet else rms(crickets(rng, d) + 1e-9 * rng.standard_normal(len(o)), -44))
         else:
             nt = tm == "night"; o += rms(jungle(rng, d, nt), -36 if s.get("rain") else -33) + rms(wind(rng, d, .5), -37)
             if s.get("rain"): o += rms(rain(rng, d, s["rain"]), -25 if s["rain"] > 1 else -29)

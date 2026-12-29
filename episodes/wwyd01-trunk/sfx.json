@@ -152,6 +152,248 @@
      0.1
     ]
    ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "glowring",
+     "@twenty",
+     0,
+     0.1
+    ],
+    [
+     "whoosh",
+     "@opens",
+     -0.1,
+     0.25
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "breath",
+     0.1
+    ],
+    [
+     "caraway",
+     "@slows",
+     -0.2,
+     0.25
+    ],
+    [
+     "scrape",
+     "@pull",
+     0.05,
+     0.3
+    ],
+    [
+     "thump",
+     "@pull",
+     0.14,
+     0.5
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "heartbeat",
+     0.3
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "squeeze",
+     0.1,
+     0.2
+    ],
+    [
+     "clang",
+     "@cut",
+     0,
+     0.4
+    ],
+    [
+     "heartbeat",
+     "@purpose",
+     0.1
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "nails",
+     0.15
+    ],
+    [
+     "nails",
+     "@scratches",
+     0.05,
+     0.22
+    ],
+    [
+     "boom",
+     "@make",
+     0,
+     0.5
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "gravelroad",
+     0,
+     0.25
+    ],
+    [
+     "caroff",
+     "@engine",
+     0.05
+    ]
+   ]
+  },
+  "12": {
+   "sfx": [
+    [
+     "cardoor",
+     0.08
+    ],
+    [
+     "cardoor",
+     "@Not",
+     0.08
+    ],
+    [
+     "boom",
+     "@Two",
+     0,
+     0.5
+    ]
+   ]
+  },
+  "13": {
+   "sfx": [
+    [
+     "gravelstep",
+     0.05
+    ],
+    [
+     "gravelstep",
+     0.62
+    ],
+    [
+     "gravelstep",
+     "@back",
+     0.15,
+     0.4
+    ],
+    [
+     "gravelstep",
+     "@Slowly",
+     0.1
+    ],
+    [
+     "gravelstep",
+     "@Slowly",
+     0.7
+    ]
+   ]
+  },
+  "14": {
+   "sfx": [
+    [
+     "keylock",
+     0.05
+    ],
+    [
+     "clang",
+     "@lock",
+     0.2,
+     0.35
+    ],
+    [
+     "heartbeat",
+     "@face",
+     0
+    ],
+    [
+     "tick",
+     "@three",
+     0.05
+    ],
+    [
+     "tick",
+     "@three",
+     0.45
+    ],
+    [
+     "tick",
+     "@three",
+     0.85
+    ]
+   ]
+  },
+  "15": {
+   "sfx": [
+    [
+     "breath",
+     0
+    ],
+    [
+     "bang",
+     "@kick",
+     0.08,
+     0.6
+    ],
+    [
+     "gravelstep",
+     "@run",
+     0.05
+    ],
+    [
+     "gravelstep",
+     "@run",
+     0.32
+    ],
+    [
+     "breath",
+     "@close",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@asleep",
+     0,
+     0.4
+    ]
+   ]
+  },
+  "16": {
+   "sfx": [
+    [
+     "creak",
+     0.35,
+     0.4
+    ],
+    [
+     "heartbeat",
+     0.2
+    ],
+    [
+     "boom",
+     0.3,
+     0.5
+    ]
+   ]
   }
  }
 }

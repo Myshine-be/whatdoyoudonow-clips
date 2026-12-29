@@ -138,11 +138,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                f"Dialogue: 2,{be.ass_time(hook_end)},{be.ass_time(total - END)},Part,,0,0,0,,{{\\pos(540,215)}}PART {part}"]
     for c in caps:
         ev.append(f"Dialogue: 3,{be.ass_time(c['s'])},{be.ass_time(c['e'])},Cap,,0,0,0,,{{\\pos(540,1440)\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}}{c['text']}")
+    ev.append(f"Dialogue: 1,{be.ass_time(total - END)},{be.ass_time(total)},Tip,,0,0,0,,{{\\an7\\pos(0,0)\\bord0\\shad0\\1c&H000000&\\alpha&H80&\\fad(150,0)\\p1}}m 0 0 l 1080 0 1080 1920 0 1920{{\\p0}}")
     ev.append(f"Dialogue: 5,{be.ass_time(total - END)},{be.ass_time(total)},End,,0,0,0,,{{\\pos(540,760)\\fad(120,0)}}{end_text}")
     ev.append(f"Dialogue: 6,{be.ass_time(0)},{be.ass_time(total)},Tip,,0,0,0,,{{\\pos(540,1700)\\alpha&H30&}}WhatDoYouDoNow")
     open(ass, "w").write(head + "\n".join(ev) + "\n")
     fonts = os.path.join(HERE, "fonts")
-    fc = (f"[0:v]drawbox=x=0:y=0:w=1080:h=1920:color=black@0.45:t=fill:enable='gte(t,{total - END:.2f})',ass={ass}:fontsdir={fonts},format=yuv420p[v]")
+    fc = (f"[0:v]ass={ass}:fontsdir={fonts},format=yuv420p[v]")
     tmp = out + ".part.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", wav, "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "7M", "-bufsize", "14M", "-r", str(FPS),   # stays under GitHub's 100 MB per file

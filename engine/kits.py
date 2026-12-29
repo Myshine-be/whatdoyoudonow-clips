@@ -124,6 +124,7 @@ def make(total, plan, kit="trunk", bpm=100, root=36, style=None, seed=3, **over)
             for nme, g, p in K["hit"]: put(P(nme, k % 3), t0, g, p, .5)
         if "rise" in opt: q = P(K["rise"]); d = min(len(q) / SR, max(.35, t0 - (plan[k - 1][0] if k else 0))); q = q[-_n(d):] * np.linspace(0, 1, _n(d)) ** 1.2 if K["rise"] != "gust" else q[:_n(d)]; put(q, t0 - len(q) / SR, .34, 0, .4)
         end = t1 - (.10 if "rise" in nxt else 0)
+        if name == "none": continue   # only the place itself
         if name == "drop": put(K["lead"](root + K["up"] + K["motif"][-1][1], 1.4), t0 + .05, .22, 0, 1.1); continue
         lvl = {"hold": .30, "pulse": .30, "drive": .34, "chase": .36, "lift": .46, "sad": .44, "sneak": .20}[name]; blen = S * st * (1 if name in ("chase", "lift") else 2); c = 0
         while c * blen < L - .05:   # the bed
@@ -149,7 +150,7 @@ def make(total, plan, kit="trunk", bpm=100, root=36, style=None, seed=3, **over)
         bar0 += max(1, c)
     T, top = K["room"]; n = _n(max(.6, T * 2.6)); ir = rg(1).standard_normal((2, n)) * np.exp(-np.arange(n) / SR / (T * .42)); ir = np.stack([_f(q, 220, top) for q in ir]); ir /= np.sqrt((ir ** 2).sum(1, keepdims=True)); o = dry + .6 * np.stack([fftconvolve(wet[i], ir[i])[:N] for i in (0, 1)])
     from score import master
-    o = np.stack([master(q) for q in o])[:, :_n(total)]; e = np.sqrt(np.convolve((o ** 2).mean(0)[::48], np.ones(700) / 700, "same")) + 1e-5; g = (e / np.percentile(e, 85)) ** -.30; g = np.interp(np.arange(o.shape[1]), np.arange(len(e)) * 48, np.minimum(g, 2.2)); return np.tanh(o * g * .9 / (np.percentile(np.abs(o * g), 99.5) + 1e-9) * .8)
+    o = np.stack([master(q) for q in o])[:, :_n(total)]; e = np.sqrt(np.convolve((o ** 2).mean(0)[::48], np.ones(700) / 700, "same")) + 1e-5; g = (e / np.percentile(e, 85)) ** -.12; g = np.interp(np.arange(o.shape[1]), np.arange(len(e)) * 48, np.minimum(g, 1.5)); return np.tanh(o * g * .9 / (np.percentile(np.abs(o * g), 99.5) + 1e-9) * .8)
 
 def check(score_json):
     """One kit per episode: stops the build when another episode already uses this kit."""
