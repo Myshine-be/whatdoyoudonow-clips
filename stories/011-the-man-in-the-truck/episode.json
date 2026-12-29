@@ -1,0 +1,5938 @@
+{
+ "episode": 11,
+ "title": "The Man in the Truck",
+ "series": {
+  "name": "THE NEIGHBOR",
+  "label": "ENGINE OFF",
+  "file": "Story_011_The_Man_in_the_Truck",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "THE NEIGHBOR"
+ },
+ "youtube": {
+  "title": "My Neighbor Sits in His Truck All Night, Staring at My House | The Neighbor",
+  "description": "Every night at ten, your neighbor gets into his truck. Engine off. Lights off. He sits there until six in the morning, staring at your front door. Then your door starts opening at night, from the inside. You hide a camera on the stairs and pour flour on the floor. What you see on the video changes everything. An animated mystery story about a strange neighbor, a secret notebook and a twist you won't see coming.\n\nWould YOU have trusted Gus? Tell me in the comments 👇\n\nThe Neighbor: strange people next door, and the truth behind their habits. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "the neighbor",
+   "strange neighbor story",
+   "creepy neighbor",
+   "sleepwalking story",
+   "animated mystery story",
+   "animated story",
+   "what would you do",
+   "storytime animated",
+   "story with a twist",
+   "whatdoyoudonow"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 0,
+   "t": 0.6,
+   "text": "WHY IS HE WATCHING?",
+   "scene": {
+    "elements": [
+     {
+      "sky": "night",
+      "type": "sky"
+     },
+     {
+      "seed": 5,
+      "type": "stars"
+     },
+     {
+      "x": 1700,
+      "y": 700,
+      "scale": 0.9,
+      "night": true,
+      "seed": 17,
+      "color": "#c9d6c0",
+      "roof": "#5a5148",
+      "door": "#7a5a3a",
+      "number": "17",
+      "type": "home"
+     },
+     {
+      "top": 1000,
+      "night": true,
+      "seed": 5,
+      "type": "lawn"
+     },
+     {
+      "night": true,
+      "driver": {
+       "tunic": "#8a3a32",
+       "belt": "#6a2a24",
+       "legs": "#3a3d48",
+       "hair": "#cfcfca",
+       "beard": true,
+       "beardColor": "#bdbdb8",
+       "angry": true
+      },
+      "thermos": true,
+      "type": "truck_cab"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.2
+   }
+  }
+ },
+ "summary": "Fiction. Gus Navarro (17 Alder Street) sits in his green pickup every night 10 PM-6 AM facing your house (14); your door is found unlocked/open with the chain off; note 'I see you at night. Please lock your door.'; police: not a crime; Mrs. Bell: wife Rosa; camera + flour line: bare footprints go OUT; footage 2:14 AM: it's you, sleepwalking; Gus followed you 53 nights to Miller's Pond fence and walked you home (Rosa sleepwalked 31 years, he always walked behind her). Door alarm; Gus sleeps at night for the first time and HE sleepwalks to the pond; you talk him down. Ending: you take turns in the truck, the new family at number 9 thinks you're the creepy neighbor.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Every night at ten, your neighbor gets into his truck. And he doesn't *drive*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 4,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8"
+        },
+        "lamp": false,
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.18,
+        1.0
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      },
+      "label": "10:00 PM"
+     }
+    },
+    {
+     "text": "Engine off. Lights off. He just sits there, staring at your *house*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 3,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 3,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0
+        ],
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 3,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1300,
+        760
+       ]
+      },
+      "overlay": "ENGINE OFF.",
+      "overlayAt": 0.25
+     }
+    },
+    {
+     "text": "Until six in the *morning*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2233",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 530,
+        "hour": 10,
+        "minute": 0,
+        "scale": 2.3,
+        "type": "clockface",
+        "animProps": [
+         "hour"
+        ],
+        "anim": [
+         {
+          "prop": "hour",
+          "from": 10,
+          "to": 18,
+          "t0": 0.2,
+          "t1": 0.85,
+          "ease": "inout"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "label": "6:00 AM"
+     }
+    },
+    {
+     "text": "Two months ago, you moved into fourteen Alder Street. New job. New town. A small blue house on a quiet *road*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 720,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 3,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1250,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 3,
+        "type": "suburb_road"
+       },
+       {
+        "x": 420,
+        "y": 1050,
+        "type": "van"
+       },
+       {
+        "x": 860,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "item": "bundle",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "14 ALDER STREET"
+     }
+    },
+    {
+     "text": "The road ends at Miller's Pond. Deep. Cold. Fenced off, with a sign that says no *swimming*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 600,
+        "y": 180,
+        "w": 360,
+        "type": "cloud"
+       },
+       {
+        "night": false,
+        "seed": 9,
+        "gate": 0,
+        "type": "pond"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        600,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your neighbor across the street is Gus Navarro. He's about sixty-five, he has a bad leg, and he drives an old green *pickup*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "x": 1350,
+        "y": 900,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 1500,
+        "y": 1060,
+        "scale": 0.75,
+        "night": false,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 640,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        640,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "In the daytime, his house is dead quiet. You never see him *awake*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1140,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1000,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 6,
+        "type": "suburb_road"
+       },
+       {
+        "x": 880,
+        "y": 1060,
+        "scale": 0.8,
+        "night": false,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.16
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      },
+      "overlay": "NEVER AWAKE.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "But at ten every night, his front door opens. Gus limps out with a thermos and a *notebook*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 7,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 7,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1250,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0
+        ],
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 7,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1650,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 1180,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "walk",
+        "item": "notepad",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1180,
+          "to": 1430,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "10:00 PM"
+     }
+    },
+    {
+     "text": "He climbs into the truck and turns it, so the windshield points straight at your front *door*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 8,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 8,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 8,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -40,
+         0
+        ]
+       ],
+       "focus": [
+        1100,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "And he waits. All night *long*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 9,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8"
+        },
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.25
+       ],
+       "focus": [
+        1060,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "At midnight, you peek through your curtains. He's still *there*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "bed": false,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 1300,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1400,
+        520
+       ]
+      },
+      "label": "12:00 AM"
+     }
+    },
+    {
+     "text": "At three, a tiny flashlight clicks on in the cab. He's writing something *down*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 10,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 10,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8"
+        },
+        "lamp": true,
+        "notebook": true,
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        1150,
+        440
+       ]
+      },
+      "label": "3:00 AM"
+     }
+    },
+    {
+     "text": "Maybe he can't sleep, you tell yourself. Maybe he just likes his *truck*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "mug": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "right",
+        "item": "mug",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then the strange things start inside your *house*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "chain": "loose",
+        "open": 0,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ],
+       "focus": [
+        920,
+        520
+       ]
+      },
+      "vignette": 0.5
+     }
+    },
+    {
+     "text": "In the morning, your front door is unlocked. You always lock it. *Always*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "loose",
+        "open": 0.12,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        520
+       ]
+      },
+      "overlay": "UNLOCKED.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "There's grass on the hallway floor. Wet grass. And *mud*.",
+     "scene": {
+      "elements": [
+       {
+        "flour": false,
+        "mud": true,
+        "prints": 6,
+        "type": "floor_prints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Someone has been *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "",
+        "rec": false,
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "SOMEONE?",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "One morning, Gus is waiting by your mailbox. He looks tired. Can we talk, he asks. It's *important*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1840,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 11,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1350,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 11,
+        "type": "suburb_road"
+       },
+       {
+        "x": 860,
+        "y": 1010,
+        "number": "14",
+        "type": "mailbox"
+       },
+       {
+        "x": 1040,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You say you're late for work. And you walk right *past* him.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1980,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 12,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1500,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 12,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1380,
+        "y": 1060,
+        "scale": 0.8,
+        "night": false,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 500,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "That evening, there's a note in your *mailbox*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 1100,
+        "type": "lawn"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 2.3,
+        "open": true,
+        "letter": true,
+        "number": "14",
+        "type": "mailbox"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        880,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Big, shaky letters. I see you at night. Please lock your *door*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3d32",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "I SEE YOU",
+         "AT NIGHT.",
+         {
+          "t": "PLEASE LOCK YOUR DOOR.",
+          "red": true
+         }
+        ],
+        "size": 96,
+        "tilt": -3,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your hands go *cold*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 960,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "shock": true,
+        "item": "letter",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        540
+       ]
+      }
+     }
+    },
+    {
+     "text": "How long has he been *watching*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 15,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 15,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8"
+        },
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.45
+       ],
+       "focus": [
+        1060,
+        360
+       ]
+      },
+      "vignette": 0.5
+     }
+    },
+    {
+     "text": "You march across the street and bang on his window. Stay away from my house, you say, or I call the *police*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 13,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1700,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 13,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1060,
+        "y": 1060,
+        "scale": 0.9,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "angry": true,
+        "shout": true,
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gus rolls down the window. He doesn't look angry. He looks *scared*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 14,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 14,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8",
+         "shock": true
+        },
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        1060,
+        400
+       ]
+      }
+     }
+    },
+    {
+     "text": "Just lock the door, he says. And put the chain on. *Please*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "chain": "on",
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1150,
+        450
+       ]
+      }
+     }
+    },
+    {
+     "text": "So that night, you lock it. You slide the chain on. You even jam a chair under the door *handle*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "chain": "on",
+        "chair": 0,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "11:00 PM"
+     }
+    },
+    {
+     "text": "In the morning, the chair has been pushed *away*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "on",
+        "chair": 1,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1400,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The chain is hanging *loose*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "loose",
+        "chair": 1,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.5
+       ],
+       "focus": [
+        1190,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "And your front door is standing wide *open*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "loose",
+        "chair": 1,
+        "open": 1,
+        "outside": "street",
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        920,
+        520
+       ]
+      },
+      "overlay": "OPEN.",
+      "overlayAt": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Somebody opened your front door. From the *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "loose",
+        "open": 1,
+        "outside": "street",
+        "chair": 1,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.14,
+        1.0
+       ],
+       "focus": [
+        920,
+        520
+       ]
+      },
+      "overlay": "FROM INSIDE.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You check every room. Every window is locked. The back door is locked. Nothing is *missing*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "picture": 0,
+        "lamp": true,
+        "bed": true,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "So how did they get *in*?",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "",
+        "rec": false,
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "vignette": 0.4
+     }
+    },
+    {
+     "text": "You call the police. Officer Reyes walks through your house and writes it all *down*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 2400,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 15,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1250,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 15,
+        "type": "suburb_road"
+       },
+       {
+        "x": 420,
+        "y": 1060,
+        "type": "police_car"
+       },
+       {
+        "x": 880,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "item": "notepad",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You point at the green truck. That man sits there all night, you say. Watching *me*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 2540,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 16,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1650,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 16,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1530,
+        "y": 1060,
+        "scale": 0.8,
+        "night": false,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 420,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 620,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Reyes talks to Gus for ten minutes. Then he walks back and shrugs. His own truck. His own driveway. That's not a *crime*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1450,
+        "y": 900,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 760,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        760,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Reyes drives away. In his truck, Gus slowly shakes his *head*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": false,
+        "seed": 19,
+        "type": "lawn"
+       },
+       {
+        "night": false,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8"
+        },
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1060,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "And you're sure you locked the door, he asks. You're *sure*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 520,
+        "y": 900,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 1240,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#2c3a5c",
+        "belt": "#141a2a",
+        "legs": "#1c2438",
+        "hat": "police",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1240,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You are sure. You are *so* sure.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 1450,
+        "y": 900,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "type": "lawn"
+       },
+       {
+        "x": 700,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        700,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "That afternoon, you knock at number twelve. Mrs. Bell has lived on Alder Street for fifty *years*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 2680,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 17,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 11,
+        "color": "#e0c9a0",
+        "roof": "#6b4038",
+        "door": "#a5423a",
+        "number": "12",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 17,
+        "type": "suburb_road"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#8a6aa5",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1560,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gus? Sweet man, she says. He moved in last spring. He brought me soup when I had the *flu*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "view": {
+         "seed": 11,
+         "color": "#e0c9a0",
+         "roof": "#6b4038",
+         "door": "#a5423a",
+         "number": "12"
+        },
+        "type": "living_in"
+       },
+       {
+        "x": 1080,
+        "y": 1500,
+        "scale": 2.7,
+        "dress": true,
+        "tunic": "#8a6aa5",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Did he ever have a wife, you ask. Mrs. Bell stops *smiling*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "view": {
+         "seed": 11,
+         "color": "#e0c9a0",
+         "roof": "#6b4038",
+         "door": "#a5423a",
+         "number": "12"
+        },
+        "type": "living_in"
+       },
+       {
+        "x": 420,
+        "y": 990,
+        "type": "armchair"
+       },
+       {
+        "x": 430,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1030,
+        "type": "tea_table"
+       },
+       {
+        "x": 1260,
+        "y": 1000,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#8a6aa5",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Rosa, she says. He doesn't talk about *her*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "view": {
+         "seed": 11,
+         "color": "#e0c9a0",
+         "roof": "#6b4038",
+         "door": "#a5423a",
+         "number": "12"
+        },
+        "type": "living_in"
+       },
+       {
+        "x": 880,
+        "y": 1500,
+        "scale": 2.7,
+        "dress": true,
+        "tunic": "#8a6aa5",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      },
+      "overlay": "ROSA.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "So you make a plan. You buy a tiny camera with night vision, and you hide it on the stairs, aimed at the front *door*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "TEST",
+        "rec": true,
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "A tiny red light blinks. Recording. All *night*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "9:58 PM",
+        "rec": true,
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        300,
+        200
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then you pour a thin line of flour across the floor in front of the door. If anyone walks through, they leave *footprints*.",
+     "scene": {
+      "elements": [
+       {
+        "prints": 0,
+        "type": "floor_prints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ten PM. Gus limps out with his thermos and sits down in his *truck*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 18,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 18,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 18,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        820
+       ]
+      },
+      "label": "10:00 PM"
+     }
+    },
+    {
+     "text": "You lock the door. Chain on. Chair under the *handle*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "chain": "on",
+        "chair": 0,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "You lie in bed and listen. The house creaks. A car goes by. Then *nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "sleeper": false,
+        "awake": true,
+        "time": "11:48",
+        "type": "bedroom_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "You fall *asleep*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "sleeper": true,
+        "time": "12:31",
+        "type": "bedroom_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.2
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      },
+      "vignette": 0.5
+     }
+    },
+    {
+     "text": "Six AM. You run down the *stairs*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "6:00 AM",
+        "rec": false,
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 300,
+         "y": 900,
+         "s": 1.6,
+         "pose": "run",
+         "facing": "right"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "The door is open *again*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "loose",
+        "chair": 1,
+        "open": 1,
+        "outside": "street",
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        920,
+        520
+       ]
+      },
+      "overlay": "AGAIN.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "And there are footprints in the *flour*.",
+     "scene": {
+      "elements": [
+       {
+        "prints": 6,
+        "reveal": 0,
+        "animProps": [
+         "reveal"
+        ],
+        "anim": [
+         {
+          "prop": "reveal",
+          "from": 0,
+          "to": 1,
+          "t0": 0.1,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "floor_prints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Bare feet. They don't come in from the porch. They come from the stairs, and walk out the *door*.",
+     "scene": {
+      "elements": [
+       {
+        "prints": 6,
+        "type": "floor_prints"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        1500,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "With shaking hands, you open the camera app. Two fourteen AM. Something moves on the *stairs*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "2:14 AM",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 300,
+         "y": 730,
+         "s": 1.3,
+         "pose": "sleepwalk",
+         "facing": "right"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Somebody comes down. Slow. Barefoot. In the *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0,
+        "time": "2:15 AM",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 560,
+         "y": 900,
+         "s": 1.5,
+         "pose": "sleepwalk",
+         "facing": "right",
+         "anim": [
+          {
+           "prop": "x",
+           "from": 480,
+           "to": 640,
+           "t0": 0,
+           "t1": 1,
+           "ease": "inout"
+          }
+         ]
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        600,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "They push the chair away. They slide off the chain. They open the *door*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 1,
+        "time": "2:16 AM",
+        "truck": "there",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 980,
+         "y": 780,
+         "s": 1.05,
+         "pose": "sleepwalk",
+         "facing": "right"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, in the doorway, they turn around, and stare straight into the *camera*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 1,
+        "time": "2:16 AM",
+        "truck": "there",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 960,
+         "y": 1700,
+         "s": 4.2,
+         "facing": "left"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's *you*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 1,
+        "time": "2:16 AM",
+        "truck": "there",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 980,
+         "y": 1900,
+         "s": 5.2,
+         "facing": "left"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "focus": [
+        980,
+        380
+       ]
+      },
+      "overlay": "IT'S YOU.",
+      "overlayAt": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Every night, you have been walking out of your house. And you never woke up *once*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 1,
+        "time": "2:16 AM",
+        "truck": "there",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 960,
+         "y": 790,
+         "s": 1.0,
+         "pose": "sleepwalk",
+         "facing": "right"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.14,
+        1.0
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "overlay": "EVERY NIGHT.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "In the video, your eyes are open. But nobody is *home*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "type": "stars"
+       },
+       {
+        "x": 1400,
+        "y": 900,
+        "night": true,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 880,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 760,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "sleepwalk",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        760,
+        560
+       ]
+      },
+      "tint": [
+       "#3aff7a",
+       0.1
+      ]
+     }
+    },
+    {
+     "text": "You walk off the porch and straight down the middle of Alder *Street*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 22,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 22,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": [],
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 22,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 700,
+        "y": 1090,
+        "scale": 1.15,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "sleepwalk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 520,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "2:17 AM"
+     }
+    },
+    {
+     "text": "And across the street, the truck door *opens*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 23,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": null,
+        "doorOpen": true,
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1500,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gus climbs out and limps after you. Twenty steps behind. Flashlight off. He never touches *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 24,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 24,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 24,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1650,
+        "y": 880,
+        "night": true,
+        "seed": 11,
+        "color": "#e0c9a0",
+        "roof": "#6b4038",
+        "door": "#a5423a",
+        "number": "12",
+        "type": "home"
+       },
+       {
+        "x": 1300,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "sleepwalk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1150,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 500,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "walk",
+        "item": "torchdown",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 350,
+          "to": 700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Twenty minutes later, you walk back in, shut the door, and go up to bed. Gus waits until you're inside. Then he goes back to his *truck*.",
+     "scene": {
+      "elements": [
+       {
+        "open": 0.3,
+        "time": "2:52 AM",
+        "truck": "there",
+        "fig": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "x": 500,
+         "y": 900,
+         "s": 1.5,
+         "pose": "sleepwalk",
+         "facing": "left"
+        },
+        "type": "cam_feed"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "That evening, before ten, you knock on *his* door.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 25,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 25,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0,
+         1
+        ],
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 25,
+        "type": "suburb_road"
+       },
+       {
+        "x": 820,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "item": "phone",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      },
+      "label": "9:45 PM"
+     }
+    },
+    {
+     "text": "Gus pours two cups of coffee from his thermos, and he opens the *notebook*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "plates": 0,
+        "type": "table_set"
+       },
+       {
+        "x": 1400,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "item": "mug",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 520,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every page is one night. Night one. Night two. Night fifty-*three*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a4636",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.35,
+        "lines": [
+         "NIGHT 1",
+         "2:14 out",
+         "2:31 pond",
+         "2:52 home",
+         "",
+         "",
+         "NIGHT 53",
+         "2:14 out",
+         {
+          "t": "2:31 POND FENCE",
+          "red": true
+         },
+         "2:52 home"
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Two fourteen, out the door. Two thirty-one, at the pond. Two fifty-two, back *home*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a4636",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.35,
+        "lines": [
+         "NIGHT 53",
+         "2:14 out",
+         {
+          "t": "2:31 POND FENCE",
+          "red": true
+         },
+         "2:52 home",
+         "chain off",
+         "barefoot"
+        ],
+        "type": "notebook"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.3
+       ],
+       "focus": [
+        780,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "The pond, you whisper. Gus *nods*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 1000,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "My second week here, I couldn't sleep, he says. I saw somebody walking down the road at three in the *morning*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 26,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 26,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 26,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 980,
+        "y": 1090,
+        "scale": 1.0,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "sleepwalk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "I followed. And I found you at Miller's Pond, climbing the *fence*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 27,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 27,
+        "gate": 0,
+        "type": "pond"
+       },
+       {
+        "x": 860,
+        "y": 760,
+        "scale": 1.1,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "rot": -12,
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 1080,
+        "scale": 1.2,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "One leg over. Barefoot. Eyes *open*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 28,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 28,
+        "gate": 0,
+        "type": "pond"
+       },
+       {
+        "x": 960,
+        "y": 1360,
+        "scale": 2.6,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "sleepwalk",
+        "rot": -6,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "So I talked to you, soft and slow. Let's go home now. And you turned around and walked right back to *bed*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 29,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 29,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 29,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 700,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "sleepwalk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 900,
+          "to": 640,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1240,
+          "to": 960,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "Why didn't you just tell me, you ask. I tried, he says. At the mailbox. And with the *note*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2420",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "I SEE YOU",
+         "AT NIGHT.",
+         {
+          "t": "PLEASE LOCK YOUR DOOR.",
+          "red": true
+         }
+        ],
+        "size": 96,
+        "tilt": 2,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "It was never a threat. It was a *warning*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2420",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "IT WAS",
+         {
+          "t": "A WARNING.",
+          "red": true
+         }
+        ],
+        "size": 130,
+        "tilt": -1,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "But why sit out there every night, you ask. Why *you*?",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 860,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        860,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gus takes an old photo out of his wallet. A young woman, laughing, in a yellow *dress*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3d32",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 490,
+        "people": [
+         {
+          "dress": true,
+          "tunic": "#e3b93a",
+          "longHair": true,
+          "hair": "#2a1a14",
+          "skin": "#e8c4a0",
+          "x": -120,
+          "s": 1.25,
+          "smile": true
+         },
+         {
+          "tunic": "#8a3a32",
+          "belt": "#6a2a24",
+          "legs": "#3a3d48",
+          "hair": "#3a2a20",
+          "beard": true,
+          "beardColor": "#3a2a20",
+          "x": 150,
+          "s": 1.3,
+          "smile": true
+         }
+        ],
+        "caption": "GUS + ROSA",
+        "type": "old_photo"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Rosa walked in her sleep too, he says. For thirty-one years, I was the one who walked behind *her*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 30,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 30,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 30,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1100,
+        "y": 1090,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#e3b93a",
+        "longHair": true,
+        "hair": "#2a1a14",
+        "skin": "#e8c4a0",
+        "pose": "sleepwalk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 980,
+          "to": 1250,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 640,
+        "y": 1090,
+        "scale": 1.15,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#3a2a20",
+        "beard": true,
+        "beardColor": "#3a2a20",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 520,
+          "to": 780,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "She passed away two winters ago. In her own bed. Safe and *asleep*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": true,
+        "sleeper": false,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 620,
+        "y": 640,
+        "scale": 0.25,
+        "people": [
+         {
+          "dress": true,
+          "tunic": "#e3b93a",
+          "longHair": true,
+          "hair": "#2a1a14",
+          "skin": "#e8c4a0",
+          "x": 0,
+          "s": 1.4,
+          "smile": true
+         }
+        ],
+        "caption": "ROSA",
+        "type": "old_photo"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        700,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "I don't sleep at night anymore, he says. So I figured I might as well be *useful*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 1000,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "The next day, you see a doctor. Stress, she says. New house, new job. It happens more than you'd *think*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "wall": "#bcd0d6",
+        "pics": false,
+        "type": "living_in"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#f4f4f0",
+        "belt": "#dcdcd6",
+        "legs": "#3a4a5a",
+        "hair": "#2a1a14",
+        "longHair": true,
+        "skin": "#8a5a3a",
+        "facing": "left",
+        "item": "notepad",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 640,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You buy a door alarm. If that door opens at night, it *screams*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "chain": "on",
+        "alarm": true,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.5
+       ],
+       "focus": [
+        1250,
+        380
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, you walk over to the truck. Go home, Gus, you say. Sleep in your own bed. I've got the *alarm*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 31,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#8a3a32",
+         "belt": "#6a2a24",
+         "legs": "#3a3d48",
+         "hair": "#cfcfca",
+         "beard": true,
+         "beardColor": "#bdbdb8",
+         "smile": true
+        },
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1060,
+        420
+       ]
+      },
+      "label": "10:00 PM"
+     }
+    },
+    {
+     "text": "He smiles. For the first time in two years, Gus goes to bed at *night*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 32,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 32,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 32,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1300,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Two fourteen AM. The alarm *screams*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "chain": "loose",
+        "open": 0.4,
+        "alarm": true,
+        "ring": true,
+        "chair": false,
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      },
+      "label": "2:14 AM"
+     }
+    },
+    {
+     "text": "You wake up in your open doorway. Barefoot. Cold. Heart *pounding*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 33,
+        "type": "stars"
+       },
+       {
+        "x": 600,
+        "y": 1000,
+        "scale": 1.2,
+        "night": true,
+        "lit": [
+         0
+        ],
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "top": 990,
+        "night": true,
+        "type": "lawn"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "shock": true,
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        560,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "And across the street, Gus's front door is wide *open*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 34,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 34,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "night": true,
+        "lit": [],
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 34,
+        "type": "suburb_road"
+       },
+       {
+        "x": 980,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x0": 1024,
+        "y0": 704,
+        "w": 72,
+        "h": 176,
+        "color": "#07090e",
+        "type": "rect"
+       },
+       {
+        "x0": 1024,
+        "y0": 704,
+        "w": 16,
+        "h": 176,
+        "color": "#3a2e22",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        1060,
+        780
+       ]
+      },
+      "overlay": "OPEN.",
+      "overlayAt": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Gus is gone. And nobody is walking behind *him*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 40,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 40,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 40,
+        "type": "suburb_road"
+       },
+       {
+        "x": 980,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x0": 1024,
+        "y0": 704,
+        "w": 72,
+        "h": 176,
+        "color": "#07090e",
+        "type": "rect"
+       },
+       {
+        "x0": 1024,
+        "y0": 704,
+        "w": 16,
+        "h": 176,
+        "color": "#3a2e22",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.14,
+        1.0
+       ],
+       "focus": [
+        1060,
+        780
+       ]
+      },
+      "overlay": "GONE.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You grab a flashlight and run across the street in your bare *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 41,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 41,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 41,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       },
+       {
+        "x": 900,
+        "y": 1090,
+        "scale": 1.15,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "run",
+        "item": "torchlight",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1200,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "His bed is empty. His slippers are *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "picture": 0,
+        "lamp": false,
+        "sleeper": false,
+        "bedX": 1100,
+        "type": "bedroom_in"
+       },
+       {
+        "x": 500,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "item": "torchlight",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Where would he *go*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 42,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 42,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 42,
+        "type": "suburb_road"
+       },
+       {
+        "x": 960,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "item": "torchlight",
+        "pose": "hold",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then you know. The road ends at the *pond*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 43,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 43,
+        "gate": 1,
+        "type": "pond"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1500,
+        700
+       ]
+      },
+      "overlay": "THE POND.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You run. Past Mrs. Bell's house. Past the last streetlight. Into the *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 44,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 44,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 500,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "seed": 11,
+        "color": "#e0c9a0",
+        "roof": "#6b4038",
+        "door": "#a5423a",
+        "number": "12",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 44,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1000,
+        "y": 990,
+        "lit": true,
+        "type": "lamppost"
+       },
+       {
+        "x": 1100,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "run",
+        "item": "torchlight",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 700,
+          "to": 1700,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Listen. Nothing. No wind. No cars. Only your own *breath*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#070a10",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "item": "torchlight",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "vignette": 0.7
+     }
+    },
+    {
+     "text": "Then you hear it. The chain-link fence. *Rattling*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 45,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 45,
+        "gate": 1,
+        "type": "pond"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        700,
+        700
+       ],
+       "shake": 4
+      },
+      "vignette": 0.5
+     }
+    },
+    {
+     "text": "Your flashlight finds him. Gus is up on the fence. One leg over. In his slippers. Eyes *open*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 46,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 46,
+        "gate": 1,
+        "type": "pond"
+       },
+       {
+        "x": 860,
+        "y": 760,
+        "scale": 1.1,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "raise",
+        "rot": -12,
+        "type": "person"
+       },
+       {
+        "x": 1560,
+        "y": 1090,
+        "scale": 1.2,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "left",
+        "item": "torchlight",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "Just like you. Fifty-three nights in a *row*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 47,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 47,
+        "gate": 1,
+        "type": "pond"
+       },
+       {
+        "x": 960,
+        "y": 1360,
+        "scale": 2.6,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "sleepwalk",
+        "rot": -6,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Below him, the water is black and still. And Gus never learned to *swim*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 48,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 48,
+        "fence": false,
+        "top": 420,
+        "type": "pond"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        640,
+        620
+       ]
+      },
+      "vignette": 0.4
+     }
+    },
+    {
+     "text": "If you shout, he could fall. So you do what he did for you. You come close. You talk soft and *slow*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 49,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 49,
+        "gate": 1,
+        "type": "pond"
+       },
+       {
+        "x": 820,
+        "y": 760,
+        "scale": 1.1,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "raise",
+        "rot": -12,
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 1080,
+        "scale": 1.2,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "left",
+        "item": "torchdown",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        960,
+        660
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gus. It's me. Let's go home *now*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 50,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 50,
+        "gate": 1,
+        "fence": true,
+        "type": "pond"
+       },
+       {
+        "x": 1000,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "He doesn't move. One second. Two. *Three*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 51,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 51,
+        "gate": 1,
+        "type": "pond"
+       },
+       {
+        "x": 960,
+        "y": 1360,
+        "scale": 2.6,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "sleepwalk",
+        "rot": -6,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "label": "0:03",
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "Then he turns his head. He swings his leg back over. And he climbs *down*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 52,
+        "type": "stars"
+       },
+       {
+        "x": 640,
+        "y": 150,
+        "r": 46,
+        "type": "moon"
+       },
+       {
+        "night": true,
+        "seed": 52,
+        "gate": 1,
+        "type": "pond"
+       },
+       {
+        "x": 900,
+        "y": 1090,
+        "scale": 1.15,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "sleepwalk",
+        "facing": "right",
+        "anim": [
+         {
+          "prop": "y",
+          "from": 900,
+          "to": 1090,
+          "t0": 0,
+          "t1": 0.5,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 1090,
+        "scale": 1.2,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You walk him all the way up Alder Street. You don't touch him. You just walk *behind*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 53,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 53,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 53,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1650,
+        "y": 880,
+        "night": true,
+        "seed": 11,
+        "color": "#e0c9a0",
+        "roof": "#6b4038",
+        "door": "#a5423a",
+        "number": "12",
+        "type": "home"
+       },
+       {
+        "x": 1200,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "sleepwalk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1400,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1600,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "pose": "walk",
+        "facing": "left",
+        "item": "torchdown",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1800,
+          "to": 1400,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "At his door, he goes inside, lies down in his bed, and falls asleep like nothing *happened*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 58,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 58,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 1100,
+        "y": 880,
+        "night": true,
+        "lit": null,
+        "porch": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 58,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1040,
+        "y": 880,
+        "scale": 0.9,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "sleepwalk",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 1090,
+        "scale": 1.1,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "facing": "left",
+        "item": "torchdown",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "In the morning, you tell him everything. The fence. The water. His eyes, wide *open*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 1350,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gus sits down very *slowly*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "plates": 0,
+        "type": "table_set"
+       },
+       {
+        "x": 1000,
+        "y": 1010,
+        "scale": 1.3,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "pose": "sit",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        1000,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Thirty-one years, he whispers. I walked behind Rosa every night. I was always awake. So nobody ever saw *me*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 1000,
+        "y": 1520,
+        "scale": 2.8,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      },
+      "overlay": "NOBODY SAW.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Then he starts to laugh. And then you're both laughing, at his kitchen table, at six in the morning, in your *pajamas*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "type": "kitchen_in"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "plates": 2,
+        "type": "table_set"
+       },
+       {
+        "x": 1400,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#c9c2b0",
+        "belt": "#b0a898",
+        "legs": "#8a8478",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 520,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#9fb0c8",
+        "belt": "#8a9ab2",
+        "legs": "#7f8fa8",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Now Gus has an alarm on his door too. And he sees the same doctor you *do*.",
+     "scene": {
+      "elements": [
+       {
+        "night": false,
+        "chain": "on",
+        "alarm": true,
+        "color": "#7a5a3a",
+        "type": "door_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1150,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "But on the bad nights, alarms aren't enough. So you take *turns*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 54,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 54,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": true,
+        "lit": [
+         2
+        ],
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 54,
+        "type": "suburb_road"
+       },
+       {
+        "x": 1330,
+        "y": 1060,
+        "scale": 0.8,
+        "night": true,
+        "color": "#4f6b45",
+        "facing": "left",
+        "type": "pickup"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "At ten, one of you climbs into the green truck. Engine off. Lights off. With a thermos and a *notebook*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 55,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 55,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324"
+        },
+        "thermos": true,
+        "lamp": true,
+        "notebook": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.18,
+        1.0
+       ],
+       "focus": [
+        1060,
+        420
+       ]
+      },
+      "label": "10:00 PM"
+     }
+    },
+    {
+     "text": "Tonight, it's *your* turn.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 56,
+        "type": "stars"
+       },
+       {
+        "x": 1700,
+        "y": 700,
+        "scale": 0.9,
+        "night": true,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 1000,
+        "night": true,
+        "seed": 56,
+        "type": "lawn"
+       },
+       {
+        "night": true,
+        "driver": {
+         "tunic": "#9fb0c8",
+         "belt": "#8a9ab2",
+         "legs": "#7f8fa8",
+         "hair": "#4a3324",
+         "smile": true
+        },
+        "thermos": true,
+        "type": "truck_cab"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.25
+       ],
+       "focus": [
+        1060,
+        420
+       ]
+      },
+      "overlay": "YOUR TURN.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "And the new family at number nine is standing at their window, staring at you. They look *scared*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 57,
+        "type": "stars"
+       },
+       {
+        "x": 760,
+        "y": 140,
+        "r": 40,
+        "type": "moon"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 57,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "night": true,
+        "lit": [
+         0,
+         1
+        ],
+        "seed": 5,
+        "color": "#d9b8b0",
+        "roof": "#3f5a50",
+        "door": "#5b7a4a",
+        "number": "9",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": true,
+        "seed": 57,
+        "type": "suburb_road"
+       },
+       {
+        "x": 790,
+        "y": 860,
+        "scale": 0.7,
+        "tunic": "#5a7a5a",
+        "belt": "#4a6a4a",
+        "legs": "#2a3040",
+        "hair": "#1a1410",
+        "skin": "#c99a72",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1110,
+        "y": 860,
+        "scale": 0.7,
+        "dress": true,
+        "tunic": "#a5524a",
+        "longHair": true,
+        "hair": "#5a3a24",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Tomorrow, maybe, you'll explain. Or maybe you'll just leave them a *note*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2420",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "WE SEE YOU",
+         "AT NIGHT.",
+         {
+          "t": "PLEASE LOCK YOUR DOOR.",
+          "red": true
+         }
+        ],
+        "size": 96,
+        "tilt": -3,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "sunset",
+        "type": "sky"
+       },
+       {
+        "x": 440,
+        "y": 170,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 1,
+        "size": 1.2,
+        "type": "tree"
+       },
+       {
+        "x": 470,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "seed": 2,
+        "color": "#9fb8cf",
+        "roof": "#4b4f5c",
+        "door": "#2f5a6e",
+        "number": "14",
+        "type": "home"
+       },
+       {
+        "x": 1450,
+        "y": 880,
+        "night": false,
+        "lit": null,
+        "porch": false,
+        "seed": 17,
+        "color": "#c9d6c0",
+        "roof": "#5a5148",
+        "door": "#7a5a3a",
+        "number": "17",
+        "type": "home"
+       },
+       {
+        "top": 870,
+        "night": false,
+        "seed": 1,
+        "type": "suburb_road"
+       },
+       {
+        "x": 760,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#355f8a",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#8a3a32",
+        "belt": "#6a2a24",
+        "legs": "#3a3d48",
+        "hair": "#cfcfca",
+        "beard": true,
+        "beardColor": "#bdbdb8",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1160,
+        "y": 1010,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#8a6aa5",
+        "hair": "#e6e2dc",
+        "glasses": true,
+        "skin": "#f1d9c6",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
