@@ -14,7 +14,7 @@ B1 = [
  ("You wake up in a *trunk*. And the *car* is *moving*.",
   T(FC((.20, .44, .24), (.16, .38, .20), 46, shake=.5), [YOU(moods=[[0, "sleep"], [.35, "sleep"], [.55, "surprise"], [1.0, "fear"]])], brake=[[0, 0], [.18, .75]], amb=.9, handle=False),
   "trunk", T(C([.36, .765, .64], [-.10, .13, -.12], to=[.28, .76, .62], fov=100, shake=.7), [YOU(**UP(.05))], brake=.6, amb=2.6, moon=5, handle=False),
-  "car", R(C([2.4, .9, -8.6], [-.3, 1.1, 0], to=[1.7, 1.0, -7.4], fov=46, shake=.6), brake=.7, speed=26),
+  "car", R(C([.62, 1.16, -5.1], [0, .97, -3.1], to=[2.1, 1.0, -7.9], lookTo=[-.25, 1.08, -1.5], fov=44, shake=.6), brake=.7, speed=26),
   "moving", R(C([2.7, .34, .2], [.9, .50, 2.3], to=[2.5, .36, .6], fov=50, shake=.8), brake=.6, speed=26, key=4.2, keyAt=[8, 4, -3])),
  ("Your *hands* are *taped*. Your *head* hurts. You're still wearing your red *coat*.",
   T(C([.40, .38, .62], [.06, .50, .05], to=[.32, .40, .56], fov=56, shake=.4), [YOU(reach=dict(r=[.08, .58, .10], l=[.08, .58, .015], pose="fist", hit=.09))], brake=.35, amb=1.0, handle=False, moon=3),
