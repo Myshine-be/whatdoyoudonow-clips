@@ -1,9 +1,8 @@
 # Current state (updated by every run — newest first)
 
 <!--story011-->
-## 2026-12-29 04:50 — nightly STORIES run (Claude): Story 011 "The Man in the Truck" (The Neighbor) — WRITTEN, building
-- Written + QC'd: stories/011-the-man-in-the-truck (1,490 words, 4 chapters). New assets truck_cab, pond, door_in, floor_prints, cam_feed + person pose sleepwalk (engine/SCENES.md).
-- Left: `python3 engine/pretts.py stories/011-the-man-in-the-truck/episode.json && python3 engine/build_youtube.py stories/011-the-man-in-the-truck/episode.json`, check, commit clips/youtube/Story_011_*, schedule YouTube 31/12 01:00 Brussels.
+## 2026-12-29 05:35 — nightly STORIES run (Claude): Story 011 "The Man in the Truck" (The Neighbor, sleepwalking twist) — DONE
+- Built, checked, pushed and SCHEDULED: YouTube 31/12 01:00 (Metricool post 491413708). Next story: 012, series 100-days-on-mars (new setting, never repeat 004/008).
 - Ready to post: —
 <!--/story011-->
 

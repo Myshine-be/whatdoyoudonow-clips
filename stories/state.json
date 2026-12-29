@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "the-neighbor",
-  "next_n": 11,
+  "next_series": "100-days-on-mars",
+  "next_n": 12,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -108,6 +108,16 @@
       "file": "Story_010_The_Day_the_Lake_Fell",
       "scheduled": "2026-12-30 01:00 Europe/Brussels",
       "post_id": 489308759
+    },
+    {
+      "n": 11,
+      "series": "the-neighbor",
+      "slug": "011-the-man-in-the-truck",
+      "title": "The Man in the Truck",
+      "premise": "Gus Navarro (17 Alder Street) sits in his green pickup every night 10 PM-6 AM facing your house (14); door found open, chain off; note 'I see you at night. Please lock your door.'; police: not a crime; camera + flour line: bare footprints go OUT; footage 2:14 AM: it's you, sleepwalking; Gus followed you 53 nights to Miller's Pond fence (wife Rosa sleepwalked 31 years); door alarm; Gus finally sleeps at night and HE sleepwalks to the pond, you talk him down; ending: you take turns in the truck and the new family at No. 9 thinks you're the creepy neighbor.",
+      "file": "Story_011_The_Man_in_the_Truck",
+      "scheduled": "2026-12-31 01:00 Europe/Brussels",
+      "post_id": 491413708
     }
   ]
 }
