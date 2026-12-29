@@ -2,7 +2,7 @@
  "1": {
   "bpm": 92,
   "root": 33,
-  "style": "heist",
+  "kit": "trunk",
   "plan": [
    [
     0,

@@ -20,6 +20,7 @@ def plan_score(sfx, part, rb):
     """score.json next to sfx.json: which music starts at which word (engine/score.py). Without it: the old quiet bed."""
     p = os.path.join(os.path.dirname(sfx), "score.json")
     if not os.path.exists(p): return None
+    import kits; kits.check(p)
     q = json.load(open(p)).get(str(part))
     if not q: return None
     out = []
@@ -45,17 +46,19 @@ def build(epjson, part, out, mode="short"):
         if "s3d" not in b: raise SystemExit(f"beat without s3d spec: {it}")
         beats.append(b)
 
+    import pace; fast = pace.is_fast(ep); nw = 0; be.RATE = pace.RATE if fast else '+4%'
     t, caps, audio, rb = 0.0, [], [], []
     for bi, b in enumerate(beats):
         raw = b["text"].strip(); clean = raw.replace("*", "")
         marked = [m.lower() for m in re.findall(r"\*([^*]+)\*", raw)]
         mp3 = os.path.join(work, f"p{part}_{mode}{bi:02d}.mp3"); wj = mp3 + ".json"
-        if os.path.exists(wj) and json.load(open(wj)).get("text") == clean:
+        if os.path.exists(wj) and json.load(open(wj)).get("text") == clean and json.load(open(wj)).get("rate", "+4%") == be.RATE:
             words = json.load(open(wj))["words"]
         else:
-            words = be.tts(clean, mp3); json.dump({"text": clean, "words": words}, open(wj, "w"))
+            words = be.tts(clean, mp3); json.dump({"text": clean, "words": words, "rate": be.RATE}, open(wj, "w"))
         words = be.attach_punct(words, clean)
-        dur = be.duration(mp3) + 0.22
+        dur = be.duration(mp3) + 0.22; nw += len(words)
+        if fast: words, dur = pace.tighten(mp3, words, clean, mp3[:-4] + '_t.wav'); mp3 = mp3[:-4] + '_t.wav'; dur += float(b.get('hold', 0))
         flat = set(w for m in marked for w in m.split())
         mi = {i for i, w in enumerate(words) if re.sub(r"[^\w']", "", w["w"]).lower() in flat}
         for ch in be.chunk_words(words, mi):
@@ -64,7 +67,7 @@ def build(epjson, part, out, mode="short"):
         audio.append((mp3, dur)); rb.append({"s3d": b["s3d"], "dur": dur, "t0": t, "sub": cuts.expand(b, words, dur), "cut_sfx": lambda l, b=b, words=words, dur=dur: cuts.sfx(l, b, words, dur)}); t += dur
     for i in range(len(caps) - 1):
         if caps[i + 1]["s"] - caps[i]["e"] < .5: caps[i]["e"] = caps[i + 1]["s"]
-    END = 1.8
+    END = 1.8; print(pace.report(nw, t, sum(len(q['sub'] or [1]) for q in rb)))
     rb.append({"s3d": rb[-1]["s3d"], "dur": END, "t0": t, "hold": True}); total = t + END
 
     wav = os.path.join(work, f"p{part}_{mode}.wav"); ins, fl = [], []

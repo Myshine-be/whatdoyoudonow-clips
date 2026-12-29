@@ -67,6 +67,14 @@ Keep faces in close-ups below y 290 (of 1920). The end card keeps saying "episod
 - The first second must have a sound effect. Mo approved the level BACK_DB = -2: do not make the background louder.
 
 ## PACING (Mo, 25/12/2026 - permanent)
+**FASTER (Mo, 29/12/2026: "people are impatient, it needs tempo"; for every video that is still to be written or built):**
+- Voice: `engine/pace.py` (on by itself for new episodes): +13% and no dead air. Target 185-205 words a minute; the build prints it. Old: 158, a third of it silence.
+- Story: something new (fact, turn, danger) at least every 5 seconds. One idea per sentence, never say the same thing twice, no summing up, no scene-setting. Start in the middle of the action, explain while it moves.
+- Length: 45-60 seconds a part, 150-190 words. If a story has less to tell: fewer parts, not slower ones.
+- The first real answer or twist falls before second 20, the next one before second 40 (our viewers watch 25-45 s on average).
+- Picture: a new shot every 1-2 seconds, never one still picture longer than 3 seconds.
+- A pause is a weapon: at most 2 per part, right before the shock (`"hold": 0.4` on the beat). Fast everywhere else.
+- Read the script aloud against the clock before building. Cut 20% of the first draft.
 Every story passes the STORY TEST in bible/true-stories.md. In every part: danger in second 1, something gets worse at least every 15 seconds,
 no calm stretch longer than two sentences, last sentence = the most dangerous moment or an unanswered question. Cut every sentence the story works without.
 
@@ -89,4 +97,5 @@ no calm stretch longer than two sentences, last sentence = the most dangerous mo
 Put it in the script on purpose and in sfx.json. Never more than one instruction to the viewer per part, otherwise it becomes a trick.
 
 ## MUSIC THAT FOLLOWS THE STORY (Mo, 26/12/2026)
+**OWN SOUND PER EPISODE (Mo, 29/12/2026: "not the same background sound every time; make new sound for every episode, situation, scenario"):** every story gets its OWN kit in `engine/kits.py` (instruments of that time and place, own scale, chords, rhythm, room, own motif and its own hit) and names it in score.py (`kit="..."`). A kit is never used by a second story: the build stops. The old styles space/heist/chase are no longer used. Also vary the plan: not every part opens with the same hit, some scenes have no music at all, only the place itself (rain, a clock, wind). Ready: trunk, alcatraz, bancorio, dyatlov, signal, frontier.
 Never one monotone background sound. Every episode gets a `score.py` -> `score.json` (engine/score.py): per part its own tempo, key and style, and music that turns at the exact word: quiet ticking, pulse, strings, war drums, cymbals, a rise into the reveal, sudden silence, a hit. Loud moments need quiet ones next to them. The voice always stays clearly on top; levels are checked for phone speakers (above 250 Hz).

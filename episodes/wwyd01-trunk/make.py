@@ -14,8 +14,7 @@ B1 = [
  ("You wake up in a *trunk*. And the *car* is *moving*.",
   T(FC((.20, .44, .24), (.16, .38, .20), 46, shake=.5), [YOU(moods=[[0, "sleep"], [.35, "sleep"], [.55, "surprise"], [1.0, "fear"]])], brake=[[0, 0], [.18, .75]], amb=.9, handle=False),
   "trunk", T(C([.36, .765, .64], [-.10, .13, -.12], to=[.28, .76, .62], fov=100, shake=.7), [YOU(**UP(.05))], brake=.6, amb=2.6, moon=5, handle=False),
-  "car", R(C([.62, 1.16, -5.1], [0, .97, -3.1], to=[2.1, 1.0, -7.9], lookTo=[-.25, 1.08, -1.5], fov=44, shake=.6), brake=.7, speed=26),
-  "moving", R(C([2.7, .34, .2], [.9, .50, 2.3], to=[2.5, .36, .6], fov=50, shake=.8), brake=.6, speed=26, key=4.2, keyAt=[8, 4, -3])),
+  "car", R(C([.62, 1.16, -5.1], [0, .97, -3.1], to=[2.1, 1.0, -7.9], lookTo=[-.25, 1.08, -1.5], fov=44, shake=.6), brake=.7, speed=26)),
  ("Your *hands* are *taped*. Your *head* hurts. You're still wearing your red *coat*.",
   T(C([.40, .38, .62], [.06, .50, .05], to=[.32, .40, .56], fov=56, shake=.4), [YOU(reach=dict(r=[.08, .58, .10], l=[.08, .58, .015], pose="fist", hit=.09))], brake=.35, amb=1.0, handle=False, moon=3),
   "head", T(FC((.17, .50, .27), (.12, .43, .23), 46, (-.01, 0, .03), shake=.3), [YOU(mood="pain")], brake=.14, amb=.9, handle=False, moon=1.6),
@@ -42,7 +41,7 @@ B1 = [
 ]
 n, bs = 0, []
 for b in B1:
-    bs.append(cp(dict(text=b[0], s3d=b[1], **({"cuts": [dict(at=b[i], s3d=b[i + 1]) for i in range(2, len(b), 2)]} if len(b) > 2 else {}))))
+    bs.append(cp(dict(text=b[0], s3d=b[1], **({"hold": .45} if "whistling" in b[0] else {}), **({"cuts": [dict(at=b[i], s3d=b[i + 1]) for i in range(2, len(b), 2)]} if len(b) > 2 else {}))))
 for b in bs:
     for s in [b["s3d"]] + [q["s3d"] for q in b.get("cuts", [])]:
         n += 1; s["quality"] = "cinematic"
