@@ -99,5 +99,5 @@ for b in bs:
         n += 1; s["quality"] = "cinematic"
         for c in s["cast"]: c["blinkAt"] = round(n * 1.618 % 2.7 + .3, 2)
 ep = dict(episode=1, title="You Wake Up in a Trunk", series=dict(name="WHAT WOULD YOU DO?", label="THE TRUNK", file="WWYD_01_Trunk"),
-    parts=[dict(tt_hook="YOU'RE NOT ALONE", tt2=dict(hook="YOU'RE NOT ALONE", tag="WHAT WOULD YOU DO?", beats=[]), beats=bs, end_card="A: RUN\\NB: PLAY ASLEEP")] + [dict(tt_hook="", beats=[], todo=True)] * 3)
+    parts=[dict(tt_hook="YOU'RE NOT ALONE", tt2=dict(hook="YOU'RE NOT ALONE", tag="WHAT WOULD YOU DO?", beats=[]), beats=bs, end_y=330, end_card="A: RUN\\NB: PLAY ASLEEP")] + [dict(tt_hook="", beats=[], todo=True)] * 3)
 json.dump(ep, open(os.path.join(H, "episode.json"), "w"), ensure_ascii=False, indent=1); print(len(bs), "beats", n, "shots")
