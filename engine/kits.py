@@ -129,7 +129,7 @@ def make(total, plan, kit="trunk", bpm=100, root=36, style=None, seed=3, **over)
         while c * blen < L - .05:   # the bed
             deg, sh = K["chords"][(bar0 + c) % len(K["chords"])] if name not in ("hold", "sneak") else K["chords"][0]
             if name == "lift": sh = M3
-            d = min(blen + .4, L - c * blen + .4); ms = [root + deg + 12] + [root + deg + (24 if name in ("lift", "sad") else 12) + i for i in sh]; x = _t(d); b = K["bed"](ms, d, seed + 11 * k + c); x = x[:b.shape[1]]; put(b / (np.abs(b).max() + 1e-6) * np.minimum(1, x / min(.9 if name in ("hold", "sad", "lift") else .12, d / 3)) * np.minimum(1, (d - x) / .4), t0 + c * blen, lvl, 0, .5); c += 1
+            d = round(min(blen + .4, L - c * blen + .4), 2); ms = [root + deg + 12] + [root + deg + (24 if name in ("lift", "sad") else 12) + i for i in sh]; x = _t(d); b = K["bed"](ms, d, seed + 11 * k + c); x = x[:b.shape[1]]; put(b / (np.abs(b).max() + 1e-6) * np.minimum(1, x / min(.9 if name in ("hold", "sad", "lift") else .12, d / 3)) * np.minimum(1, (d - x) / .4), t0 + c * blen, lvl, 0, .5); c += 1
         j = 0
         while t0 + j * st < end - .03:
             bar, s = divmod(j, S); t = t0 + j * st + (K["swing"] * st if s % 2 else 0); deg, sh = K["chords"][(bar0 + bar // (1 if name in ("chase", "lift") else 2)) % len(K["chords"])]; hum = r.uniform(.85, 1); deg = 0 if name in ("hold", "sneak") else deg; two = j % (2 * S)
