@@ -1,7 +1,7 @@
 {
   "state": "idle",
-  "step": "Controle afgerond.",
-  "updated_at": "2026-12-29T11:00:13+01:00",
-  "last_result": "De feitencontrole over de Antwerpse diamantroof staat klaar voor Scout.",
+  "step": "Geen open taken of overdracht.",
+  "updated_at": "2026-12-30T11:01:07+01:00",
+  "last_result": "Scout heeft de feitencontrole van de Antwerpse diamantroof verwerkt.",
   "next_up": "Ik wacht op nieuwe opdrachten."
 }
