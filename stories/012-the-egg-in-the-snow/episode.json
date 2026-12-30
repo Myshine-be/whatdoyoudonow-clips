@@ -1,0 +1,5331 @@
+{
+ "episode": 12,
+ "title": "The Egg in the Snow",
+ "series": {
+  "name": "100 DAYS IN ANTARCTICA",
+  "label": "WINTER ALONE",
+  "file": "Story_012_The_Egg_in_the_Snow",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "100 DAYS"
+ },
+ "youtube": {
+  "title": "Alone in Antarctica for 100 Days, I Broke the One Rule I Couldn't Break | 100 Days in Antarctica",
+  "description": "Day one: the last plane of the year leaves, and you are the only person left at a tiny station on the coast of Antarctica. Three rules on the door. Never walk in a storm without the flag line. Fire is the enemy. Do not touch the animals. Then a fire kills the main generator, a nine-day storm buries the station, and one night your headlamp finds an emperor penguin egg, alone in the snow. A fictional animated survival story with real Antarctic science: emperor penguin dads, huddles and whiteouts.\n\nWould YOU have picked up the egg? 👇\n\n100 Days in Antarctica is part of our 100 Days series: one person, one remote base, one day counter. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "100 days in antarctica",
+   "antarctica story",
+   "emperor penguin",
+   "penguin story",
+   "alone in antarctica",
+   "animated story",
+   "survival story",
+   "100 days",
+   "storytime",
+   "what would you do"
+  ],
+  "thumb": {
+   "part": 2,
+   "beat": 19,
+   "t": 0.6,
+   "text": "DON'T TOUCH IT",
+   "scene": {
+    "elements": [
+     {
+      "sky": "night",
+      "type": "sky"
+     },
+     {
+      "seed": 66,
+      "type": "stars"
+     },
+     {
+      "top": 430,
+      "sea": null,
+      "night": 1,
+      "seed": 66,
+      "type": "ice_bg"
+     },
+     {
+      "x": 1150,
+      "y": -300,
+      "angle": 90,
+      "spread": 14,
+      "len": 1500,
+      "opacity": 0.22,
+      "type": "light_cone"
+     },
+     {
+      "x": 1150,
+      "y": 700,
+      "scale": 0.8,
+      "snow": true,
+      "type": "polar_egg"
+     },
+     {
+      "x": 1680,
+      "y": 1060,
+      "scale": 1.9,
+      "crook": true,
+      "facing": "left",
+      "type": "emperor"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.2
+   }
+  }
+ },
+ "summary": "Fiction. Alone for the winter at Skua Station on the coast of Antarctica (partner Ben broke his leg, left on the last plane; next plane day 100). Rules on the door: flag line, fire is the enemy, don't touch the animals. Day 4 main generator dies, backup. Day 12 emperor penguins arrive; mothers lay and go to sea, fathers hold the eggs 2+ months fasting, huddles. Day 29 storm warning; 3 AM smoke: generator-room fire, main generator wrecked, one heated room, no winter flights. 9-day storm. Day 41 a lone egg in the snow, a crooked-beak male with empty feet; home base says don't touch; you take it; station goes dark. Frozen fuel pipe warmed with a small flame; egg 'Lucky' in a hat under the lamp. Day 74 worst storm, backup dies; walk to the refuge hut, the flag line tears, whiteout; you follow a penguin's calls to the hut. Day 84 Lucky hatches; day 86 the crooked beak finds you and feeds the chick (fathers can feed a chick from the throat up to ~2 weeks); day 91 a mother returns to him. Day 100 Ben checks the hut camera: the crooked beak stood at the hut calling all night of the storm — calling for his egg, inside your jacket.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Day one. The last plane of the year lifts off the ice, and you are *alone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 0,
+        "seed": 3,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1200,
+        "y": 960,
+        "scale": 0.6,
+        "night": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 700,
+        "y": 430,
+        "scale": 0.6,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1100,
+          "to": 300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "y",
+          "from": 760,
+          "to": 260,
+          "t0": 0,
+          "t1": 1,
+          "ease": "in"
+         }
+        ],
+        "type": "ski_plane"
+       },
+       {
+        "x": 1500,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        900,
+        500
+       ]
+      },
+      "label": "DAY 1"
+     }
+    },
+    {
+     "text": "The next plane comes back in one hundred *days*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "sea": null,
+        "night": 0,
+        "seed": 4,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 380,
+        "scale": 0.35,
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1200,
+          "to": 600,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         },
+         {
+          "prop": "scale",
+          "from": 0.45,
+          "to": 0.2,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "ski_plane"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "100 DAYS.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "This is Skua Station. Three orange boxes on the frozen coast of *Antarctica*. Home for one person, for one long, black *winter*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 6,
+        "type": "stars"
+       },
+       {
+        "strength": 0.6,
+        "type": "aurora"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 6,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "type": "polar_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      },
+      "label": "SKUA STATION"
+     }
+    },
+    {
+     "text": "The nearest other human being is hundreds of miles *away*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "scale": 1.0,
+        "label": "SKUA STATION",
+        "type": "ant_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1260,
+        780
+       ]
+      }
+     }
+    },
+    {
+     "text": "There were supposed to be two of you. But yesterday, your partner Ben slipped on the ice and broke his *leg*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 0,
+        "seed": 7,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1300,
+        "y": 930,
+        "scale": 0.55,
+        "night": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 900,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#3f6fa0",
+        "belt": "#2f5a8a",
+        "legs": "#2a3040",
+        "hair": "#6a4a2a",
+        "beard": true,
+        "beardColor": "#6a4a2a",
+        "hat": "beanie",
+        "capColor": "#e8b23a",
+        "pose": "lie",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 640,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "crouch",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        860,
+        820
+       ]
+      },
+      "label": "YESTERDAY",
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "He left on that plane. So now it's just *you*.",
+     "scene": {
+      "elements": [
+       {
+        "window": true,
+        "view": "night",
+        "windowX": 1300,
+        "type": "polar_in"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your job: keep the station alive all *winter*. The heaters. The fuel. The weather report, every *morning*.",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 640,
+        "window": true,
+        "view": "aurora",
+        "windowX": 1450,
+        "heater": true,
+        "heaterX": 1100,
+        "type": "polar_in"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Ben left you a sign on the door. Three rules, in big black *letters*.",
+     "scene": {
+      "elements": [
+       {
+        "sign": true,
+        "signX": 960,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 1400,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        960,
+        380
+       ]
+      }
+     }
+    },
+    {
+     "text": "Rule one. Never walk outside in a storm without the flag *line*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 640,
+        "sea": null,
+        "night": 1,
+        "seed": 8,
+        "type": "ice_bg"
+       },
+       {
+        "x": 200,
+        "y": 1000,
+        "dx": 1500,
+        "dy": -160,
+        "n": 8,
+        "type": "flag_line"
+       },
+       {
+        "x": 500,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "item": "torchdown",
+        "type": "person"
+       },
+       {
+        "density": 0.45,
+        "seed": 8,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "1. THE FLAG LINE",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Rule two. Fire is the *enemy*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "type": "gen_room"
+       },
+       {
+        "x": 960,
+        "y": 250,
+        "text": "NO FIRE",
+        "size": 150,
+        "color": "#ff4a3a",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.15,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Rule three. Do not touch the *animals*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3e46",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "1. FLAG LINE",
+         "2. NO FIRE",
+         {
+          "t": "3. DO NOT TOUCH",
+          "red": true
+         },
+         {
+          "t": "THE ANIMALS",
+          "red": true
+         }
+        ],
+        "size": 92,
+        "h": 640,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "You laugh. What animals? Out here, there's nothing but ice and *wind*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 9,
+        "type": "stars"
+       },
+       {
+        "strength": 0.8,
+        "type": "aurora"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 720,
+        "sea": null,
+        "night": 1,
+        "seed": 9,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "density": 0.12,
+        "seed": 9,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day four. The main generator coughs, shakes, and *dies*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "alarm": true,
+        "type": "gen_room"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 6
+      },
+      "label": "DAY 4"
+     }
+    },
+    {
+     "text": "The lights flicker. The heaters go *quiet*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "heater": "off",
+        "heaterX": 700,
+        "window": true,
+        "view": "night",
+        "type": "polar_in"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You run to the backup generator and pull the cord. Once. Twice. Three *times*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "dark": true,
+        "type": "gen_room"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "pull",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1450,
+        620
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "It roars to life. You slide down onto the cold floor and just *breathe*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "on",
+        "type": "gen_room"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "right",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "But the backup is small. It drinks fuel fast. And it's all you *have*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 90,
+        "label": "FUEL",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 90,
+          "to": 72,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then, on day twelve, you hear *trumpets*.",
+     "scene": {
+      "elements": [
+       {
+        "window": true,
+        "view": "night",
+        "windowX": 960,
+        "type": "polar_in"
+       },
+       {
+        "x": 500,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        400
+       ]
+      },
+      "label": "DAY 12"
+     }
+    },
+    {
+     "text": "Out on the frozen sea below the station, a long black line is walking toward you in the *moonlight*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 11,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 11,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1700,
+        "y": 1000,
+        "dx": -1500,
+        "dy": -230,
+        "count": 16,
+        "size": 0.7,
+        "type": "penguin_line"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        820
+       ]
+      }
+     }
+    },
+    {
+     "text": "Emperor penguins. Hundreds of them. Then *thousands*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 12,
+        "type": "stars"
+       },
+       {
+        "strength": 0.7,
+        "type": "aurora"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 12,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "w": 1900,
+        "depth": 230,
+        "count": 160,
+        "size": 0.55,
+        "night": true,
+        "seed": 3,
+        "type": "huddle"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.18,
+        1.0
+       ]
+      },
+      "overlay": "THOUSANDS.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "They have walked here across the ice to have their *babies*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 13,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 13,
+        "type": "ice_bg"
+       },
+       {
+        "x": 780,
+        "y": 1010,
+        "scale": 1.6,
+        "night": true,
+        "waddle": true,
+        "type": "emperor"
+       },
+       {
+        "x": 1200,
+        "y": 1010,
+        "scale": 1.5,
+        "night": true,
+        "facing": "left",
+        "call": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "By day twenty, every mother has laid one egg and gone back to the sea to *eat*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 14,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 14,
+        "type": "ice_bg"
+       },
+       {
+        "x": 200,
+        "y": 980,
+        "dx": 1500,
+        "dy": -200,
+        "count": 12,
+        "size": 0.55,
+        "type": "penguin_line"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "DAY 20"
+     }
+    },
+    {
+     "text": "Every egg is now on a father's *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#26303e",
+        "type": "rect"
+       },
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 15,
+        "type": "stars"
+       },
+       {
+        "top": 500,
+        "sea": null,
+        "night": 1,
+        "seed": 15,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 2.3,
+        "night": false,
+        "egg": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1000,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "He keeps it warm under a fold of skin, and he stands like that for more than two months. No food. Just a little *snow*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 16,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 16,
+        "type": "ice_bg"
+       },
+       {
+        "x": 760,
+        "y": 1000,
+        "scale": 1.2,
+        "night": true,
+        "egg": true,
+        "type": "emperor"
+       },
+       {
+        "x": 1160,
+        "y": 1000,
+        "scale": 1.15,
+        "night": true,
+        "egg": true,
+        "facing": "left",
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "2+ MONTHS.",
+      "overlayAt": 0.45
+     }
+    },
+    {
+     "text": "When the wind gets bad, they push together in a huge huddle and take turns in the warm *middle*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 17,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 17,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "w": 1100,
+        "depth": 200,
+        "count": 110,
+        "size": 0.6,
+        "night": true,
+        "tight": true,
+        "seed": 8,
+        "type": "huddle"
+       },
+       {
+        "density": 0.25,
+        "seed": 17,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "You watch them every night through your binoculars. For the first time, you don't feel *alone*.",
+     "scene": {
+      "elements": [
+       {
+        "window": true,
+        "view": "penguins",
+        "windowX": 1300,
+        "heater": true,
+        "heaterX": 400,
+        "type": "polar_in"
+       },
+       {
+        "x": 820,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "binoculars",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day twenty-nine. The radio *crackles*.",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 960,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 1450,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "item": "mug",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "label": "DAY 29"
+     }
+    },
+    {
+     "text": "Home base. A big storm is coming. Three days *away*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2230",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HOME BASE",
+        "lines": [
+         "SKUA, COME IN.",
+         {
+          "t": "BIG STORM IN 3 DAYS.",
+          "red": true
+         },
+         "GET READY."
+        ],
+        "size": 60,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, you wake up at three in the morning, and something is *wrong*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#101a2e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 530,
+        "hour": 3,
+        "minute": 0,
+        "scale": 2.3,
+        "type": "clockface"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      },
+      "label": "3:00 AM"
+     }
+    },
+    {
+     "text": "You smell *smoke*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "smoke": true,
+        "mattress": true,
+        "mattressX": 960,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "shock": true,
+        "pose": "cough",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 2
+      },
+      "overlay": "SMOKE.",
+      "overlayAt": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Black smoke is pouring out from under the generator room *door*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": 0.5,
+        "smoke": true,
+        "backup": "on",
+        "alarm": true,
+        "type": "gen_room"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "Rule number two. Fire is the *enemy*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         "2. FIRE IS",
+         {
+          "t": "THE ENEMY.",
+          "red": true
+         }
+        ],
+        "size": 130,
+        "tilt": 3,
+        "type": "note_paper"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "The air here is bone *dry*. A small fire grows *fast*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": 1.0,
+        "backup": "on",
+        "alarm": true,
+        "type": "gen_room"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        700,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "And there is no fire department. There's only *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 18,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 18,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "smoke": true,
+        "type": "polar_station"
+       },
+       {
+        "x": 330,
+        "y": 1010,
+        "scale": 1.0,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "ONLY YOU.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "You grab the extinguisher, kick the door open, and *spray*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": 0.8,
+        "smoke": true,
+        "type": "gen_room"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x0": 700,
+        "y0": 560,
+        "w": 560,
+        "h": 40,
+        "rx": 20,
+        "color": "#f4f7fa",
+        "opacity": 0.85,
+        "anim": [
+         {
+          "prop": "w",
+          "from": 50,
+          "to": 560,
+          "t0": 0,
+          "t1": 0.4,
+          "ease": "inout"
+         }
+        ],
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "White foam. Black smoke. Your eyes burn. Your lungs *burn*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": 0.3,
+        "smoke": true,
+        "type": "gen_room"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.4,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "cough",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.2
+       ],
+       "focus": [
+        1200,
+        500
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "And then the fire is *out*.",
+     "scene": {
+      "elements": [
+       {
+        "burned": true,
+        "backup": "on",
+        "smoke": true,
+        "type": "gen_room"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "OUT.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "But the main generator is a black, melted *wreck*.",
+     "scene": {
+      "elements": [
+       {
+        "burned": true,
+        "backup": "on",
+        "type": "gen_room"
+       },
+       {
+        "x": 1180,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.18
+       ],
+       "focus": [
+        560,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "The little backup can heat one room. Not the whole *station*. Every other room slowly turns into a *freezer*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 19,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 19,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "lit": false,
+        "type": "polar_station"
+       },
+       {
+        "x0": 485,
+        "y0": 706,
+        "w": 51,
+        "h": 43,
+        "rx": 5,
+        "color": "#ffd98a",
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.14
+       ],
+       "focus": [
+        700,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "You drag your mattress into the radio room and close every other *door*.",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 500,
+        "mattress": true,
+        "mattressX": 1300,
+        "cold": true,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "pull",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Home base says no plane can fly to you in winter. You have to hold *on*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2230",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HOME BASE",
+        "lines": [
+         "NO FLIGHTS IN WINTER.",
+         {
+          "t": "HOLD ON UNTIL DAY 100.",
+          "red": true
+         }
+        ],
+        "size": 60,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You wear two jackets, three pairs of socks, and a hat. *Indoors*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "heater": true,
+        "heaterX": 1400,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "hold",
+        "item": "mug",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        800,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day thirty-two. The storm *hits*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 20,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "type": "polar_station"
+       },
+       {
+        "density": 0.75,
+        "seed": 20,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 6
+      },
+      "label": "DAY 32"
+     }
+    },
+    {
+     "text": "The wind screams around the walls like a *train*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "radio": true,
+        "radioX": 1300,
+        "window": true,
+        "view": "storm",
+        "windowX": 600,
+        "type": "polar_in"
+       },
+       {
+        "x": 1050,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "Outside the window, there's nothing. Just white. Spinning, roaring *white*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "sea": null,
+        "night": 1,
+        "seed": 21,
+        "type": "ice_bg"
+       },
+       {
+        "density": 0.95,
+        "seed": 21,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 3
+      },
+      "overlay": "WHITEOUT.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Out on the ice, the penguins pull together into one big shivering *ball*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 22,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "w": 1000,
+        "depth": 220,
+        "count": 120,
+        "size": 0.6,
+        "tight": true,
+        "seed": 10,
+        "type": "huddle"
+       },
+       {
+        "density": 0.55,
+        "seed": 22,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "For nine days, you don't go *outside*. You eat cold soup from the can, and you count the days on the *wall*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "radio": true,
+        "radioX": 500,
+        "mattress": true,
+        "mattressX": 1350,
+        "tally": 40,
+        "tallyX": 760,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "item": "mug",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day forty-one. The wind stops. The stars come *out*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "type": "stars"
+       },
+       {
+        "strength": 1,
+        "type": "aurora"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 23,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "type": "polar_station"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        300
+       ]
+      },
+      "label": "DAY 41"
+     }
+    },
+    {
+     "text": "You have to check the fuel tank. You clip onto the flag line and step into the *cold*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 24,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 24,
+        "type": "ice_bg"
+       },
+       {
+        "x": 250,
+        "y": 1000,
+        "dx": 1400,
+        "dy": -150,
+        "n": 8,
+        "type": "flag_line"
+       },
+       {
+        "x": 420,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your headlamp swings across the snow, and then it stops on something small and *white*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 25,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 640,
+        "sea": null,
+        "night": 1,
+        "seed": 25,
+        "type": "ice_bg"
+       },
+       {
+        "x": 520,
+        "y": 640,
+        "angle": 20,
+        "spread": 14,
+        "len": 1100,
+        "opacity": 0.2,
+        "anim": [
+         {
+          "prop": "angle",
+          "from": -10,
+          "to": 20,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "light_cone"
+       },
+       {
+        "x": 500,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "item": "torchdown",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1300,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "An *egg*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "type": "stars"
+       },
+       {
+        "top": 420,
+        "sea": null,
+        "night": 1,
+        "seed": 21,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": -300,
+        "angle": 90,
+        "spread": 16,
+        "len": 1500,
+        "opacity": 0.18,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "scale": 1.0,
+        "snow": true,
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ]
+      },
+      "overlay": "AN EGG.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "Alone in the snow. Far from the *huddle*. The storm must have pushed it off its father's *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 26,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 26,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1500,
+        "y": 860,
+        "w": 600,
+        "depth": 100,
+        "count": 50,
+        "size": 0.35,
+        "night": true,
+        "seed": 12,
+        "type": "huddle"
+       },
+       {
+        "x": 520,
+        "y": 960,
+        "scale": 0.12,
+        "snow": false,
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.25
+       ],
+       "focus": [
+        600,
+        900
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the bare ice, it won't last long. It will freeze like an ice *cube*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "type": "stars"
+       },
+       {
+        "top": 420,
+        "sea": null,
+        "night": 1,
+        "seed": 21,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": -300,
+        "angle": 90,
+        "spread": 16,
+        "len": 1500,
+        "opacity": 0.18,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "scale": 1.0,
+        "snow": true,
+        "color": "#d8ecf6",
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ]
+      },
+      "overlay": "FROZEN SOON.",
+      "overlayAt": 0.4,
+      "tint": [
+       "#7ab8e0",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "A few steps away stands one penguin. He has a crooked beak. And his feet are *empty*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 27,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 27,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.5,
+        "crook": true,
+        "night": true,
+        "facing": "left",
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1060,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "He looks at the egg. He looks at *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 28,
+        "type": "stars"
+       },
+       {
+        "top": 500,
+        "sea": null,
+        "night": 1,
+        "seed": 28,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1320,
+        "scale": 3.6,
+        "crook": true,
+        "facing": "left",
+        "call": false,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        420
+       ]
+      },
+      "vignette": 0.5
+     }
+    },
+    {
+     "text": "Is this his egg? There's no way to *know*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 21,
+        "type": "stars"
+       },
+       {
+        "top": 420,
+        "sea": null,
+        "night": 1,
+        "seed": 21,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": -300,
+        "angle": 90,
+        "spread": 16,
+        "len": 1500,
+        "opacity": 0.18,
+        "type": "light_cone"
+       },
+       {
+        "x": 960,
+        "y": 640,
+        "scale": 1.0,
+        "snow": true,
+        "color": "#e6eef0",
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "You radio home base. They say *no*. Rule number three. Leave it to *nature*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2230",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HOME BASE",
+        "lines": [
+         {
+          "t": "DO NOT TOUCH IT.",
+          "red": true
+         },
+         "RULE THREE.",
+         "LEAVE IT TO NATURE."
+        ],
+        "size": 60,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you turn around, and you walk *away*. Ten steps. Twenty.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 29,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 29,
+        "type": "ice_bg"
+       },
+       {
+        "x": 250,
+        "y": 1000,
+        "dx": 1400,
+        "dy": -150,
+        "n": 8,
+        "type": "flag_line"
+       },
+       {
+        "x": 1200,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1300,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then you *stop*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 30,
+        "type": "stars"
+       },
+       {
+        "top": 520,
+        "sea": null,
+        "night": 1,
+        "seed": 30,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1600,
+        "scale": 3.0,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "facing": "left",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      },
+      "vignette": 0.6
+     }
+    },
+    {
+     "text": "You go back, pick up the egg, and push it inside your jacket, against your *skin*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 31,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 640,
+        "sea": null,
+        "night": 1,
+        "seed": 31,
+        "type": "ice_bg"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.35,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "hold",
+        "item": "egg",
+        "type": "person"
+       },
+       {
+        "x": 1400,
+        "y": 1000,
+        "scale": 1.1,
+        "crook": true,
+        "night": true,
+        "facing": "left",
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        960,
+        720
+       ]
+      }
+     }
+    },
+    {
+     "text": "And right then, behind you, every light in Skua Station goes *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 32,
+        "type": "stars"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 32,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "lit": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 1500,
+        "y": 1040,
+        "scale": 1.0,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "DARK.",
+      "overlayAt": 0.3,
+      "vignette": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Total darkness. No moon. You can't see your own *hands*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#05070c",
+        "type": "rect"
+       },
+       {
+        "seed": 33,
+        "count": 60,
+        "type": "stars"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.6,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "shock": true,
+        "opacity": 0.35,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "PITCH BLACK.",
+      "overlayAt": 0.3,
+      "vignette": 0.8
+     }
+    },
+    {
+     "text": "You find the flag line with your glove, and you follow it home. One flag at a *time*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "darknight",
+        "type": "sky"
+       },
+       {
+        "seed": 34,
+        "type": "stars"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 34,
+        "type": "ice_bg"
+       },
+       {
+        "x": 250,
+        "y": 1000,
+        "dx": 1400,
+        "dy": -150,
+        "n": 8,
+        "night": true,
+        "type": "flag_line"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "item": "torchlight",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The backup generator is silent. Its fuel pipe is frozen *solid*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "frost": true,
+        "dark": true,
+        "type": "gen_room"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        300
+       ]
+      }
+     }
+    },
+    {
+     "text": "You warm the pipe with a tiny gas flame, inch by inch, very, very *carefully*. Fire is the enemy.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "frost": true,
+        "torch": true,
+        "torchX": 760,
+        "type": "gen_room"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        900,
+        360
+       ]
+      }
+     }
+    },
+    {
+     "text": "Cough. Cough. The generator roars *back*. The lights come on. The heater *ticks*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "on",
+        "type": "gen_room"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "cheer",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "Then you open your jacket. The egg is still *warm*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 1.15,
+        "lamp": true,
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "You build it a nest. A wool hat in a box, under the warm lamp on the radio *desk*.",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 560,
+        "nest": true,
+        "nestX": 900,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        880,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "You turn it gently every few hours. You talk to it. You call it *Lucky*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 1.15,
+        "nest": true,
+        "lamp": true,
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "LUCKY.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Home base is angry. But they don't tell you to put it *back*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2230",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "title": "HOME BASE",
+        "lines": [
+         "YOU BROKE RULE THREE.",
+         "...",
+         "KEEP IT WARM."
+        ],
+        "size": 60,
+        "type": "console_screen"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then Ben comes on the radio. He laughs for a full minute. Then he tells you everything he knows about emperor *penguins*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3442",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 800,
+        "scale": 1.5,
+        "wave": true,
+        "type": "radio_set"
+       },
+       {
+        "x": 1500,
+        "y": 260,
+        "text": "HA HA HA",
+        "size": 90,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.1,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day fifty-eight. The cold gets *inside*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "radio": true,
+        "radioX": 500,
+        "nest": true,
+        "nestX": 820,
+        "window": true,
+        "view": "night",
+        "windowX": 1500,
+        "tally": 58,
+        "tallyX": 1000,
+        "type": "polar_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 58"
+     }
+    },
+    {
+     "text": "The backup burns fuel too fast. You do the math. It won't last until day one *hundred*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 60,
+        "label": "FUEL",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 60,
+          "to": 22,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "NOT ENOUGH.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "So you only run the heat a few hours a day. You sleep in your parka, with Lucky against your *chest*.",
+     "scene": {
+      "elements": [
+       {
+        "cold": true,
+        "dark": true,
+        "mattress": true,
+        "mattressX": 960,
+        "heater": "off",
+        "heaterX": 1500,
+        "window": false,
+        "type": "polar_in"
+       },
+       {
+        "x": 860,
+        "y": 830,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every night, you look for the crooked beak. He's always there, alone, at the edge of the *huddle*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 35,
+        "type": "stars"
+       },
+       {
+        "strength": 0.8,
+        "type": "aurora"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 35,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1200,
+        "y": 940,
+        "w": 900,
+        "depth": 140,
+        "count": 80,
+        "size": 0.45,
+        "night": true,
+        "seed": 14,
+        "type": "huddle"
+       },
+       {
+        "x": 420,
+        "y": 1000,
+        "scale": 1.1,
+        "crook": true,
+        "night": true,
+        "facing": "right",
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        500,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day seventy-four. The barometer *drops*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 70,
+        "label": "PRESSURE",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 70,
+          "to": 8,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "DAY 74"
+     }
+    },
+    {
+     "text": "The worst storm of the winter. And the backup generator coughs one last time, and *stops*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "dark": true,
+        "alarm": true,
+        "type": "gen_room"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "pull",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1450,
+        620
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "This time, it doesn't start again. No pull. No flame. *Nothing*.",
+     "scene": {
+      "elements": [
+       {
+        "backup": "off",
+        "dark": true,
+        "frost": true,
+        "type": "gen_room"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#5a7a9a",
+        "belt": "#3f5a78",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "overlay": "NOTHING.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "The temperature inside starts to *fall*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "scale": 1.45,
+        "value": 45,
+        "label": "INSIDE",
+        "animProps": [
+         "value"
+        ],
+        "anim": [
+         {
+          "prop": "value",
+          "from": 45,
+          "to": 5,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "gauge"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "tint": [
+       "#7ab8e0",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "There's one more place. The emergency hut. A little red box down by the shore, with a stove and *fuel*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 36,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 620,
+        "sea": null,
+        "night": 1,
+        "seed": 36,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "scale": 1.3,
+        "night": true,
+        "type": "refuge_hut"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      },
+      "label": "REFUGE HUT"
+     }
+    },
+    {
+     "text": "It's three hundred yards away. Along the flag *line*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 37,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 640,
+        "sea": null,
+        "night": 1,
+        "seed": 37,
+        "type": "ice_bg"
+       },
+       {
+        "x": 300,
+        "y": 930,
+        "scale": 0.4,
+        "night": true,
+        "lit": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 1650,
+        "y": 860,
+        "scale": 0.5,
+        "night": true,
+        "type": "refuge_hut"
+       },
+       {
+        "x": 420,
+        "y": 980,
+        "dx": 1150,
+        "dy": -110,
+        "n": 9,
+        "shrink": 0.5,
+        "type": "flag_line"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "300 YARDS.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "You pull on everything you own. You put Lucky inside your parka, and you step out into the *storm*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 38,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 930,
+        "scale": 0.85,
+        "night": true,
+        "lit": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 1200,
+        "y": 1040,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "type": "person"
+       },
+       {
+        "density": 0.6,
+        "seed": 38,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "The wind hits you like a wall. Snow fills your *goggles*. Your eyelashes freeze *together*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "sea": null,
+        "night": 1,
+        "seed": 39,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.7,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "density": 0.7,
+        "seed": 39,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        500
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "You hold the line with both hands. Flag. Flag. *Flag*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 40,
+        "type": "ice_bg"
+       },
+       {
+        "x": 150,
+        "y": 1000,
+        "dx": 1600,
+        "dy": -150,
+        "n": 7,
+        "wind": 3,
+        "type": "flag_line"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "pull",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 600,
+          "to": 820,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "density": 0.6,
+        "seed": 40,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Halfway there, the rope goes *slack*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 1,
+        "seed": 41,
+        "type": "ice_bg"
+       },
+       {
+        "x": 300,
+        "y": 1000,
+        "dx": 1200,
+        "dy": -120,
+        "n": 6,
+        "broken": 2,
+        "wind": 3,
+        "type": "flag_line"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "shock": true,
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "density": 0.6,
+        "seed": 41,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        700
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "The end is torn off. The storm has ripped the line *apart*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#d9e2ea",
+        "type": "rect"
+       },
+       {
+        "x": 200,
+        "y": 820,
+        "dx": 500,
+        "dy": 0,
+        "n": 2,
+        "broken": 0,
+        "shrink": 0,
+        "wind": 3,
+        "scale": 2.0,
+        "type": "flag_line"
+       },
+       {
+        "density": 0.5,
+        "seed": 42,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 3
+      },
+      "overlay": "TORN.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Whiteout. Up and down are the same color. You can't see your own *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#e6edf3",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 2.2,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "density": 0.85,
+        "seed": 43,
+        "count": 200,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "And you have no idea which way is *home*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#e6edf3",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 0.9,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "density": 0.9,
+        "seed": 44,
+        "count": 200,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.25,
+        1.0
+       ]
+      },
+      "overlay": "WHICH WAY?",
+      "overlayAt": 0.4,
+      "vignette": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Rule one. Never walk in a storm without the line. You just *broke* it.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#c9d6e0",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 560,
+        "lines": [
+         {
+          "t": "1. NEVER WALK",
+          "red": true
+         },
+         {
+          "t": "WITHOUT THE LINE.",
+          "red": true
+         }
+        ],
+        "size": 110,
+        "tilt": -4,
+        "type": "note_paper"
+       },
+       {
+        "density": 0.35,
+        "seed": 45,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Walk the wrong way, and you'll walk out onto the frozen sea, and nobody will ever find *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 46,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 0.7,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "type": "person"
+       },
+       {
+        "density": 0.7,
+        "seed": 46,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you stand still. And you *listen*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#e6edf3",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "eyesClosed": true,
+        "type": "person"
+       },
+       {
+        "density": 0.8,
+        "seed": 47,
+        "count": 180,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Wind. More wind. And then, very faint, a *trumpet*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#e6edf3",
+        "type": "rect"
+       },
+       {
+        "density": 0.7,
+        "seed": 48,
+        "count": 180,
+        "type": "blizzard"
+       },
+       {
+        "x": 1450,
+        "y": 860,
+        "scale": 0.8,
+        "crook": true,
+        "call": true,
+        "facing": "left",
+        "opacity": 0.35,
+        "type": "emperor"
+       },
+       {
+        "density": 0.4,
+        "seed": 70,
+        "type": "blizzard"
+       },
+       {
+        "x": 1450,
+        "y": 420,
+        "text": "TRUUU!",
+        "size": 110,
+        "color": "#1f4a7a",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 0.8,
+          "t0": 0.4,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "A penguin, calling. Again. And *again*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 1,
+        "seed": 49,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.6,
+        "crook": true,
+        "call": true,
+        "facing": "left",
+        "type": "emperor"
+       },
+       {
+        "density": 0.65,
+        "seed": 49,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "The colony lives right below the emergency hut. Follow the calls, and you'll find the *shore*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 50,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 560,
+        "sea": null,
+        "night": 1,
+        "seed": 50,
+        "type": "ice_bg"
+       },
+       {
+        "x": 700,
+        "y": 820,
+        "scale": 0.8,
+        "night": true,
+        "type": "refuge_hut"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "w": 900,
+        "depth": 120,
+        "count": 70,
+        "size": 0.45,
+        "night": true,
+        "seed": 16,
+        "type": "huddle"
+       },
+       {
+        "density": 0.3,
+        "seed": 50,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "You walk toward the sound. Ten steps. Fifty. A *hundred*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#e6edf3",
+        "type": "rect"
+       },
+       {
+        "x": 800,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "walk",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 500,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "density": 0.75,
+        "seed": 51,
+        "count": 200,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "The call gets louder. Then your glove hits something hard and *red*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "sea": null,
+        "night": 1,
+        "seed": 52,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1150,
+        "y": 1040,
+        "scale": 1.6,
+        "type": "refuge_hut"
+       },
+       {
+        "x": 620,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "headlamp",
+        "capColor": "#2f3a52",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "density": 0.55,
+        "seed": 52,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 2
+      }
+     }
+    },
+    {
+     "text": "The *hut*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 53,
+        "type": "stars"
+       },
+       {
+        "x": 1500,
+        "y": 150,
+        "r": 44,
+        "type": "moon"
+       },
+       {
+        "top": 600,
+        "sea": null,
+        "night": 1,
+        "seed": 53,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "scale": 1.6,
+        "night": true,
+        "lit": true,
+        "stove": true,
+        "type": "refuge_hut"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.0,
+        "crook": true,
+        "night": true,
+        "call": true,
+        "facing": "left",
+        "type": "emperor"
+       },
+       {
+        "density": 0.3,
+        "seed": 53,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "overlay": "THE HUT.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You fall inside, slam the door, and light the little *stove*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a3a2a",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 400,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 1200,
+        "y": 820,
+        "scale": 0.6,
+        "type": "fire"
+       },
+       {
+        "x0": 1060,
+        "y0": 820,
+        "w": 280,
+        "h": 60,
+        "color": "#3a3e46",
+        "type": "rect"
+       },
+       {
+        "x": 400,
+        "y": 600,
+        "lit": true,
+        "type": "lantern"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "sit",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your hands shake so hard you can barely open your *jacket*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a3a2a",
+        "type": "rect"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "scale": 0.5,
+        "type": "fire"
+       },
+       {
+        "x": 960,
+        "y": 1550,
+        "scale": 2.8,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "hold",
+        "item": "egg",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Lucky is warm. And from inside the shell, something taps *back*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 1.15,
+        "crack": 0.35,
+        "lamp": true,
+        "type": "polar_egg"
+       },
+       {
+        "x": 1300,
+        "y": 360,
+        "text": "TAP",
+        "size": 120,
+        "color": "#f5c842",
+        "anim": [
+         {
+          "prop": "opacity",
+          "from": 0,
+          "to": 1,
+          "t0": 0.5,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day eighty-four. A crack. A tiny gray head. A black-and-white *face*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 1.15,
+        "hatch": 1,
+        "nest": true,
+        "lamp": true,
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "label": "DAY 84"
+     }
+    },
+    {
+     "text": "Lucky is *born*. And Lucky is *hungry*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a3a2a",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 400,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 980,
+        "scale": 3.0,
+        "call": true,
+        "type": "penguin_chick"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "HUNGRY.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "You have soup, crackers, and coffee. Nothing a penguin can *eat*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a3a2a",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 400,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "hold",
+        "item": "mug",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1000,
+        "scale": 1.4,
+        "facing": "left",
+        "call": true,
+        "type": "penguin_chick"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "But you remember something from Ben's books. A penguin dad can feed a new chick from his own throat, for up to two weeks. Even while he's *starving*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 54,
+        "type": "ice_bg"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.5,
+        "bow": true,
+        "chick": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "overlay": "FROM HIS THROAT.",
+      "overlayAt": 0.55,
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "Day eighty-six. The storm is over. You carry Lucky down onto the *ice*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 55,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "w": 1300,
+        "depth": 160,
+        "count": 120,
+        "size": 0.45,
+        "seed": 18,
+        "type": "huddle"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 650,
+        "y": 880,
+        "scale": 0.55,
+        "type": "penguin_chick"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 86"
+     }
+    },
+    {
+     "text": "Thousands of penguins. Thousands of voices. How do you find *one*?",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 56,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "w": 2000,
+        "depth": 260,
+        "count": 170,
+        "size": 0.6,
+        "seed": 19,
+        "type": "huddle"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "You don't. He finds *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 57,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1400,
+        "y": 880,
+        "w": 1000,
+        "depth": 120,
+        "count": 80,
+        "size": 0.4,
+        "seed": 20,
+        "type": "huddle"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.2,
+        "crook": true,
+        "waddle": true,
+        "facing": "left",
+        "call": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1500,
+          "to": 1100,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The crooked beak. He comes running out of the crowd, calling, straight to your *feet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 58,
+        "type": "ice_bg"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.25,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.2,
+        "crook": true,
+        "waddle": true,
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1400,
+          "to": 900,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "You set Lucky down on the ice. Lucky whistles. And he bends down, and he *feeds* it.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 59,
+        "type": "ice_bg"
+       },
+       {
+        "x": 820,
+        "y": 1000,
+        "scale": 1.6,
+        "crook": true,
+        "bow": true,
+        "chick": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.18
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day ninety-one. The mothers come back from the *sea*. One of them walks straight to the crooked *beak*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 60,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1800,
+        "y": 980,
+        "dx": -900,
+        "dy": -150,
+        "count": 8,
+        "size": 0.6,
+        "type": "penguin_line"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.2,
+        "crook": true,
+        "chick": true,
+        "type": "emperor"
+       },
+       {
+        "x": 1050,
+        "y": 1000,
+        "scale": 1.2,
+        "facing": "left",
+        "call": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 91"
+     }
+    },
+    {
+     "text": "Lucky has a mom and a dad. And for the first time in ninety-one days, you *cry*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 520,
+        "sea": null,
+        "night": 0,
+        "seed": 67,
+        "type": "ice_bg"
+       },
+       {
+        "x": 760,
+        "y": 1080,
+        "scale": 1.9,
+        "crook": true,
+        "chick": true,
+        "type": "emperor"
+       },
+       {
+        "x": 1250,
+        "y": 1080,
+        "scale": 1.9,
+        "facing": "left",
+        "bow": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day one hundred. The plane comes back. And Ben is on it, with a cast on his *leg*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 0,
+        "seed": 61,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1560,
+        "y": 930,
+        "scale": 0.45,
+        "night": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 520,
+        "y": 850,
+        "scale": 0.55,
+        "facing": "right",
+        "type": "ski_plane"
+       },
+       {
+        "x": 860,
+        "y": 1030,
+        "scale": 1.15,
+        "tunic": "#3f6fa0",
+        "belt": "#2f5a8a",
+        "legs": "#2a3040",
+        "hair": "#6a4a2a",
+        "beard": true,
+        "beardColor": "#6a4a2a",
+        "hat": "beanie",
+        "capColor": "#e8b23a",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1080,
+        "y": 1030,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 100"
+     }
+    },
+    {
+     "text": "That evening, he checks the camera on the emergency hut. And he goes very *quiet*.",
+     "scene": {
+      "elements": [
+       {
+        "radio": true,
+        "radioX": 1300,
+        "window": true,
+        "view": "day",
+        "windowX": 500,
+        "type": "polar_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#3f6fa0",
+        "belt": "#2f5a8a",
+        "legs": "#2a3040",
+        "hair": "#6a4a2a",
+        "beard": true,
+        "beardColor": "#6a4a2a",
+        "hat": "beanie",
+        "capColor": "#e8b23a",
+        "pose": "hold",
+        "item": "tablet",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "On the night of the storm, one penguin stood outside that hut in the wind. Calling. For *hours*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 600,
+        "sea": null,
+        "night": 1,
+        "seed": 62,
+        "type": "ice_bg"
+       },
+       {
+        "x": 700,
+        "y": 980,
+        "scale": 1.2,
+        "type": "refuge_hut"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.2,
+        "crook": true,
+        "call": true,
+        "facing": "left",
+        "type": "emperor"
+       },
+       {
+        "density": 0.6,
+        "seed": 62,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "CAM 2 · DAY 75 · 2:14 AM",
+      "overlayAt": 0.05,
+      "tint": [
+       "#3a5a3a",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "A crooked beak.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "storm",
+        "type": "sky"
+       },
+       {
+        "top": 500,
+        "sea": null,
+        "night": 1,
+        "seed": 63,
+        "type": "ice_bg"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 3.6,
+        "crook": true,
+        "call": true,
+        "facing": "left",
+        "type": "emperor"
+       },
+       {
+        "density": 0.35,
+        "seed": 63,
+        "type": "blizzard"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        420
+       ]
+      },
+      "tint": [
+       "#3a5a3a",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "He wasn't calling for the colony. He was calling for his egg. And his egg was inside your *jacket*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "scale": 1.15,
+        "lamp": true,
+        "type": "polar_egg"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      },
+      "overlay": "HIS EGG.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Rule three says don't touch the animals. Nobody ever wrote a rule about the animals saving *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "sea": 760,
+        "night": 0,
+        "seed": 64,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "w": 800,
+        "depth": 110,
+        "count": 60,
+        "size": 0.4,
+        "seed": 22,
+        "type": "huddle"
+       },
+       {
+        "x": 520,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.1,
+        "crook": true,
+        "facing": "left",
+        "chick": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 660,
+        "sea": null,
+        "night": 0,
+        "seed": 65,
+        "type": "ice_bg"
+       },
+       {
+        "x": 1450,
+        "y": 930,
+        "scale": 0.5,
+        "night": false,
+        "type": "polar_station"
+       },
+       {
+        "x": 460,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9262d",
+        "belt": "#8a1a1e",
+        "legs": "#2f3a52",
+        "hair": "#4a3324",
+        "hat": "beanie",
+        "capColor": "#2f3a52",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 660,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#3f6fa0",
+        "belt": "#2f5a8a",
+        "legs": "#2a3040",
+        "hair": "#6a4a2a",
+        "beard": true,
+        "beardColor": "#6a4a2a",
+        "hat": "beanie",
+        "capColor": "#e8b23a",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 940,
+        "y": 1000,
+        "scale": 0.9,
+        "crook": true,
+        "facing": "left",
+        "chick": true,
+        "type": "emperor"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

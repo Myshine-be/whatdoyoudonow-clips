@@ -518,6 +518,7 @@
       case 'patch': return `<rect x="-36" y="-36" width="72" height="72" rx="6" fill="#c9ced2" stroke="${C.ink}" stroke-width="3"/><path d="M-26 -10 H26 M-26 10 H26" stroke="#8a9098" stroke-width="4"/>`;
       case 'phone': return `<rect x="-14" y="-26" width="28" height="50" rx="5" fill="#1f2530" stroke="${C.ink}" stroke-width="2"/><rect x="-10" y="-21" width="20" height="38" fill="#7fb0d8"/>`;
       case 'lantern': return g('translate(0 46)', lantern({}, S));
+      case 'egg': return `<ellipse cx="8" cy="-8" rx="22" ry="28" fill="#eef0de" stroke="${C.ink}" stroke-width="3"/>`;
       case 'bundle': return `<path d="M-10 -10 Q30 -40 70 -6 Q80 40 40 56 Q-10 60 -16 20 Z" fill="#c9b48a" stroke="${C.ink}" stroke-width="3"/><path d="M20 -24 Q30 -46 44 -26" stroke="${C.ink}" stroke-width="3" fill="none"/>`;
       case 'blanket': return `<path d="M-14 -16 Q30 -34 74 -14 L86 120 Q40 136 -8 122 Z" fill="#3f4f66" stroke="${C.ink}" stroke-width="3"/><path d="M14 -10 L20 118 M46 -14 L58 124" stroke="#2f3d52" stroke-width="4"/><circle cx="40" cy="132" r="5" fill="#9fc8da"/>`;
       case 'hose': return `<rect x="-6" y="-60" width="16" height="70" fill="#c9a03a" stroke="${C.ink}" stroke-width="2"/><path d="M2 10 Q-40 80 -10 160" stroke="#5b4433" stroke-width="14" fill="none"/>`;
@@ -2010,8 +2011,219 @@
     if (p.rec !== false) { if (Math.sin(S * 5) > -.3) o += `<circle cx="120" cy="110" r="18" fill="#ff3b3b"/>`; o += `<text x="156" y="130" font-family="Anton" font-size="54" fill="#fff" letter-spacing="3">REC</text><text x="120" y="1000" font-family="Anton" font-size="44" fill="#fff" letter-spacing="3">CAM 1 · HALLWAY</text>`; }
     o += `<text x="1800" y="1000" font-family="Anton" font-size="84" fill="#fff" text-anchor="end" letter-spacing="4">${esc(p.time || '')}</text>`;
     return o; }
-  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins, home, lawn, suburb_road, plank_fence, dig_hole, camp_lamp, sandbags, beams, pickup, police_car, mailbox, note_paper, envelopes, binocs, peephole, fence_gap, bedroom_in, kitchen_in, tunnel_in, tunnel_wall, house_plan, phone_view, cutaway, sink_pit, dustcloud, van, yard_sign, living_in, armchair, tea_table, mars_ground, mars_sky, earth_dot, dome, solar_array, rover, capsule, lander, parachute, hab_in, greenhouse_in, airlock_in, dust_storm, gauge, console_screen, mars_map, oxy_machine, radio_set, helmet_view, fjord, knarr, deck, longhouse, longhouse_in, fog, compass_bowl, lodestone, raven, ice_coast, north_map, viking_gear, liner, iceberg, crows_nest, boat_deck, lifeboat, cabin_in, corridor_in, wireless_in, rocket, atlantic_map, debris, floater, deckchair, attic_glow, attic_in, hospital_in, bus_stop, ambulance, morse_strip, laptop, old_photo, table_set, newspapers, walker, desert, pyramid, palm, mud_houses, bread_beer, canopy, sledge, gang, pour_closeup, rope_triangle, star_trails, wall_mark, passage_in, egypt_map, ramp_slope, rope_fray, ocean_bg, sea_station, octopus, octo_eye, porthole, station_in, fish_school, ghost_net, minisub, support_ship, buoy, light_cone, hose, egg_den, rain, earth_dam, flood_wall, flood_water, stone_bridge, roof_raft, locomotive, telegraph_in, valley_map, parlor_in, barbed_wire, truck_cab, pond, door_in, floor_prints, cam_feed };
-  const FULLFRAME = new Set(['truck_cab', 'pond', 'door_in', 'floor_prints', 'cam_feed', 'desert', 'star_trails', 'passage_in', 'ramp_slope', 'sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers', 'lawn', 'suburb_road', 'binocs', 'peephole', 'fence_gap', 'bedroom_in', 'kitchen_in', 'tunnel_in', 'tunnel_wall', 'phone_view', 'cutaway', 'living_in', 'mars_ground', 'mars_sky', 'hab_in', 'greenhouse_in', 'airlock_in', 'dust_storm', 'helmet_view', 'fjord', 'deck', 'longhouse_in', 'fog', 'ice_coast', 'boat_deck', 'cabin_in', 'corridor_in', 'wireless_in', 'debris', 'attic_in', 'hospital_in', 'ocean_bg', 'porthole', 'station_in', 'fish_school', 'rain', 'flood_wall', 'flood_water', 'telegraph_in', 'parlor_in', 'barbed_wire']);
+  // ===== Stories assets: Antarctica (story 012, 100 Days in Antarctica) =====
+  const _pn = v => v === true ? 1 : clamp(v || 0, 0, 1);
+  // ice_bg: full-frame snowy Antarctic landscape under a sky element. top (horizon y), sea (y where flat sea ice starts, optional), night 0..1, seed, cliffs (ice cliff edge at sea)
+  function ice_bg(p, S) {
+    const n = _pn(p.night), r = rng(p.seed || 7), top = p.top ?? 700, sea = p.sea;
+    const far = mix('#c9d8e6', '#2c3c5a', n), snow = mix('#eef3f7', '#43577c', n), snow2 = shade(snow, -.07), line = shade(snow, -.2), ice = mix('#bcd8e8', '#2f4566', n);
+    let d = `M-500 ${top}`; for (let x = -500; x <= W + 500; x += 110) d += ` L${x} ${top - 25 - r() * 95}`; d += ` L${W + 500} ${top} Z`;
+    let o = `<path d="${d}" fill="${far}" stroke="${C.ink}" stroke-width="3" stroke-linejoin="round"/>`;
+    for (let x = -500; x <= W + 500; x += 330) o += `<path d="M${x} ${top - 40} l40 -40 l40 40 Z" fill="${mix('#ffffff', '#5a6e90', n)}" opacity=".5"/>`;
+    o += `<rect x="-500" y="${top}" width="${W + 1000}" height="${H + 600 - top}" fill="${snow}"/><path d="M-500 ${top} H${W + 500}" stroke="${line}" stroke-width="3"/>`;
+    const bot = sea ?? H + 100;
+    for (let i = 0; i < 10; i++) { const x = -200 + r() * (W + 400), y = top + 30 + r() * Math.max(20, bot - top - 50), w = 110 + r() * 260; o += `<path d="M${x - w} ${y} Q${x} ${y - 22 - r() * 22} ${x + w} ${y} Z" fill="${snow2}" stroke="${line}" stroke-width="3"/>`; }
+    if (sea != null) {
+      o += `<rect x="-500" y="${sea}" width="${W + 1000}" height="${H + 600 - sea}" fill="${ice}"/>`;
+      if (p.cliffs !== false) o += `<path d="M-500 ${sea} L${W + 500} ${sea} L${W + 500} ${sea - 26} Q1400 ${sea - 40} 960 ${sea - 22} T-500 ${sea - 30} Z" fill="${snow}" stroke="${C.ink}" stroke-width="4"/>`;
+      for (let i = 0; i < 7; i++) { const x = r() * W, y = sea + 30 + r() * (H - sea); o += `<path d="M${x} ${y} l${40 + r() * 60} ${8 - r() * 16} l${40 + r() * 60} ${8 - r() * 16}" stroke="${shade(ice, -.2)}" stroke-width="3" fill="none"/>`; }
+    }
+    if (n < .5) for (let i = 0; i < 18; i++) { const x = r() * W, y = top + 20 + r() * (H - top); o += `<circle cx="${x}" cy="${y}" r="${2 + r() * 2}" fill="#fff" opacity="${(.4 + .6 * Math.abs(Math.sin(S * 2 + i))) * (1 - n)}"/>`; }
+    return o;
+  }
+  // aurora: green/purple light ribbons across the sky (full frame). strength 0..1, color
+  function aurora(p, S) {
+    const c = p.color || '#5ff0a0', k = p.strength ?? 1; let o = '';
+    for (let i = 0; i < 3; i++) { const y0 = 130 + i * 75; let d = `M-300 ${y0}`;
+      for (let x = -300; x <= W + 300; x += 160) d += ` Q${x + 80} ${y0 + Math.sin(S * .5 + x * .004 + i) * 60 - 40} ${x + 160} ${y0 + Math.sin(S * .4 + (x + 160) * .005 + i * 2) * 50}`;
+      o += `<path d="${d}" stroke="${c}" stroke-width="${80 - i * 18}" fill="none" opacity="${((.16 + .07 * Math.sin(S * .8 + i)) * k).toFixed(3)}" stroke-linecap="round"/><path d="${d}" stroke="${i % 2 ? '#b98af5' : '#c9ffe0'}" stroke-width="8" fill="none" opacity="${(.3 * k).toFixed(2)}" transform="translate(0 34)"/>`; }
+    return o;
+  }
+  // blizzard: overlay of white haze + wind-driven snow streaks. density 0..1 (haze), count, angle°, seed, color
+  function blizzard(p, S) {
+    const dn = clamp(p.density ?? .6, 0, 1), r = rng(p.seed || 3), n = p.count ?? 150, ang = (p.angle ?? 16) * Math.PI / 180, span = W + 800;
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="${p.color || '#e6edf3'}" opacity="${(dn * .74).toFixed(2)}"/>`;
+    for (let i = 0; i < n; i++) { const sp = 700 + r() * 900, x0 = r() * span, y = r() * (H + 300) - 150 + Math.sin(S * 3 + i) * 12, x = ((x0 + S * sp) % span) - 400, L = 30 + r() * 70;
+      o += `<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x - Math.cos(ang) * L).toFixed(1)}" y2="${(y - Math.sin(ang) * L).toFixed(1)}" stroke="#ffffff" stroke-width="${(2 + r() * 4).toFixed(1)}" opacity="${(.55 + r() * .4).toFixed(2)}" stroke-linecap="round"/>`; }
+    return o;
+  }
+  // polar_station: SKUA STATION — orange modules on stilts (feet at y=0). night, lit:false (dark windows), name, smoke (from the generator house), mast:false, tank:false
+  function polar_station(p, S) {
+    const n = p.night ? .45 : 0, org = _nt('#e8763a', n), org2 = shade(org, -.2), leg = _nt('#4a4f58', n), win = p.lit === false ? _nt('#2a3a4a', n) : '#ffd98a', snow = _nt('#f4f7fa', n); let o = '';
+    if (p.mast !== false) { o += `<path d="M-700 0 L-680 -600 L-660 0 Z" fill="none" stroke="${_nt('#8a9098', n)}" stroke-width="7"/>`; for (let y = -80; y > -580; y -= 70) o += `<line x1="${-700 + (-y) / 600 * 20}" y1="${y}" x2="${-660 - (-y) / 600 * 20}" y2="${y}" stroke="${_nt('#8a9098', n)}" stroke-width="4"/>`; o += `<circle cx="-680" cy="-610" r="12" fill="#ff4a3a" opacity="${p.lit === false ? .2 : .35 + .65 * (Math.sin(S * 3) > 0)}"/>`; }
+    const mod = (x, w, h, lh, nw, label) => {
+      let s = ''; for (let i = 0; i < 4; i++) { const lx = x + 30 + i * (w - 60) / 3; s += `<rect x="${lx - 10}" y="${-lh}" width="20" height="${lh}" fill="${leg}" stroke="${C.ink}" stroke-width="3"/>`; }
+      s += `<rect x="${x}" y="${-lh - h}" width="${w}" height="${h}" rx="12" fill="${org}" stroke="${C.ink}" stroke-width="6"/><rect x="${x + 3}" y="${-lh - 40}" width="${w - 6}" height="34" fill="${org2}"/>`;
+      s += `<path d="M${x - 8} ${-lh - h + 6} Q${x + w / 2} ${-lh - h - 30} ${x + w + 8} ${-lh - h + 6} Z" fill="${snow}" stroke="${C.ink}" stroke-width="4"/>`;
+      for (let i = 0; i < nw; i++) { const wx = x + (i + .5) * w / nw; s += `<rect x="${wx - 30}" y="${-lh - h + 46}" width="60" height="50" rx="6" fill="${win}" stroke="${C.ink}" stroke-width="4"/>` + (p.lit === false ? '' : `<circle cx="${wx}" cy="${-lh - h + 71}" r="70" fill="#ffd98a" opacity=".12"/>`); }
+      if (label) s += `<text x="${x + w / 2}" y="${-lh - 14}" font-family="Anton" font-size="28" fill="#ffffff" text-anchor="middle" letter-spacing="4">${esc(label)}</text>`;
+      return s; };
+    o += `<rect x="-60" y="${-90 - 140}" width="70" height="60" fill="${_nt('#c9ced2', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += mod(-600, 560, 220, 90, 4, p.name === false ? '' : (p.name || 'SKUA STATION')) + mod(0, 360, 180, 90, 3);
+    o += `<path d="M-560 -90 L-620 0 M-520 -90 L-580 0" stroke="${leg}" stroke-width="8"/><rect x="-640" y="-8" width="100" height="10" fill="${leg}"/>`;
+    // generator house + chimney
+    o += `<rect x="420" y="-170" width="220" height="150" rx="8" fill="${_nt('#c9ced2', n)}" stroke="${C.ink}" stroke-width="6"/><rect x="420" y="-20" width="220" height="20" fill="${leg}"/><rect x="560" y="-240" width="30" height="80" fill="${_nt('#6a7078', n)}" stroke="${C.ink}" stroke-width="4"/><rect x="460" y="-120" width="60" height="100" fill="${_nt('#8a9098', n)}" stroke="${C.ink}" stroke-width="4"/><path d="M412 -166 Q530 -196 648 -166 Z" fill="${snow}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.smoke) o += g('translate(575 -240) scale(.8)', smoke({}, S)).replace(/#3a3a3e/g, '#26262a');
+    else if (p.lit !== false) for (let i = 0; i < 3; i++) { const k = (S * .4 + i / 3) % 1; o += `<circle cx="${575 + k * 50}" cy="${-250 - k * 160}" r="${14 + k * 30}" fill="#dfe4ea" opacity="${(.5 * (1 - k)).toFixed(2)}"/>`; }
+    if (p.tank !== false) o += `<rect x="700" y="-130" width="260" height="96" rx="48" fill="${_nt('#3f6a4a', n)}" stroke="${C.ink}" stroke-width="6"/><rect x="730" y="-34" width="24" height="34" fill="${leg}"/><rect x="900" y="-34" width="24" height="34" fill="${leg}"/><text x="830" y="-72" font-family="Anton" font-size="26" fill="#f4f7fa" text-anchor="middle">FUEL</text><path d="M700 -80 Q660 -60 640 -60" stroke="${C.ink}" stroke-width="8" fill="none"/>`;
+    o += `<path d="M-760 6 Q0 -36 1000 6 Z" fill="${snow}" stroke="${shade(snow, -.18)}" stroke-width="3"/>`;
+    return o;
+  }
+  // refuge_hut: small red emergency hut (feet at y=0). night, lit, stove (chimney smoke), sign
+  function refuge_hut(p, S) {
+    const n = p.night ? .45 : 0, red = _nt('#c9262d', n), snow = _nt('#f4f7fa', n); let o = `<rect x="-150" y="-180" width="300" height="180" rx="14" fill="${red}" stroke="${C.ink}" stroke-width="6"/>`;
+    o += `<rect x="70" y="-220" width="26" height="60" fill="${_nt('#6a7078', n)}" stroke="${C.ink}" stroke-width="4"/><path d="M-160 -174 Q0 -214 160 -174 Z" fill="${snow}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="-110" y="-130" width="80" height="130" fill="${_nt('#8a1a1e', n)}" stroke="${C.ink}" stroke-width="4"/><circle cx="-44" cy="-64" r="6" fill="#e3b93a"/><rect x="10" y="-130" width="90" height="60" rx="6" fill="${p.lit ? '#ffd98a' : _nt('#2a3a4a', n)}" stroke="${C.ink}" stroke-width="4"/>` + (p.lit ? `<circle cx="55" cy="-100" r="80" fill="#ffd98a" opacity=".14"/>` : '');
+    if (p.sign !== false) o += `<text x="55" y="-30" font-family="Anton" font-size="22" fill="#ffffff" text-anchor="middle" letter-spacing="2">REFUGE</text>`;
+    if (p.stove) for (let i = 0; i < 3; i++) { const k = (S * .4 + i / 3) % 1; o += `<circle cx="${83 + k * 40}" cy="${-228 - k * 140}" r="${10 + k * 24}" fill="#dfe4ea" opacity="${(.55 * (1 - k)).toFixed(2)}"/>`; }
+    o += `<path d="M-200 6 Q0 -22 220 6 Z" fill="${snow}" stroke="${shade(snow, -.18)}" stroke-width="3"/>`;
+    return o;
+  }
+  // flag_line: bamboo poles with flags and a guide rope, from x/y toward +dx/+dy (shrinks with distance). n, shrink, broken (index of the missing rope span), wind, flag color, night
+  function flag_line(p, S) {
+    const n = p.n || 7, dx = p.dx ?? 1000, dy = p.dy ?? -140, sh = p.shrink ?? .55, fc = p.flag || '#c9262d', nt = p.night ? .45 : 0, pts = []; let o = '';
+    for (let i = 0; i < n; i++) { const k = i / (n - 1); pts.push([dx * k, dy * k, 1 - sh * k]); }
+    for (let i = 0; i < n - 1; i++) { const [x, y, s] = pts[i], [x2, y2, s2] = pts[i + 1];
+      if (p.broken === i) { o += `<path d="M${x} ${y - 120 * s} q${26 * s} ${50 * s} ${14 * s} ${110 * s}" stroke="#2a2a30" stroke-width="${5 * s + 1}" fill="none"/><path d="M${x2} ${y2 - 120 * s2} q${-20 * s2} ${40 * s2} ${-6 * s2} ${100 * s2}" stroke="#2a2a30" stroke-width="${5 * s2 + 1}" fill="none"/>`; continue; }
+      o += `<path d="M${x} ${y - 120 * s} Q${(x + x2) / 2} ${(y + y2) / 2 - 90 * (s + s2) / 2} ${x2} ${y2 - 120 * s2}" stroke="#2a2a30" stroke-width="${5 * s + 1}" fill="none"/>`; }
+    for (const [x, y, s] of pts) { const wv = Math.sin(S * 8 + x) * 10 * s * (p.wind ?? 1);
+      o += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y - 175 * s}" stroke="${_nt('#c9a36a', nt)}" stroke-width="${8 * s + 1}" stroke-linecap="round"/><path d="M${x} ${y - 175 * s} L${x + 76 * s} ${y - 152 * s + wv} L${x} ${y - 128 * s} Z" fill="${_nt(fc, nt)}" stroke="${C.ink}" stroke-width="${3 * s + 1}"/>`; }
+    return o;
+  }
+  // penguin_chick: grey downy emperor chick (feet at y=0). call (beak up, open), night
+  function penguin_chick(p, S) {
+    const nt = p.night ? .4 : 0, f = p.facing === 'left' ? -1 : 1, bob = Math.sin(S * 4) * 2, up = p.call ? -30 : 0;
+    let o = `<ellipse cx="-10" cy="-2" rx="16" ry="6" fill="${_nt('#3a3a40', nt)}"/><ellipse cx="14" cy="-2" rx="16" ry="6" fill="${_nt('#3a3a40', nt)}"/>`;
+    o += `<ellipse cx="0" cy="${-44 + bob}" rx="38" ry="46" fill="${_nt('#a7adb5', nt)}" stroke="${C.ink}" stroke-width="5"/><path d="M-36 ${-50 + bob} Q-54 -30 -40 -14" stroke="${_nt('#8a9098', nt)}" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+    o += g(`translate(6 ${-96 + bob}) rotate(${up})`, `<circle r="30" fill="${_nt('#1f232b', nt)}" stroke="${C.ink}" stroke-width="4"/><ellipse cx="10" cy="4" rx="17" ry="15" fill="${_nt('#f7f6f0', nt)}"/><circle cx="12" cy="0" r="4" fill="${C.ink}"/><path d="M24 6 L44 ${p.call ? 2 : 10} L24 14 Z" fill="${_nt('#1f232b', nt)}"/>${p.call ? `<path d="M26 14 L42 20" stroke="${C.ink}" stroke-width="3"/>` : ''}`);
+    return g(`scale(${f} 1)`, o);
+  }
+  // emperor: emperor penguin, side view (feet at y=0). facing, egg (on its feet under the fold), chick (chick at its feet), crook (crooked beak), call (head up, calling), bow (bends down: feeding), waddle (walk sway), phase, night
+  function emperor(p, S) {
+    const f = p.facing === 'left' ? -1 : 1, nt = p.night ? .4 : 0, ph = p.phase || 0;
+    const sw = p.waddle ? Math.sin(S * 6 + ph) * 7 : Math.sin(S * 1.4 + ph) * 1.5;
+    const blk = _nt('#1f232b', nt), wht = _nt('#f4f2ec', nt), yel = _nt('#f2b43a', nt), org = _nt('#e8763a', nt);
+    let o = `<ellipse cx="-14" cy="-2" rx="34" ry="9" fill="${_nt('#2a2a30', nt)}"/><ellipse cx="24" cy="-2" rx="34" ry="9" fill="${_nt('#2a2a30', nt)}"/>`;
+    if (p.chick) o += g('translate(96 0) scale(.85)', penguin_chick({ night: p.night, facing: 'left', call: p.bow || p.call }, S));
+    let body = `<path d="M-62 -10 Q-86 -120 -42 -192 Q0 -218 30 -184 Q72 -112 60 -10 Z" fill="${blk}" stroke="${C.ink}" stroke-width="5"/>`;
+    body += `<path d="M-26 -14 Q-40 -110 -2 -172 Q40 -160 50 -100 Q58 -50 46 -14 Z" fill="${wht}"/><path d="M0 -168 Q30 -150 42 -120" stroke="${yel}" stroke-width="10" fill="none" opacity=".7"/>`;
+    body += g(`rotate(${sw * 1.5} -46 -150)`, `<path d="M-46 -152 Q-82 -84 -66 -36 Q-50 -90 -36 -142 Z" fill="${blk}" stroke="${C.ink}" stroke-width="4"/>`);
+    if (p.egg) body += `<ellipse cx="16" cy="-18" rx="22" ry="17" fill="${_nt('#eef0de', nt)}" stroke="${C.ink}" stroke-width="3"/><path d="M-20 -28 Q16 -4 52 -28 L52 -40 Q16 -18 -20 -40 Z" fill="${wht}" stroke="${C.ink}" stroke-width="2"/>`;
+    const beak = p.crook ? `<path d="M26 -6 L60 -2 L80 22 L70 26 L54 8 L26 8 Z" fill="${blk}" stroke="${C.ink}" stroke-width="3"/><path d="M38 2 L56 4 L70 20" stroke="${org}" stroke-width="5" fill="none"/>`
+      : `<path d="M26 -6 Q80 0 94 16 Q70 12 26 8 Z" fill="${blk}" stroke="${C.ink}" stroke-width="3"/><path d="M40 4 Q70 8 86 14" stroke="${org}" stroke-width="5" fill="none"/>`;
+    const hr = p.call ? -38 + Math.sin(S * 10) * 3 : p.bow ? 48 : sw;
+    body += g(`translate(8 -192) rotate(${hr})`, `<circle r="38" fill="${blk}" stroke="${C.ink}" stroke-width="5"/><ellipse cx="-6" cy="18" rx="13" ry="22" fill="${yel}"/><circle cx="14" cy="-8" r="5" fill="#0a0a0c"/><circle cx="15.5" cy="-9.5" r="1.6" fill="#fff"/>${beak}${p.call ? `<path d="M30 10 L64 30" stroke="${C.ink}" stroke-width="3"/>` : ''}`);
+    o += g(`rotate(${p.bow ? 16 : 0} 0 -10)`, body);
+    return g(`scale(${f} 1)`, o);
+  }
+  const _mini = (x, y, s, f, nt) => g(`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(s * f).toFixed(3)} ${s.toFixed(3)})`, `<path d="M-40 0 Q-52 -90 -10 -130 Q30 -140 40 -100 Q50 -50 38 0 Z" fill="${_nt('#1f232b', nt)}" stroke="${C.ink}" stroke-width="5"/><path d="M-4 -6 Q-12 -70 14 -104 Q38 -80 34 -6 Z" fill="${_nt('#f4f2ec', nt)}"/><ellipse cx="8" cy="-108" rx="8" ry="11" fill="${_nt('#f2b43a', nt)}"/><path d="M16 -124 L46 -116 L16 -112 Z" fill="${_nt('#1f232b', nt)}"/>`);
+  // huddle: a big crowd of emperor penguins (front row feet at y=0). w (width), depth, count, size, seed, night, tight (storm: packed dome)
+  function huddle(p, S) {
+    const r = rng(p.seed || 4), w = p.w || 900, dp = p.depth || 160, nt = p.night ? .4 : 0, sz = p.size || .5, list = [];
+    for (let i = 0; i < (p.count || 70); i++) { const yk = r(), y = -yk * dp, half = w / 2 * (p.tight ? Math.sqrt(1 - yk * .85) * .7 : 1), x = (r() * 2 - 1) * half; list.push([x + Math.sin(S * .8 + i) * 3, y, sz * (1 - yk * .35) * (.85 + r() * .3), r() < .5 ? 1 : -1]); }
+    list.sort((a, b) => a[1] - b[1]);
+    return list.map(([x, y, s, f]) => _mini(x, p.tight ? y * 1.25 - 0 : y, s, f, nt)).join('');
+  }
+  // penguin_line: penguins walking in a long line from x/y toward +dx/+dy (shrinking with distance). count, size, speed, night
+  function penguin_line(p, S) {
+    const n = p.count || 14, dx = p.dx ?? 1400, dy = p.dy ?? -120, sh = p.shrink ?? .6, sz = p.size || .55, nt = p.night ? .4 : 0, off = (S * (p.speed ?? .03)) % (1 / n); let o = '';
+    const f = dx < 0 ? 1 : -1;
+    for (let i = n - 1; i >= 0; i--) { const k = i / n + off, x = dx * k, y = dy * k, s = sz * (1 - sh * k); o += g(`rotate(${Math.sin(S * 6 + i) * 6} ${x} ${y})`, _mini(x, y, s, f, nt)); }
+    return o;
+  }
+  // polar_egg: close-up of an emperor egg (centre). crack 0..1, hatch 0..1 (chick head out), snow (on bare snow), nest (in a knitted hat), lamp (warm glow), color
+  function polar_egg(p, S) {
+    const cr = clamp(p.crack || 0, 0, 1), ht = clamp(p.hatch || 0, 0, 1); let o = '';
+    if (p.lamp) { const id = uid('eg'); o += `<defs><radialGradient id="${id}"><stop offset="0" stop-color="#ffcf6a" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf6a" stop-opacity="0"/></radialGradient></defs><circle cy="-60" r="520" fill="url(#${id})"/>`; }
+    if (p.snow) o += `<ellipse cy="190" rx="700" ry="90" fill="#e6eef4" stroke="#b8c8d6" stroke-width="4"/>`;
+    o += `<ellipse cy="196" rx="180" ry="30" fill="#000" opacity=".18"/>`;
+    if (p.nest) o += `<path d="M-250 40 Q-250 230 0 236 Q250 230 250 40 Z" fill="#a5262a" stroke="${C.ink}" stroke-width="7"/>` + [60, 110, 160].map(y => `<path d="M-236 ${y} Q0 ${y + 50} 236 ${y}" stroke="#7a1a1e" stroke-width="8" fill="none"/>`).join('');
+    if (ht > 0) o += g(`translate(10 ${-120 - ht * 90})`, `<circle r="80" fill="#1f232b" stroke="${C.ink}" stroke-width="6"/><ellipse cx="22" cy="10" rx="44" ry="38" fill="#f7f6f0"/><circle cx="26" cy="0" r="9" fill="${C.ink}"/><path d="M60 14 L110 ${6 + Math.sin(S * 8) * 6} L60 34 Z" fill="#1f232b"/>`);
+    const top = ht > 0 ? `<path d="M-150 -10 L-110 -60 L-70 -20 L-30 -70 L10 -24 L50 -72 L90 -26 L130 -66 L150 -10 Q150 200 0 200 Q-150 200 -150 -10 Z" fill="${p.color || '#eef0de'}" stroke="${C.ink}" stroke-width="7"/>`
+      : `<ellipse cx="0" cy="20" rx="150" ry="185" fill="${p.color || '#eef0de'}" stroke="${C.ink}" stroke-width="7"/><ellipse cx="-50" cy="-60" rx="30" ry="56" fill="#ffffff" opacity=".55"/>`;
+    o += top;
+    if (cr > 0 && ht === 0) { const pts = [[-40, -110], [-10, -80], [-30, -40], [10, -10], [-6, 30], [30, 60]], m = Math.max(1, Math.round(cr * pts.length)); o += `<path d="M${pts.slice(0, m).map(q => q.join(' ')).join(' L')}" stroke="${C.ink}" stroke-width="6" fill="none"/>`; }
+    if (p.nest) o += `<path d="M-250 40 Q0 90 250 40 L250 70 Q0 120 -250 70 Z" fill="#c9363a" stroke="${C.ink}" stroke-width="6"/>`;
+    return o;
+  }
+  // ski_plane: red twin-prop ski plane, side view (centre of the fuselage). facing, night (lights)
+  function ski_plane(p, S) {
+    const f = p.facing === 'left' ? -1 : 1, red = '#c9262d', wht = '#f4f2ec'; let o = '';
+    o += `<path d="M-330 -10 L-430 -120 L-380 -120 L-300 -40 Z" fill="${red}" stroke="${C.ink}" stroke-width="6"/><path d="M-380 -30 L-460 -20 L-380 0 Z" fill="${red}" stroke="${C.ink}" stroke-width="5"/>`;
+    o += `<path d="M-340 -50 Q-300 -70 240 -66 Q330 -60 350 0 Q330 50 240 52 L-300 40 Q-350 20 -340 -50 Z" fill="${wht}" stroke="${C.ink}" stroke-width="7"/><path d="M-336 6 L346 6 Q340 30 240 40 L-310 30 Z" fill="${red}"/>`;
+    for (let i = 0; i < 6; i++) o += `<rect x="${-200 + i * 66}" y="-40" width="36" height="28" rx="6" fill="#5fa8d8" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<path d="M260 -60 Q310 -50 330 -20 L270 -20 Z" fill="#5fa8d8" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="-150" y="-92" width="380" height="24" rx="10" fill="${red}" stroke="${C.ink}" stroke-width="5"/><rect x="40" y="-100" width="110" height="46" rx="20" fill="${wht}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<ellipse cx="160" cy="-78" rx="10" ry="${70 * Math.abs(Math.cos(S * 40))}" fill="#3a3e46" opacity=".6"/><ellipse cx="160" cy="-78" rx="8" ry="80" fill="#c9ced2" opacity=".25"/>`;
+    o += `<path d="M-80 40 L-90 100 M60 40 L70 100 M260 40 L270 90" stroke="${C.ink}" stroke-width="7"/><path d="M-170 100 Q-180 86 -160 84 L130 84 Q170 90 150 104 Z" fill="#c9ced2" stroke="${C.ink}" stroke-width="5"/><path d="M220 92 L320 92 Q340 96 320 106 L220 106 Z" fill="#c9ced2" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<circle cx="-430" cy="-118" r="9" fill="#ff4a3a" opacity="${.35 + .65 * (Math.sin(S * 5) > 0)}"/>`;
+    return g(`scale(${f} 1)`, o);
+  }
+  // polar_in: inside Skua Station (full frame). night, dark (power off, flicker), cold (frost), alarm, smoke (grey haze), window/windowX + view night|storm|penguins|aurora|day, radio/radioX ("dead" = no wave), mattress/mattressX, nest/nestX (egg in a hat under a lamp; "chick"), tally/tallyX, sign/signX (rules on the door), heater (red glow)
+  function polar_in(p, S) {
+    const n = p.dark ? .62 : (p.night ? .4 : 0), cold = p.cold ? .3 : 0, wall = mix(_nt('#d9cfbd', n), '#a9cde2', cold), pan = shade(wall, -.1); let o = `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="${wall}"/>`;
+    for (let x = -400; x < W + 500; x += 240) o += `<line x1="${x}" y1="-100" x2="${x}" y2="860" stroke="${pan}" stroke-width="6"/>`;
+    o += `<rect x="-500" y="-500" width="${W + 1000}" height="560" fill="${shade(wall, -.06)}"/><rect x="-500" y="50" width="${W + 1000}" height="16" fill="${_nt('#e8763a', n)}"/>`;
+    for (const x of [500, 1420]) o += `<rect x="${x - 110}" y="20" width="220" height="22" rx="8" fill="${n > .5 ? '#5a5a50' : '#fff6d8'}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<rect x="-500" y="860" width="${W + 1000}" height="400" fill="${_nt('#5a5f6a', n)}"/><path d="M-500 860 H${W + 500}" stroke="${C.ink}" stroke-width="5"/>`;
+    if (p.window !== false) { const wx = p.windowX ?? 1400, wy = 380, ww = 420, wh = 300, id = uid('pw'), v = p.view || 'night', nn = v === 'day' ? 0 : 1;
+      let inner = `<rect x="-200" y="-200" width="${W + 400}" height="${H + 400}" fill="${v === 'day' ? '#a9c6d8' : '#0c1220'}"/>`;
+      if (v !== 'day') inner += stars({ seed: 3 }, S);
+      if (v === 'aurora') inner += aurora({}, S);
+      inner += ice_bg({ top: 620, sea: 820, night: nn, seed: 9 }, S);
+      if (v === 'penguins') inner += g('translate(960 1000)', huddle({ w: 1300, depth: 160, count: 90, size: .5, night: true, seed: 6 }, S));
+      if (v === 'storm') inner += blizzard({ density: .95, count: 160 }, S);
+      o += `<rect x="${wx - ww / 2 - 26}" y="${wy - wh / 2 - 26}" width="${ww + 52}" height="${wh + 52}" rx="14" fill="${_nt('#8a929c', n)}" stroke="${C.ink}" stroke-width="6"/><defs><clipPath id="${id}"><rect x="${wx - ww / 2}" y="${wy - wh / 2}" width="${ww}" height="${wh}" rx="8"/></clipPath></defs><g clip-path="url(#${id})">${g(`translate(${wx} ${wy}) scale(${ww / W * 1.05}) translate(-960 -544)`, inner)}</g><rect x="${wx - ww / 2}" y="${wy - wh / 2}" width="${ww}" height="${wh}" rx="8" fill="none" stroke="${C.ink}" stroke-width="6"/><line x1="${wx}" y1="${wy - wh / 2}" x2="${wx}" y2="${wy + wh / 2}" stroke="${C.ink}" stroke-width="6"/>`;
+      if (p.cold) o += `<rect x="${wx - ww / 2}" y="${wy + wh / 2 - 60}" width="${ww}" height="60" fill="#ffffff" opacity=".55"/>`; }
+    if (p.sign) { const sx = p.signX ?? 300; o += `<rect x="${sx - 150}" y="200" width="300" height="660" fill="${_nt('#8a929c', n)}" stroke="${C.ink}" stroke-width="6"/><circle cx="${sx + 110}" cy="560" r="12" fill="#c9ced2" stroke="${C.ink}" stroke-width="3"/><rect x="${sx - 110}" y="260" width="220" height="200" fill="${_nt('#fbf8ee', n)}" stroke="${C.ink}" stroke-width="4"/>` + ['1. FLAG LINE', '2. NO FIRE', '3. NO TOUCH'].map((t, i) => `<text x="${sx}" y="${312 + i * 58}" font-family="Anton" font-size="34" fill="${i === 2 ? '#c9262d' : '#1d1f24'}" text-anchor="middle">${t}</text>`).join(''); }
+    if (p.heater) { const hx = p.heaterX ?? 900; o += `<rect x="${hx - 120}" y="700" width="240" height="140" rx="10" fill="${_nt('#c9ced2', n)}" stroke="${C.ink}" stroke-width="5"/>` + [0, 1, 2, 3, 4].map(i => `<line x1="${hx - 90 + i * 45}" y1="720" x2="${hx - 90 + i * 45}" y2="820" stroke="${p.heater === 'off' ? '#8a9098' : '#ff6a3a'}" stroke-width="10"/>`).join('') + (p.heater === 'off' ? '' : `<circle cx="${hx}" cy="770" r="190" fill="#ff8a3a" opacity="${.12 + .04 * Math.sin(S * 3)}"/>`); }
+    if (p.radio) { const rx = p.radioX ?? 560; o += `<rect x="${rx - 300}" y="640" width="600" height="40" fill="${_nt('#6b4a34', n)}" stroke="${C.ink}" stroke-width="4"/><rect x="${rx - 270}" y="680" width="24" height="180" fill="${_nt('#4a4f58', n)}"/><rect x="${rx + 246}" y="680" width="24" height="180" fill="${_nt('#4a4f58', n)}"/>` + g(`translate(${rx} 640) scale(.55)`, radio_set({ wave: p.radio !== 'dead', night: n > 0 }, S)); }
+    if (p.nest) { const nx = p.nestX ?? (p.radioX ?? 560) + 200; o += `<path d="M${nx} 380 L${nx} 470" stroke="${C.ink}" stroke-width="5"/><path d="M${nx - 50} 470 L${nx + 50} 470 L${nx + 30} 500 L${nx - 30} 500 Z" fill="#3a3e46" stroke="${C.ink}" stroke-width="4"/><circle cx="${nx}" cy="560" r="150" fill="#ffcf6a" opacity="${.18 + .04 * Math.sin(S * 2)}"/>` + g(`translate(${nx} 610) scale(.3)`, polar_egg({ nest: true, hatch: p.nest === 'chick' ? 1 : 0 }, S)); }
+    if (p.mattress) { const mx = p.mattressX ?? 1500; o += `<rect x="${mx - 280}" y="800" width="560" height="70" rx="20" fill="${_nt('#3f6fa0', n)}" stroke="${C.ink}" stroke-width="5"/><rect x="${mx + 120}" y="776" width="130" height="44" rx="18" fill="${_nt('#ece8e0', n)}" stroke="${C.ink}" stroke-width="4"/>`; }
+    if (p.tally) { const tx = p.tallyX ?? 700; for (let i = 0; i < p.tally; i++) { const grp = Math.floor(i / 5), k = i % 5, x = tx + (grp % 10) * 62 + k * 11, y = 140 + Math.floor(grp / 10) * 80; o += k === 4 ? `<line x1="${x - 46}" y1="${y + 50}" x2="${x + 4}" y2="${y + 4}" stroke="#a5423a" stroke-width="5"/>` : `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 54}" stroke="${C.ink}" stroke-width="5"/>`; } }
+    if (p.cold) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#bfe6ff" opacity=".12"/>` + [[80, 100], [W - 140, 110], [120, 820], [W - 80, 800]].map(([x, y]) => `<path d="M${x - 60} ${y} L${x + 60} ${y} M${x} ${y - 60} L${x} ${y + 60} M${x - 42} ${y - 42} L${x + 42} ${y + 42} M${x + 42} ${y - 42} L${x - 42} ${y + 42}" stroke="#ffffff" stroke-width="5" opacity=".5"/>`).join('');
+    if (p.smoke) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#4a4a50" opacity="${.35 + .08 * Math.sin(S * 2)}"/>` + [300, 900, 1500].map((x, i) => g(`translate(${x} 900) scale(1.4)`, smoke({}, S + i))).join('');
+    if (p.dark) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#000" opacity="${.2 + .12 * (Math.sin(S * 9) * Math.sin(S * 3.1) > .3)}"/>`;
+    if (p.alarm) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#ff1a1a" opacity="${.08 + .16 * (Math.sin(S * 7) > 0)}"/><circle cx="960" cy="40" r="26" fill="#ff3a2a" stroke="${C.ink}" stroke-width="4"/>`;
+    return o;
+  }
+  // gen_room: the generator room (full frame). fire 0..1, smoke, burned (main generator a black wreck), backup ("on" shakes + exhaust, "off"), frost (frozen fuel pipe), torch (a small gas flame on the pipe at torchX), dark, alarm
+  function gen_room(p, S) {
+    const n = p.dark ? .62 : 0, wall = _nt('#9aa0a8', n); let o = `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="${wall}"/>`;
+    for (let y = 40; y < 860; y += 90) o += `<line x1="-500" y1="${y}" x2="${W + 500}" y2="${y}" stroke="${shade(wall, -.08)}" stroke-width="4"/>`;
+    o += `<rect x="-500" y="860" width="${W + 1000}" height="400" fill="${_nt('#5a5f6a', n)}"/><path d="M-500 860 H${W + 500}" stroke="${C.ink}" stroke-width="5"/>`;
+    const fy = 250; o += `<rect x="-500" y="${fy}" width="${W + 1000}" height="26" fill="${p.frost ? '#d8eef8' : _nt('#3f6a4a', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.frost) for (let x = -400; x < W + 400; x += 70) o += `<path d="M${x} ${fy + 26} l10 ${24 + (x % 3) * 8} l10 ${-24 - (x % 3) * 8}" fill="#eef8ff" stroke="#9ec8e0" stroke-width="2"/>`;
+    o += `<rect x="1180" y="${fy - 24}" width="40" height="74" rx="6" fill="#c9262d" stroke="${C.ink}" stroke-width="4"/>`;
+    const gc = p.burned ? '#26262a' : _nt('#3f7a5a', n), gc2 = shade(gc, -.2);
+    o += `<rect x="140" y="420" width="820" height="440" rx="20" fill="${gc}" stroke="${C.ink}" stroke-width="7"/><rect x="200" y="480" width="380" height="230" rx="10" fill="${gc2}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let i = 0; i < 6; i++) o += `<rect x="${640 + (i % 3) * 90}" y="${480 + Math.floor(i / 3) * 110}" width="60" height="80" rx="8" fill="${p.burned ? '#1a1a1d' : _nt('#c9ced2', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="260" y="160" width="60" height="260" fill="${p.burned ? '#1a1a1d' : _nt('#6a7078', n)}" stroke="${C.ink}" stroke-width="5"/><text x="560" y="820" font-family="Anton" font-size="40" fill="${p.burned ? '#4a4a50' : '#f5c842'}" text-anchor="middle" letter-spacing="3">MAIN</text>`;
+    if (p.burned) o += `<path d="M200 860 Q260 760 300 860 Q380 740 460 860" fill="#111113"/>` + [300, 520, 760].map(x => `<path d="M${x} 430 q20 -60 0 -110 q-20 -50 10 -90" stroke="#2a2a2e" stroke-width="16" fill="none" opacity=".5"/>`).join('');
+    if (p.backup) { const on = p.backup === 'on', jx = on ? Math.sin(S * 40) * 3 : 0; o += g(`translate(${1500 + jx} 860)`, `<rect x="-170" y="-230" width="340" height="230" rx="16" fill="${_nt('#f5c842', n)}" stroke="${C.ink}" stroke-width="6"/><rect x="-130" y="-190" width="160" height="120" rx="8" fill="${_nt('#d9a12a', n)}" stroke="${C.ink}" stroke-width="4"/><circle cx="100" cy="-150" r="34" fill="#3a3e46" stroke="${C.ink}" stroke-width="4"/><path d="M130 -60 Q200 -40 210 0" stroke="${C.ink}" stroke-width="6" fill="none"/><text x="0" y="-26" font-family="Anton" font-size="30" fill="#1d1f24" text-anchor="middle">BACKUP</text><rect x="120" y="-330" width="30" height="110" fill="#6a7078" stroke="${C.ink}" stroke-width="4"/>`);
+      if (on) for (let i = 0; i < 4; i++) { const k = (S * .9 + i / 4) % 1; o += `<circle cx="${1635 + k * 60}" cy="${520 - k * 260}" r="${12 + k * 34}" fill="#c9ced2" opacity="${(.5 * (1 - k)).toFixed(2)}"/>`; } }
+    if (p.torch) { const tx = p.torchX ?? 900; o += g(`translate(${tx} ${fy + 60}) scale(.22)`, fire({ size: 1, glow: true }, S)); }
+    if (p.fire) o += g(`translate(560 470) scale(${1.4 * p.fire})`, fire({ size: 1, glow: true }, S)) + g(`translate(820 470) scale(${1.1 * p.fire})`, fire({ size: 1, glow: false }, S + 1));
+    if (p.smoke) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#2a2a2e" opacity="${.35 + .1 * Math.sin(S * 2)}"/>` + [400, 800, 1200].map((x, i) => g(`translate(${x} 500) scale(1.5)`, smoke({}, S + i))).join('');
+    if (p.dark) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#000" opacity=".25"/>`;
+    if (p.alarm) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#ff1a1a" opacity="${.08 + .16 * (Math.sin(S * 7) > 0)}"/>`;
+    return o;
+  }
+  // ant_map: map of Antarctica (centre): pin [x,y] relative to the map centre (default the coast at the bottom right), label, pole (South Pole dot), scale ~1
+  function ant_map(p, S) {
+    const pts = [[-90, -380], [-60, -300], [-20, -270], [60, -300], [160, -290], [250, -240], [320, -160], [370, -60], [360, 40], [390, 120], [340, 210], [250, 270], [140, 300], [20, 320], [-90, 290], [-200, 300], [-280, 240], [-300, 150], [-250, 80], [-330, 20], [-300, -80], [-230, -130], [-170, -200], [-150, -260], [-180, -340], [-230, -420], [-200, -440], [-130, -400]];
+    let o = `<rect x="-760" y="-470" width="1520" height="940" rx="24" fill="#2f5a76" stroke="${C.ink}" stroke-width="8"/>`;
+    for (let i = 1; i < 4; i++) o += `<circle r="${i * 150}" fill="none" stroke="#4a7894" stroke-width="3" stroke-dasharray="12 12"/>`;
+    o += `<path d="M${pts.map(q => q.join(' ')).join(' L')} Z" fill="#f2f6f9" stroke="${C.ink}" stroke-width="7" stroke-linejoin="round"/>`;
+    if (p.pole !== false) o += `<circle r="10" fill="#1d1f24"/><text x="0" y="44" font-family="Anton" font-size="30" fill="#5a6e86" text-anchor="middle">SOUTH POLE</text>`;
+    const [px, py] = p.pin || [300, 240], b = Math.abs(Math.sin(S * 4)) * 14;
+    o += `<circle cx="${px}" cy="${py}" r="${26 + b}" fill="#c9262d" opacity=".25"/><path d="M${px} ${py} l-24 -50 a28 28 0 1 1 48 0 Z" fill="#c9262d" stroke="${C.ink}" stroke-width="5" transform="translate(0 ${-b * .4})"/>`;
+    if (p.label) o += `<rect x="${px - 220}" y="${py + 30}" width="440" height="70" rx="12" fill="#1d1f24"/><text x="${px}" y="${py + 80}" font-family="Anton" font-size="44" fill="#f5c842" text-anchor="middle" letter-spacing="3">${esc(p.label)}</text>`;
+    if (p.title !== false) o += `<text x="-720" y="-400" font-family="Anton" font-size="56" fill="#f2f6f9" letter-spacing="4">ANTARCTICA</text>`;
+    return o;
+  }
+  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins, home, lawn, suburb_road, plank_fence, dig_hole, camp_lamp, sandbags, beams, pickup, police_car, mailbox, note_paper, envelopes, binocs, peephole, fence_gap, bedroom_in, kitchen_in, tunnel_in, tunnel_wall, house_plan, phone_view, cutaway, sink_pit, dustcloud, van, yard_sign, living_in, armchair, tea_table, mars_ground, mars_sky, earth_dot, dome, solar_array, rover, capsule, lander, parachute, hab_in, greenhouse_in, airlock_in, dust_storm, gauge, console_screen, mars_map, oxy_machine, radio_set, helmet_view, fjord, knarr, deck, longhouse, longhouse_in, fog, compass_bowl, lodestone, raven, ice_coast, north_map, viking_gear, liner, iceberg, crows_nest, boat_deck, lifeboat, cabin_in, corridor_in, wireless_in, rocket, atlantic_map, debris, floater, deckchair, attic_glow, attic_in, hospital_in, bus_stop, ambulance, morse_strip, laptop, old_photo, table_set, newspapers, walker, desert, pyramid, palm, mud_houses, bread_beer, canopy, sledge, gang, pour_closeup, rope_triangle, star_trails, wall_mark, passage_in, egypt_map, ramp_slope, rope_fray, ocean_bg, sea_station, octopus, octo_eye, porthole, station_in, fish_school, ghost_net, minisub, support_ship, buoy, light_cone, hose, egg_den, rain, earth_dam, flood_wall, flood_water, stone_bridge, roof_raft, locomotive, telegraph_in, valley_map, parlor_in, barbed_wire, truck_cab, pond, door_in, floor_prints, cam_feed, ice_bg, aurora, blizzard, polar_station, refuge_hut, flag_line, penguin_chick, emperor, huddle, penguin_line, polar_egg, ski_plane, polar_in, gen_room, ant_map };
+  const FULLFRAME = new Set(['ice_bg', 'aurora', 'blizzard', 'polar_in', 'gen_room', 'truck_cab', 'pond', 'door_in', 'floor_prints', 'cam_feed', 'desert', 'star_trails', 'passage_in', 'ramp_slope', 'sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers', 'lawn', 'suburb_road', 'binocs', 'peephole', 'fence_gap', 'bedroom_in', 'kitchen_in', 'tunnel_in', 'tunnel_wall', 'phone_view', 'cutaway', 'living_in', 'mars_ground', 'mars_sky', 'hab_in', 'greenhouse_in', 'airlock_in', 'dust_storm', 'helmet_view', 'fjord', 'deck', 'longhouse_in', 'fog', 'ice_coast', 'boat_deck', 'cabin_in', 'corridor_in', 'wireless_in', 'debris', 'attic_in', 'hospital_in', 'ocean_bg', 'porthole', 'station_in', 'fish_school', 'rain', 'flood_wall', 'flood_water', 'telegraph_in', 'parlor_in', 'barbed_wire']);
 
   // ---------- animation ----------
   // element: {type, x, y, scale, rot, opacity, ...props, anim:[{prop,from,to,t0,t1,ease}], loop:{bob,shake,flicker,pulse}}
