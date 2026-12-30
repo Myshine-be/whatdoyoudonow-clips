@@ -90,14 +90,89 @@ B1 += [
  ("What do *you* do *now*?",
   T(FC((.24, .46, .36), (.17, .34, .24), 46, (.02, 0, .01), shake=.2), [YOU(moods=[[0, "fear"], [1.4, "surprise"]])], open=[.35, 2.2, .30], torch=.4, torchI=2.4, amb=1.5, moon=4, **DK)),
 ]
-HOLD = {"whistling*. Six": .45, "*Nothing*": .45, "Not* one": .25, "three* seconds": .3}
-n, bs = 0, []
-for b in B1:
-    bs.append(cp(dict(text=b[0], s3d=b[1], **({"hold": h} if (h := next((v for q, v in HOLD.items() if q in b[0]), None)) else {}), **({"cuts": [dict(at=b[i], s3d=b[i + 1]) for i in range(2, len(b), 2)]} if len(b) > 2 else {}))))
-for b in bs:
+# ---------------- part 2: the house and the cellar ----------------
+def Q(cam, cast=(), props=(), look=None, **t): return dict(set="cellar", time="moonlit", look=LK(**{**dict(dof=.3), **(look or {})}), cast=list(cast), props=list(props), cam=cam, cellar=t)
+def BR(at, face=0, act="idle", **k): return dict(kind="lord_z", person="brute", id="brute", at=list(at), face=face, act=act, show="n", state=dict(tone="#e6cbb8", flush=.2, **k.pop("st", {})), **{"mood": "angry", **k})
+def ME(at, face=0, act="sit", tape=0, **k): return dict(kind="lord_z", person="you", id="you", at=list(at), face=face, act=act, show="n", state=dict(tone="#f4e8e0", flush=.25, dirt=.06, wet=.08, cut=-1, brow=.42, **(dict(tape=1) if tape else {})), **{"mood": "fear", **({"seat": False} if act == "sit" else {}), **k})
+HOUSE = dict(noCar=True, speed=0, gravel=True, clear=[-13, 12, -14, 26], side=False, amb=1.5, moon=1.0, far=80)
+OLD = dict(type="oldhouse", at=[-2, 0, 13], rot=[0, 180, 0], solid=False)
+def HS(cam, cast=(), **k): return {**R(cam, cast, **{**HOUSE, **k}), "props": [OLD]}
+LID = dict(still=True, handle=False, brake=0, open=[-.5, .1, 1.15], sky="#0b111b", trees=True, torchI=2.4, torch=.01, torchAt=[.42, .98, .92], face=.55, faceC="#ffe2b8", faceAt=[.15, .78, .75])
+B2 = [
+ ("You play *asleep*. And he calls you by the wrong *name*.",
+  T(FC((.20, .44, .30), (.16, .36, .24), 46, shake=.6), [YOU(mood="sleep", blink=False)], **{**DK, "open": [.10, .18, 1.0], "torch": .16, "torchI": 5, "amb": 1.0, "moon": 3}),
+  "calls", T(C([-.55, .36, -.30], [.12, .92, .85], to=[-.50, .38, -.22], fov=70, shake=.4), [BR((.12, -.62, 1.02), 180, "look_down", reach=dict(r=[.10, .70, .55], l=[.62, .62, .72], pose="claw"))], amb=1.6, moon=2, **LID),
+  "name", T(C([.10, .62, .30], [-.36, .24, -.02], to=[-.06, .54, .24], fov=52, shake=.3), [YOU(mood="sleep", blink=False)], amb=1.5, moon=2, **LID)),
+ ("This is *Alex*, he says. You are *not* Alex. You don't *know* anybody called Alex.",
+  T(C([-.45, .46, -.10], [.08, 1.10, .92], to=[-.38, .50, -.02], fov=50, shake=.3), [BR((.06, -.62, 1.02), 180, "look_down", talk=True)], amb=1.7, moon=2, **LID),
+  "not", T(FC((.16, .36, .19), (.12, .30, .15), 42, shake=.15), [YOU(moods=[[0, "sleep"]], blink=False)], amb=1.3, moon=2.4, **LID),
+  "know", T(FC((.10, .30, .13), (.08, .25, .11), 34, (-.01, .01, .02), shake=.1), [YOU(mood="sleep", blink=False)], amb=1.3, moon=2.4, **LID)),
+ ("Keep your eyes *closed*. Breathe *slowly*. He's watching your *chest*. *In*. And *out*.",
+  T(FC((.24, .42, .10), (.20, .36, .10), 46, shake=.15), [YOU(mood="sleep", blink=False)], amb=1.4, moon=2.6, **LID),
+  "slowly", T(C([.34, .56, .62], [-.10, .24, -.02], to=[.22, .52, .52], fov=54, shake=.15), [YOU(mood="sleep", blink=False, reach=dict(r=[-.05, .37, .10], l=[-.05, .37, -.02], pose="relax"))], amb=1.6, moon=2.6, **LID),
+  "chest", T(C([-.50, .52, -.10], [.06, 1.13, .90], to=[-.46, .54, -.06], fov=38, shake=.2), [BR((.06, -.62, 1.02), 180, "look_down", mood="focus")], amb=1.7, moon=2, **LID),
+  "In", T(C([-.05, .74, .20], [-.20, .22, -.02], to=[-.05, .68, .18], fov=56, shake=.1), [YOU(mood="sleep", blink=False)], amb=1.6, moon=2.6, **LID),
+  "out", T(FC((.17, .30, .40), (.15, .26, .34), 42, (.04, .01, .02), shake=.1), [YOU(mood="sleep", blink=False)], amb=1.4, moon=2.6, **LID)),
+ ("It *works*. He throws you over his *shoulder*. You *open* one eye.",
+  T(C([-.50, .34, -.10], [.10, .95, .95], to=[-.46, .34, -.04], fov=66, shake=1.0), [BR((.10, -.62, 1.02), 180, "look_down", reach=dict(r=[-.10, .75, .75], l=[.45, .75, .75], pose="claw", to=dict(r=[-.32, .30, .25], l=[.20, .30, .25], at=.05, dur=.4)))], amb=1.6, moon=2, **LID),
+  "shoulder", {**R(C([.05, 1.55, -5.4], [.02, .15, -4.6], to=[.05, 1.55, -3.0], lookTo=[.02, .15, -2.2], fov=62, roll=3.04, shake=1.2), [BR((0, 0, -4.5), 0, "walk", to=[0, 0, -2.1])], **{**HOUSE, "key": 2.6, "keyAt": [6, 6, -6], "amb": 2.4}), "props": []},
+  "open", T(FC((.13, .33, .15), (.10, .27, .11), 38, shake=.3), [YOU(moods=[[0, "sleep"], [.15, "focus"]], blink=False)], amb=1.5, moon=3, **LID)),
+ ("An old *house*. *Boards* on the windows. *Nobody* for miles.",
+  HS(C([1.6, 1.5, -6.5], [-2.0, 3.6, 9], to=[1.0, 1.5, -4.6], fov=62, shake=.6), key=3.2, keyAt=[9, 8, -8]),
+  "Boards", HS(C([-.2, 1.6, 5.2], [.6, 2.6, 9.8], to=[-.0, 1.6, 6.0], fov=48, shake=.5), key=3.0, keyAt=[7, 7, -4]),
+  "Nobody", HS(C([3.6, 3.4, -9.5], [-1.6, 2.4, 8], to=[3.4, 3.8, -10.5], fov=52), [BR((-.6, 0, .5), 0, "walk", to=[-.9, 0, 2.6])], key=3.0, keyAt=[9, 8, -8])),
+ ("Behind you, the *car* drives off. Six *notes*. The *whistling* man is *leaving*.",
+  R(C([.4, 1.2, -4.8], [0, .95, -2.4], to=[.5, 1.3, -11.5], fov=46), gravel=True, z0=14, speed=5, brake=.25, key=.6, keyAt=[7, 5, -6]),
+  "notes", R(C([-.12, 1.52, -.30], [.30, 1.38, .55], to=[-.10, 1.50, -.18], fov=48, shake=.3), [MAN()], inside=True, speed=12),
+  "leaving", R(C([-.6, 1.1, -12], [-1.0, 1.0, 0], to=[-.7, 1.2, -19], fov=42), gravel=True, z0=20, speed=8, brake=.15, key=.5, keyAt=[7, 5, -6])),
+ ("Inside, he carries you *down*. You *count* the steps. *Eleven*. *Twelve*. *Thirteen*.",
+  Q(C([2.30, .75, 2.75], [2.55, 3.75, -2.9], to=[2.32, .85, 2.55], fov=62, shake=.3), [BR((2.55, 3.05, -2.75), 0, "walk", to=[2.55, 3.05, -2.0])], door=[-1, .1, 1.75], bulb=2.5, amb=.8),
+  "count", Q(C([2.45, 4.0, -1.5], [2.56, 1.2, 1.2], to=[2.45, 3.0, -.2], lookTo=[2.56, .1, 2.3], fov=64, roll=.35, shake=1.0), door=[-1, .1, 1.75], bulb=6, amb=1.6),
+  "Eleven", Q(C([2.30, .30, 2.92], [2.56, .95, 1.1], to=[2.30, .30, 2.88], fov=62, shake=.4), [BR((2.56, .80, 1.0), 0, "walk", to=[2.56, .25, 1.75])], door=[-1, .1, 1.75], bulb=6, amb=1.2, key=.9, keyAt=[-3, 3, 5]),
+  "Thirteen", Q(C([.75, .20, 1.75], [2.1, .42, 2.35], to=[.70, .20, 1.70], fov=46, shake=.6), [BR((2.45, 0, 2.55), -100, "walk", to=[1.75, 0, 2.45])], bulb=6, amb=1.2, key=.7, keyAt=[-3, 3, 2])),
+ ("He drops you on the *floor*. He cuts the *tape*. And then he *waits*.",
+  Q(C([.50, .46, 1.30], [-.28, .30, .08], to=[.44, .40, 1.18], fov=46, shake=2.2, calm=5), [ME((.95, 0, .10), 90, "lie", 1, mood="pain", reach=dict(r=[.42, .46, .16], l=[.42, .46, .06], pose="fist"))], bulb=6, amb=1.2, fill=.5, swing=.22),
+  "tape", Q(C([.34, 1.05, .85], [-.03, .64, .30], to=[.28, 1.0, .78], fov=38, shake=.3), [ME((-.62, 0, .30), 90, "crouch", 1, reach=dict(r=[-.02, .66, .24], l=[-.02, .66, .36], pose="fist"))], [dict(type="knife", at=[.02, .72, .52], to=[-.06, .70, .36], rot=[0, 180, 0], solid=False)], bulb=7, amb=1.4, key=.8, keyAt=[3, 4, 3]),
+  "waits", Q(C([-.35, .78, .62], [.55, 1.12, -.25], to=[-.30, .78, .58], fov=46, shake=.2), [BR((.65, 0, -.35), -45, "crouch", mood="focus")], bulb=6, fill=.6, amb=.8)),
+ ("You can *stop* pretending, Alex. He *knew*. The whole *time*.",
+  Q(C([0.04, 1.02, 0.26], [0.58, 1.27, -0.28], to=[0.10, 1.04, 0.21], fov=46, shake=.2), [BR((.65, 0, -.35), -45, "crouch", talk=True, blink=False)], bulb=6, fill=.55, amb=.7),
+  "knew", Q(C([0.17, 1.10, 0.60], [-0.59, 1.33, 0.25], to=[0.07, 1.10, 0.56], fov=42, shake=.2), [ME((-.70, 0, .30), 75, "crouch", moods=[[0, "surprise"], [.4, "fear"]])], bulb=6, fill=.55, amb=.8, key=.4, keyAt=[4, 3, 3]),
+  "time", Q(C([-1.6, 2.6, 2.4], [0, .7, 0], to=[-1.4, 2.7, 2.1], fov=52), [ME((-.70, 0, .30), 75, "crouch"), BR((.65, 0, -.35), -65, "crouch")], bulb=6, amb=.7)),
+ ("He holds up a *photo*. The face is too *dark*. But you can see the *coat*. *Red*. Just like *yours*.",
+  Q(C([-.40, 1.36, .74], [.27, 1.31, .06], to=[-.32, 1.34, .66], fov=40, shake=.3), [BR((.65, 0, -.35), -45, "crouch", reach=dict(r=[.40, .70, .10], pose="grip", to=dict(r=[.24, 1.02, .06], at=0, dur=.5)))], [dict(type="photo", at=[.24, 1.20, .12], rot=[0, -44, 4], solid=False)], bulb=6, amb=.9, key=.5, keyAt=[-3, 3, 3]),
+  "dark", Q(C([-.05, 1.20, .40], [.20, 1.20, .10], to=[.02, 1.20, .32], fov=36, shake=.2), props=[dict(type="photo", at=[.20, 1.18, .10], rot=[0, -40, 4], solid=False)], bulb=5, amb=.9, key=.7, keyAt=[-3, 3, 3]),
+  "coat", Q(C([.04, 1.12, .30], [.20, 1.08, .10], to=[.09, 1.11, .24], fov=34, shake=.15), props=[dict(type="photo", at=[.20, 1.18, .10], rot=[0, -40, 4], solid=False)], bulb=5, amb=1.1, key=1.2, keyAt=[-3, 3, 3]),
+  "yours", Q(C([.05, .92, .75], [-.60, .86, .28], to=[-.04, 1.10, .66], lookTo=[-.58, 1.24, .27], fov=44, shake=.2), [ME((-.70, 0, .30), 70, "crouch", mood="surprise")], bulb=6, fill=.5, amb=.9, key=.6, keyAt=[4, 3, 3])),
+ ("So they took the *wrong* person. You could *tell* him. Right *now*.",
+  Q(C([-0.08, 1.12, 0.58], [-0.61, 1.33, 0.26], to=[-0.14, 1.11, 0.54], fov=42, shake=.15), [ME((-.70, 0, .30), 70, "crouch", moods=[[0, "surprise"], [.5, "focus"]])], bulb=6, fill=.55, amb=.8, key=.4, keyAt=[4, 3, 3]),
+  "tell", Q(C([-1.15, 1.52, .72], [.60, 1.12, -.30], to=[-1.08, 1.50, .68], fov=46, shake=.2), [ME((-.70, 0, .30), 115, "crouch"), BR((.65, 0, -.35), -60, "crouch")], bulb=6, amb=.7),
+  "now", Q(C([-0.18, 1.10, 0.54], [-0.60, 1.4, 0.27], to=[-0.22, 1.10, 0.51], fov=38, shake=.1), [ME((-.70, 0, .30), 65, "crouch", moods=[[0, "fear"]])], bulb=6, fill=.55, amb=.8, key=.4, keyAt=[4, 3, 3])),
+ ("Or you're worth *nothing* to him.",
+  Q(C([.35, .55, 1.9], [.62, 1.30, -.6], to=[.35, .52, 1.75], fov=50, shake=.2), [BR((.65, 0, -.45), 0, "look_down")], bulb=5, amb=.6, fill=.8, swing=.16),
+  "nothing", Q(C([-1.15, 1.02, -1.75], [-1.95, 1.05, -3], to=[-1.25, 1.03, -1.95], fov=52, shake=.2), bulb=4, amb=.9, key=.5, keyAt=[2, 3, 4])),
+ ("He leans in *closer*. Are you *Alex*. Or *not*?",
+  Q(C([-0.44, 1.18, 0.32], [0.55, 1.27, -0.25], to=[-0.12, 1.19, 0.18], fov=46, shake=.2), [BR((.60, 0, -.32), -52, "crouch", mood="angry")], bulb=6, fill=.55, amb=.7),
+  "Alex", Q(C([0.08, 1.22, 0.08], [0.60, 1.27, -0.30], to=[0.14, 1.22, 0.04], fov=40, shake=.15), [BR((.60, 0, -.32), -52, "crouch", talk=True)], bulb=6, fill=.55, amb=.75),
+  "not", Q(C([-0.20, 1.12, 0.50], [-0.61, 1.4, 0.27], to=[-0.24, 1.12, 0.48], fov=36, shake=.1), [ME((-.70, 0, .30), 70, "crouch", mood="fear")], bulb=6, fill=.55, amb=.8, key=.4, keyAt=[4, 3, 3])),
+ ("Option A. You tell the *truth*. Option B. You say *yes*.",
+  Q(C([0.00, 1.14, 0.70], [-0.59, 1.33, 0.27], to=[-0.08, 1.13, 0.64], fov=42, shake=.15), [ME((-.70, 0, .30), 65, "crouch", mood="focus")], bulb=6, fill=.55, amb=.8, key=.5, keyAt=[4, 3, 3]),
+  "truth", Q(C([-.55, .30, 1.3], [2.55, 4.0, -2.9], to=[-.45, .32, 1.1], fov=56, shake=.2), door=[.2, .5, 1.6], bulb=2.5, amb=.5),
+  "yes", Q(C([-0.22, 1.12, 0.26], [0.60, 1.27, -0.30], to=[-0.14, 1.14, 0.22], fov=42, shake=.15), [BR((.60, 0, -.32), -52, "crouch", moods=[[0, "focus"], [.3, "smile"]])], bulb=6, fill=.55, amb=.75)),
+ ("What do *you* do *now*?",
+  Q(C([-0.04, 1.14, 0.64], [-0.59, 1.33, 0.27], to=[-0.16, 1.13, 0.56], fov=42, shake=.15), [ME((-.70, 0, .30), 68, "crouch", moods=[[0, "fear"], [1.4, "focus"]])], bulb=6, fill=.55, amb=.8, key=.45, keyAt=[4, 3, 3])),
+]
+HOLD = {"whistling*. Six": .45, "*Nothing*": .45, "Not* one": .25, "three* seconds": .3, "anybody called": .2, "And *out*": .3, "The whole *time*": .25}
+n = 0
+def beats(B):
+    out = []
+    for b in B: out.append(cp(dict(text=b[0], s3d=b[1], **({"hold": h} if (h := next((v for q, v in HOLD.items() if q in b[0]), None)) else {}), **({"cuts": [dict(at=b[i], s3d=b[i + 1]) for i in range(2, len(b), 2)]} if len(b) > 2 else {}))))
+    return out
+bs, bs2 = beats(B1), beats(B2)
+for b in bs + bs2:
     for s in [b["s3d"]] + [q["s3d"] for q in b.get("cuts", [])]:
         n += 1; s["quality"] = "cinematic"
         for c in s["cast"]: c["blinkAt"] = round(n * 1.618 % 2.7 + .3, 2)
 ep = dict(episode=1, title="You Wake Up in a Trunk", series=dict(name="WHAT WOULD YOU DO?", label="THE TRUNK", file="WWYD_01_Trunk"),
-    parts=[dict(tt_hook="YOU'RE NOT ALONE", tt2=dict(hook="YOU'RE NOT ALONE", tag="WHAT WOULD YOU DO?", beats=[]), beats=bs, end_y=330, end_card="A: RUN\\NB: PLAY ASLEEP")] + [dict(tt_hook="", beats=[], todo=True)] * 3)
-json.dump(ep, open(os.path.join(H, "episode.json"), "w"), ensure_ascii=False, indent=1); print(len(bs), "beats", n, "shots")
+    parts=[dict(tt_hook="YOU'RE NOT ALONE", tt2=dict(hook="YOU'RE NOT ALONE", tag="WHAT WOULD YOU DO?", beats=[]), beats=bs, end_y=330, end_card="A: RUN\\NB: PLAY ASLEEP")] + [
+      dict(tt_hook="THAT'S NOT YOUR NAME", tt2=dict(hook="THAT'S NOT YOUR NAME", tag="WHAT WOULD YOU DO?", beats=[]), beats=bs2, end_y=330, end_card="A: THE TRUTH\\NB: SAY YES")] + [dict(tt_hook="", beats=[], todo=True)] * 2)
+json.dump(ep, open(os.path.join(H, "episode.json"), "w"), ensure_ascii=False, indent=1); print(len(bs), len(bs2), "beats", n, "shots")

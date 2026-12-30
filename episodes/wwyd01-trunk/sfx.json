@@ -395,5 +395,366 @@
     ]
    ]
   }
+ },
+ "2": {
+  "0": {
+   "sfx": [
+    [
+     "keylock",
+     0,
+     0.4
+    ],
+    [
+     "creak",
+     0.05,
+     0.6
+    ],
+    [
+     "boom",
+     0.15
+    ],
+    [
+     "heartbeat",
+     "@calls",
+     0.1
+    ],
+    [
+     "squeeze",
+     "@name",
+     0.1,
+     0.3
+    ]
+   ]
+  },
+  "1": {
+   "sfx": [
+    [
+     "heartbeat",
+     "@not",
+     0.1
+    ],
+    [
+     "breath",
+     "@know",
+     0.1,
+     0.3
+    ]
+   ]
+  },
+  "2": {
+   "sfx": [
+    [
+     "breath",
+     "@slowly",
+     0,
+     0.45
+    ],
+    [
+     "heartbeat",
+     "@chest",
+     0
+    ],
+    [
+     "breath",
+     "@In",
+     0,
+     0.6
+    ],
+    [
+     "breath",
+     "@out",
+     0.05,
+     0.5
+    ]
+   ]
+  },
+  "3": {
+   "sfx": [
+    [
+     "squeeze",
+     0.2
+    ],
+    [
+     "bodyfall",
+     "@shoulder",
+     0,
+     0.4
+    ],
+    [
+     "gravelstep",
+     "@shoulder",
+     0.12
+    ],
+    [
+     "gravelstep",
+     "@shoulder",
+     0.62
+    ],
+    [
+     "breath",
+     "@open",
+     0.05,
+     0.3
+    ]
+   ]
+  },
+  "4": {
+   "sfx": [
+    [
+     "boom",
+     0.05,
+     0.6
+    ],
+    [
+     "creak",
+     "@Boards",
+     0.1,
+     0.35
+    ],
+    [
+     "gravelstep",
+     "@Nobody",
+     0.1,
+     0.3
+    ],
+    [
+     "gravelstep",
+     "@Nobody",
+     0.6,
+     0.3
+    ]
+   ]
+  },
+  "5": {
+   "sfx": [
+    [
+     "caraway",
+     0
+    ],
+    [
+     "gravelroad",
+     "@car",
+     0,
+     0.2
+    ],
+    [
+     "whistle6",
+     "@notes",
+     0
+    ],
+    [
+     "caraway",
+     "@leaving",
+     0,
+     0.3
+    ]
+   ]
+  },
+  "6": {
+   "sfx": [
+    [
+     "creak",
+     0.05,
+     0.6
+    ],
+    [
+     "thump",
+     "@count",
+     0.1,
+     0.4
+    ],
+    [
+     "thump",
+     "@Eleven",
+     0,
+     0.5
+    ],
+    [
+     "creak",
+     "@Eleven",
+     0.1,
+     0.3
+    ],
+    [
+     "thump",
+     "@Twelve",
+     0,
+     0.5
+    ],
+    [
+     "thump",
+     "@Thirteen",
+     0,
+     0.7
+    ],
+    [
+     "drip",
+     "@Thirteen",
+     0.4,
+     0.4
+    ]
+   ]
+  },
+  "7": {
+   "sfx": [
+    [
+     "bodyfall",
+     0.1
+    ],
+    [
+     "clang",
+     0.15,
+     0.2
+    ],
+    [
+     "rip",
+     "@tape",
+     0.05,
+     0.6
+    ],
+    [
+     "tape",
+     "@tape",
+     0.1
+    ],
+    [
+     "drip",
+     "@waits",
+     0.1,
+     0.6
+    ],
+    [
+     "heartbeat",
+     "@waits",
+     0.2
+    ]
+   ]
+  },
+  "8": {
+   "sfx": [
+    [
+     "boom",
+     "@knew",
+     0
+    ],
+    [
+     "heartbeat",
+     "@time",
+     0
+    ]
+   ]
+  },
+  "9": {
+   "sfx": [
+    [
+     "paper",
+     0.1
+    ],
+    [
+     "boom",
+     "@Red",
+     0,
+     0.6
+    ],
+    [
+     "squeeze",
+     "@yours",
+     0.05,
+     0.3
+    ]
+   ]
+  },
+  "10": {
+   "sfx": [
+    [
+     "heartbeat",
+     0.1
+    ],
+    [
+     "breath",
+     "@now",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  "11": {
+   "sfx": [
+    [
+     "step",
+     0.1
+    ],
+    [
+     "nails",
+     "@nothing",
+     0.1,
+     0.3
+    ],
+    [
+     "boom",
+     "@nothing",
+     0,
+     0.5
+    ]
+   ]
+  },
+  "12": {
+   "sfx": [
+    [
+     "squeeze",
+     0.05,
+     0.3
+    ],
+    [
+     "drip",
+     "@Alex",
+     0.2,
+     0.6
+    ],
+    [
+     "heartbeat",
+     "@not",
+     0
+    ]
+   ]
+  },
+  "13": {
+   "sfx": [
+    [
+     "creak",
+     "@truth",
+     0.05,
+     0.5
+    ],
+    [
+     "tick",
+     "@yes",
+     0.1
+    ],
+    [
+     "heartbeat",
+     "@yes",
+     0.1
+    ]
+   ]
+  },
+  "14": {
+   "sfx": [
+    [
+     "drip",
+     0.3,
+     0.6
+    ],
+    [
+     "heartbeat",
+     0.2
+    ],
+    [
+     "boom",
+     0.3,
+     0.5
+    ]
+   ]
+  }
  }
 }
