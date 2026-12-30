@@ -4311,9 +4311,9 @@
         "props": [],
         "cam": {
          "from": [
-          -0.57,
-          0.57,
-          0.14
+          -0.45999999999999996,
+          0.63,
+          0.15000000000000002
          ],
          "look": [
           -0.73,
@@ -4321,11 +4321,11 @@
           -0.05
          ],
          "to": [
-          -0.61,
-          0.51,
-          0.09999999999999999
+          -0.51,
+          0.57,
+          0.12000000000000001
          ],
-         "fov": 42,
+         "fov": 46,
          "shake": 0.15
         },
         "trunk": {
@@ -4372,66 +4372,57 @@
         "cast": [
          {
           "kind": "lord_z",
-          "person": "you",
-          "id": "you",
+          "person": "brute",
+          "id": "brute",
           "at": [
-           0.5,
-           0,
-           0.05
+           0.06,
+           -0.62,
+           1.02
           ],
-          "face": 90,
-          "act": "lie",
+          "face": 180,
+          "act": "look_down",
           "show": "n",
           "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.25,
-           "dirt": 0.02,
-           "wet": 0.12,
-           "tape": 1,
-           "cut": -1,
-           "brow": 0.42
+           "tone": "#e6cbb8",
+           "flush": 0.2
           },
-          "mood": "sleep",
-          "reach": {
-           "r": [
-            0.02,
-            0.36,
-            0.1
+          "mood": "angry",
+          "moods": [
+           [
+            0,
+            "focus"
            ],
-           "l": [
-            0.02,
-            0.36,
-            -0.02
-           ],
-           "pose": "relax"
-          },
-          "blink": false,
+           [
+            0.3,
+            "smile"
+           ]
+          ],
           "blinkAt": 1.26
          }
         ],
         "props": [],
         "cam": {
          "from": [
-          -0.63,
-          0.51,
-          0.08
+          -0.5,
+          0.52,
+          -0.06
          ],
          "look": [
-          -0.74,
-          0.22,
-          -0.030000000000000002
+          0.06,
+          1.2,
+          0.9
          ],
          "to": [
-          -0.65,
-          0.45999999999999996,
+          -0.4,
+          0.58,
           0.06
          ],
-         "fov": 34,
-         "shake": 0.1
+         "fov": 36,
+         "shake": 0.2
         },
         "trunk": {
-         "amb": 1.3,
-         "moon": 2.4,
+         "amb": 1.7,
+         "moon": 2,
          "still": true,
          "handle": false,
          "brake": 0,
@@ -4901,26 +4892,26 @@
         "props": [],
         "cam": {
          "from": [
-          -0.5599999999999999,
-          0.51,
-          0.35000000000000003
+          -0.44999999999999996,
+          0.61,
+          0.23000000000000004
          ],
          "look": [
-          -0.69,
-          0.22,
-          -0.030000000000000002
+          -0.73,
+          0.21,
+          -0.05
          ],
          "to": [
-          -0.58,
-          0.47,
-          0.29000000000000004
+          -0.49,
+          0.57,
+          0.19
          ],
-         "fov": 42,
+         "fov": 46,
          "shake": 0.1
         },
         "trunk": {
-         "amb": 1.4,
-         "moon": 2.6,
+         "amb": 1.1,
+         "moon": 2.0,
          "still": true,
          "handle": false,
          "brake": 0,
@@ -5198,8 +5189,8 @@
             "sleep"
            ],
            [
-            0.15,
-            "focus"
+            0.12,
+            "surprise"
            ]
           ],
           "blink": false,
@@ -5209,9 +5200,9 @@
         "props": [],
         "cam": {
          "from": [
-          -0.6,
-          0.54,
-          0.09999999999999999
+          -0.48,
+          0.61,
+          0.11
          ],
          "look": [
           -0.73,
@@ -5219,11 +5210,11 @@
           -0.05
          ],
          "to": [
-          -0.63,
-          0.48,
-          0.06
+          -0.53,
+          0.55,
+          0.08
          ],
-         "fov": 38,
+         "fov": 42,
          "shake": 0.3
         },
         "trunk": {
@@ -6072,21 +6063,21 @@
         ],
         "cam": {
          "from": [
-          0.34,
-          1.05,
-          0.85
+          -0.02,
+          1.12,
+          0.62
          ],
          "look": [
-          -0.03,
-          0.64,
-          0.3
+          -0.6,
+          1.33,
+          0.26
          ],
          "to": [
-          0.28,
-          1.0,
-          0.78
+          -0.06,
+          1.13,
+          0.59
          ],
-         "fov": 38,
+         "fov": 44,
          "shake": 0.3
         },
         "cellar": {
@@ -6154,9 +6145,9 @@
          "shake": 0.2
         },
         "cellar": {
-         "bulb": 6,
-         "fill": 0.6,
-         "amb": 0.8
+         "bulb": 3.2,
+         "fill": 0.8,
+         "amb": 1.1
         },
         "quality": "cinematic"
        }
@@ -6217,7 +6208,7 @@
        "shake": 0.2
       },
       "cellar": {
-       "bulb": 6,
+       "bulb": 1.6,
        "fill": 0.55,
        "amb": 0.7
       },
@@ -6291,7 +6282,7 @@
          "shake": 0.2
         },
         "cellar": {
-         "bulb": 6,
+         "bulb": 1.6,
          "fill": 0.55,
          "amb": 0.8,
          "key": 0.4,
@@ -6742,7 +6733,7 @@
        "shake": 0.15
       },
       "cellar": {
-       "bulb": 6,
+       "bulb": 1.6,
        "fill": 0.55,
        "amb": 0.8,
        "key": 0.4,
@@ -6880,25 +6871,25 @@
         "props": [],
         "cam": {
          "from": [
-          -0.18,
-          1.1,
-          0.54
+          -0.02,
+          1.12,
+          0.62
          ],
          "look": [
           -0.6,
-          1.4,
-          0.27
+          1.33,
+          0.26
          ],
          "to": [
-          -0.22,
-          1.1,
-          0.51
+          -0.06,
+          1.13,
+          0.59
          ],
-         "fov": 38,
+         "fov": 44,
          "shake": 0.1
         },
         "cellar": {
-         "bulb": 6,
+         "bulb": 1.6,
          "fill": 0.55,
          "amb": 0.8,
          "key": 0.4,
@@ -7071,9 +7062,9 @@
        "shake": 0.2
       },
       "cellar": {
-       "bulb": 6,
-       "fill": 0.55,
-       "amb": 0.7
+       "bulb": 3,
+       "fill": 0.8,
+       "amb": 1.0
       },
       "quality": "cinematic"
      },
@@ -7131,7 +7122,7 @@
          "shake": 0.15
         },
         "cellar": {
-         "bulb": 6,
+         "bulb": 1.6,
          "fill": 0.55,
          "amb": 0.75
         },
@@ -7176,25 +7167,25 @@
         "props": [],
         "cam": {
          "from": [
-          -0.2,
+          -0.02,
           1.12,
-          0.5
+          0.56
          ],
          "look": [
-          -0.61,
-          1.4,
-          0.27
+          -0.6,
+          1.33,
+          0.26
          ],
          "to": [
-          -0.24,
-          1.12,
-          0.48
+          -0.06,
+          1.13,
+          0.53
          ],
-         "fov": 36,
+         "fov": 44,
          "shake": 0.1
         },
         "cellar": {
-         "bulb": 6,
+         "bulb": 1.6,
          "fill": 0.55,
          "amb": 0.8,
          "key": 0.4,
@@ -7265,7 +7256,7 @@
        "shake": 0.15
       },
       "cellar": {
-       "bulb": 6,
+       "bulb": 1.6,
        "fill": 0.55,
        "amb": 0.8,
        "key": 0.5,
@@ -7383,7 +7374,7 @@
          "shake": 0.15
         },
         "cellar": {
-         "bulb": 6,
+         "bulb": 1.6,
          "fill": 0.55,
          "amb": 0.75
         },
@@ -7458,7 +7449,7 @@
        "shake": 0.15
       },
       "cellar": {
-       "bulb": 6,
+       "bulb": 1.6,
        "fill": 0.55,
        "amb": 0.8,
        "key": 0.45,
@@ -7476,14 +7467,7130 @@
    "end_card": "A: THE TRUTH\\NB: SAY YES"
   },
   {
-   "tt_hook": "",
-   "beats": [],
-   "todo": true
+   "tt_hook": "SOMEBODY'S BREATHING",
+   "tt2": {
+    "hook": "SOMEBODY'S BREATHING",
+    "tag": "WHAT WOULD YOU DO?",
+    "beats": []
+   },
+   "beats": [
+    {
+     "text": "You say *yes*. He *locks* the door. And *something* breathes behind you.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "brute",
+        "id": "brute",
+        "at": [
+         2.5,
+         3.05,
+         -3.55
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#e6cbb8",
+         "flush": 0.2
+        },
+        "mood": "angry",
+        "blinkAt": 2.8
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        2.35,
+        1.0,
+        2.6
+       ],
+       "look": [
+        2.55,
+        4.0,
+        -2.9
+       ],
+       "to": [
+        2.38,
+        1.1,
+        2.4
+       ],
+       "fov": 58,
+       "shake": 0.8
+      },
+      "cellar": {
+       "bulb": 5,
+       "amb": 1.4,
+       "up": 1.5,
+       "door": [
+        0.1,
+        0.16,
+        0,
+        1.6
+       ]
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "locks",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          3.0,
+          4.35,
+          -2.1
+         ],
+         "look": [
+          2.9,
+          4.42,
+          -3
+         ],
+         "to": [
+          2.98,
+          4.36,
+          -2.25
+         ],
+         "fov": 44,
+         "shake": 0.6
+        },
+        "cellar": {
+         "bulb": 6,
+         "amb": 1.5,
+         "bolt": 0.12,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "something",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.24,
+           0,
+           0.6
+          ],
+          "face": 40,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "blinkAt": 0.64
+         },
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "blinkAt": 0.64
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.95,
+          2.05,
+          1.55
+         ],
+         "look": [
+          -1.9,
+          0.95,
+          -2.2
+         ],
+         "to": [
+          0.85,
+          2.05,
+          1.4
+         ],
+         "fov": 52,
+         "shake": 0.3
+        },
+        "cellar": {
+         "bulb": 2.6,
+         "amb": 1.0,
+         "fill": 0.5,
+         "flick": true
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You turn *around*. In the corner sits a *woman*. She isn't looking at your *face*. She's looking at your *coat*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.24,
+         0,
+         0.6
+        ],
+        "face": 222,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          0.35,
+          "surprise"
+         ]
+        ],
+        "blinkAt": 2.25
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.34,
+        1.98,
+        0.02
+       ],
+       "look": [
+        0.16,
+        2.13,
+        0.52
+       ],
+       "to": [
+        -0.29,
+        1.99,
+        0.07
+       ],
+       "fov": 42,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 1.1,
+       "fill": 0.5,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "woman",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "blinkAt": 1.17
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.25,
+          1.35,
+          -0.3
+         ],
+         "look": [
+          -1.95,
+          0.95,
+          -2.05
+         ],
+         "to": [
+          -0.5,
+          1.3,
+          -0.55
+         ],
+         "fov": 50,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 4,
+         "amb": 0.8,
+         "fill": 0.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "face",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "fear"
+           ],
+           [
+            0.5,
+            "surprise"
+           ]
+          ],
+          "blinkAt": 2.79
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.21,
+          1.12,
+          -1.285
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.27,
+          1.12,
+          -1.355
+         ],
+         "fov": 40,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "coat",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.24,
+           0,
+           0.6
+          ],
+          "face": 222,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "blinkAt": 1.71
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.5,
+          1.35,
+          -0.05
+         ],
+         "look": [
+          0.22,
+          1.35,
+          0.58
+         ],
+         "to": [
+          -0.42,
+          1.55,
+          0.0
+         ],
+         "lookTo": [
+          0.22,
+          1.62,
+          0.58
+         ],
+         "fov": 46,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 5,
+         "amb": 0.9,
+         "fill": 0.6
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "That's *my* coat, she whispers. It *can't* be. You bought it last *week*. In a small *shop*. For ten *dollars*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "maria",
+        "id": "woman",
+        "at": [
+         -2.05,
+         0.14,
+         -2.0
+        ],
+        "face": 42,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#e2cdbf",
+         "dirt": 0.1,
+         "flush": 0.1
+        },
+        "mood": "fear",
+        "talk": true,
+        "blinkAt": 0.63
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -1.24,
+        1.12,
+        -1.25
+       ],
+       "look": [
+        -1.93,
+        1.36,
+        -1.86
+       ],
+       "to": [
+        -1.3,
+        1.12,
+        -1.32
+       ],
+       "fov": 42,
+       "shake": 0.15
+      },
+      "cellar": {
+       "bulb": 5,
+       "fill": 0.55,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "can't",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.24,
+           0,
+           0.6
+          ],
+          "face": 222,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "surprise"
+           ],
+           [
+            0.4,
+            "confused"
+           ]
+          ],
+          "blinkAt": 2.24
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.34,
+          1.98,
+          0.02
+         ],
+         "look": [
+          0.16,
+          2.13,
+          0.52
+         ],
+         "to": [
+          -0.29,
+          1.99,
+          0.07
+         ],
+         "fov": 40,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 1.1,
+         "fill": 0.5,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "week",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.2,
+          1.7,
+          6.0
+         ],
+         "look": [
+          -0.5,
+          1.85,
+          0
+         ],
+         "to": [
+          -0.35,
+          1.75,
+          4.6
+         ],
+         "fov": 50,
+         "shake": 0.3
+        },
+        "shop": {
+         "key": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "shop",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.35,
+          2.0,
+          2.2
+         ],
+         "look": [
+          -0.95,
+          1.98,
+          -0.7
+         ],
+         "to": [
+          -0.55,
+          2.0,
+          1.75
+         ],
+         "fov": 46,
+         "shake": 0.2
+        },
+        "shop": {
+         "rain": false,
+         "glass": false
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "dollars",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.42,
+          1.98,
+          0.55
+         ],
+         "look": [
+          -0.78,
+          1.86,
+          -0.45
+         ],
+         "to": [
+          -0.5,
+          1.96,
+          0.3
+         ],
+         "fov": 38,
+         "shake": 0.15
+        },
+        "shop": {
+         "rain": false,
+         "glass": false,
+         "turn": 0.1
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "So did *I*, she says. And then he called *me* Alex too.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "maria",
+        "id": "woman",
+        "at": [
+         -2.05,
+         0.14,
+         -2.0
+        ],
+        "face": 42,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#e2cdbf",
+         "dirt": 0.1,
+         "flush": 0.1
+        },
+        "mood": "fear",
+        "talk": true,
+        "blinkAt": 0.62
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -1.27,
+        1.12,
+        -1.2149999999999999
+       ],
+       "look": [
+        -1.93,
+        1.36,
+        -1.86
+       ],
+       "to": [
+        -1.33,
+        1.12,
+        -1.285
+       ],
+       "fov": 40,
+       "shake": 0.15
+      },
+      "cellar": {
+       "bulb": 5,
+       "fill": 0.55,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "called",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "sad",
+          "blinkAt": 2.23
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.05,
+          0.62,
+          -1.35
+         ],
+         "look": [
+          -1.95,
+          1.3,
+          -1.95
+         ],
+         "to": [
+          -1.12,
+          0.64,
+          -1.4
+         ],
+         "fov": 48,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 4,
+         "fill": 0.5,
+         "amb": 0.7
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "There *is* no Alex. There *never* was. There's just a *coat*. And whoever *buys* it. Ends up *here*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.24,
+         0,
+         0.6
+        ],
+        "face": 222,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "confused"
+         ],
+         [
+          0.6,
+          "fear"
+         ]
+        ],
+        "blinkAt": 1.15
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.34,
+        1.98,
+        0.02
+       ],
+       "look": [
+        0.16,
+        2.13,
+        0.52
+       ],
+       "to": [
+        -0.29,
+        1.99,
+        0.07
+       ],
+       "fov": 38,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 1.1,
+       "fill": 0.5,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "never",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.9,
+          1.05,
+          -1.5
+         ],
+         "look": [
+          -1.95,
+          1.05,
+          -3
+         ],
+         "to": [
+          -1.1,
+          1.05,
+          -1.8
+         ],
+         "fov": 52,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 5,
+         "amb": 1.0,
+         "fill": 0.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "coat",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          0.05,
+          1.75,
+          1.3
+         ],
+         "look": [
+          -0.95,
+          2.05,
+          -0.75
+         ],
+         "to": [
+          -0.25,
+          1.95,
+          0.95
+         ],
+         "fov": 44,
+         "shake": 0.15
+        },
+        "shop": {
+         "rain": false,
+         "glass": false,
+         "lamp": 13,
+         "warm": 2,
+         "turn": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "buys",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          1.35,
+          2.75,
+          1.5
+         ],
+         "look": [
+          2.1,
+          2.9,
+          -0.18
+         ],
+         "to": [
+          1.42,
+          2.78,
+          1.3
+         ],
+         "fov": 36,
+         "shake": 0.15
+        },
+        "shop": {
+         "rain": false,
+         "bell": 0.15
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "here",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.24,
+           0,
+           0.6
+          ],
+          "face": 222,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "blinkAt": 2.22
+         },
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "blinkAt": 2.22
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.95,
+          3.0,
+          2.7
+         ],
+         "look": [
+          -1.0,
+          0.75,
+          -1.0
+         ],
+         "to": [
+          0.85,
+          3.1,
+          2.55
+         ],
+         "fov": 64
+        },
+        "cellar": {
+         "bulb": 5,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Did you *tell* him it was a mistake? The man *before* me did, she says. He isn't here *anymore*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "maria",
+        "id": "woman",
+        "at": [
+         -2.05,
+         0.14,
+         -2.0
+        ],
+        "face": 42,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#e2cdbf",
+         "dirt": 0.1,
+         "flush": 0.1
+        },
+        "mood": "fear",
+        "talk": true,
+        "blinkAt": 1.14
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -1.24,
+        1.12,
+        -1.25
+       ],
+       "look": [
+        -1.93,
+        1.36,
+        -1.86
+       ],
+       "to": [
+        -1.3,
+        1.12,
+        -1.32
+       ],
+       "fov": 46,
+       "shake": 0.15
+      },
+      "cellar": {
+       "bulb": 5,
+       "fill": 0.55,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "before",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.75,
+          0.95,
+          -1.75
+         ],
+         "look": [
+          -1.0,
+          0.9,
+          -2.88
+         ],
+         "to": [
+          -0.85,
+          0.92,
+          -2.05
+         ],
+         "fov": 40,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 5,
+         "amb": 1.0,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "anymore",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "sad",
+          "blinkAt": 1.68
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.1800000000000002,
+          1.12,
+          -1.3199999999999998
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.2400000000000002,
+          1.12,
+          -1.39
+         ],
+         "fov": 38,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "*Click*. Upstairs, the door swings *open*. There's *light*. There's *nobody* there.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.24,
+         0,
+         0.6
+        ],
+        "face": 222,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          0.12,
+          "surprise"
+         ]
+        ],
+        "blinkAt": 0.6
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.34,
+        1.98,
+        0.02
+       ],
+       "look": [
+        0.16,
+        2.13,
+        0.52
+       ],
+       "to": [
+        -0.29,
+        1.99,
+        0.07
+       ],
+       "fov": 42,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 1.1,
+       "fill": 0.5,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.2,
+     "cuts": [
+      {
+       "at": "swings",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.3,
+          0.8,
+          2.75
+         ],
+         "look": [
+          2.55,
+          3.95,
+          -2.9
+         ],
+         "to": [
+          2.32,
+          0.95,
+          2.45
+         ],
+         "fov": 58,
+         "shake": 0.3
+        },
+        "cellar": {
+         "door": [
+          0.05,
+          0.8,
+          1.75
+         ],
+         "bulb": 1.6,
+         "amb": 0.7,
+         "up": 1.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "light",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.6,
+           0,
+           1.0
+          ],
+          "face": 130,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "blinkAt": 1.13
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.2,
+          1.4,
+          1.9
+         ],
+         "look": [
+          2.4,
+          2.4,
+          -1.4
+         ],
+         "to": [
+          -1.0,
+          1.45,
+          1.8
+         ],
+         "fov": 60,
+         "shake": 0.2
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 1.6,
+         "amb": 0.7,
+         "up": 1.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "nobody",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.45,
+          2.2,
+          0.9
+         ],
+         "look": [
+          2.55,
+          4.1,
+          -3
+         ],
+         "to": [
+          2.46,
+          2.4,
+          0.5
+         ],
+         "fov": 48,
+         "shake": 0.3
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 2,
+         "amb": 0.7,
+         "up": 1.4
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You want to *run*. But she *grabs* your sleeve. It was open last night *too*. He *ran*. I counted his *steps*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.3,
+         0,
+         0.6
+        ],
+        "face": 50,
+        "act": "walk",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "hope",
+        "to": [
+         0.95,
+         0,
+         1.15
+        ],
+        "blinkAt": 1.67
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        1.45,
+        1.3,
+        2.3
+       ],
+       "look": [
+        0.75,
+        1.9,
+        0.9
+       ],
+       "to": [
+        1.55,
+        1.3,
+        2.35
+       ],
+       "fov": 50,
+       "shake": 0.5
+      },
+      "cellar": {
+       "door": [
+        -1,
+        0.1,
+        1.75
+       ],
+       "bulb": 4,
+       "amb": 1.3,
+       "fill": 1.6
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "grabs",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "reach": {
+           "r": [
+            -1.55,
+            0.95,
+            -1.55
+           ],
+           "pose": "claw",
+           "to": {
+            "r": [
+             -1.36,
+             1.05,
+             -1.24
+            ],
+            "at": 0,
+            "dur": 0.25
+           }
+          },
+          "blinkAt": 0.59
+         },
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -1.02,
+           0,
+           -1.02
+          ],
+          "face": 60,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "reach": {
+           "l": [
+            -1.3,
+            1.1,
+            -1.18
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 0.59
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.95,
+          1.35,
+          -0.25
+         ],
+         "look": [
+          -1.42,
+          1.02,
+          -1.25
+         ],
+         "to": [
+          -1.0,
+          1.32,
+          -0.35
+         ],
+         "fov": 44,
+         "shake": 0.8
+        },
+        "cellar": {
+         "bulb": 5,
+         "amb": 1.0,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "too",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "talk": true,
+          "blinkAt": 2.2
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.21,
+          1.12,
+          -1.285
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.27,
+          1.12,
+          -1.355
+         ],
+         "fov": 40,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "ran",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          1.6,
+          0.9,
+          2.5
+         ],
+         "look": [
+          2.56,
+          1.3,
+          0.5
+         ],
+         "to": [
+          1.6,
+          0.95,
+          2.45
+         ],
+         "fov": 54,
+         "shake": 0.5
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 2,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "steps",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "blinkAt": 2.74
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.1800000000000002,
+          1.12,
+          -1.3199999999999998
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.2400000000000002,
+          1.12,
+          -1.39
+         ],
+         "fov": 36,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "*One*. *Two*. *Three*. *Four*. And then I heard the *whistling*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        2.0,
+        0.32,
+        2.75
+       ],
+       "look": [
+        2.56,
+        0.3,
+        1.9
+       ],
+       "to": [
+        2.02,
+        0.32,
+        2.68
+       ],
+       "fov": 44,
+       "shake": 0.1
+      },
+      "cellar": {
+       "door": [
+        -1,
+        0.1,
+        1.75
+       ],
+       "bulb": 4,
+       "amb": 1.4,
+       "fill": 0.6,
+       "key": 1.5,
+       "keyAt": [
+        0,
+        2,
+        6
+       ]
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.35,
+     "cuts": [
+      {
+       "at": "Two",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.0,
+          0.62,
+          2.55
+         ],
+         "look": [
+          2.56,
+          0.75,
+          1.45
+         ],
+         "to": [
+          2.02,
+          0.64,
+          2.48
+         ],
+         "fov": 44,
+         "shake": 0.1
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 4,
+         "amb": 1.4,
+         "fill": 0.6,
+         "key": 1.5,
+         "keyAt": [
+          0,
+          2,
+          6
+         ]
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Three",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.05,
+          1.05,
+          2.2
+         ],
+         "look": [
+          2.56,
+          1.35,
+          0.7
+         ],
+         "to": [
+          2.07,
+          1.08,
+          2.12
+         ],
+         "fov": 44,
+         "shake": 0.1
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 4,
+         "amb": 1.4,
+         "fill": 0.6,
+         "key": 1.5,
+         "keyAt": [
+          0,
+          2,
+          6
+         ]
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Four",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.2,
+          1.9,
+          1.5
+         ],
+         "look": [
+          2.56,
+          3.1,
+          -2.6
+         ],
+         "to": [
+          2.22,
+          1.98,
+          1.38
+         ],
+         "fov": 44,
+         "shake": 0.1
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 3,
+         "amb": 0.9,
+         "up": 1.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "heard",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "fear"
+           ]
+          ],
+          "blinkAt": 2.73
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.1500000000000001,
+          1.12,
+          -1.355
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.2100000000000002,
+          1.12,
+          -1.425
+         ],
+         "fov": 36,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "whistling",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "whistler",
+          "at": [
+           2.55,
+           3.05,
+           -3.55
+          ],
+          "face": 0,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15,
+           "wet": 0.6
+          },
+          "mood": "angry",
+          "blinkAt": 1.65
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          2.35,
+          1.2,
+          2.2
+         ],
+         "look": [
+          2.55,
+          4.1,
+          -3
+         ],
+         "to": [
+          2.38,
+          1.3,
+          1.9
+         ],
+         "fov": 46,
+         "shake": 0.2
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 0.8,
+         "amb": 0.4,
+         "up": 1.6
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "So it's a *trap*. But behind the *shelf*, there's a little *window*. Rusty *bars*. Room for *one*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.24,
+         0,
+         0.6
+        ],
+        "face": 222,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          0.5,
+          "focus"
+         ]
+        ],
+        "blinkAt": 0.57
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.34,
+        1.98,
+        0.02
+       ],
+       "look": [
+        0.16,
+        2.13,
+        0.52
+       ],
+       "to": [
+        -0.29,
+        1.99,
+        0.07
+       ],
+       "fov": 40,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 1.1,
+       "fill": 0.5,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "shelf",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.9,
+          1.7,
+          1.9
+         ],
+         "look": [
+          -3.0,
+          1.9,
+          0.9
+         ],
+         "to": [
+          -1.1,
+          1.75,
+          1.8
+         ],
+         "fov": 56,
+         "shake": 0.4
+        },
+        "cellar": {
+         "bulb": 4,
+         "amb": 1.0,
+         "win": 5,
+         "fill": 0.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "window",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -2.0,
+          2.35,
+          1.35
+         ],
+         "look": [
+          -3.15,
+          2.72,
+          1.75
+         ],
+         "to": [
+          -2.2,
+          2.4,
+          1.45
+         ],
+         "fov": 48,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 4,
+         "amb": 1.1,
+         "win": 6,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "bars",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -2.55,
+          2.62,
+          1.45
+         ],
+         "look": [
+          -3.12,
+          2.72,
+          1.75
+         ],
+         "to": [
+          -2.62,
+          2.64,
+          1.5
+         ],
+         "fov": 42,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 4,
+         "amb": 1.2,
+         "win": 6,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "one",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.9,
+           0,
+           1.1
+          ],
+          "face": 285,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "blinkAt": 1.64
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.4,
+          1.6,
+          2.5
+         ],
+         "look": [
+          -3.0,
+          1.7,
+          0.8
+         ],
+         "to": [
+          0.3,
+          1.6,
+          2.4
+         ],
+         "fov": 56,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 3,
+         "amb": 0.8,
+         "win": 7
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Her *ankle* is broken. *Go*, she says. But come *back* for me.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "maria",
+        "id": "woman",
+        "at": [
+         -2.05,
+         0.14,
+         -2.0
+        ],
+        "face": 42,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#e2cdbf",
+         "dirt": 0.1,
+         "flush": 0.1
+        },
+        "mood": "pain",
+        "blinkAt": 0.56
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.75,
+        0.52,
+        -1.05
+       ],
+       "look": [
+        -1.5,
+        0.16,
+        -1.85
+       ],
+       "to": [
+        -0.82,
+        0.49,
+        -1.12
+       ],
+       "fov": 42,
+       "shake": 0.15
+      },
+      "cellar": {
+       "bulb": 5,
+       "amb": 1.1,
+       "fill": 0.6
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "Go",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "determined",
+          "talk": true,
+          "blinkAt": 2.17
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.27,
+          1.12,
+          -1.2149999999999999
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.33,
+          1.12,
+          -1.285
+         ],
+         "fov": 42,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "back",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "sad"
+           ],
+           [
+            0.4,
+            "hope"
+           ]
+          ],
+          "blinkAt": 1.09
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.1800000000000002,
+          1.12,
+          -1.3199999999999998
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.2400000000000002,
+          1.12,
+          -1.39
+         ],
+         "fov": 36,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Upstairs, a floorboard *creaks*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        0.5,
+        0.8,
+        1.4
+       ],
+       "look": [
+        0.1,
+        3.4,
+        -0.2
+       ],
+       "to": [
+        0.45,
+        0.85,
+        1.3
+       ],
+       "fov": 60,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 5,
+       "amb": 1.0,
+       "swing": 0.16,
+       "fill": 0.4
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "creaks",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.24,
+           0,
+           0.6
+          ],
+          "face": 222,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "dirt": 0.06,
+           "wet": 0.08,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "surprise"
+           ],
+           [
+            0.2,
+            "fear"
+           ]
+          ],
+          "blinkAt": 1.63
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.34,
+          1.98,
+          0.02
+         ],
+         "look": [
+          0.16,
+          2.13,
+          0.52
+         ],
+         "to": [
+          -0.29,
+          1.99,
+          0.07
+         ],
+         "fov": 36,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 1.1,
+         "fill": 0.5,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Option A. You take the open *door*. Option B. You take the *window*. And you leave her *behind*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.24,
+         0,
+         0.6
+        ],
+        "face": 222,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "focus"
+         ]
+        ],
+        "blinkAt": 0.55
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.34,
+        1.98,
+        0.02
+       ],
+       "look": [
+        0.16,
+        2.13,
+        0.52
+       ],
+       "to": [
+        -0.29,
+        1.99,
+        0.07
+       ],
+       "fov": 42,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 1.1,
+       "fill": 0.5,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "door",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.35,
+          1.2,
+          2.5
+         ],
+         "look": [
+          2.55,
+          4.1,
+          -3
+         ],
+         "to": [
+          2.38,
+          1.5,
+          1.8
+         ],
+         "fov": 52,
+         "shake": 0.6
+        },
+        "cellar": {
+         "door": [
+          -1,
+          0.1,
+          1.75
+         ],
+         "bulb": 2,
+         "amb": 0.7,
+         "up": 1.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "window",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.8,
+          2.2,
+          1.2
+         ],
+         "look": [
+          -3.15,
+          2.72,
+          1.75
+         ],
+         "to": [
+          -2.2,
+          2.4,
+          1.45
+         ],
+         "fov": 48,
+         "shake": 0.5
+        },
+        "cellar": {
+         "bulb": 4,
+         "amb": 1.1,
+         "win": 7,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "behind",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "sad",
+          "blinkAt": 2.7
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.35,
+          1.9,
+          -0.2
+         ],
+         "look": [
+          -1.95,
+          0.95,
+          -2.05
+         ],
+         "to": [
+          -0.15,
+          2.0,
+          0.05
+         ],
+         "fov": 50,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 4,
+         "amb": 0.8,
+         "fill": 0.4
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "What do *you* do *now*?",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.24,
+         0,
+         0.6
+        ],
+        "face": 222,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          1.4,
+          "determined"
+         ]
+        ],
+        "blinkAt": 1.62
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.34,
+        1.98,
+        0.02
+       ],
+       "look": [
+        0.16,
+        2.13,
+        0.52
+       ],
+       "to": [
+        -0.29,
+        1.99,
+        0.07
+       ],
+       "fov": 44,
+       "shake": 0.2
+      },
+      "cellar": {
+       "bulb": 1.1,
+       "fill": 0.5,
+       "amb": 0.8
+      },
+      "quality": "cinematic"
+     }
+    }
+   ],
+   "end_y": 330,
+   "end_card": "A: THE DOOR\\NB: THE WINDOW"
   },
   {
-   "tt_hook": "",
-   "beats": [],
-   "todo": true
+   "tt_hook": "YOU'RE SAFE. RIGHT?",
+   "tt2": {
+    "hook": "YOU'RE SAFE. RIGHT?",
+    "tag": "WHAT WOULD YOU DO?",
+    "beats": []
+   },
+   "beats": [
+    {
+     "text": "You got *out*. A nice old man *picks* you up. Then he starts to *whistle*.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         -1.8,
+         0,
+         0.5
+        ],
+        "face": 180,
+        "act": "run",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "to": [
+         -1.5,
+         0,
+         -4.6
+        ],
+        "blinkAt": 0.54
+       }
+      ],
+      "props": [
+       {
+        "type": "oldhouse",
+        "at": [
+         -2,
+         0,
+         13
+        ],
+        "rot": [
+         0,
+         180,
+         0
+        ],
+        "solid": false
+       }
+      ],
+      "cam": {
+       "from": [
+        -1.2,
+        0.9,
+        -7.0
+       ],
+       "look": [
+        -1.6,
+        1.5,
+        -1
+       ],
+       "to": [
+        -1.3,
+        0.9,
+        -8.8
+       ],
+       "fov": 54,
+       "shake": 2.0
+      },
+      "road": {
+       "noCar": true,
+       "speed": 0,
+       "gravel": true,
+       "clear": [
+        -13,
+        12,
+        -14,
+        26
+       ],
+       "side": false,
+       "amb": 1.5,
+       "moon": 1.0,
+       "far": 80,
+       "key": 3.0,
+       "keyAt": [
+        7,
+        7,
+        -8
+       ]
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "picks",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "smile",
+          "blinkAt": 2.15
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.02,
+          1.5,
+          0.78
+         ],
+         "look": [
+          0.47,
+          1.55,
+          0.12
+         ],
+         "to": [
+          0.05,
+          1.5,
+          0.74
+         ],
+         "fov": 46,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "whistle",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "smile",
+          "moods": [
+           [
+            0,
+            "smile"
+           ],
+           [
+            0.25,
+            "whistle"
+           ]
+          ],
+          "blinkAt": 1.07
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.1,
+          1.5,
+          0.74
+         ],
+         "look": [
+          0.47,
+          1.53,
+          0.13
+         ],
+         "to": [
+          0.13,
+          1.5,
+          0.71
+         ],
+         "fov": 38,
+         "shake": 0.2
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Ten minutes *earlier*. The bars *break*. You crawl through the *mud*. And you *run*.",
+     "s3d": {
+      "set": "cellar",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         -2.55,
+         0.62,
+         1.75
+        ],
+        "face": 270,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "dirt": 0.06,
+         "wet": 0.08,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "reach": {
+         "r": [
+          -3.02,
+          2.72,
+          1.86
+         ],
+         "l": [
+          -3.02,
+          2.72,
+          1.62
+         ],
+         "pose": "grip"
+        },
+        "blinkAt": 2.69
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -1.7,
+        2.3,
+        1.3
+       ],
+       "look": [
+        -3.0,
+        2.68,
+        1.72
+       ],
+       "to": [
+        -1.95,
+        2.35,
+        1.4
+       ],
+       "fov": 50,
+       "shake": 0.8
+      },
+      "cellar": {
+       "bulb": 3,
+       "amb": 1.0,
+       "win": 8,
+       "fill": 0.5,
+       "bent": true
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "break",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -2.45,
+          2.6,
+          1.4
+         ],
+         "look": [
+          -3.12,
+          2.72,
+          1.75
+         ],
+         "to": [
+          -2.6,
+          2.62,
+          1.46
+         ],
+         "fov": 44,
+         "shake": 2.0,
+         "calm": 4
+        },
+        "cellar": {
+         "bulb": 3,
+         "amb": 1.2,
+         "win": 9,
+         "bent": true,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "mud",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -2.0,
+           0,
+           4.0
+          ],
+          "face": 180,
+          "act": "crawl",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "pain",
+          "to": [
+           -2.0,
+           0,
+           3.1
+          ],
+          "blinkAt": 0.53
+         }
+        ],
+        "props": [
+         {
+          "type": "oldhouse",
+          "at": [
+           -2,
+           0,
+           13
+          ],
+          "rot": [
+           0,
+           180,
+           0
+          ],
+          "solid": false
+         }
+        ],
+        "cam": {
+         "from": [
+          -3.3,
+          0.35,
+          1.4
+         ],
+         "look": [
+          -2.0,
+          0.45,
+          3.6
+         ],
+         "to": [
+          -3.2,
+          0.35,
+          1.1
+         ],
+         "fov": 48,
+         "shake": 0.8
+        },
+        "road": {
+         "noCar": true,
+         "speed": 0,
+         "gravel": true,
+         "clear": [
+          -13,
+          12,
+          -14,
+          26
+         ],
+         "side": false,
+         "amb": 1.5,
+         "moon": 1.0,
+         "far": 80,
+         "key": 3.0,
+         "keyAt": [
+          -7,
+          6,
+          -6
+         ]
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "run",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -1.9,
+           0,
+           2.6
+          ],
+          "face": 176,
+          "act": "run",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "to": [
+           -1.4,
+           0,
+           -3.4
+          ],
+          "blinkAt": 2.14
+         }
+        ],
+        "props": [
+         {
+          "type": "oldhouse",
+          "at": [
+           -2,
+           0,
+           13
+          ],
+          "rot": [
+           0,
+           180,
+           0
+          ],
+          "solid": false
+         }
+        ],
+        "cam": {
+         "from": [
+          0.6,
+          1.0,
+          -6.2
+         ],
+         "look": [
+          -1.4,
+          1.5,
+          1.5
+         ],
+         "to": [
+          0.5,
+          1.0,
+          -7.6
+         ],
+         "fov": 52,
+         "shake": 2.2
+        },
+        "road": {
+         "noCar": true,
+         "speed": 0,
+         "gravel": true,
+         "clear": [
+          -13,
+          12,
+          -14,
+          26
+         ],
+         "side": false,
+         "amb": 1.5,
+         "moon": 1.0,
+         "far": 80,
+         "key": 3.0,
+         "keyAt": [
+          7,
+          7,
+          -8
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "*Trees*. *Road*. And then. *Headlights*.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        0.0,
+        1.75,
+        -2.0
+       ],
+       "look": [
+        -0.2,
+        1.5,
+        6
+       ],
+       "to": [
+        0.0,
+        1.7,
+        3.2
+       ],
+       "lookTo": [
+        -0.4,
+        1.4,
+        12
+       ],
+       "fov": 66,
+       "shake": 4
+      },
+      "road": {
+       "noCar": true,
+       "speed": 0,
+       "gravel": true,
+       "amb": 1.4,
+       "moon": 1.0
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "Road",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.3,
+           0,
+           1.8
+          ],
+          "face": 185,
+          "act": "run",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "to": [
+           0.1,
+           0,
+           -1.6
+          ],
+          "blinkAt": 2.68
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          1.7,
+          0.25,
+          3.2
+         ],
+         "look": [
+          0.2,
+          0.55,
+          0.6
+         ],
+         "to": [
+          1.6,
+          0.25,
+          2.6
+         ],
+         "fov": 48,
+         "shake": 1.4
+        },
+        "road": {
+         "noCar": true,
+         "speed": 0,
+         "amb": 1.5,
+         "moon": 1.0,
+         "key": 2.5,
+         "keyAt": [
+          6,
+          5,
+          6
+         ]
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Headlights",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.5,
+           0,
+           11.2
+          ],
+          "face": 180,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "blinkAt": 1.6
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.4,
+          1.5,
+          15.5
+         ],
+         "look": [
+          0.0,
+          1.2,
+          0
+         ],
+         "to": [
+          -1.3,
+          1.5,
+          14.6
+         ],
+         "fov": 44,
+         "shake": 0.6
+        },
+        "road": {
+         "speed": 0,
+         "brake": 0.2,
+         "headI": 22
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "The driver has a *kind* face. He gives you a *blanket*. You're *safe* now, he says.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "whistler",
+        "id": "man",
+        "at": [
+         0.46,
+         -0.02,
+         -0.02
+        ],
+        "face": 0,
+        "act": "sit",
+        "upright": true,
+        "seat": false,
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15
+        },
+        "reach": {
+         "r": [
+          0.26,
+          1.26,
+          0.62
+         ],
+         "l": [
+          0.66,
+          1.26,
+          0.62
+         ],
+         "pose": "grip"
+        },
+        "mood": "smile",
+        "blinkAt": 0.52
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.02,
+        1.5,
+        0.78
+       ],
+       "look": [
+        0.47,
+        1.55,
+        0.12
+       ],
+       "to": [
+        0.05,
+        1.5,
+        0.74
+       ],
+       "fov": 44,
+       "shake": 0.3
+      },
+      "road": {
+       "inside": true,
+       "speed": 18,
+       "dash": 0.45,
+       "fill": 0.5
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "blanket",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "relief"
+           ]
+          ],
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 2.13
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.02,
+          1.46,
+          0.6
+         ],
+         "look": [
+          -0.45,
+          1.5,
+          0.06
+         ],
+         "to": [
+          -0.05,
+          1.46,
+          0.55
+         ],
+         "fov": 46,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "safe",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "smile",
+          "talk": true,
+          "blinkAt": 1.05
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.02,
+          1.5,
+          0.78
+         ],
+         "look": [
+          0.47,
+          1.55,
+          0.12
+         ],
+         "to": [
+          0.05,
+          1.5,
+          0.74
+         ],
+         "fov": 38,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You tell him *everything*. The *house*. The *cellar*. The *woman*. He *nods*. And very softly, he *whistles*.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         -0.46,
+         -0.02,
+         -0.02
+        ],
+        "face": 0,
+        "act": "sit",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "seat": false,
+        "upright": true,
+        "moods": [
+         [
+          0,
+          "cry"
+         ]
+        ],
+        "talk": true,
+        "reach": {
+         "r": [
+          -0.58,
+          0.92,
+          0.34
+         ],
+         "l": [
+          -0.36,
+          0.92,
+          0.34
+         ],
+         "pose": "relax"
+        },
+        "blinkAt": 2.67
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.02,
+        1.46,
+        0.6
+       ],
+       "look": [
+        -0.45,
+        1.5,
+        0.06
+       ],
+       "to": [
+        -0.05,
+        1.46,
+        0.55
+       ],
+       "fov": 44,
+       "shake": 0.3
+      },
+      "road": {
+       "inside": true,
+       "speed": 18,
+       "dash": 0.45,
+       "fill": 0.5
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "house",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "oldhouse",
+          "at": [
+           -2,
+           0,
+           13
+          ],
+          "rot": [
+           0,
+           180,
+           0
+          ],
+          "solid": false
+         }
+        ],
+        "cam": {
+         "from": [
+          1.2,
+          1.5,
+          -5.0
+         ],
+         "look": [
+          -2.0,
+          3.4,
+          9
+         ],
+         "to": [
+          1.0,
+          1.5,
+          -4.2
+         ],
+         "fov": 56,
+         "shake": 0.3
+        },
+        "road": {
+         "noCar": true,
+         "speed": 0,
+         "gravel": true,
+         "clear": [
+          -13,
+          12,
+          -14,
+          26
+         ],
+         "side": false,
+         "amb": 1.5,
+         "moon": 1.0,
+         "far": 80,
+         "key": 3.0,
+         "keyAt": [
+          9,
+          8,
+          -8
+         ]
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "cellar",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.0,
+          1.6,
+          2.6
+         ],
+         "look": [
+          0.4,
+          1.5,
+          -1.5
+         ],
+         "to": [
+          -0.9,
+          1.6,
+          2.4
+         ],
+         "fov": 62,
+         "shake": 0.2
+        },
+        "cellar": {
+         "bulb": 5,
+         "amb": 0.9
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "woman",
+       "s3d": {
+        "set": "cellar",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -2.05,
+           0.14,
+           -2.0
+          ],
+          "face": 42,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "sad",
+          "blinkAt": 2.12
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.24,
+          1.12,
+          -1.25
+         ],
+         "look": [
+          -1.93,
+          1.36,
+          -1.86
+         ],
+         "to": [
+          -1.3,
+          1.12,
+          -1.32
+         ],
+         "fov": 42,
+         "shake": 0.15
+        },
+        "cellar": {
+         "bulb": 5,
+         "fill": 0.55,
+         "amb": 0.8
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "nods",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "focus",
+          "blinkAt": 1.04
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.02,
+          1.5,
+          0.78
+         ],
+         "look": [
+          0.47,
+          1.55,
+          0.12
+         ],
+         "to": [
+          0.05,
+          1.5,
+          0.74
+         ],
+         "fov": 42,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "whistles",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "whistle",
+          "blinkAt": 2.66
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.1,
+          1.5,
+          0.74
+         ],
+         "look": [
+          0.47,
+          1.53,
+          0.13
+         ],
+         "to": [
+          0.13,
+          1.5,
+          0.71
+         ],
+         "fov": 35,
+         "shake": 0.15
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Six *notes*. He stops right *before* the last one.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         -0.46,
+         -0.02,
+         -0.02
+        ],
+        "face": 0,
+        "act": "sit",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "seat": false,
+        "upright": true,
+        "moods": [
+         [
+          0,
+          "relief"
+         ],
+         [
+          0.5,
+          "surprise"
+         ]
+        ],
+        "reach": {
+         "r": [
+          -0.58,
+          0.92,
+          0.34
+         ],
+         "l": [
+          -0.36,
+          0.92,
+          0.34
+         ],
+         "pose": "relax"
+        },
+        "blinkAt": 1.58
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.02,
+        1.46,
+        0.6
+       ],
+       "look": [
+        -0.45,
+        1.5,
+        0.06
+       ],
+       "to": [
+        -0.05,
+        1.46,
+        0.55
+       ],
+       "fov": 40,
+       "shake": 0.3
+      },
+      "road": {
+       "inside": true,
+       "speed": 18,
+       "dash": 0.45,
+       "fill": 0.5
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "stops",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "smile",
+          "moods": [
+           [
+            0,
+            "whistle"
+           ],
+           [
+            0.35,
+            "focus"
+           ]
+          ],
+          "blinkAt": 0.5
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.12,
+          1.5,
+          0.72
+         ],
+         "look": [
+          0.47,
+          1.56,
+          0.13
+         ],
+         "to": [
+          0.15,
+          1.5,
+          0.69
+         ],
+         "fov": 36,
+         "shake": 0.1
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "last",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "surprise"
+           ],
+           [
+            0.3,
+            "fear"
+           ]
+          ],
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 2.11
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.02,
+          1.46,
+          0.6
+         ],
+         "look": [
+          -0.45,
+          1.5,
+          0.06
+         ],
+         "to": [
+          -0.05,
+          1.46,
+          0.55
+         ],
+         "fov": 34,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Don't *look* at him. Keep *talking*. He doesn't know that you *know*.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         -0.46,
+         -0.02,
+         -0.02
+        ],
+        "face": 0,
+        "act": "sit",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "seat": false,
+        "upright": true,
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          0.4,
+          "focus"
+         ]
+        ],
+        "reach": {
+         "r": [
+          -0.58,
+          0.92,
+          0.34
+         ],
+         "l": [
+          -0.36,
+          0.92,
+          0.34
+         ],
+         "pose": "relax"
+        },
+        "blinkAt": 1.03
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.02,
+        1.46,
+        0.6
+       ],
+       "look": [
+        -0.45,
+        1.5,
+        0.06
+       ],
+       "to": [
+        -0.05,
+        1.46,
+        0.55
+       ],
+       "fov": 42,
+       "shake": 0.3
+      },
+      "road": {
+       "inside": true,
+       "speed": 18,
+       "dash": 0.45,
+       "fill": 0.5
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "talking",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "smile"
+           ]
+          ],
+          "talk": true,
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 2.65
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.02,
+          1.46,
+          0.6
+         ],
+         "look": [
+          -0.45,
+          1.5,
+          0.06
+         ],
+         "to": [
+          -0.05,
+          1.46,
+          0.55
+         ],
+         "fov": 38,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "know",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "focus",
+          "blinkAt": 1.57
+         },
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "fear"
+           ]
+          ],
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 1.57
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.0,
+          1.52,
+          0.98
+         ],
+         "look": [
+          0.0,
+          1.42,
+          0
+         ],
+         "to": [
+          0.0,
+          1.52,
+          0.92
+         ],
+         "fov": 88,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Up ahead. A *gas* station. *Lights*. *People*. I'm going to be *sick*, you say. *Please*. In your *car*.",
+     "s3d": {
+      "set": "gas",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.2,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        -13,
+        1.5,
+        17
+       ],
+       "look": [
+        0,
+        2.2,
+        0
+       ],
+       "to": [
+        -9.5,
+        1.5,
+        16
+       ],
+       "fov": 52,
+       "shake": 0.6
+      },
+      "gas": {},
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "Lights",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          5.5,
+          1.7,
+          11
+         ],
+         "look": [
+          -0.5,
+          2.6,
+          0
+         ],
+         "to": [
+          4.8,
+          1.7,
+          10
+         ],
+         "fov": 54,
+         "shake": 0.4
+        },
+        "gas": {},
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "People",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "ctrl1",
+          "id": "ctrl1",
+          "at": [
+           -2.9,
+           0,
+           -5.0
+          ],
+          "face": 20,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15,
+           "wet": 0.6
+          },
+          "mood": "angry",
+          "blinkAt": 1.02
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          1.8,
+          1.8,
+          3.2
+         ],
+         "look": [
+          -2.7,
+          1.9,
+          -4.2
+         ],
+         "to": [
+          1.4,
+          1.8,
+          2.6
+         ],
+         "fov": 44,
+         "shake": 0.3
+        },
+        "gas": {
+         "rain": false
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "sick",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "pain"
+           ]
+          ],
+          "talk": true,
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 2.64
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.02,
+          1.46,
+          0.6
+         ],
+         "look": [
+          -0.45,
+          1.5,
+          0.06
+         ],
+         "to": [
+          -0.05,
+          1.46,
+          0.55
+         ],
+         "fov": 40,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Please",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "disgust"
+           ]
+          ],
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 1.56
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.02,
+          1.46,
+          0.6
+         ],
+         "look": [
+          -0.45,
+          1.5,
+          0.06
+         ],
+         "to": [
+          -0.05,
+          1.46,
+          0.55
+         ],
+         "fov": 36,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "car",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "smile",
+          "moods": [
+           [
+            0,
+            "smile"
+           ],
+           [
+            0.4,
+            "disgust"
+           ]
+          ],
+          "blinkAt": 0.48
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.02,
+          1.5,
+          0.78
+         ],
+         "look": [
+          0.47,
+          1.55,
+          0.12
+         ],
+         "to": [
+          0.05,
+          1.5,
+          0.74
+         ],
+         "fov": 38,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "*One*. *Two*. *Three*. He pulls *over*.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "whistler",
+        "id": "man",
+        "at": [
+         0.46,
+         -0.02,
+         -0.02
+        ],
+        "face": 0,
+        "act": "sit",
+        "upright": true,
+        "seat": false,
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15
+        },
+        "reach": {
+         "r": [
+          0.26,
+          1.26,
+          0.62
+         ],
+         "l": [
+          0.66,
+          1.26,
+          0.62
+         ],
+         "pose": "grip"
+        },
+        "mood": "smile",
+        "blinkAt": 2.09
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.02,
+        1.5,
+        0.2
+       ],
+       "look": [
+        0.4,
+        1.22,
+        0.7
+       ],
+       "to": [
+        0.05,
+        1.49,
+        0.22
+       ],
+       "fov": 52,
+       "shake": 0.2
+      },
+      "road": {
+       "inside": true,
+       "speed": 18,
+       "dash": 0.45,
+       "fill": 0.5
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.3,
+     "cuts": [
+      {
+       "at": "Two",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "seat": false,
+          "upright": true,
+          "moods": [
+           [
+            0,
+            "fear"
+           ]
+          ],
+          "reach": {
+           "r": [
+            -0.58,
+            0.92,
+            0.34
+           ],
+           "l": [
+            -0.36,
+            0.92,
+            0.34
+           ],
+           "pose": "relax"
+          },
+          "blinkAt": 1.01
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.02,
+          1.46,
+          0.6
+         ],
+         "look": [
+          -0.45,
+          1.5,
+          0.06
+         ],
+         "to": [
+          -0.05,
+          1.46,
+          0.55
+         ],
+         "fov": 32,
+         "shake": 0.3
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Three",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "whistler",
+          "id": "man",
+          "at": [
+           0.46,
+           -0.02,
+           -0.02
+          ],
+          "face": 0,
+          "act": "sit",
+          "upright": true,
+          "seat": false,
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15
+          },
+          "reach": {
+           "r": [
+            0.26,
+            1.26,
+            0.62
+           ],
+           "l": [
+            0.66,
+            1.26,
+            0.62
+           ],
+           "pose": "grip"
+          },
+          "mood": "focus",
+          "blinkAt": 2.63
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.14,
+          1.52,
+          0.7
+         ],
+         "look": [
+          0.47,
+          1.58,
+          0.13
+         ],
+         "to": [
+          0.17,
+          1.52,
+          0.67
+         ],
+         "fov": 32,
+         "shake": 0.1
+        },
+        "road": {
+         "inside": true,
+         "speed": 18,
+         "dash": 0.45,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "pulls",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          1.9,
+          0.75,
+          7.6
+         ],
+         "look": [
+          0.0,
+          0.85,
+          1
+         ],
+         "to": [
+          1.7,
+          0.75,
+          7.0
+         ],
+         "fov": 46,
+         "shake": 0.5
+        },
+        "road": {
+         "clear": [
+          0.8,
+          6,
+          2,
+          14
+         ],
+         "speed": 3,
+         "brake": 1.0,
+         "key": 1.4,
+         "keyAt": [
+          7,
+          5,
+          8
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You *run*. Not into the dark. Into the *light*. *Call* the police!",
+     "s3d": {
+      "set": "gas",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.2,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         2.4,
+         0,
+         13.0
+        ],
+        "face": 205,
+        "act": "run",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "to": [
+         -0.2,
+         0,
+         7.0
+        ],
+        "blinkAt": 0.47
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -2.4,
+        0.5,
+        5.8
+       ],
+       "look": [
+        1.2,
+        1.2,
+        12
+       ],
+       "to": [
+        -2.0,
+        0.5,
+        4.6
+       ],
+       "fov": 56,
+       "shake": 1.6
+      },
+      "gas": {
+       "key": 3.0,
+       "keyAt": [
+        -6,
+        6,
+        -4
+       ]
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "light",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -0.2,
+           0,
+           6.4
+          ],
+          "face": 180,
+          "act": "run",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "to": [
+           -0.1,
+           0,
+           0.6
+          ],
+          "blinkAt": 2.08
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.9,
+          1.7,
+          9.5
+         ],
+         "look": [
+          -0.4,
+          1.6,
+          0
+         ],
+         "to": [
+          -0.6,
+          1.7,
+          5.0
+         ],
+         "fov": 58,
+         "shake": 2.4
+        },
+        "gas": {},
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Call",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           -2.75,
+           0,
+           -4.95
+          ],
+          "face": 35,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "scream"
+           ]
+          ],
+          "talk": true,
+          "reach": {
+           "r": [
+            -3.0,
+            1.45,
+            -4.35
+           ],
+           "l": [
+            -2.45,
+            1.45,
+            -4.35
+           ],
+           "pose": "claw"
+          },
+          "blinkAt": 1.0
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.55,
+          1.75,
+          -2.6
+         ],
+         "look": [
+          -2.7,
+          1.98,
+          -4.55
+         ],
+         "to": [
+          -1.7,
+          1.78,
+          -2.85
+         ],
+         "fov": 46,
+         "shake": 0.6
+        },
+        "gas": {
+         "rain": false,
+         "fill": 0.4
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "When you turn *around*. The car is *gone*.",
+     "s3d": {
+      "set": "gas",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.2,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         -2.75,
+         0,
+         -4.95
+        ],
+        "face": 35,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          0.3,
+          "surprise"
+         ]
+        ],
+        "blinkAt": 2.62
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -1.85,
+        1.85,
+        -3.0
+       ],
+       "look": [
+        -2.65,
+        2.14,
+        -4.85
+       ],
+       "to": [
+        -1.95,
+        1.87,
+        -3.2
+       ],
+       "fov": 36,
+       "shake": 0.2
+      },
+      "gas": {
+       "rain": false,
+       "fill": 0.4
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "gone",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -2.0,
+          1.9,
+          -3.8
+         ],
+         "look": [
+          0.8,
+          1.1,
+          14
+         ],
+         "to": [
+          -1.9,
+          1.9,
+          -3.2
+         ],
+         "fov": 56,
+         "shake": 0.2
+        },
+        "gas": {},
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Where's the *house*? You never *saw* the road. But you *heard* it. Two hard *bumps*. A *bell*. Then *gravel*.",
+     "s3d": {
+      "set": "gas",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.2,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "agent",
+        "id": "agent",
+        "at": [
+         -1.1,
+         0,
+         0.6
+        ],
+        "face": 60,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "wet": 0.6
+        },
+        "mood": "focus",
+        "talk": true,
+        "blinkAt": 0.46
+       },
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "you",
+        "at": [
+         0.2,
+         0,
+         0.3
+        ],
+        "face": 320,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "dirt": 0.16,
+         "wet": 0.7,
+         "cut": -1,
+         "brow": 0.42
+        },
+        "mood": "sad",
+        "blinkAt": 0.46
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.2,
+        1.7,
+        3.9
+       ],
+       "look": [
+        -0.45,
+        1.6,
+        0.4
+       ],
+       "to": [
+        -0.25,
+        1.7,
+        3.6
+       ],
+       "fov": 60,
+       "shake": 0.2
+      },
+      "gas": {
+       "rain": false
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "saw",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.2,
+           0,
+           0.3
+          ],
+          "face": 320,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "focus",
+          "blinkAt": 2.07
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.35,
+          2.0,
+          1.2
+         ],
+         "look": [
+          0.16,
+          2.12,
+          0.34
+         ],
+         "to": [
+          -0.3,
+          2.0,
+          1.1
+         ],
+         "fov": 40,
+         "shake": 0.15
+        },
+        "gas": {
+         "rain": false,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "heard",
+       "s3d": {
+        "set": "gas",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.2,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "you",
+          "at": [
+           0.2,
+           0,
+           0.3
+          ],
+          "face": 320,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "dirt": 0.16,
+           "wet": 0.7,
+           "cut": -1,
+           "brow": 0.42
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "sleep"
+           ]
+          ],
+          "blink": false,
+          "blinkAt": 0.99
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.2,
+          2.02,
+          0.95
+         ],
+         "look": [
+          0.15,
+          2.14,
+          0.36
+         ],
+         "to": [
+          -0.17,
+          2.02,
+          0.9
+         ],
+         "fov": 36,
+         "shake": 0.1
+        },
+        "gas": {
+         "rain": false,
+         "fill": 0.5
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "bumps",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -6.8,
+          1.4,
+          7.4
+         ],
+         "look": [
+          0.3,
+          2.1,
+          -1
+         ],
+         "to": [
+          -6.6,
+          1.4,
+          7.0
+         ],
+         "fov": 62
+        },
+        "road": {
+         "rails": 0.45,
+         "speed": 20,
+         "brake": 0.5,
+         "bump": [
+          0.45,
+          0.65
+         ]
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "bell",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          1.8,
+          1.2,
+          -9.5
+         ],
+         "look": [
+          -6.2,
+          6.0,
+          12
+         ],
+         "to": [
+          2.2,
+          1.3,
+          -9.0
+         ],
+         "fov": 58
+        },
+        "road": {
+         "chapel": [
+          -13,
+          17,
+          -0.5
+         ],
+         "chapelV": 2.0,
+         "speed": 12,
+         "brake": 0.4
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "gravel",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          2.5,
+          0.3,
+          -3.9
+         ],
+         "look": [
+          1.0,
+          0.42,
+          -1.6
+         ],
+         "to": [
+          2.4,
+          0.3,
+          -3.6
+         ],
+         "fov": 48,
+         "shake": 0.8
+        },
+        "road": {
+         "gravel": true,
+         "z0": 14,
+         "speed": 6,
+         "brake": 0.35,
+         "key": 1.0,
+         "keyAt": [
+          8,
+          5,
+          -6
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Twenty minutes *later*, they carry her out. *Alive*.",
+     "s3d": {
+      "set": "nightroad",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.15,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "agent",
+        "id": "agent",
+        "at": [
+         -3.2,
+         0,
+         3.2
+        ],
+        "face": 150,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "wet": 0.6
+        },
+        "mood": "angry",
+        "blinkAt": 2.06
+       },
+       {
+        "kind": "lord_z",
+        "person": "flight",
+        "id": "flight",
+        "at": [
+         0.2,
+         0,
+         4.2
+        ],
+        "face": 200,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "wet": 0.6
+        },
+        "mood": "angry",
+        "blinkAt": 2.06
+       }
+      ],
+      "props": [
+       {
+        "type": "oldhouse",
+        "at": [
+         -2,
+         0,
+         13
+        ],
+        "rot": [
+         0,
+         180,
+         0
+        ],
+        "solid": false
+       }
+      ],
+      "cam": {
+       "from": [
+        1.4,
+        1.4,
+        -4.5
+       ],
+       "look": [
+        -1.8,
+        2.6,
+        8
+       ],
+       "to": [
+        1.2,
+        1.4,
+        -3.6
+       ],
+       "fov": 56,
+       "shake": 0.4
+      },
+      "road": {
+       "noCar": true,
+       "speed": 0,
+       "gravel": true,
+       "clear": [
+        -13,
+        12,
+        -14,
+        26
+       ],
+       "side": false,
+       "amb": 1.5,
+       "moon": 1.0,
+       "far": 80,
+       "key": 2.4,
+       "keyAt": [
+        9,
+        8,
+        -8
+       ],
+       "police": true
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "carry",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -1.9,
+           0,
+           5.0
+          ],
+          "face": 165,
+          "act": "limp",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "relief",
+          "to": [
+           -1.8,
+           0,
+           4.0
+          ],
+          "blinkAt": 0.98
+         },
+         {
+          "kind": "lord_z",
+          "person": "agent",
+          "id": "agent",
+          "at": [
+           -2.75,
+           0,
+           5.1
+          ],
+          "face": 165,
+          "act": "walk",
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15,
+           "wet": 0.6
+          },
+          "mood": "angry",
+          "to": [
+           -2.65,
+           0,
+           4.1
+          ],
+          "blinkAt": 0.98
+         }
+        ],
+        "props": [
+         {
+          "type": "oldhouse",
+          "at": [
+           -2,
+           0,
+           13
+          ],
+          "rot": [
+           0,
+           180,
+           0
+          ],
+          "solid": false
+         }
+        ],
+        "cam": {
+         "from": [
+          -0.6,
+          1.2,
+          2.4
+         ],
+         "look": [
+          -1.95,
+          1.45,
+          5.0
+         ],
+         "to": [
+          -0.7,
+          1.2,
+          2.1
+         ],
+         "fov": 48,
+         "shake": 0.4
+        },
+        "road": {
+         "noCar": true,
+         "speed": 0,
+         "gravel": true,
+         "clear": [
+          -13,
+          12,
+          -14,
+          26
+         ],
+         "side": false,
+         "amb": 1.5,
+         "moon": 1.0,
+         "far": 80,
+         "key": 2.4,
+         "keyAt": [
+          5,
+          6,
+          -8
+         ],
+         "police": true
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "Alive",
+       "s3d": {
+        "set": "nightroad",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.15,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "woman",
+          "at": [
+           -1.85,
+           0,
+           4.05
+          ],
+          "face": 165,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#e2cdbf",
+           "dirt": 0.1,
+           "flush": 0.1
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "cry"
+           ],
+           [
+            0.4,
+            "relief"
+           ]
+          ],
+          "blinkAt": 2.6
+         }
+        ],
+        "props": [
+         {
+          "type": "oldhouse",
+          "at": [
+           -2,
+           0,
+           13
+          ],
+          "rot": [
+           0,
+           180,
+           0
+          ],
+          "solid": false
+         }
+        ],
+        "cam": {
+         "from": [
+          -1.55,
+          1.95,
+          3.0
+         ],
+         "look": [
+          -1.88,
+          2.02,
+          4.05
+         ],
+         "to": [
+          -1.6,
+          1.95,
+          3.1
+         ],
+         "fov": 40,
+         "shake": 0.2
+        },
+        "road": {
+         "noCar": true,
+         "speed": 0,
+         "gravel": true,
+         "clear": [
+          -13,
+          12,
+          -14,
+          26
+         ],
+         "side": false,
+         "amb": 1.5,
+         "moon": 1.0,
+         "far": 80,
+         "key": 2.6,
+         "keyAt": [
+          4,
+          6,
+          -8
+         ],
+         "police": true
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "By morning, the little *shop* is empty. And a hundred miles *away*. A new one *opens*.",
+     "s3d": {
+      "set": "shop",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.25,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        0.9,
+        1.7,
+        5.4
+       ],
+       "look": [
+        -0.2,
+        1.75,
+        -1
+       ],
+       "to": [
+        0.6,
+        1.7,
+        4.8
+       ],
+       "fov": 54,
+       "shake": 0.2
+      },
+      "shop": {
+       "day": true,
+       "bare": true
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "empty",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          0.3,
+          1.7,
+          -0.3
+         ],
+         "look": [
+          1.75,
+          0.85,
+          -4.4
+         ],
+         "to": [
+          0.5,
+          1.65,
+          -0.8
+         ],
+         "fov": 46,
+         "shake": 0.2
+        },
+        "shop": {
+         "day": true,
+         "bare": true,
+         "glass": false
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "away",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.1,
+          1.6,
+          7.4
+         ],
+         "look": [
+          -0.1,
+          2.0,
+          0
+         ],
+         "to": [
+          -0.1,
+          1.7,
+          6.2
+         ],
+         "fov": 54,
+         "shake": 0.2
+        },
+        "shop": {
+         "paint": "#5a2028",
+         "name": "LUCKY FINDS",
+         "key": 0.6
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "opens",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          1.35,
+          2.75,
+          1.5
+         ],
+         "look": [
+          2.1,
+          2.9,
+          -0.18
+         ],
+         "to": [
+          1.42,
+          2.78,
+          1.3
+         ],
+         "fov": 36,
+         "shake": 0.15
+        },
+        "shop": {
+         "paint": "#5a2028",
+         "name": "LUCKY FINDS",
+         "rain": false,
+         "bell": 0.1
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "In the window hangs a *red* coat. Ten *dollars*. You *see* it. You *like* it.",
+     "s3d": {
+      "set": "shop",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.25,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.35,
+        2.0,
+        2.4
+       ],
+       "look": [
+        -0.95,
+        1.98,
+        -0.7
+       ],
+       "to": [
+        -0.55,
+        2.0,
+        1.8
+       ],
+       "fov": 46,
+       "shake": 0.2
+      },
+      "shop": {
+       "rain": false,
+       "glass": false,
+       "paint": "#5a2028",
+       "name": "LUCKY FINDS"
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "dollars",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.42,
+          1.98,
+          0.55
+         ],
+         "look": [
+          -0.78,
+          1.86,
+          -0.45
+         ],
+         "to": [
+          -0.5,
+          1.96,
+          0.3
+         ],
+         "fov": 38,
+         "shake": 0.15
+        },
+        "shop": {
+         "rain": false,
+         "glass": false,
+         "turn": 0.1
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "see",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "lovell",
+          "id": "lovell",
+          "at": [
+           -0.9,
+           0,
+           1.25
+          ],
+          "face": 180,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15,
+           "wet": 0.6
+          },
+          "mood": "surprise",
+          "blinkAt": 0.43
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.9,
+          1.95,
+          -1.9
+         ],
+         "look": [
+          -0.95,
+          1.95,
+          1.2
+         ],
+         "to": [
+          -1.75,
+          1.95,
+          -1.6
+         ],
+         "fov": 46,
+         "shake": 0.2
+        },
+        "shop": {
+         "rain": false,
+         "turn": 3.3,
+         "fill": 1.6
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "like",
+       "s3d": {
+        "set": "shop",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.25,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "lovell",
+          "id": "lovell",
+          "at": [
+           -0.9,
+           0,
+           1.25
+          ],
+          "face": 180,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#ecdccf",
+           "flush": 0.15,
+           "wet": 0.6
+          },
+          "mood": "angry",
+          "moods": [
+           [
+            0,
+            "surprise"
+           ],
+           [
+            0.25,
+            "smile"
+           ]
+          ],
+          "blinkAt": 2.04
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -1.05,
+          2.05,
+          0.3
+         ],
+         "look": [
+          -0.92,
+          2.14,
+          1.2
+         ],
+         "to": [
+          -1.02,
+          2.05,
+          0.4
+         ],
+         "fov": 40,
+         "shake": 0.1
+        },
+        "shop": {
+         "rain": false,
+         "coat": false,
+         "key": 0.5,
+         "fill": 0.7
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "What do *you* do *now*?",
+     "s3d": {
+      "set": "shop",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.25,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.55,
+        1.98,
+        1.5
+       ],
+       "look": [
+        -0.95,
+        1.98,
+        -0.7
+       ],
+       "to": [
+        -0.75,
+        1.98,
+        0.75
+       ],
+       "fov": 44,
+       "shake": 0.15
+      },
+      "shop": {
+       "rain": false,
+       "glass": false,
+       "lamp": 12,
+       "warm": 2
+      },
+      "quality": "cinematic"
+     }
+    }
+   ],
+   "end_y": 330,
+   "end_card": "WHAT WOULD\\NYOU DO?"
   }
  ]
 }

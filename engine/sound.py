@@ -443,6 +443,8 @@ def _amb(rng, s, d, extra=()):
         elif st == "trunk": o += rms(boot(rng, d), -60 if (s.get("trunk") or {}).get("still") else -27) + (rms(lidrain(rng, d), -30) if (s.get("trunk") or {}).get("rain", True) else 0)
         elif st == "cellar":   # a deep room: one hum of the bulb, water in a corner, far rain
             o += rms(_f(rng.standard_normal(len(o)), 40, 220), -46) + rms(np.sin(2 * np.pi * 120 * np.arange(len(o)) / SR) + .4 * np.sin(2 * np.pi * 240 * np.arange(len(o)) / SR), -56) + rms(rain(rng, d, .1), -52)
+        elif st == "shop": o += rms(roomtone(rng, d), -46) + (rms(rain(rng, d, .3), -46) if (s.get("shop") or {}).get("rain") else 0)
+        elif st == "gas": g_ = s.get("gas") or {}; i_ = g_.get("inside"); o += rms(np.sin(2 * np.pi * 120 * np.arange(len(o)) / SR) + .3 * rng.standard_normal(len(o)), -48) + (rms(rain(rng, d, .8), -44 if i_ else -30) if g_.get("rain", True) else 0)
         elif st == "nightroad":
             r_ = s.get("road") or {}; still = r_.get("speed", 20) < 1; wet = r_.get("rain", True)
             if r_.get("inside"): o += rms(boot(rng, d), -60 if still else -31) + rms(wind(rng, d, .4), -40) + ((rms(lidrain(rng, d, .7), -33) + rms(wipers(rng, d), -37)) if wet else 0)
@@ -464,7 +466,7 @@ def _amb(rng, s, d, extra=()):
     return o
 
 
-NEWSETS = ("map", "cellar", "cabin", "storm", "freefall", "underwater", "jungle", "odyssey", "aquarius", "tunnel", "gaugeset", "houston", "workshop", "orbit", "lunar", "entry", "chutes", "splash", "cell", "block", "shaft", "loft", "roof", "outside", "shore", "bay", "rock", "evidence", "trunk", "nightroad")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
+NEWSETS = ("map", "cellar", "shop", "gas", "cabin", "storm", "freefall", "underwater", "jungle", "odyssey", "aquarius", "tunnel", "gaugeset", "houston", "workshop", "orbit", "lunar", "entry", "chutes", "splash", "cell", "block", "shaft", "loft", "roof", "outside", "shore", "bay", "rock", "evidence", "trunk", "nightroad")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
 
 
 SCORE_DB = -17.0   # film score under the voice (rms of the loud half)
@@ -477,7 +479,7 @@ def make_bed(beats, total, out, seed=7, score_=None):
         if i < 0: s = s[-i:]; i = 0
         e = min(n, i + len(s)); g = GAIN[name] if g is None else g
         if e > i: fx[0, i:e] += s[:e - i] * g * (1 - pan); fx[1, i:e] += s[:e - i] * g * (1 + pan)
-    split = any((q.get("s3d") or {}).get("set") in ("jungle", "trunk", "nightroad", "cellar", "cabin", "freefall", "odyssey", "aquarius", "houston", "orbit") for b in beats for q in [b])
+    split = any((q.get("s3d") or {}).get("set") in ("jungle", "trunk", "nightroad", "cellar", "shop", "gas", "cabin", "freefall", "odyssey", "aquarius", "houston", "orbit") for b in beats for q in [b])
     amb = []
     for b in beats:
         if not split: amb.append(b); continue
