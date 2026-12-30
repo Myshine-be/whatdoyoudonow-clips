@@ -100,3 +100,27 @@ Mo: the surroundings must be full and real: things in the boot (warning triangle
 - Invented brands only: car CALDER Regent 2.4, plate KRT 4071 (TIMBER STATE), Fernhill milk, Marlow tins, Oat Loops, Hadley's Family Market. Keep them the same in every part.
 - Face close-ups: `state.brow` .4 = finer brows; `state.cut` = blood film in the skin shader.
 - Never use renderer.clippingPlanes inside onBeforeRender: it switches the calling mesh off.
+
+## MOTION — 15 movement keywords, mandatory for every NEW episode (Mo, 30/12/2026)
+Mo: "Gebruik deze keywords voor toekomstige afleveringen." Source: ali.builds.things, "15 steps to make an AI body move properly" (screen recording 29/12/2026).
+The 100+ look keywords above stay in force; these are about how bodies MOVE. Build them into `engine/render3d/motionplus.js` (a layer over the base act) BEFORE the next episode after WWYD #2 is rendered, one at a time, each with a before/after clip.
+
+| # | Keyword | What the viewer sees | In our engine on 30/12 |
+|---|---|---|---|
+| 1 | Gait | a real stride: heel, then toe | todo: walk exists, no clear heel strike / toe-off |
+| 2 | Foot Locking | a foot stays where it lands, no skating | partly: feet follow the ground height, no lock in x/z |
+| 3 | Counter-Rotation | shoulders twist against the hips | check in the walk and run acts |
+| 4 | Overlapping Action | hair, sleeves, robe arrive later than the body | partly: only head and breath |
+| 5 | Additive Lean | leans into a turn or a start | todo |
+| 6 | Stride Warping | steps get longer with speed | todo |
+| 7 | Anticipation | crouches / pulls back before a jump, grab or blow | todo |
+| 8 | Hang Time | floats for a moment at the top | todo |
+| 9 | Landing Recovery | knees take the landing | todo |
+| 10 | Motion Warping | the move is adjusted so it really hits the target (handle, rail, phone) | partly: `reach` by hand per shot |
+| 11 | Surface Normal | body follows the slope, stairs or wall it is on | partly: ground height only |
+| 12 | Hand IK | palms really touch what they hold | yes: `reach`, check every hand shot as a still |
+| 13 | Inertialization | one move melts into the next, no snap | todo |
+| 14 | Kinetic Chain | a push or swing starts in the foot, then hip, shoulder, hand | todo |
+| 15 | Active Ragdoll | the body folds around a blow, then falls with weight | todo |
+
+QC per moving shot: no skating feet, no hand beside its target, no snap at the start of a move.
