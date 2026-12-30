@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "100-days-on-mars",
-  "next_n": 12,
+  "next_series": "reborn-as-nobody",
+  "next_n": 13,
   "publish_time": "01:00 Europe/Brussels (19:00 US Eastern), YouTube only, brand 8832947",
   "done": [
     {
@@ -118,6 +118,16 @@
       "file": "Story_011_The_Man_in_the_Truck",
       "scheduled": "2026-12-31 01:00 Europe/Brussels",
       "post_id": 491413708
+    },
+    {
+      "n": 12,
+      "series": "100-days-on-mars",
+      "slug": "012-the-egg-in-the-snow",
+      "title": "The Egg in the Snow",
+      "premise": "100 Days IN ANTARCTICA variant: alone for the winter at Skua Station (partner Ben broke his leg); rules: flag line, fire is the enemy, don't touch the animals; generator fire, 9-day storm; day 41 a lone emperor egg + crooked-beak male; you take it, raise it in a hat under a lamp; day 74 backup dies, flag line tears in a whiteout, you follow a penguin's calls to the refuge hut; day 84 Lucky hatches, the crooked beak feeds it; twist: hut camera shows he stood calling all night for his egg (inside your jacket).",
+      "file": "Story_012_The_Egg_in_the_Snow",
+      "scheduled": "2027-01-02 01:00 Europe/Brussels",
+      "post_id": 493442530
     }
   ]
 }

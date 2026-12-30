@@ -1,5 +1,13 @@
 # Current state (updated by every run — newest first)
 
+<!--story012-->
+## 2026-12-30 05:20 — nightly STORIES run (Claude): Story 012 "The Egg in the Snow" (100 Days in Antarctica) — DONE
+- Built, checked (QC sheets, frames, thumbnail), pushed and SCHEDULED: YouTube 02/01 01:00 (Metricool post 493442530). 8:56, 76.6 MB. New Antarctica assets in renderer.js (SCENES.md "Antarctica").
+- Story 010 "The Day the Lake Fell" failed on 30/12 (YouTube upload quota of Metricool's project, account still connected): re-planned as a NEW post on 01/01 01:00 (Metricool 493401918, same video/thumbnail/text). The ERROR post 489308759 was left untouched.
+- Next story: 013, series reborn-as-nobody (new era/setting, never repeat 001/005/009).
+- Ready to post: —
+<!--/story012-->
+
 <!--scout1229-->
 ## 2026-12-29 13:45 — daytime asset prep (Claude Scout): Antwerp review checked + applied — DONE (no 3D, render rule)
 - #9 Antwerp: ChatGPT review checked against Wired 2009 (full text via repost), People/AOL, IDEX, Wikipedia → episodes/true09-antwerp-diamonds/research.md "Review log".
