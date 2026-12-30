@@ -325,7 +325,35 @@ def fx_clatter(rng):   # tools and a tin roll and knock together
     return _norm(o)
 def roadside(rng, d):   # tyres on asphalt
     n = _n(d); q = rng.standard_normal(n); return _f(q, 60, 260) * 1.3 + .8 * _f(q, 500, 3200)
-FX = {"caroff": fx_caroff, "cardoor": fx_cardoor, "keylock": fx_keylock, "nails": fx_nails, "tick": fx_tick, "gravelstep": fx_gravelstep, "clatter": fx_clatter, "whistle6": fx_whistle6, "thump": fx_thump, "railbump": fx_railbump, "crossing": fx_crossing, "churchbell": fx_churchbell, "gravelroad": fx_gravelroad, "caraway": fx_caraway, "glowring": fx_glowring, "bang": fx_bang, "alarm": fx_alarm, "switch": fx_switch, "powerdown": fx_powerdown, "powerup": fx_powerup, "static": fx_static, "tape": fx_tape, "engine": fx_engine, "thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
+# ---- WHAT WOULD YOU DO #2, the shower ----
+def _hits(n, L, rng):   # (time, freq, gain, decay) -> dry knocks
+    o = np.zeros(_n(n))
+    for t0, f, g, dc in L: u = _t(.35); i = _n(t0); q = (np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 2.3 * u)) * np.exp(-u / dc) + .5 * _f(rng.standard_normal(len(u)), 200, 3200) * np.exp(-u / (dc * .5)); e = min(len(o), i + len(q)); o[i:e] += g * q[:e - i]
+    return o
+def fx_frontdoor(rng): return _norm(_hits(.9, [(.0, 96, 1, .07), (.02, 210, .6, .04), (.10, 1500, .30, .008), (.13, 900, .28, .010)], rng))   # wood into its frame, then the latch
+def fx_softknock(rng): return _norm(_hits(1.0, [(.02, 205, .8, .022), (.22, 215, .7, .022), (.44, 200, .9, .024)], rng))
+def fx_board(rng):   # one old floorboard
+    x = _t(.7); f = 190 + 120 * x + 26 * np.sin(2 * np.pi * 9 * x); return _norm(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * _f(rng.standard_normal(len(x)), 300, 1500) * np.sin(np.pi * x / .7) ** 1.4 + .4 * np.sin(2 * np.pi * 82 * x) * np.exp(-x / .06))
+def fx_latch(rng): return _norm(_hits(.35, [(.0, 2300, .8, .006), (.045, 1250, 1, .010)], rng))
+def fx_handle(rng):   # spring of a door handle, down and back
+    x = _t(.8); return _norm(.4 * _f(rng.standard_normal(len(x)), 1400, 4600) * (np.exp(-((x - .16) / .09) ** 2) + .6 * np.exp(-((x - .55) / .08) ** 2)) + _hits(.8, [(.26, 640, .7, .014), (.64, 520, .5, .014)], rng))
+def fx_tap(rng):   # a tap squeaks shut and the water dies
+    x = _t(.9); return _norm(.35 * np.sin(2 * np.pi * np.cumsum(1150 + 260 * np.sin(2 * np.pi * 2.2 * x)) / SR) * np.exp(-((x - .16) / .09) ** 2) + .8 * _f(rng.standard_normal(len(x)), 900, 8000) * np.clip(1 - x / .55, 0, 1) ** 2)
+def fx_keysbowl(rng):   # keys into a china bowl
+    x = _t(1.3); o = _hits(1.3, [(.0, 1480, .9, .16), (.05, 2360, .5, .10), (.11, 1510, .4, .12)], rng); k = fx_keys(rng); o[:len(k)] += .45 * k * np.exp(-_t(1.2)[:len(k)] / .20); return _norm(o)
+def fx_phonebuzz(rng):   # a phone on a blanket: buzz and a small tune of its own
+    x = _t(1.1); g = (np.sin(2 * np.pi * 1.6 * x) > -.2).astype(float); o = .7 * np.tanh(3 * np.sin(2 * np.pi * 168 * x)) * _f(g, None, 40)
+    for i, m in enumerate((76, 79, 83, 79)): u = _t(.24); j = _n(.05 + i * .13); o[j:j + len(u)] += .5 * np.sin(2 * np.pi * 440 * 2 ** ((m - 69) / 12) * u) * np.exp(-u / .09)
+    return _norm(o)
+def fx_keytone(rng): x = _t(.26); return _norm((np.sin(2 * np.pi * 770 * x) + np.sin(2 * np.pi * 1336 * x)) * np.minimum(1, x / .004) * np.minimum(1, (.26 - x) / .01))   # one button of a phone
+def fx_chainrattle(rng):
+    o = np.zeros(_n(.9)); y = _t(.16)
+    for k in range(22): i = _n(rng.random() ** 1.6 * .7); f = rng.uniform(1500, 4800); q = rng.uniform(.3, 1) * (np.sin(2 * np.pi * f * y) + .5 * np.sin(2 * np.pi * f * 1.7 * y)) * np.exp(-y / rng.uniform(.01, .05)); e = min(len(o), i + len(q)); o[i:e] += q[:e - i]
+    return _norm(o + .6 * _hits(.9, [(.0, 120, 1, .05), (.18, 110, .7, .05)], rng))
+def fx_doorburst(rng):   # a door leaves its frame: one blow, splinters, the leaf on the floor
+    x = _t(1.8); o = np.tanh(2 * np.sin(2 * np.pi * np.cumsum(70 + 90 * np.exp(-x / .04)) / SR)) * np.exp(-x / .16) + .9 * _f(rng.standard_normal(len(x)), 300, 6000) * np.exp(-x / .07) + _hits(1.8, [(.62, 74, 1.0, .12), (.66, 130, .6, .07)] + [(rng.uniform(.03, .5), rng.uniform(500, 2400), rng.uniform(.1, .35), .012) for _ in range(16)], rng); return _norm(o)
+def fx_floorstep(rng): return _norm(_hits(.5, [(.0, 84, 1, .035), (.012, 330, .35, .012), (.13, 120, .45, .025)], rng) + .10 * _f(rng.standard_normal(_n(.5)), 300, 1200) * np.exp(-_t(.5) / .05))   # a shoe on floorboards
+FX = {"floorstep": fx_floorstep, "frontdoor": fx_frontdoor, "softknock": fx_softknock, "board": fx_board, "latch": fx_latch, "handle": fx_handle, "tap": fx_tap, "keysbowl": fx_keysbowl, "phonebuzz": fx_phonebuzz, "keytone": fx_keytone, "chainrattle": fx_chainrattle, "doorburst": fx_doorburst, "caroff": fx_caroff, "cardoor": fx_cardoor, "keylock": fx_keylock, "nails": fx_nails, "tick": fx_tick, "gravelstep": fx_gravelstep, "clatter": fx_clatter, "whistle6": fx_whistle6, "thump": fx_thump, "railbump": fx_railbump, "crossing": fx_crossing, "churchbell": fx_churchbell, "gravelroad": fx_gravelroad, "caraway": fx_caraway, "glowring": fx_glowring, "bang": fx_bang, "alarm": fx_alarm, "switch": fx_switch, "powerdown": fx_powerdown, "powerup": fx_powerup, "static": fx_static, "tape": fx_tape, "engine": fx_engine, "thunder": fx_thunder, "drip": fx_drip, "splash": fx_splash, "wings": fx_wings, "plane": fx_plane, "rip": fx_rip, "leaves": fx_leaves, "burn": fx_burn, "pour": fx_pour, "bags": fx_bags, "anvil": fx_anvil, "coins": fx_coins, "clash": fx_clash, "hoof": fx_hoof, "creak": fx_creak, "impact": fx_impact, "bodyfall": fx_bodyfall, "boom": fx_boom, "whoosh": fx_whoosh, "heartbeat": fx_heart, "step": fx_step}
 def fx_breath(rng):   # one heavy breath in, held, and out again
     x = _t(2.6); n = len(x); w = rng.standard_normal(n); g = lambda a, b, p=1: np.where((x > a) & (x < b), np.sin(np.pi * np.clip((x - a) / (b - a), 0, 1)) ** p, 0)
     i = (_f(w, 700, 5200) + .5 * _f(w, 300, 900)) * g(0, .75, .8); o = (_f(w, 260, 2100) + .25 * _f(w, 2100, 5000)) * g(1.5, 2.6, .7); return _norm(_norm(i) * .8 + _norm(o))
@@ -441,6 +469,16 @@ def _amb(rng, s, d, extra=()):
         elif st in ("shore", "bay", "rock"): o += rms(river(rng, d), -28) + rms(wind(rng, d, .7), -28)
         elif st == "underwater": o += rms(under(rng, d), -22)
         elif st == "trunk": o += rms(boot(rng, d), -60 if (s.get("trunk") or {}).get("still") else -27) + (rms(lidrain(rng, d), -30) if (s.get("trunk") or {}).get("rain", True) else 0)
+        elif st == "bath":   # tiles: hard short room; the shower itself, or only the fan
+            b_ = s.get("bath") or {}; w_ = b_.get("water", 0); n_ = len(o); W_ = _f(rng.standard_normal(n_), 500, 9000) + .5 * _f(rng.standard_normal(n_), 120, 700); e_ = np.ones(n_) * (0 if isinstance(w_, list) else float(bool(w_)))
+            if isinstance(w_, list):
+                x_ = np.arange(n_) / SR
+                for a_, v_ in w_: e_ = np.where(x_ >= a_, v_, e_)
+                e_ = _f(e_, None, 6) if n_ > 200 else e_
+            o += rms(W_, -25) * np.clip(e_, 0, 1) + rms(_f(rng.standard_normal(n_), 90, 420), -47)
+        elif st == "home":   # a house at night: the fridge, rain on the window, the TV behind the wall
+            h_ = s.get("home") or {}; n_ = len(o); x_ = np.arange(n_) / SR; o += rms(np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 150 * x_), -54) + rms(rain(rng, d, .3), -44)
+            if h_.get("tvI"): o += rms(_f(rng.standard_normal(n_), 250, 2600) * (.4 + .6 * _f(np.abs(rng.standard_normal(n_)), None, 5)), -41) * (np.where(x_ < h_["tv"][0], 1, 0) if isinstance(h_.get("tv"), list) else 1)
         elif st == "cellar":   # a deep room: one hum of the bulb, water in a corner, far rain
             o += rms(_f(rng.standard_normal(len(o)), 40, 220), -46) + rms(np.sin(2 * np.pi * 120 * np.arange(len(o)) / SR) + .4 * np.sin(2 * np.pi * 240 * np.arange(len(o)) / SR), -56) + rms(rain(rng, d, .1), -52)
         elif st == "shop": o += rms(roomtone(rng, d), -46) + (rms(rain(rng, d, .3), -46) if (s.get("shop") or {}).get("rain") else 0)
@@ -466,7 +504,7 @@ def _amb(rng, s, d, extra=()):
     return o
 
 
-NEWSETS = ("map", "cellar", "shop", "gas", "cabin", "storm", "freefall", "underwater", "jungle", "odyssey", "aquarius", "tunnel", "gaugeset", "houston", "workshop", "orbit", "lunar", "entry", "chutes", "splash", "cell", "block", "shaft", "loft", "roof", "outside", "shore", "bay", "rock", "evidence", "trunk", "nightroad")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
+NEWSETS = ("map", "bath", "home", "cellar", "shop", "gas", "cabin", "storm", "freefall", "underwater", "jungle", "odyssey", "aquarius", "tunnel", "gaugeset", "houston", "workshop", "orbit", "lunar", "entry", "chutes", "splash", "cell", "block", "shaft", "loft", "roof", "outside", "shore", "bay", "rock", "evidence", "trunk", "nightroad")   # ambience follows every picture (a cut from the cabin to the sky changes the sound too)
 
 
 SCORE_DB = -17.0   # film score under the voice (rms of the loud half)
@@ -479,7 +517,7 @@ def make_bed(beats, total, out, seed=7, score_=None):
         if i < 0: s = s[-i:]; i = 0
         e = min(n, i + len(s)); g = GAIN[name] if g is None else g
         if e > i: fx[0, i:e] += s[:e - i] * g * (1 - pan); fx[1, i:e] += s[:e - i] * g * (1 + pan)
-    split = any((q.get("s3d") or {}).get("set") in ("jungle", "trunk", "nightroad", "cellar", "shop", "gas", "cabin", "freefall", "odyssey", "aquarius", "houston", "orbit") for b in beats for q in [b])
+    split = any((q.get("s3d") or {}).get("set") in ("jungle", "bath", "home", "trunk", "nightroad", "cellar", "shop", "gas", "cabin", "freefall", "odyssey", "aquarius", "houston", "orbit") for b in beats for q in [b])
     amb = []
     for b in beats:
         if not split: amb.append(b); continue
