@@ -9,6 +9,8 @@ ROBE = dict(tone="#f4e8e0", flush=.25, wet=.75, cut=0, brow=.42, cloth=dict(colo
 BARE = dict(tone="#f4e8e0", flush=.35, wet=1, cut=0, brow=.42, bare=1, look=dict(art=None, skip=["bodice", "trim", "trousers", "boots"]))
 def SAM(at, face=0, act="idle", st=None, **k): return dict(kind="lord_z", person="you", id="sam", at=list(at), face=face, act=act, show="n", state=dict(st or ROBE), **{"mood": "fear", **({"seat": False} if act == "sit" else {}), **k})
 def HIM(at, face=0, act="idle", **k): return dict(kind="lord_z", person="dad", id="him", at=list(at), face=face, act=act, show="n", state=dict(tone="#ecdccf", flush=.15, cloth=dict(color="#6d5a48"), trim="#5a4a3a", look=dict(trousers="#33363c")), **{"mood": "neutral", **({"seat": False} if act == "sit" else {}), **k})
+def GUARD(at, face, act="idle", **k):   # full-length officer (the "maria" body wears a skirt)
+    c = COP(at, face, **k); c.update(person="guard", id="cop2", act=act); c["state"] = {**c["state"], "look": {"art": "cop", "collarColor": "#1d2536", "trousers": "#12161f"}}; return c
 def COP(at, face=0, act="idle", id="cop", **k): return dict(kind="lord_z", person="maria", id=id, at=list(at), face=face, act=act, show="n", state=dict(tone="#ead8cc", flush=.12, cap=1, cloth=dict(color="#1d2536", print=None), trim="#141a28", look=dict(art="cop", collarColor="#1d2536")), **{"mood": "focus", **k})
 HY = dict(idle=2.13, look=2.13, look_down=2.08, walk=2.11, run=2.02, crouch=1.27, sit=1.52)
 def head(at, face, act="idle"): a = math.radians(face); return [at[0] + math.sin(a) * .11, at[1] + HY.get(act, 2.13), at[2] + math.cos(a) * .11]
@@ -271,12 +273,12 @@ B4 = [
  ("He turns his *head*. One *second*. And you throw your whole *body* against that *door*.",
   O(FA(DO, -150, .62, .20, -.03, 44, dx=.10), [HIM(DO, -150, mood="surprise")], fill=.35, **BLUE),
   "second", CF([[0, "fear"], [.25, "angry"]], d=.30, side=.18, **{**BLUE, "inI": 1.2}),
-  "body", O(C([-1.95, 1.95, .12], [-1.35, 1.85, -.62], to=[-1.92, 1.95, .10], fov=62, shake=1.2), [SAM((-1.72, 0, -.6), 90, mood="angry", to=[-1.42, 0, -.6], reach=dict(r=[-1.18, 1.70, -.78], l=[-1.18, 1.70, -.42], pose="flat"))], **{**BLUE, "inI": 1.6, "coats": False, "closet": [-1, .1, .3], "only": 0}),
+  "body", O(C([-1.95, 1.95, .12], [-1.35, 1.85, -.62], to=[-1.92, 1.95, .10], fov=62, shake=1.2), [SAM((-1.72, 0, -.6), 90, mood="angry", to=[-1.42, 0, -.6], reach=dict(r=[-1.18, 1.70, -.78], l=[-1.18, 1.70, -.42], pose="flat"))], **{**BLUE, "inI": .12, "coats": False, "closet": [-1, .1, .3], "only": 0}),
   "door", O(C([.95, 1.60, -1.9], [-.70, 1.35, -.6], to=[1.0, 1.55, -1.95], fov=56, shake=3, calm=4), [HIM((-.30, 0, -.60), -90, mood="pain", to=[.05, 0, -.60]), SAM((-1.35, 0, -.6), 90, "run", to=[-.75, 0, -.6], mood="angry")], burst=.10, fill=.4, **BLUE)),
  ("He goes *down*. You *scream*. And the front *door* flies off its *hinges*.",
   O(C([-.55, .95, 1.5], [.35, .35, -.7], to=[-.52, .90, 1.4], fov=56, shake=2, calm=4), [HIM((-.10, 0, -.60), -90, "fall", mood="pain")], burst=-2, fill=1.4, **BLUE),
-  "scream", O(FA((-.75, 0, -.6), 120, .62, .20, -.02, 46, shake=.6), [SAM((-.75, 0, -.6), 120, mood="scream" if False else "angry", talk=True)], fill=.45, burst=-2, **BLUE),
-  "door", O(C([.10, 1.45, -.6], [0, 1.4, -4], to=[.10, 1.45, -.5], fov=58, shake=2.5, calm=3), fly=.12, torch=[24, [0, 1.7, -5.2], [.05, 1.2, 0]], dust=True, **BLUE)),
+  "scream", O(FA((-.75, 0, -.6), 120, .62, .20, -.02, 46, shake=.6), [SAM((-.75, 0, -.6), 120, mood="scream")], fill=.45, burst=-2, **BLUE),
+  "door", O(C([.10, 1.45, -.6], [0, 1.4, -4], to=[.10, 1.45, -.5], fov=58, shake=2.5, calm=3), [GUARD((.02, 0, -5.0), 0, "run", to=[.05, 0, -2.7], mood="determined")], fly=.12, torch=[24, [0, 1.7, -5.2], [.05, 1.2, 0]], dust=True, **BLUE)),
  ("*Later*, an officer holds up his *keys*. He didn't *break* in, she says. He used to *rent* this place. He just never moved *out*.",
   O(C([.80, 1.95, 1.6], [-.05, 1.65, -1.8], to=[.74, 1.95, 1.4], fov=46), [COP((-.35, 0, -1.7), 35), SAM((.42, 0, -.55), 205)], hall=2.4, chain=False, police=-1, policeI=2.5, fill=.3),
   "keys", O(C([-.02, 1.80, -1.05], [-.14, 1.66, -1.58], to=[-.05, 1.78, -1.15], fov=38), [COP((-.25, 0, -2.05), 20, reach=dict(r=[-.14, 1.76, -1.60], pose="fist"))], [dict(type="keyring", at=[-.14, 1.70, -1.56], rot=[0, 20, 0], scale=1.3, solid=False)], hall=2.6, chain=False, police=-1, policeI=2, fill=.45),

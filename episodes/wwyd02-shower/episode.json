@@ -11061,7 +11061,7 @@
          "lamp": 0,
          "tv": 0,
          "bathlight": 0.5,
-         "inI": 1.6,
+         "inI": 0.12,
          "coats": false,
          "closet": [
           -1,
@@ -11299,8 +11299,7 @@
             "trousers": "#cfd3d0"
            }
           },
-          "mood": "angry",
-          "talk": true,
+          "mood": "scream",
           "blinkAt": 2.67
          }
         ],
@@ -11347,7 +11346,43 @@
          "particles": "none",
          "clouds": false
         },
-        "cast": [],
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "guard",
+          "id": "cop2",
+          "at": [
+           0.02,
+           0,
+           -5.0
+          ],
+          "face": 0,
+          "act": "run",
+          "show": "n",
+          "state": {
+           "tone": "#ead8cc",
+           "flush": 0.12,
+           "cap": 1,
+           "cloth": {
+            "color": "#1d2536",
+            "print": null
+           },
+           "trim": "#141a28",
+           "look": {
+            "art": "cop",
+            "collarColor": "#1d2536",
+            "trousers": "#12161f"
+           }
+          },
+          "mood": "determined",
+          "to": [
+           0.05,
+           0,
+           -2.7
+          ],
+          "blinkAt": 1.59
+         }
+        ],
         "props": [],
         "cam": {
          "from": [
