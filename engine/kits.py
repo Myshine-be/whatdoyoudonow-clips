@@ -94,6 +94,9 @@ def bed_pipes(ms, d, s):   # air in the pipes: a hollow tone that leans, water f
     def v(m, d, r): x = _t(d); w = r.standard_normal(len(x)); return .9 * _f(w, hz(m) * .985, hz(m) * 1.015) * (.7 + .3 * np.sin(2 * np.pi * .23 * x + r.random() * 6)) / (np.std(_f(w, hz(m) * .985, hz(m) * 1.015)) + 1e-9) * .3 + .05 * np.sin(2 * np.pi * hz(m) * x + .8 * np.sin(2 * np.pi * .17 * x)) + .03 * _f(w, 1800, 5200)
     return _st(v, ms, d, s) * .8
 def bed_none(ms, d, s): return np.zeros((2, _n(d)))
+def lips(m, d=1.0):   # a man whistles with a slow shake; every note is reached from just below
+    def f(): x = _t(max(.35, round(d, 2) + .25)); r = rg(int(m)); T = len(x) / SR; p = hz(m) * (1 - .05 * np.exp(-x / .035) + .006 * np.sin(2 * np.pi * 5.6 * x) * np.minimum(1, x / .25)); w = np.sin(2 * np.pi * np.cumsum(p) / SR); return _norm((w + .05 * np.sin(4 * np.pi * np.cumsum(p) / SR) + .22 * _f(r.standard_normal(len(x)), hz(m) * .93, hz(m) * 1.07)) * np.minimum(1, x / .03) * np.clip((T - x) / .14, 0, 1))
+    return once(("lp", m, round(d, 2)), f)
 m3, M3, dim, sus, phr = [0, 3, 7], [0, 4, 7], [0, 3, 6], [0, 5, 7], [0, 1, 7]
 # perc lists: (step of the bar, sound, gain, pan). "steps" = eighths in a bar. motif: (step in 2 bars, scale note or None)
 KITS = {
@@ -103,6 +106,9 @@ KITS = {
  # WHAT WOULD YOU DO #2, the shower: a drop that falls in time, warm pipes that knock in the wall, one low piano string, wet glass
  "shower": dict(steps=8, swing=0, room=(1.1, 5200), low=lowstring, lead=wetglass, up=24, bed=bed_pipes, chords=[(0, m3), (0, phr), (-2, M3), (0, dim)], motif=[(0, 12), (3, 13), (6, 12), (11, 7)], bass=[0, None, None, None, None, None, 0, None],
    pulse=[(0, "drop", .34, -.25), (3, "drop", .20, .35), (4, "heart", .55, 0)], drive=[(0, "pipe", .30, -.3), (0, "heart", .6, 0), (2, "drop", .24, .3), (3, "pipe", .16, .3), (4, "heart", .5, 0), (6, "drop", .20, -.4)], chase=[(0, "stomp", .72, 0), (1, "drop", .24, .4), (2, "pipe", .34, .3), (3, "stomp", .5, 0), (4, "snare", .26, 0), (5, "pipe", .26, -.3), (6, "stomp", .6, 0), (7, "drop", .26, -.4)], hit=[("string", 1.0, 0), ("slam", .55, 0)], rise="reverse"),
+ # OPTION C (comedy): a duel at high noon in a hallway: a lonely whistle, one nylon bass string, boots and spurs; the chase gallops
+ "optionc": dict(steps=8, swing=0, room=(1.3, 4200), low=nylon, lead=lips, up=36, bed=bed_strings, chords=[(0, m3), (-4, M3), (-2, M3), (0, m3)], motif=[(0, 7), (1, 12), (2, 14), (3, 15), (6, 14), (8, 10), (11, 12), (13, 7)], bass=[0, None, 0, 7, 0, None, 7, None],
+   pulse=[(0, "stomp", .40, 0), (3, "clank", .05, .4), (4, "clap", .10, -.3)], drive=[(0, "stomp", .55, 0), (2, "snap", .16, .3), (3, "stomp", .30, 0), (4, "clap", .24, -.2), (6, "snap", .18, .3)], chase=[(0, "stomp", .7, 0), (2, "knock", .32, .3), (3, "knock", .26, -.3), (4, "snare", .32, 0), (6, "knock", .32, .3), (7, "knock", .26, -.3)], hit=[("stomp", .9, 0), ("string", .6, 0)], rise="reverse"),
  # Alcatraz 1962: accordion of the music hour, upright bass, tin cup on the bars, fog horn
  "alcatraz": dict(steps=6, swing=0, room=(.9, 2600), low=upright, lead=reed, up=24, bed=bed_reeds, chords=[(0, m3), (5, m3), (7, M3), (0, m3)], motif=[(0, 12), (2, 15), (3, 14), (5, 12), (6, 11), (9, 7)], bass=[0, None, None, 7, None, None],
    pulse=[(0, "brush", .22, .2), (2, "snap", .20, -.3), (3, "brush", .22, .2), (5, "snap", .22, -.3)], drive=[(0, "stomp", .45, 0), (2, "brush", .26, .3), (3, "clank", .16, -.3), (5, "brush", .26, .3)], chase=[(0, "stomp", .7, 0), (1, "snare", .20, .2), (2, "snare", .26, .2), (3, "stomp", .55, 0), (4, "snare", .22, -.2), (5, "bars", .22, -.4)], hit=[("foghorn", .75, 0), ("slam", .6, 0)], rise="reverse"),
