@@ -6,6 +6,8 @@
   "label": "OPTION C",
   "file": "WWYD_02_OptionC"
  },
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+9%",
  "parts": [
   {
    "tt_hook": "OPTION C.",
@@ -307,7 +309,7 @@
       "cast": [
        {
         "kind": "lord_z",
-        "person": "you",
+        "person": "youbare",
         "id": "sam",
         "at": [
          -1.44,
@@ -323,19 +325,10 @@
          "wet": 1,
          "cut": 0,
          "brow": 0.42,
-         "foam": 2,
-         "cloth": {
-          "color": "#f2f6f8",
-          "wet": 0
-         },
-         "trim": "#f2f6f8",
+         "foam": 3,
          "look": {
           "art": null,
-          "trousers": "#f2f6f8",
-          "skip": [
-           "trim",
-           "boots"
-          ]
+          "trousers": "#f2f6f8"
          }
         },
         "mood": "fear",
@@ -388,7 +381,7 @@
      "hold": 0.35
     },
     {
-     "text": "You *kick* the door open. No *towel*. No *plan*. Just *shampoo*.",
+     "text": "You open the *door*. *Naked*.",
      "s3d": {
       "set": "home",
       "time": "moonlit",
@@ -400,11 +393,11 @@
       "cast": [
        {
         "kind": "lord_z",
-        "person": "you",
+        "person": "youbare",
         "id": "sam",
         "at": [
-         1.55,
-         0.42,
+         0.62,
+         0,
          1.95
         ],
         "face": -90,
@@ -416,62 +409,52 @@
          "wet": 1,
          "cut": 0,
          "brow": 0.42,
-         "foam": 2,
-         "cloth": {
-          "color": "#f2f6f8",
-          "wet": 0
-         },
-         "trim": "#f2f6f8",
+         "foam": 3,
          "look": {
           "art": null,
-          "trousers": "#f2f6f8",
-          "skip": [
-           "trim",
-           "boots"
-          ]
+          "trousers": "#f2f6f8"
          }
         },
-        "mood": "scream",
-        "kick": 0,
-        "kickTo": [
-         -1.15,
-         1.2,
-         -1.35,
-         0.15
-        ],
-        "to": [
-         0.45,
-         0.12,
-         1.95
-        ],
+        "mood": "determined",
+        "reach": {
+         "r": [
+          0.6,
+          1.38,
+          1.62
+         ],
+         "l": [
+          0.6,
+          1.38,
+          2.28
+         ],
+         "pose": "fist"
+        },
         "blinkAt": 0.83
        }
       ],
       "props": [],
       "cam": {
        "from": [
-        -0.92,
-        1.15,
-        2.8
+        -0.95,
+        1.05,
+        2.35
        ],
        "look": [
         0.8,
-        1.45,
-        1.9
+        1.35,
+        1.95
        ],
        "to": [
-        -0.88,
-        1.15,
-        2.74
+        -0.92,
+        1.05,
+        2.25
        ],
-       "fov": 62,
-       "shake": 1.6,
-       "calm": 3
+       "fov": 66
       },
       "home": {
        "bdoor": [
-        -0.06,
-        0.13,
+        0.0,
+        0.35,
         1.5
        ],
        "bathlight": 5,
@@ -481,9 +464,10 @@
       },
       "quality": "cinematic"
      },
+     "hold": 0.5,
      "cuts": [
       {
-       "at": "towel",
+       "at": "Naked",
        "s3d": {
         "set": "home",
         "time": "moonlit",
@@ -495,14 +479,14 @@
         "cast": [
          {
           "kind": "lord_z",
-          "person": "you",
+          "person": "youbare",
           "id": "sam",
           "at": [
-           0.45,
+           0.3,
            0,
            1.95
           ],
-          "face": -90,
+          "face": -80,
           "act": "idle",
           "show": "n",
           "state": {
@@ -511,32 +495,23 @@
            "wet": 1,
            "cut": 0,
            "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
+           "foam": 3,
            "look": {
             "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
+            "trousers": "#f2f6f8"
            }
           },
           "mood": "determined",
           "reach": {
            "r": [
-            0.42,
-            1.42,
-            2.36
+            0.28,
+            1.38,
+            1.62
            ],
            "l": [
-            0.42,
-            1.42,
-            1.54
+            0.28,
+            1.38,
+            2.28
            ],
            "pose": "fist"
           },
@@ -546,21 +521,21 @@
         "props": [],
         "cam": {
          "from": [
-          -0.95,
-          0.55,
-          1.35
+          -0.85,
+          1.6,
+          2.7
          ],
          "look": [
-          0.6,
-          1.3,
+          0.25,
+          1.8,
           1.95
          ],
          "to": [
-          -0.9,
-          0.5,
-          1.42
+          -0.7,
+          1.66,
+          2.55
          ],
-         "fov": 66
+         "fov": 56
         },
         "home": {
          "bdoor": [
@@ -575,198 +550,11 @@
         },
         "quality": "cinematic"
        }
-      },
-      {
-       "at": "plan",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0.1,
-           0,
-           1.95
-          ],
-          "face": -90,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "determined",
-          "blinkAt": 1.36
-         }
-        ],
-        "props": [],
-        "cam": {
-         "from": [
-          -0.61,
-          2.1,
-          2.09
-         ],
-         "look": [
-          -0.01,
-          2.13,
-          1.95
-         ],
-         "to": [
-          -0.538,
-          2.104,
-          2.073
-         ],
-         "fov": 44,
-         "shake": 0.1
-        },
-        "home": {
-         "bdoor": [
-          -1,
-          0.1,
-          1.5
-         ],
-         "bathlight": 4,
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
-      },
-      {
-       "at": "shampoo",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0.1,
-           0,
-           1.95
-          ],
-          "face": -90,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "determined",
-          "reach": {
-           "r": [
-            -0.32,
-            1.54,
-            2.02
-           ],
-           "pose": "grip"
-          },
-          "blinkAt": 2.98
-         }
-        ],
-        "props": [
-         {
-          "type": "shampoo",
-          "at": [
-           -0.38,
-           1.6,
-           2.02
-          ],
-          "rot": [
-           0,
-           -90,
-           0
-          ],
-          "solid": false,
-          "scale": 0.85
-         }
-        ],
-        "cam": {
-         "from": [
-          -0.86,
-          1.62,
-          1.7
-         ],
-         "look": [
-          -0.36,
-          1.64,
-          2.05
-         ],
-         "to": [
-          -0.83,
-          1.62,
-          1.74
-         ],
-         "fov": 50
-        },
-        "home": {
-         "bdoor": [
-          -1,
-          0.1,
-          1.5
-         ],
-         "bathlight": 4,
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
       }
      ]
     },
     {
-     "text": "He has a *crowbar*. You have a *loofah*.",
+     "text": "\"*Whoa*! Whoa, whoa, *whoa*!\"",
      "s3d": {
       "set": "home",
       "time": "moonlit",
@@ -783,7 +571,698 @@
         "at": [
          0.0,
          0,
-         -2.35
+         -1.1
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "cloth": {
+          "color": "#6d5a48"
+         },
+         "trim": "#5a4a3a",
+         "look": {
+          "trousers": "#33363c"
+         }
+        },
+        "mood": "neutral",
+        "talk": true,
+        "moods": [
+         [
+          0,
+          "surprise"
+         ],
+         [
+          0.5,
+          "fear"
+         ]
+        ],
+        "reach": {
+         "r": [
+          -0.24,
+          1.72,
+          -0.52
+         ],
+         "l": [
+          0.24,
+          1.72,
+          -0.52
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 1.36
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.17,
+        2.11,
+        -0.37
+       ],
+       "look": [
+        0.05,
+        2.13,
+        -0.99
+       ],
+       "to": [
+        0.156,
+        2.112,
+        -0.444
+       ],
+       "fov": 44,
+       "shake": 0.4
+      },
+      "home": {
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "voice": "en-US-ChristopherNeural",
+     "hold": 0.12
+    },
+    {
+     "text": "And you *jump* on him.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0,
+         0.1,
+         -0.1
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "scream",
+        "kick": 0.0,
+        "kickTo": [
+         0.35,
+         0.4,
+         -1.2,
+         1.3,
+         0.55
+        ],
+        "reach": {
+         "r": [
+          0.3,
+          2.45,
+          -1.9
+         ],
+         "l": [
+          -0.3,
+          2.45,
+          -1.9
+         ],
+         "pose": "claw"
+        },
+        "to": [
+         0,
+         0.5,
+         -1.62
+        ],
+        "blinkAt": 2.98
+       },
+       {
+        "kind": "lord_z",
+        "person": "dad",
+        "id": "him",
+        "at": [
+         0,
+         0,
+         -2.2
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "cloth": {
+          "color": "#6d5a48"
+         },
+         "trim": "#5a4a3a",
+         "look": {
+          "trousers": "#33363c"
+         }
+        },
+        "mood": "fear",
+        "reach": {
+         "r": [
+          -0.42,
+          2.1,
+          -1.8
+         ],
+         "l": [
+          0.42,
+          2.1,
+          -1.8
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 2.98
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        3.7,
+        1.75,
+        -1.55
+       ],
+       "look": [
+        0,
+        1.62,
+        -1.62
+       ],
+       "to": [
+        3.3,
+        1.75,
+        -1.6
+       ],
+       "fov": 54
+      },
+      "home": {
+       "tv": 0,
+       "lamp": 2,
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.1
+    },
+    {
+     "text": "He did *not* expect that.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0,
+         0.26,
+         -1.6500000000000001
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "scream",
+        "reach": {
+         "r": [
+          0.16,
+          1.86,
+          -2.3800000000000003
+         ],
+         "l": [
+          -0.16,
+          1.8,
+          -2.3800000000000003
+         ],
+         "pose": "claw"
+        },
+        "kick": -1,
+        "kickTo": [
+         -1.35,
+         1.35,
+         -1.35,
+         1.35,
+         0.62
+        ],
+        "blinkAt": 1.9
+       },
+       {
+        "kind": "lord_z",
+        "person": "dad",
+        "id": "him",
+        "at": [
+         0,
+         0,
+         -2.2
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "cloth": {
+          "color": "#6d5a48"
+         },
+         "trim": "#5a4a3a",
+         "look": {
+          "trousers": "#33363c"
+         }
+        },
+        "mood": "surprise",
+        "reach": {
+         "r": [
+          -0.5,
+          2.75,
+          -2.25
+         ],
+         "l": [
+          0.5,
+          2.75,
+          -2.25
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 1.9
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        2.7,
+        2.0,
+        -1.45
+       ],
+       "look": [
+        0,
+        1.95,
+        -1.98
+       ],
+       "to": [
+        2.3,
+        2.0,
+        -1.5
+       ],
+       "fov": 48,
+       "shake": 0.8
+      },
+      "home": {
+       "tv": 0,
+       "lamp": 2,
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.4
+    },
+    {
+     "text": "You *fight*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0,
+         0.26,
+         -0.55
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "scream",
+        "reach": {
+         "r": [
+          0.16,
+          1.86,
+          -1.28
+         ],
+         "l": [
+          -0.16,
+          1.8,
+          -1.28
+         ],
+         "pose": "claw"
+        },
+        "kick": -1,
+        "kickTo": [
+         -1.35,
+         1.35,
+         -1.35,
+         1.35,
+         0.62
+        ],
+        "blink": false,
+        "blinkAt": 0.82
+       },
+       {
+        "kind": "lord_z",
+        "person": "dad",
+        "id": "him",
+        "at": [
+         0.0,
+         0,
+         -1.1
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "cloth": {
+          "color": "#6d5a48"
+         },
+         "trim": "#5a4a3a",
+         "look": {
+          "trousers": "#33363c"
+         }
+        },
+        "mood": "scream",
+        "blink": false,
+        "reach": {
+         "r": [
+          -0.55,
+          2.7,
+          -1.15
+         ],
+         "l": [
+          0.55,
+          2.7,
+          -1.15
+         ],
+         "pose": "claw"
+        },
+        "blinkAt": 0.82
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -1.02,
+        2.18,
+        -1.0
+       ],
+       "look": [
+        0.05,
+        2.12,
+        -0.88
+       ],
+       "to": [
+        -0.95,
+        2.18,
+        -0.72
+       ],
+       "fov": 62,
+       "shake": 1.6
+      },
+      "home": {
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.35
+    },
+    {
+     "text": "You *slip*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0.05,
+         0,
+         0.85
+        ],
+        "face": 180,
+        "act": "fall",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "surprise",
+        "blinkAt": 2.43
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.9,
+        1.25,
+        0.1
+       ],
+       "look": [
+        0.1,
+        0.85,
+        1.35
+       ],
+       "to": [
+        -0.88,
+        1.05,
+        0.15
+       ],
+       "fov": 74,
+       "shake": 0.6
+      },
+      "home": {
+       "bathlight": 4,
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.42
+    },
+    {
+     "text": "He *slips*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "dad",
+        "id": "him",
+        "at": [
+         0.05,
+         0,
+         -1.5
+        ],
+        "face": 0,
+        "act": "fall",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "cloth": {
+          "color": "#6d5a48"
+         },
+         "trim": "#5a4a3a",
+         "look": {
+          "trousers": "#33363c"
+         }
+        },
+        "mood": "surprise",
+        "blinkAt": 1.35
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.62,
+        0.95,
+        0.35
+       ],
+       "look": [
+        0.05,
+        0.95,
+        -1.5
+       ],
+       "to": [
+        -0.58,
+        0.78,
+        0.25
+       ],
+       "fov": 60,
+       "shake": 0.6
+      },
+      "home": {
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.42
+    },
+    {
+     "text": "You slip *again*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0.0,
+         0,
+         0.75
+        ],
+        "face": 180,
+        "act": "fall",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "scream",
+        "blinkAt": 2.97
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.35,
+        2.75,
+        1.15
+       ],
+       "look": [
+        0.0,
+        0.45,
+        1.45
+       ],
+       "to": [
+        0.3,
+        2.55,
+        1.2
+       ],
+       "fov": 66,
+       "shake": 0.6
+      },
+      "home": {
+       "bathlight": 4,
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.5
+    },
+    {
+     "text": "He gets *up*. He steps on the *soap*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "dad",
+        "id": "him",
+        "at": [
+         0.0,
+         0,
+         -1.25
         ],
         "face": 0,
         "act": "idle",
@@ -802,53 +1281,38 @@
         "mood": "angry",
         "reach": {
          "r": [
-          -0.1,
-          1.5,
-          -1.98
+          -0.42,
+          1.45,
+          -0.95
          ],
          "l": [
-          0.1,
-          1.53,
-          -1.9
+          0.42,
+          1.45,
+          -0.95
          ],
-         "pose": "grip"
+         "pose": "fist"
         },
-        "blinkAt": 1.9
+        "blinkAt": 1.89
        }
       ],
-      "props": [
-       {
-        "type": "crowbar",
-        "at": [
-         0.0,
-         1.66,
-         -1.62
-        ],
-        "rot": [
-         0,
-         90,
-         66
-        ],
-        "solid": false
-       }
-      ],
+      "props": [],
       "cam": {
        "from": [
-        -0.4,
-        1.4,
-        -0.75
+        0.42,
+        0.55,
+        0.35
        ],
        "look": [
-        0.02,
-        1.72,
-        -2.2
+        0.0,
+        1.55,
+        -1.25
        ],
        "to": [
-        -0.34,
-        1.42,
-        -0.95
+        0.4,
+        0.62,
+        0.15
        ],
-       "fov": 42
+       "fov": 58
       },
       "home": {
        "hall": 3.0,
@@ -857,10 +1321,10 @@
       },
       "quality": "cinematic"
      },
-     "hold": 0.15,
+     "hold": 0.2,
      "cuts": [
       {
-       "at": "loofah",
+       "at": "steps",
        "s3d": {
         "set": "home",
         "time": "moonlit",
@@ -872,86 +1336,72 @@
         "cast": [
          {
           "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
+          "person": "dad",
+          "id": "him",
           "at": [
-           0.0,
+           0.13,
            0,
-           -0.35
+           -1.25
           ],
-          "face": 180,
-          "act": "idle",
+          "face": 0,
+          "act": "walk",
           "show": "n",
           "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
+           "tone": "#ecdccf",
+           "flush": 0.15,
            "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
+            "color": "#6d5a48"
            },
-           "trim": "#f2f6f8",
+           "trim": "#5a4a3a",
            "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
+            "trousers": "#33363c"
            }
           },
-          "mood": "determined",
-          "reach": {
-           "r": [
-            -0.22,
-            1.72,
-            -0.8
-           ],
-           "pose": "grip"
-          },
-          "blinkAt": 0.82
+          "mood": "neutral",
+          "to": [
+           0.13,
+           0,
+           -0.5
+          ],
+          "blinkAt": 0.81
          }
         ],
         "props": [
          {
-          "type": "loofah",
+          "type": "soapbar",
           "at": [
-           -0.22,
-           1.8,
-           -0.86
+           0.1,
+           0,
+           -0.36
           ],
           "rot": [
            0,
-           0,
+           35,
            0
           ],
           "solid": false,
-          "scale": 0.75
+          "scale": 1.5
          }
         ],
         "cam": {
          "from": [
-          -0.5,
-          1.45,
-          -1.95
+          0.55,
+          0.16,
+          0.1
          ],
          "look": [
-          -0.06,
-          1.76,
-          -0.45
+          0.16,
+          0.13,
+          -0.5
          ],
          "to": [
-          -0.44,
-          1.47,
-          -1.8
+          0.5,
+          0.14,
+          0.04
          ],
-         "fov": 42
+         "fov": 56
         },
         "home": {
-         "bathlight": 4,
          "hall": 3.0,
          "fill": 0.9,
          "chain": false
@@ -962,7 +1412,7 @@
      ]
     },
     {
-     "text": "He *looks* at you. *You* look at him. *Nobody* blinks.",
+     "text": "He hits his *head*. And he's out *cold*.",
      "s3d": {
       "set": "home",
       "time": "moonlit",
@@ -977,12 +1427,12 @@
         "person": "dad",
         "id": "him",
         "at": [
-         0.0,
+         0.05,
          0,
-         -2.35
+         -0.85
         ],
         "face": 0,
-        "act": "idle",
+        "act": "fall",
         "show": "n",
         "state": {
          "tone": "#ecdccf",
@@ -995,29 +1445,53 @@
           "trousers": "#33363c"
          }
         },
-        "mood": "angry",
-        "blink": false,
-        "blinkAt": 2.43
+        "mood": "scream",
+        "blinkAt": 2.42
        }
       ],
-      "props": [],
+      "props": [
+       {
+        "type": "soapbar",
+        "at": [
+         0.05,
+         0.1,
+         -0.6
+        ],
+        "rot": [
+         0,
+         0,
+         0
+        ],
+        "solid": false,
+        "scale": 1.5,
+        "slide": {
+         "v": [
+          -0.5,
+          2.6
+         ],
+         "spin": 9
+        }
+       }
+      ],
       "cam": {
        "from": [
-        0.07,
-        2.13,
-        -1.74
+        -0.55,
+        0.55,
+        -3.35
        ],
        "look": [
         0.05,
-        2.13,
-        -2.24
+        1.15,
+        -1.2
        ],
        "to": [
-        0.068,
-        2.13,
-        -1.8
+        -0.5,
+        0.4,
+        -3.25
        ],
-       "fov": 34
+       "fov": 66,
+       "shake": 1.4,
+       "calm": 3
       },
       "home": {
        "hall": 3.0,
@@ -1026,87 +1500,10 @@
       },
       "quality": "cinematic"
      },
-     "hold": 0.45,
+     "hold": 0.75,
      "cuts": [
       {
-       "at": "You",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0.0,
-           0,
-           -0.35
-          ],
-          "face": 180,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "determined",
-          "blink": false,
-          "blinkAt": 1.35
-         }
-        ],
-        "props": [],
-        "cam": {
-         "from": [
-          -0.01,
-          2.13,
-          -0.96
-         ],
-         "look": [
-          -0.03,
-          2.13,
-          -0.46
-         ],
-         "to": [
-          -0.012,
-          2.13,
-          -0.9
-         ],
-         "fov": 34
-        },
-        "home": {
-         "bathlight": 4,
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
-      },
-      {
-       "at": "Nobody",
+       "at": "out",
        "s3d": {
         "set": "home",
         "time": "moonlit",
@@ -1123,10 +1520,10 @@
           "at": [
            0.0,
            0,
-           -2.35
+           -1.55
           ],
           "face": 0,
-          "act": "idle",
+          "act": "lie",
           "show": "n",
           "state": {
            "tone": "#ecdccf",
@@ -1139,90 +1536,17 @@
             "trousers": "#33363c"
            }
           },
-          "mood": "angry",
-          "reach": {
-           "r": [
-            -0.1,
-            1.5,
-            -1.98
-           ],
-           "l": [
-            0.1,
-            1.53,
-            -1.9
-           ],
-           "pose": "grip"
-          },
-          "blink": false,
-          "blinkAt": 2.97
-         },
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0,
-           0,
-           -0.72
-          ],
-          "face": 180,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "determined",
-          "reach": {
-           "r": [
-            -0.22,
-            1.72,
-            -1.17
-           ],
-           "pose": "grip"
-          },
-          "blink": false,
-          "blinkAt": 2.97
+          "mood": "dazed",
+          "blinkAt": 1.34
          }
         ],
         "props": [
          {
-          "type": "crowbar",
+          "type": "duck",
           "at": [
            0.0,
-           1.66,
-           -1.62
-          ],
-          "rot": [
-           0,
-           90,
-           66
-          ],
-          "solid": false
-         },
-         {
-          "type": "loofah",
-          "at": [
-           -0.22,
-           1.8,
-           -1.23
+           0.62,
+           -2.42
           ],
           "rot": [
            0,
@@ -1230,30 +1554,73 @@
            0
           ],
           "solid": false,
-          "scale": 0.75
+          "scale": 0.9,
+          "orbit": {
+           "r": 0.3,
+           "v": 3.4,
+           "ph": 0.0
+          }
+         },
+         {
+          "type": "duck",
+          "at": [
+           0.0,
+           0.62,
+           -2.42
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false,
+          "scale": 0.9,
+          "orbit": {
+           "r": 0.3,
+           "v": 3.4,
+           "ph": 2.094
+          }
+         },
+         {
+          "type": "duck",
+          "at": [
+           0.0,
+           0.62,
+           -2.42
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false,
+          "scale": 0.9,
+          "orbit": {
+           "r": 0.3,
+           "v": 3.4,
+           "ph": 4.188
+          }
          }
         ],
         "cam": {
          "from": [
-          3.9,
-          1.5,
-          -1.54
+          -0.42,
+          1.55,
+          -0.55
          ],
          "look": [
-          0,
-          1.5,
-          -1.54
+          0.02,
+          0.2,
+          -2.05
          ],
          "to": [
-          3.4,
-          1.5,
-          -1.54
+          -0.36,
+          1.3,
+          -0.8
          ],
          "fov": 52
         },
         "home": {
-         "tv": 0,
-         "lamp": 2,
          "hall": 3.0,
          "fill": 0.9,
          "chain": false
@@ -1264,7 +1631,7 @@
      ]
     },
     {
-     "text": "You *scream*. He screams *louder*.",
+     "text": "You *won*. *Naked*.",
      "s3d": {
       "set": "home",
       "time": "moonlit",
@@ -1276,12 +1643,12 @@
       "cast": [
        {
         "kind": "lord_z",
-        "person": "you",
+        "person": "youbare",
         "id": "sam",
         "at": [
          0.0,
          0,
-         -0.35
+         0.35
         ],
         "face": 180,
         "act": "idle",
@@ -1292,205 +1659,60 @@
          "wet": 1,
          "cut": 0,
          "brow": 0.42,
-         "foam": 2,
-         "cloth": {
-          "color": "#f2f6f8",
-          "wet": 0
-         },
-         "trim": "#f2f6f8",
+         "foam": 3,
          "look": {
           "art": null,
-          "trousers": "#f2f6f8",
-          "skip": [
-           "trim",
-           "boots"
-          ]
+          "trousers": "#f2f6f8"
          }
         },
-        "mood": "scream",
-        "blink": false,
-        "blinkAt": 1.89
+        "mood": "smile",
+        "reach": {
+         "r": [
+          0.46,
+          2.85,
+          0.2
+         ],
+         "l": [
+          -0.46,
+          2.85,
+          0.2
+         ],
+         "pose": "fist"
+        },
+        "blinkAt": 2.96
        }
       ],
       "props": [],
       "cam": {
        "from": [
-        0.14,
-        2.09,
-        -1.06
+        -0.25,
+        0.55,
+        -1.25
        ],
        "look": [
         0.0,
-        2.13,
-        -0.46
-       ],
-       "to": [
-        0.123,
-        2.095,
-        -0.988
-       ],
-       "fov": 46,
-       "shake": 0.9
-      },
-      "home": {
-       "bathlight": 4,
-       "hall": 3.0,
-       "fill": 0.9,
-       "chain": false
-      },
-      "quality": "cinematic"
-     },
-     "hold": 0.75,
-     "cuts": [
-      {
-       "at": "louder",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "dad",
-          "id": "him",
-          "at": [
-           0.0,
-           0,
-           -2.35
-          ],
-          "face": 0,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#ecdccf",
-           "flush": 0.15,
-           "cloth": {
-            "color": "#6d5a48"
-           },
-           "trim": "#5a4a3a",
-           "look": {
-            "trousers": "#33363c"
-           }
-          },
-          "mood": "scream",
-          "blink": false,
-          "blinkAt": 0.81
-         }
-        ],
-        "props": [],
-        "cam": {
-         "from": [
-          0.15,
-          2.08,
-          -1.7
-         ],
-         "look": [
-          0.09,
-          2.13,
-          -2.24
-         ],
-         "to": [
-          0.143,
-          2.086,
-          -1.765
-         ],
-         "fov": 50,
-         "shake": 0.6
-        },
-        "home": {
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
-      }
-     ]
-    },
-    {
-     "text": "You *slip*. You *slide* down the whole *hallway*. And you take him out like a *bowling* pin.",
-     "s3d": {
-      "set": "home",
-      "time": "moonlit",
-      "look": {
-       "dof": 0.3,
-       "particles": "none",
-       "clouds": false
-      },
-      "cast": [
-       {
-        "kind": "lord_z",
-        "person": "you",
-        "id": "sam",
-        "at": [
-         0.05,
-         0,
-         2.3
-        ],
-        "face": 180,
-        "act": "fall",
-        "show": "n",
-        "state": {
-         "tone": "#f4e8e0",
-         "flush": 0.35,
-         "wet": 1,
-         "cut": 0,
-         "brow": 0.42,
-         "foam": 2,
-         "cloth": {
-          "color": "#f2f6f8",
-          "wet": 0
-         },
-         "trim": "#f2f6f8",
-         "look": {
-          "art": null,
-          "trousers": "#f2f6f8",
-          "skip": [
-           "trim",
-           "boots"
-          ]
-         }
-        },
-        "mood": "surprise",
-        "blinkAt": 2.42
-       }
-      ],
-      "props": [],
-      "cam": {
-       "from": [
-        -0.45,
-        0.85,
-        0.25
-       ],
-       "look": [
-        0.05,
-        0.95,
-        2.3
-       ],
-       "to": [
-        -0.42,
-        0.75,
+        1.75,
         0.35
        ],
-       "fov": 60,
-       "shake": 0.6
+       "to": [
+        -0.22,
+        0.6,
+        -1.05
+       ],
+       "fov": 66
       },
       "home": {
-       "bathlight": 4,
+       "bathlight": 5,
        "hall": 3.0,
-       "fill": 0.9,
+       "fill": 2.4,
        "chain": false
       },
       "quality": "cinematic"
      },
-     "hold": 0.7,
+     "hold": 0.55,
      "cuts": [
       {
-       "at": "slide",
+       "at": "Naked",
        "s3d": {
         "set": "home",
         "time": "moonlit",
@@ -1502,15 +1724,15 @@
         "cast": [
          {
           "kind": "lord_z",
-          "person": "you",
+          "person": "youbare",
           "id": "sam",
           "at": [
            0.0,
            0,
-           2.2
+           0.35
           ],
           "face": 180,
-          "act": "crawl",
+          "act": "idle",
           "show": "n",
           "state": {
            "tone": "#f4e8e0",
@@ -1518,49 +1740,44 @@
            "wet": 1,
            "cut": 0,
            "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
+           "foam": 3,
            "look": {
             "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
+            "trousers": "#f2f6f8"
            }
           },
-          "mood": "scream",
-          "to": [
-           0,
-           0,
-           0.2
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "smile"
+           ],
+           [
+            0.45,
+            "surprise"
+           ]
           ],
-          "blinkAt": 1.34
+          "blinkAt": 1.88
          }
         ],
         "props": [],
         "cam": {
          "from": [
-          0.22,
-          0.26,
-          -0.7
+          -0.13,
+          2.1,
+          -0.36
          ],
          "look": [
-          0.0,
-          0.52,
-          2.0
+          -0.03,
+          2.13,
+          0.24
          ],
          "to": [
-          0.22,
-          0.24,
-          -1.3
+          -0.118,
+          2.104,
+          -0.288
          ],
-         "fov": 50,
-         "shake": 0.5
+         "fov": 44
         },
         "home": {
          "bathlight": 4,
@@ -1570,254 +1787,11 @@
         },
         "quality": "cinematic"
        }
-      },
-      {
-       "at": "hallway",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0.0,
-           0,
-           1.2
-          ],
-          "face": 180,
-          "act": "crawl",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "scream",
-          "to": [
-           0,
-           0,
-           -1.0
-          ],
-          "blinkAt": 2.96
-         },
-         {
-          "kind": "lord_z",
-          "person": "dad",
-          "id": "him",
-          "at": [
-           0.0,
-           0,
-           -2.35
-          ],
-          "face": 0,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#ecdccf",
-           "flush": 0.15,
-           "cloth": {
-            "color": "#6d5a48"
-           },
-           "trim": "#5a4a3a",
-           "look": {
-            "trousers": "#33363c"
-           }
-          },
-          "mood": "scream",
-          "reach": {
-           "r": [
-            -0.1,
-            1.18,
-            -1.98
-           ],
-           "l": [
-            0.1,
-            1.21,
-            -1.9
-           ],
-           "pose": "grip"
-          },
-          "blinkAt": 2.96
-         }
-        ],
-        "props": [
-         {
-          "type": "crowbar",
-          "at": [
-           0.0,
-           1.3399999999999999,
-           -1.62
-          ],
-          "rot": [
-           0,
-           90,
-           66
-          ],
-          "solid": false
-         }
-        ],
-        "cam": {
-         "from": [
-          0.35,
-          1.05,
-          2.8
-         ],
-         "look": [
-          0,
-          0.8,
-          -2.35
-         ],
-         "to": [
-          0.25,
-          0.95,
-          1.6
-         ],
-         "fov": 50,
-         "shake": 0.4
-        },
-        "home": {
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
-      },
-      {
-       "at": "bowling",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0.35,
-           0,
-           -0.9
-          ],
-          "face": 180,
-          "act": "crawl",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "scream",
-          "to": [
-           0.35,
-           0,
-           -2.0
-          ],
-          "blinkAt": 1.88
-         },
-         {
-          "kind": "lord_z",
-          "person": "dad",
-          "id": "him",
-          "at": [
-           -0.1,
-           0,
-           -2.5
-          ],
-          "face": 0,
-          "act": "fall",
-          "show": "n",
-          "state": {
-           "tone": "#ecdccf",
-           "flush": 0.15,
-           "cloth": {
-            "color": "#6d5a48"
-           },
-           "trim": "#5a4a3a",
-           "look": {
-            "trousers": "#33363c"
-           }
-          },
-          "mood": "surprise",
-          "blinkAt": 1.88
-         }
-        ],
-        "props": [],
-        "cam": {
-         "from": [
-          -0.75,
-          0.7,
-          -0.35
-         ],
-         "look": [
-          0.1,
-          0.75,
-          -2.4
-         ],
-         "to": [
-          -0.72,
-          0.66,
-          -0.45
-         ],
-         "fov": 62,
-         "shake": 2.5,
-         "calm": 3
-        },
-        "home": {
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
       }
      ]
     },
     {
-     "text": "The *police* arrive. They look at *him*. They look at *you*.",
+     "text": "Then the *police* walk in.",
      "s3d": {
       "set": "home",
       "time": "moonlit",
@@ -1834,10 +1808,10 @@
         "at": [
          0.02,
          0,
-         -3.4
+         -3.6
         ],
         "face": 0,
-        "act": "idle",
+        "act": "walk",
         "show": "n",
         "state": {
          "tone": "#ead8cc",
@@ -1855,6 +1829,11 @@
          }
         },
         "mood": "focus",
+        "to": [
+         0.02,
+         0,
+         -3.0
+        ],
         "blinkAt": 0.8
        }
       ],
@@ -1873,7 +1852,7 @@
        "to": [
         0.1,
         1.45,
-        -0.7
+        -0.9
        ],
        "fov": 52
       },
@@ -1884,224 +1863,16 @@
         1.4
        ],
        "police": 0.0,
-       "policeI": 2.4,
+       "policeI": 2.0,
        "hall": 3.0,
        "fill": 0.9,
        "chain": false
       },
       "quality": "cinematic"
-     },
-     "cuts": [
-      {
-       "at": "him",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "dad",
-          "id": "him",
-          "at": [
-           0.0,
-           0,
-           -1.9
-          ],
-          "face": 0,
-          "act": "lie",
-          "show": "n",
-          "state": {
-           "tone": "#ecdccf",
-           "flush": 0.15,
-           "cloth": {
-            "color": "#6d5a48"
-           },
-           "trim": "#5a4a3a",
-           "look": {
-            "trousers": "#33363c"
-           },
-           "foam": 2
-          },
-          "mood": "dazed",
-          "blinkAt": 2.41
-         }
-        ],
-        "props": [
-         {
-          "type": "loofah",
-          "at": [
-           0.02,
-           0.42,
-           -2.1
-          ],
-          "rot": [
-           0,
-           0,
-           0
-          ],
-          "solid": false,
-          "scale": 0.9
-         },
-         {
-          "type": "duck",
-          "at": [
-           0.45,
-           0,
-           -1.55
-          ],
-          "rot": [
-           0,
-           -40,
-           0
-          ],
-          "solid": false,
-          "scale": 1.4
-         }
-        ],
-        "cam": {
-         "from": [
-          -0.55,
-          1.35,
-          -0.6
-         ],
-         "look": [
-          0.05,
-          0.25,
-          -1.9
-         ],
-         "to": [
-          -0.5,
-          1.25,
-          -0.7
-         ],
-         "fov": 52
-        },
-        "home": {
-         "police": 0.0,
-         "policeI": 2.4,
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
-      },
-      {
-       "at": "you",
-       "s3d": {
-        "set": "home",
-        "time": "moonlit",
-        "look": {
-         "dof": 0.3,
-         "particles": "none",
-         "clouds": false
-        },
-        "cast": [
-         {
-          "kind": "lord_z",
-          "person": "you",
-          "id": "sam",
-          "at": [
-           0.0,
-           0,
-           -0.35
-          ],
-          "face": 180,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#f4e8e0",
-           "flush": 0.35,
-           "wet": 1,
-           "cut": 0,
-           "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
-           "look": {
-            "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
-           }
-          },
-          "mood": "smile",
-          "reach": {
-           "r": [
-            -0.43,
-            1.42,
-            -0.4
-           ],
-           "l": [
-            0.43,
-            1.42,
-            -0.4
-           ],
-           "pose": "fist"
-          },
-          "blinkAt": 1.33
-         }
-        ],
-        "props": [
-         {
-          "type": "duck",
-          "at": [
-           0.0,
-           2.5,
-           -0.36
-          ],
-          "rot": [
-           0,
-           180,
-           0
-          ],
-          "solid": false,
-          "scale": 1.5
-         }
-        ],
-        "cam": {
-         "from": [
-          -0.15,
-          1.15,
-          -2.75
-         ],
-         "look": [
-          0.0,
-          1.75,
-          -0.35
-         ],
-         "to": [
-          -0.13,
-          1.17,
-          -2.6
-         ],
-         "fov": 62
-        },
-        "home": {
-         "bathlight": 4,
-         "police": 0.0,
-         "policeI": 2.4,
-         "hall": 3.0,
-         "fill": 0.9,
-         "chain": false
-        },
-        "quality": "cinematic"
-       }
-      }
-     ]
+     }
     },
     {
-     "text": "*Sir*, which one of you is the *burglar*?",
+     "text": "\"*Sir*! Hands *up*!\"",
      "s3d": {
       "set": "home",
       "time": "moonlit",
@@ -2142,10 +1913,10 @@
         "moods": [
          [
           0,
-          "confused"
+          "angry"
          ]
         ],
-        "blinkAt": 2.95
+        "blinkAt": 2.41
        }
       ],
       "props": [],
@@ -2174,17 +1945,116 @@
         1.4
        ],
        "police": 0.0,
-       "policeI": 2.4,
+       "policeI": 2.0,
        "hall": 3.0,
        "fill": 0.9,
        "chain": false
       },
       "quality": "cinematic"
      },
-     "hold": 0.5,
+     "voice": "en-US-AriaNeural",
+     "rate": "+8%",
+     "hold": 0.05
+    },
+    {
+     "text": "You put your hands *up*. The foam starts to *slide*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0.0,
+         0,
+         0.35
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "fear",
+        "reach": {
+         "r": [
+          0.4,
+          1.5,
+          0.1
+         ],
+         "l": [
+          -0.4,
+          1.5,
+          0.1
+         ],
+         "pose": "flat",
+         "to": {
+          "r": [
+           0.44,
+           2.66,
+           0.22
+          ],
+          "l": [
+           -0.44,
+           2.66,
+           0.22
+          ],
+          "at": 0.15,
+          "dur": 0.35
+         }
+        },
+        "blinkAt": 1.33
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.1,
+        1.45,
+        -2.35
+       ],
+       "look": [
+        0.0,
+        1.52,
+        0.35
+       ],
+       "to": [
+        -0.08,
+        1.45,
+        -2.1
+       ],
+       "fov": 56
+      },
+      "home": {
+       "bathlight": 4,
+       "police": 0.0,
+       "policeI": 2.0,
+       "hall": 3.0,
+       "fill": 2.4,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.45,
      "cuts": [
       {
-       "at": "burglar",
+       "at": "foam",
        "s3d": {
         "set": "home",
         "time": "moonlit",
@@ -2196,39 +2066,12 @@
         "cast": [
          {
           "kind": "lord_z",
-          "person": "dad",
-          "id": "him",
-          "at": [
-           0.4,
-           0,
-           -0.55
-          ],
-          "face": 180,
-          "act": "idle",
-          "show": "n",
-          "state": {
-           "tone": "#ecdccf",
-           "flush": 0.15,
-           "cloth": {
-            "color": "#6d5a48"
-           },
-           "trim": "#5a4a3a",
-           "look": {
-            "trousers": "#33363c"
-           },
-           "foam": 2
-          },
-          "mood": "confused",
-          "blinkAt": 1.87
-         },
-         {
-          "kind": "lord_z",
-          "person": "you",
+          "person": "youbare",
           "id": "sam",
           "at": [
-           -0.4,
+           0.0,
            0,
-           -0.45
+           0.35
           ],
           "face": 180,
           "act": "idle",
@@ -2239,40 +2082,36 @@
            "wet": 1,
            "cut": 0,
            "brow": 0.42,
-           "foam": 2,
-           "cloth": {
-            "color": "#f2f6f8",
-            "wet": 0
-           },
-           "trim": "#f2f6f8",
+           "foam": 3,
            "look": {
             "art": null,
-            "trousers": "#f2f6f8",
-            "skip": [
-             "trim",
-             "boots"
-            ]
+            "trousers": "#f2f6f8"
            }
           },
-          "mood": "smile",
+          "mood": "fear",
           "reach": {
            "r": [
-            -0.62,
-            1.86,
-            -0.86
+            0.44,
+            2.66,
+            0.22
            ],
-           "pose": "grip"
+           "l": [
+            -0.44,
+            2.66,
+            0.22
+           ],
+           "pose": "flat"
           },
-          "blinkAt": 1.87
+          "blinkAt": 2.95
          }
         ],
         "props": [
          {
-          "type": "loofah",
+          "type": "foamblob",
           "at": [
-           -0.62,
-           1.94,
-           -0.92
+           0.02,
+           1.0,
+           0.08
           ],
           "rot": [
            0,
@@ -2280,46 +2119,248 @@
            0
           ],
           "solid": false,
-          "scale": 0.8
+          "scale": 1.25,
+          "drop": {
+           "t": 0.1
+          }
          },
          {
-          "type": "duck",
+          "type": "foamblob",
           "at": [
-           0.4,
-           2.46,
-           -0.56
+           -0.14,
+           1.0,
+           0.02
           ],
           "rot": [
            0,
-           180,
+           0,
            0
           ],
           "solid": false,
-          "scale": 1.4
+          "scale": 0.8,
+          "drop": {
+           "t": 0.62
+          }
+         },
+         {
+          "type": "foamblob",
+          "at": [
+           0.13,
+           1.0,
+           0.0
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false,
+          "scale": 0.95,
+          "drop": {
+           "t": 1.05
+          }
          }
         ],
         "cam": {
          "from": [
-          0.0,
-          1.6,
-          -3.1
+          -0.42,
+          0.3,
+          -0.7
          ],
          "look": [
           0.0,
-          1.55,
-          -0.4
+          0.14,
+          0.3
          ],
          "to": [
-          0.0,
-          1.6,
-          -2.85
+          -0.36,
+          0.24,
+          -0.55
          ],
-         "fov": 56
+         "fov": 44
         },
         "home": {
-         "bathlight": 3,
+         "bathlight": 4,
          "police": 0.0,
-         "policeI": 2.4,
+         "policeI": 2.0,
+         "hall": 3.0,
+         "fill": 0.9,
+         "chain": false
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "\"Sir! Hands *down*! Hands *DOWN*!\"",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "maria",
+        "id": "cop",
+        "at": [
+         0.02,
+         0,
+         -2.6
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ead8cc",
+         "flush": 0.12,
+         "cap": 1,
+         "cloth": {
+          "color": "#1d2536",
+          "print": null
+         },
+         "trim": "#141a28",
+         "look": {
+          "art": "cop",
+          "collarColor": "#1d2536"
+         }
+        },
+        "mood": "focus",
+        "talk": true,
+        "moods": [
+         [
+          0,
+          "surprise"
+         ],
+         [
+          0.6,
+          "fear"
+         ]
+        ],
+        "blinkAt": 1.87
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.17,
+        2.13,
+        -1.79
+       ],
+       "look": [
+        0.07,
+        2.13,
+        -2.49
+       ],
+       "to": [
+        0.158,
+        2.13,
+        -1.874
+       ],
+       "fov": 42,
+       "shake": 0.4
+      },
+      "home": {
+       "front": [
+        -1,
+        0.1,
+        1.4
+       ],
+       "police": 0.0,
+       "policeI": 2.0,
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "voice": "en-US-AriaNeural",
+     "rate": "+12%",
+     "pitch": "+12Hz",
+     "hold": 0.45,
+     "cuts": [
+      {
+       "at": "DOWN",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "maria",
+          "id": "cop",
+          "at": [
+           0.02,
+           0,
+           -2.6
+          ],
+          "face": 0,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#ead8cc",
+           "flush": 0.12,
+           "cap": 1,
+           "cloth": {
+            "color": "#1d2536",
+            "print": null
+           },
+           "trim": "#141a28",
+           "look": {
+            "art": "cop",
+            "collarColor": "#1d2536"
+           }
+          },
+          "mood": "surprise",
+          "talk": true,
+          "reach": {
+           "r": [
+            -0.1,
+            2.12,
+            -2.28
+           ],
+           "pose": "flat"
+          },
+          "blinkAt": 0.79
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.12,
+          2.0,
+          -1.3
+         ],
+         "look": [
+          0.02,
+          2.02,
+          -2.6
+         ],
+         "to": [
+          0.12,
+          2.02,
+          -1.45
+         ],
+         "fov": 50,
+         "shake": 0.4
+        },
+        "home": {
+         "front": [
+          -1,
+          0.1,
+          1.4
+         ],
+         "police": 0.0,
+         "policeI": 2.0,
          "hall": 3.0,
          "fill": 0.9,
          "chain": false
@@ -2342,12 +2383,12 @@
       "cast": [
        {
         "kind": "lord_z",
-        "person": "you",
+        "person": "youbare",
         "id": "sam",
         "at": [
          0.0,
          0,
-         -0.35
+         0.35
         ],
         "face": 180,
         "act": "idle",
@@ -2358,26 +2399,17 @@
          "wet": 1,
          "cut": 0,
          "brow": 0.42,
-         "foam": 2,
-         "cloth": {
-          "color": "#f2f6f8",
-          "wet": 0
-         },
-         "trim": "#f2f6f8",
+         "foam": 3,
          "look": {
           "art": null,
-          "trousers": "#f2f6f8",
-          "skip": [
-           "trim",
-           "boots"
-          ]
+          "trousers": "#f2f6f8"
          }
         },
         "mood": "fear",
         "moods": [
          [
           0,
-          "determined"
+          "fear"
          ],
          [
           1.0,
@@ -2386,55 +2418,59 @@
         ],
         "reach": {
          "r": [
-          -0.3,
-          1.8,
-          -0.72
+          0.1,
+          1.18,
+          -0.02
+         ],
+         "l": [
+          -0.1,
+          1.18,
+          -0.02
          ],
          "pose": "grip"
         },
-        "blinkAt": 0.79
+        "blinkAt": 2.4
        }
       ],
       "props": [
        {
-        "type": "loofah",
+        "type": "duck",
         "at": [
-         -0.31,
-         1.88,
-         -0.78
+         0.0,
+         1.13,
+         -0.08
         ],
         "rot": [
          0,
-         0,
+         180,
          0
         ],
         "solid": false,
-        "scale": 0.8
+        "scale": 1.7
        }
       ],
       "cam": {
        "from": [
-        -0.1,
-        2.08,
-        -1.12
+        0.1,
+        1.6,
+        -1.75
        ],
        "look": [
         0.0,
-        2.13,
-        -0.46
+        1.62,
+        0.35
        ],
        "to": [
-        -0.088,
-        2.086,
-        -1.041
+        0.06,
+        1.9,
+        -0.75
        ],
-       "fov": 46,
-       "shake": 0.1
+       "fov": 52
       },
       "home": {
        "bathlight": 4,
        "hall": 3.0,
-       "fill": 0.9,
+       "fill": 2.4,
        "chain": false
       },
       "quality": "cinematic"

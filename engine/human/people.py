@@ -55,3 +55,6 @@ _WW = {
 for _n, (_s, _d, _l, _t, (_a, _b, _i), _k, _age) in _WW.items():
     _c = PEOPLE[_n] = man(_s, _d, dict(len=_l), dict(_k)); _c["look"].update(tone=_t, hairC=_a, brow=_a, iris=_i, hair=dict(root=_a, tip=_b)); _c["race"] = {"caucasian": .9, "asian": .1}; _c["dress"]["sleeve"] = .485; _c["age"] = _age
 PEOPLE["brute"].update(muscle=.7, weight=.5)
+
+# OPTION C (31/12/2026): "you" without clothes; the hips stay covered by a shell with foam
+PEOPLE["youbare"] = {**PEOPLE["you"], "clothes": "swim"}

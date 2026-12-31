@@ -149,6 +149,7 @@ def top4(W):
 
 def covered(Q, B, W, F, kind):
     """skin under the clothes does not exist in the model: only head, neck, arms (from the sleeve) and lower legs are kept"""
+    if kind == "swim": return np.ones(len(F), bool)   # the whole skin; a shell round the hips (part "trousers") covers it
     if kind == "bare": arm = sum(W[:, BI[s + j]] for s in "lr" for j in ("Sh", "El", "Wr")) + sum(W[:, BI[f"{s}F{f}{k}"]] for s in "lr" for f in range(1, 6) for k in (1, 2, 3)); return ((Q[:, 1] > B["lHip"][1, 3] + .035) | (arm > .5))[F].all(1)   # bare chest, trousers
     top = B["neck"][1, 3]; lim = W[:, [BI[s + j] for s in "lr" for j in ("Sh",)]]; keep = np.zeros(len(Q), bool)
     keep |= (W[:, BI["head"]] + W[:, BI["neck"]] > .3) | (np.linalg.norm(Q - [0, top - .018, .004], axis=1) < .142)
@@ -193,13 +194,15 @@ def build(name, c):
             if len(i): o["morphs"][k_] = [pk.put(i.astype(np.uint32)), pk.put(np.round(D[i] * 5e5).clip(-32767, 32767).astype(np.int16))]
     lt = Q[np.unique(F["helper-lower-teeth"])]; J["mouth"] = np.round(lt.mean(0), 5).tolist(); cb, cn, cw = Qb, Nb, Wb
     if c.get("dress") is not None:
-        parts, yw = (dress_up.man_clothes if c["clothes"] in ("man", "bare") else dress_up.dress)(Q, F, W, B, BI, Qb, Nb, Wb, subdivide, c["dress"])
+        parts, yw = (dress_up.man_clothes if c["clothes"] in ("man", "bare", "swim") else dress_up.dress)(Q, F, W, B, BI, Qb, Nb, Wb, subdivide, c["dress"])
         bod_ = parts["bodice"]
         if c["clothes"] == "bare": parts = {k_: v_ for k_, v_ in parts.items() if k_ not in ("bodice", "trim")}
+        if c["clothes"] == "swim":   # only a tight shell round hips and upper thighs, 1.4 cm off the skin; the scene lays foam on it
+            hy = B["lHip"][1, 3]; ar_ = sum(Wb[:, BI[s + j]] for s in "lr" for j in ("Sh", "El", "Wr")); k_ = (Qb[:, 1] < hy + .085) & (Qb[:, 1] > hy - .150) & (np.abs(Qb[:, 0]) < .30) & (ar_ < .2); fk = f1[k_[f1].all(1)]; ids = np.unique(fk); mp = np.zeros(len(Qb), int); mp[ids] = np.arange(len(ids)); parts = {"trousers": ((Qb + Nb * .014)[ids], mp[fk], Wb[ids], Qb[ids][:, :2], np.zeros(len(ids)))}
         for nm, (P_, f_, w_, uv_, ex_) in parts.items():
             bi, bw = top4(w_); J["parts"][nm] = dict(n=len(P_), pos=pk.put(P_.astype(np.float32)), bi=pk.put(bi), bw=pk.put(bw), uv=pk.put(uv_.astype(np.float32)), ex=pk.put(ex_.astype(np.float32)), idx=pk.put(np.concatenate([f_[:, [0, 1, 2]], f_[:, [0, 2, 3]]]).astype(np.uint32)), morphs={})
         P_, f_, w_ = bod_[:3]
-        if c["clothes"] != "bare": cb, cn, cw = np.vstack([Qb, P_]), np.vstack([Nb, dress_up.normals(P_, f_)]), np.vstack([Wb, w_])
+        if c["clothes"] not in ("bare", "swim"): cb, cn, cw = np.vstack([Qb, P_]), np.vstack([Nb, dress_up.normals(P_, f_)]), np.vstack([Wb, w_])
     if c.get("hair") is not None:
         P_, k_, wd, col = dress_up.groom(cb, cn, np.concatenate([f1[:, [0, 1, 2]], f1[:, [0, 2, 3]]]), cw, B, (eyes["l"][1] + eyes["r"][1]) / 2, c["hair"], r); h = np.zeros((P_.shape[0] * P_.shape[1], len(BONES))); h[:, BI["head"]] = 1 - k_.ravel(); h[:, BI["chest"]] = k_.ravel(); strands("hair", P_, h, wd, col)
     for s in "lr": e = Q[np.unique(F[f"helper-{s}-eye"])]; J[s + "Eye"] = [*(np.round((e.max(0) + e.min(0)) / 2, 6).tolist()), round(float((e.max(0) - e.min(0)).max() / 2), 6)]

@@ -46,16 +46,17 @@ def build(epjson, part, out, mode="short"):
         if "s3d" not in b: raise SystemExit(f"beat without s3d spec: {it}")
         beats.append(b)
 
-    import pace; fast = pace.is_fast(ep); nw = 0; be.RATE = pace.RATE if fast else '+4%'
+    import pace; fast = pace.is_fast(ep); nw = 0; be.RATE = pace.RATE if fast else '+4%'; RATE0, NARR = be.RATE, be.VOICE
     t, caps, audio, rb = 0.0, [], [], []
     for bi, b in enumerate(beats):
         raw = b["text"].strip(); clean = raw.replace("*", "")
         marked = [m.lower() for m in re.findall(r"\*([^*]+)\*", raw)]
         mp3 = os.path.join(work, f"p{part}_{mode}{bi:02d}.mp3"); wj = mp3 + ".json"
-        if os.path.exists(wj) and json.load(open(wj)).get("text") == clean and json.load(open(wj)).get("rate", "+4%") == be.RATE:
+        be.VOICE = b.get("voice") or ep.get("voice") or NARR; be.PITCH = b.get("pitch", "+0Hz"); be.RATE = b.get("rate") or ep.get("rate") or RATE0; who = [be.VOICE, be.PITCH]   # a beat may be spoken by somebody else (31/12/2026)
+        if os.path.exists(wj) and json.load(open(wj)).get("text") == clean and json.load(open(wj)).get("rate", "+4%") == be.RATE and json.load(open(wj)).get("who", [NARR, "+0Hz"]) == who:
             words = json.load(open(wj))["words"]
         else:
-            words = be.tts(clean, mp3); json.dump({"text": clean, "words": words, "rate": be.RATE}, open(wj, "w"))
+            words = be.tts(clean, mp3); json.dump({"text": clean, "words": words, "rate": be.RATE, "who": who}, open(wj, "w"))
         words = be.attach_punct(words, clean)
         dur = be.duration(mp3) + 0.22; nw += len(words)
         if fast: words, dur = pace.tighten(mp3, words, clean, mp3[:-4] + '_t.wav'); mp3 = mp3[:-4] + '_t.wav'; dur += float(b.get('hold', 0))

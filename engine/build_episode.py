@@ -22,6 +22,7 @@ sys.path.insert(0, HERE)
 import panel_render  # noqa: E402
 
 VOICE = "en-US-AndrewNeural"
+PITCH = "+0Hz"
 RATE = "+4%"
 FPS = 30
 PANEL_Y = 557
@@ -41,7 +42,7 @@ def _patch_certs():
 async def _tts(text, mp3):
     import edge_tts
     words = []
-    com = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary")
+    com = edge_tts.Communicate(text, VOICE, rate=RATE, pitch=globals().get("PITCH", "+0Hz"), boundary="WordBoundary")
     with open(mp3, "wb") as f:
         async for ch in com.stream():
             if ch["type"] == "audio":
