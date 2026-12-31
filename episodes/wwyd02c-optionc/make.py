@@ -60,7 +60,7 @@ B1 = [
   O(FA((.02, 0, -2.6), 0, .70, .10, .0, 42, dx=.05, shake=.4), [COP((.02, 0, -2.6), 0, talk=True, moods=[[0, "surprise"], [.6, "fear"]])], front=[-1, .1, 1.4], **BLUE),
   "DOWN", O(C([.12, 2.0, -1.30], [.02, 2.02, -2.6], to=[.12, 2.02, -1.45], fov=50, shake=.4), [COP((.02, 0, -2.6), 0, talk=True, mood="surprise", reach=dict(r=[-.10, 2.12, -2.28], pose="flat"))], front=[-1, .1, 1.4], **BLUE)),
  (dict(), "What would *you* do? *A*, *B*, or *C*?",
-  O(C([.10, 1.60, -1.75], [.0, 1.62, .35], to=[.06, 1.90, -.75], fov=52), [FS((.0, 0, .35), 180, moods=[[0, "fear"], [1.0, "smile"]], reach=dict(r=[.10, 1.18, -.02], l=[-.10, 1.18, -.02], pose="grip"))], [P_("duck", (.0, 1.13, -.08), (0, 180, 0), scale=1.7)], bathlight=4, **{**HL, "fill": 2.4})),
+  O(C([.10, 1.66, -1.62], [.0, 1.70, .35], to=[.06, 1.68, -1.36], fov=52), [FS((.0, 0, .35), 180, moods=[[0, "fear"], [1.0, "smile"]], reach=dict(r=[.10, 1.18, -.02], l=[-.10, 1.18, -.02], pose="grip"))], [P_("duck", (.0, 1.13, -.08), (0, 180, 0), scale=1.7)], bathlight=4, **{**HL, "fill": 2.4})),
 ]
 n = 0; P = []
 for b in B1: P.append(cp(dict(text=b[1], s3d=b[2], **b[0], **({"cuts": [dict(at=b[i], s3d=b[i + 1]) for i in range(3, len(b), 2)]} if len(b) > 3 else {}))))
