@@ -1,5 +1,12 @@
 # Current state (updated by every run — newest first)
 
+<!--story-1231-->
+## 2026-12-31 04:25 — nightly STORIES run (Claude): queue full, no build — Story 011 re-planned — DONE
+- Queue: 2 future story videos (010 on 01/01 01:00, 012 on 02/01 01:00) → no new story built (013 Reborn as Nobody waits).
+- Story 011 "The Man in the Truck" failed 31/12 01:00 (YouTube upload quota of Metricool's project, account still connected): re-planned as a NEW post on 03/01 01:00 (Metricool 495451665, same video/thumbnail/text). ERROR post 491413708 left untouched.
+- Ready to post: —
+<!--/story-1231-->
+
 <!--story012-->
 ## 2026-12-30 05:20 — nightly STORIES run (Claude): Story 012 "The Egg in the Snow" (100 Days in Antarctica) — DONE
 - Built, checked (QC sheets, frames, thumbnail), pushed and SCHEDULED: YouTube 02/01 01:00 (Metricool post 493442530). 8:56, 76.6 MB. New Antarctica assets in renderer.js (SCENES.md "Antarctica").
