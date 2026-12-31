@@ -13,11 +13,14 @@ UP = lambda x, z, y=2.62, w=.52, **k: dict(r=[x + w * k.get("m", 1), y, z], l=[x
 HUG = dict(kick=-1, kickTo=[-1.35, 1.35, -1.35, 1.35, .62])      # legs round his waist
 def KOALA(x=0, z=-1.10, **k): return FS((x, .26, z + .55), 180, reach=dict(r=[x + .16, 1.86, z - .18], l=[x - .16, 1.80, z - .18], pose="claw"), **{**HUG, **k})
 AVA, BUR = "en-US-AriaNeural", "en-US-ChristopherNeural"
+_e = json.load(open(os.path.join(H, "..", "wwyd02-shower", "episode.json")))["parts"][0]["beats"]; B1S = [q for b in _e for q in [b["s3d"]] + [c["s3d"] for c in b.get("cuts", [])]]
 B1 = [
  (dict(hold=.10), "You *jump* on a burglar. *Naked*.",   # cold open (GROWTH.md, 31/12/2026): the best moment first
   O(C([3.7, 1.75, -1.55], [0, 1.62, -1.62], to=[3.3, 1.75, -1.60], fov=54), [FS((0, .10, -.10), 180, mood="scream", kick=.0, kickTo=[.35, .4, -1.2, 1.3, .55], reach=dict(r=[.30, 2.45, -1.9], l=[-.30, 2.45, -1.9], pose="claw"), to=[0, .50, -1.62]), HIM((0, 0, -2.2), 0, mood="fear", reach=dict(r=[-.42, 2.1, -1.80], l=[.42, 2.1, -1.80], pose="flat"))], tv=0, lamp=2, **HL),
   "Naked", O(C([-.85, 1.60, 2.70], [.25, 1.80, 1.95], to=[-.70, 1.66, 2.55], fov=56), [FS(D90, -80, mood="determined", reach=dict(r=[.28, 1.38, 1.62], l=[.28, 1.38, 2.28], pose="fist"))], bdoor=[-1, .1, 1.5], bathlight=5, **HL)),
- (dict(), "Ten seconds *earlier*, you're in the *shower*. *Somebody* is in your *house*.",
+ (dict(hold=.10), "Ten seconds *earlier*.",   # pictures: the bed and the phone (11:47) of the shower story, part 1, shots 19 and 20
+  B1S[19], "earlier", B1S[20]),
+ (dict(), "You're in the *shower*. *Somebody* is in your *house*.",
   SH([[0, "sleep"]], d=.66, side=.30, up=.05),
   "Somebody", B(C([.95, 1.75, 1.15], [-1.0, 1.65, -.7], to=[.80, 1.75, .95], fov=54), water=1, steam=.9, curtain=[-1.9, .60], ghost=.75, lamp=2.0),
   "house", O(C([.35, .85, 1.4], [0, 1.35, -3], to=[.30, .85, 1.1], fov=46), [HIM((.05, 0, -2.6), 0, "walk", to=[.05, 0, -1.7])], hall=.9, amb=.25, fill=.2, **NC)),

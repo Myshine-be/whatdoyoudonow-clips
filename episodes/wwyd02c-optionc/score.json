@@ -17,12 +17,7 @@
    [
     1,
     0,
-    "hold"
-   ],
-   [
-    1,
-    "@Somebody",
-    "drop+hit"
+    "none"
    ],
    [
     2,
@@ -30,49 +25,54 @@
     "hold"
    ],
    [
+    2,
+    "@Somebody",
+    "drop+hit"
+   ],
+   [
     3,
+    0,
+    "hold"
+   ],
+   [
+    4,
     0,
     "none"
    ],
    [
-    3,
+    4,
     "@C",
     "drop+rise+hit"
    ],
    [
-    4,
+    5,
     0,
     "pulse+hit"
    ],
    [
-    4,
-    "@Naked",
-    "none"
-   ],
-   [
     5,
-    0,
+    "@Naked",
     "none"
    ],
    [
     6,
     0,
-    "chase+hit"
+    "none"
    ],
    [
     7,
     0,
-    "none"
+    "chase+hit"
    ],
    [
     8,
     0,
-    "chase+hit"
+    "none"
    ],
    [
     9,
     0,
-    "none"
+    "chase+hit"
    ],
    [
     10,
@@ -87,52 +87,47 @@
    [
     12,
     0,
+    "none"
+   ],
+   [
+    13,
+    0,
     "pulse+hit"
    ],
    [
-    12,
+    13,
     "@steps",
     "none"
    ],
    [
-    13,
+    14,
     0,
     "none"
    ],
    [
-    13,
+    14,
     "@out",
     "sad"
    ],
    [
-    14,
+    15,
     0,
     "lift+hit"
    ],
    [
-    14,
+    15,
     "@Naked",
     "none"
    ],
    [
-    15,
+    16,
     0,
     "pulse"
    ],
    [
-    16,
-    0,
-    "none"
-   ],
-   [
     17,
     0,
     "none"
-   ],
-   [
-    17,
-    "@foam",
-    "hold"
    ],
    [
     18,
@@ -140,12 +135,22 @@
     "none"
    ],
    [
+    18,
+    "@foam",
+    "hold"
+   ],
+   [
     19,
+    0,
+    "none"
+   ],
+   [
+    20,
     0,
     "drive+hit"
    ],
    [
-    19,
+    20,
     "@C",
     "drop+hit"
    ]
