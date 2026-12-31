@@ -1,5 +1,7 @@
 # TRUE STORIES — the series after The Silent City (Mo, 20/12/2026)
 
+> **HOOK GATE (Mo, 31/12/2026): read `../GROWTH.md` first. Choose stories with one clear person to whom something physical happens in the first second (Ötzi, Juliane), not battles between groups (Marshal: 47 % swiped away).**
+
 From the episode after The Silent City's finale (Ep 9), the nightly run makes **TRUE STORIES**: every episode is a **different, real story
 from the past** (a knight, a peasant, a cave man, an explorer, a survivor…), told like The Silent City: second person, present tense
 ("It's 1823. You are Hugh Glass."), 4 parts with a hook and a cliffhanger each, 3D (engine/SCENES3D.md), and a YouTube long video.

@@ -19,7 +19,228 @@
    },
    "beats": [
     {
-     "text": "You're in the *shower*. *Somebody* is in your *house*.",
+     "text": "You *jump* on a burglar. *Naked*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "youbare",
+        "id": "sam",
+        "at": [
+         0,
+         0.1,
+         -0.1
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.35,
+         "wet": 1,
+         "cut": 0,
+         "brow": 0.42,
+         "foam": 3,
+         "look": {
+          "art": null,
+          "trousers": "#f2f6f8"
+         }
+        },
+        "mood": "scream",
+        "kick": 0.0,
+        "kickTo": [
+         0.35,
+         0.4,
+         -1.2,
+         1.3,
+         0.55
+        ],
+        "reach": {
+         "r": [
+          0.3,
+          2.45,
+          -1.9
+         ],
+         "l": [
+          -0.3,
+          2.45,
+          -1.9
+         ],
+         "pose": "claw"
+        },
+        "to": [
+         0,
+         0.5,
+         -1.62
+        ],
+        "blinkAt": 1.92
+       },
+       {
+        "kind": "lord_z",
+        "person": "dad",
+        "id": "him",
+        "at": [
+         0,
+         0,
+         -2.2
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#ecdccf",
+         "flush": 0.15,
+         "cloth": {
+          "color": "#6d5a48"
+         },
+         "trim": "#5a4a3a",
+         "look": {
+          "trousers": "#33363c"
+         }
+        },
+        "mood": "fear",
+        "reach": {
+         "r": [
+          -0.42,
+          2.1,
+          -1.8
+         ],
+         "l": [
+          0.42,
+          2.1,
+          -1.8
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 1.92
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        3.7,
+        1.75,
+        -1.55
+       ],
+       "look": [
+        0,
+        1.62,
+        -1.62
+       ],
+       "to": [
+        3.3,
+        1.75,
+        -1.6
+       ],
+       "fov": 54
+      },
+      "home": {
+       "tv": 0,
+       "lamp": 2,
+       "hall": 3.0,
+       "fill": 0.9,
+       "chain": false
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.1,
+     "cuts": [
+      {
+       "at": "Naked",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "youbare",
+          "id": "sam",
+          "at": [
+           0.3,
+           0,
+           1.95
+          ],
+          "face": -80,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.35,
+           "wet": 1,
+           "cut": 0,
+           "brow": 0.42,
+           "foam": 3,
+           "look": {
+            "art": null,
+            "trousers": "#f2f6f8"
+           }
+          },
+          "mood": "determined",
+          "reach": {
+           "r": [
+            0.28,
+            1.38,
+            1.62
+           ],
+           "l": [
+            0.28,
+            1.38,
+            2.28
+           ],
+           "pose": "fist"
+          },
+          "blinkAt": 0.84
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.85,
+          1.6,
+          2.7
+         ],
+         "look": [
+          0.25,
+          1.8,
+          1.95
+         ],
+         "to": [
+          -0.7,
+          1.66,
+          2.55
+         ],
+         "fov": 56
+        },
+        "home": {
+         "bdoor": [
+          -1,
+          0.1,
+          1.5
+         ],
+         "bathlight": 5,
+         "hall": 3.0,
+         "fill": 0.9,
+         "chain": false
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "Ten seconds *earlier*, you're in the *shower*. *Somebody* is in your *house*.",
      "s3d": {
       "set": "bath",
       "time": "moonlit",
@@ -65,7 +286,7 @@
           "sleep"
          ]
         ],
-        "blinkAt": 1.92
+        "blinkAt": 2.45
        }
       ],
       "props": [],
@@ -186,7 +407,7 @@
            0,
            -1.7
           ],
-          "blinkAt": 2.45
+          "blinkAt": 2.99
          }
         ],
         "props": [],
@@ -342,7 +563,7 @@
           "determined"
          ]
         ],
-        "blinkAt": 1.91
+        "blinkAt": 2.44
        }
       ],
       "props": [],
@@ -429,7 +650,7 @@
          ],
          "pose": "fist"
         },
-        "blinkAt": 0.83
+        "blinkAt": 1.36
        }
       ],
       "props": [],
@@ -515,7 +736,7 @@
            ],
            "pose": "fist"
           },
-          "blinkAt": 2.44
+          "blinkAt": 2.98
          }
         ],
         "props": [],
@@ -612,7 +833,7 @@
          ],
          "pose": "flat"
         },
-        "blinkAt": 1.36
+        "blinkAt": 1.9
        }
       ],
       "props": [],
@@ -707,7 +928,7 @@
          0.5,
          -1.62
         ],
-        "blinkAt": 2.98
+        "blinkAt": 0.82
        },
        {
         "kind": "lord_z",
@@ -746,7 +967,7 @@
          ],
          "pose": "flat"
         },
-        "blinkAt": 2.98
+        "blinkAt": 0.82
        }
       ],
       "props": [],
@@ -836,7 +1057,7 @@
          1.35,
          0.62
         ],
-        "blinkAt": 1.9
+        "blinkAt": 2.43
        },
        {
         "kind": "lord_z",
@@ -875,7 +1096,7 @@
          ],
          "pose": "flat"
         },
-        "blinkAt": 1.9
+        "blinkAt": 2.43
        }
       ],
       "props": [],
@@ -967,7 +1188,7 @@
          0.62
         ],
         "blink": false,
-        "blinkAt": 0.82
+        "blinkAt": 1.35
        },
        {
         "kind": "lord_z",
@@ -1007,7 +1228,7 @@
          ],
          "pose": "claw"
         },
-        "blinkAt": 0.82
+        "blinkAt": 1.35
        }
       ],
       "props": [],
@@ -1075,7 +1296,7 @@
          }
         },
         "mood": "surprise",
-        "blinkAt": 2.43
+        "blinkAt": 2.97
        }
       ],
       "props": [],
@@ -1143,7 +1364,7 @@
          }
         },
         "mood": "surprise",
-        "blinkAt": 1.35
+        "blinkAt": 1.89
        }
       ],
       "props": [],
@@ -1211,7 +1432,7 @@
          }
         },
         "mood": "scream",
-        "blinkAt": 2.97
+        "blinkAt": 0.81
        }
       ],
       "props": [],
@@ -1292,7 +1513,7 @@
          ],
          "pose": "fist"
         },
-        "blinkAt": 1.89
+        "blinkAt": 2.42
        }
       ],
       "props": [],
@@ -1363,7 +1584,7 @@
            0,
            -0.5
           ],
-          "blinkAt": 0.81
+          "blinkAt": 1.34
          }
         ],
         "props": [
@@ -1446,7 +1667,7 @@
          }
         },
         "mood": "scream",
-        "blinkAt": 2.42
+        "blinkAt": 2.96
        }
       ],
       "props": [
@@ -1537,7 +1758,7 @@
            }
           },
           "mood": "dazed",
-          "blinkAt": 1.34
+          "blinkAt": 1.88
          }
         ],
         "props": [
@@ -1679,7 +1900,7 @@
          ],
          "pose": "fist"
         },
-        "blinkAt": 2.96
+        "blinkAt": 0.8
        }
       ],
       "props": [],
@@ -1757,7 +1978,7 @@
             "surprise"
            ]
           ],
-          "blinkAt": 1.88
+          "blinkAt": 2.41
          }
         ],
         "props": [],
@@ -1834,7 +2055,7 @@
          0,
          -3.0
         ],
-        "blinkAt": 0.8
+        "blinkAt": 1.33
        }
       ],
       "props": [],
@@ -1916,7 +2137,7 @@
           "angry"
          ]
         ],
-        "blinkAt": 2.41
+        "blinkAt": 2.95
        }
       ],
       "props": [],
@@ -2019,7 +2240,7 @@
           "dur": 0.35
          }
         },
-        "blinkAt": 1.33
+        "blinkAt": 1.87
        }
       ],
       "props": [],
@@ -2102,7 +2323,7 @@
            ],
            "pose": "flat"
           },
-          "blinkAt": 2.95
+          "blinkAt": 0.79
          }
         ],
         "props": [
@@ -2241,7 +2462,7 @@
           "fear"
          ]
         ],
-        "blinkAt": 1.87
+        "blinkAt": 2.4
        }
       ],
       "props": [],
@@ -2330,7 +2551,7 @@
            ],
            "pose": "flat"
           },
-          "blinkAt": 0.79
+          "blinkAt": 1.32
          }
         ],
         "props": [],
@@ -2429,7 +2650,7 @@
          ],
          "pose": "grip"
         },
-        "blinkAt": 2.4
+        "blinkAt": 2.94
        }
       ],
       "props": [

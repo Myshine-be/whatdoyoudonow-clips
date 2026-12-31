@@ -1,5 +1,7 @@
 # Nightly run — WhatDoYouDoNow engine
 
+> **HOOK GATE (Mo, 31/12/2026): read `GROWTH.md` before writing or rendering anything. Every part must pass the hook gate; choose stories from our own numbers, never ask Mo for examples.**
+
 > **POSTING TIMES (Mo, 31/12/2026, replaces every older time in this repo): only 07:00-08:00 (use 07:30), 11:00-12:00 (12:00), 17:00-18:00 (17:30) and 21:00-22:00 (21:30), Europe/Brussels. Same part on all networks at the same time. NEVER between 22:00 and 07:00.** Long YouTube video: 12:00 (the shared YouTube upload quota is often used up before 09:00).
 
 **⛔ FIRST CHECK: if `handoff/FIGURES_HOLD.md` exists, obey it before anything else (no new True Story episode, no empty-queue alert).**

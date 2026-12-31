@@ -1,5 +1,7 @@
 # Live agent status for Mo's dashboard
 
+> **Agent `analist`, on Mondays (Mo, 31/12/2026): make the Weekrapport with `GROWTH.md`, part "Every week": run `engine/channel_stats.py`, compare with our own median, say which first 3 seconds worked and why, name ONE change for next week, and add one line to the log in GROWTH.md (commit + push).**
+
 Mo (21/12/2026): "Ik wil op mijn dashboard elke agent bezig zien: wie wat bezig is en wat er gaat gebeuren."
 Every scheduled agent reports its status to the dashboard database (WhatDoYouDoNow Control Center,
 artifact slug `abe7a9b7-7cb9-45d4-a235-13c80f8bf7d0`). Your agent id is given in your prompt.
