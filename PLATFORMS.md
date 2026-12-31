@@ -1,5 +1,7 @@
 # Platform playbook — views & followers (research 20/12/2026, Mo's request)
 
+> **POSTING TIMES (Mo, 31/12/2026, replaces every older time in this repo): only 07:00-08:00 (use 07:30), 11:00-12:00 (12:00), 17:00-18:00 (17:30) and 21:00-22:00 (21:30), Europe/Brussels. Same part on all networks at the same time. NEVER between 22:00 and 07:00.** Long YouTube video: 12:00 (the shared YouTube upload quota is often used up before 09:00).
+
 All four platforms reward the same core thing: **people watching to the end (watch time / completion)**. The differences are in
 what each one measures next (shares, sends, swipe-aways, search) and how captions/hashtags are read. Sources: Buffer, Hootsuite,
 Sprout Social, SocialPilot, Later, vidIQ, Metricool, SocialBee, ContentStudio (2026 guides; "Mosseri" = head of Instagram).
@@ -60,7 +62,7 @@ Numbers below come from those sources; treat them as guidance, our own analytics
 - Ana videos: Claude's Ana publisher posts on TikTok only. Instagram and Ana's Facebook page are done by Muse (direct Meta link). No other platforms.
 
 ## Decision 24/12/2026 (Mo) — newest, overrides the above
-- From True Story #2 (Ötzi) on, TikTok, Instagram and Facebook get the same full video at the same time, **max 2 per day: 15:00 and 22:00** (Mo, 24/12 12:55). No separate TikTok cut.
+- From True Story #2 (Ötzi) on, TikTok, Instagram and Facebook get the same full video at the same time, **times: see POSTING TIMES at the top** (Mo, 24/12 12:55). No separate TikTok cut.
 - **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - YouTube: the same part as a Short at the same time (Mo, 24/12 12:19), plus the long video of every story. No other Shorts.
 - Captions: never say "Part N is on my page" for a part that is not online yet; write "Part N is coming next".

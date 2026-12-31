@@ -1,5 +1,7 @@
 # Nightly STORIES run — standalone long-form YouTube videos
 
+> **POSTING TIMES (Mo, 31/12/2026, replaces every older time in this repo): only 07:00-08:00 (use 07:30), 11:00-12:00 (12:00), 17:00-18:00 (17:30) and 21:00-22:00 (21:30), Europe/Brussels. Same part on all networks at the same time. NEVER between 22:00 and 07:00.** Long YouTube video: 12:00 (the shared YouTube upload quota is often used up before 09:00).
+
 Separate from the Silent City run (NIGHTLY.md). This run ONLY makes one standalone long-form story video per night
 for YouTube (channel WhatDoYouDoNow, Metricool brand **8832947**, youtube network only). No Shorts, no TikTok/Instagram/Facebook.
 No one is watching: decide, don't ask. Mo decided (18/12/2026): same channel, schedule automatically, rotate these series:
@@ -59,10 +61,10 @@ git pull --rebase -q && git push origin main   # the Silent City run may have pu
 ```
 Check `curl -sI https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/youtube/Story_<NNN>_<Slug>_Full.mp4` → 200.
 
-Schedule on YouTube only, at **01:00 Europe/Brussels (= 19:00 US Eastern)** on the first night after now that has no story video yet
+Schedule on YouTube only, at **12:00 Europe/Brussels (= 19:00 US Eastern)** on the first night after now that has no story video yet
 (one story per night). Never touch Silent City posts.
 `createScheduledPost` info: `{"autoPublish": true, "draft": false, "providers": [{"network":"youtube"}], "text": youtube.description,
-"media": [<raw Full.mp4 URL>], "videoThumbnailUrl": <raw Thumb.jpg URL>, "publicationDate": {"dateTime": "...T01:00:00", "timezone": "Europe/Brussels"},
+"media": [<raw Full.mp4 URL>], "videoThumbnailUrl": <raw Thumb.jpg URL>, "publicationDate": {"dateTime": "...T12:00:00", "timezone": "Europe/Brussels"},
 "youtubeData": {"title": youtube.title, "type": "video", "privacy": "public", "madeForKids": false, "category": "FILM_ANIMATION",
 "tags": youtube.tags, "isAiGeneratedContent": false}, "firstCommentText": "", "descendants": [], "shortener": false, "hasNotReadNotes": false, "mediaAltText": []}`.
 If Metricool says "account limit": stop and push-notify Mo.
