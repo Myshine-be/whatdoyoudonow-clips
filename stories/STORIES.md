@@ -61,7 +61,7 @@ git pull --rebase -q && git push origin main   # the Silent City run may have pu
 ```
 Check `curl -sI https://raw.githubusercontent.com/Myshine-be/whatdoyoudonow-clips/main/clips/youtube/Story_<NNN>_<Slug>_Full.mp4` → 200.
 
-Schedule on YouTube only, at **12:00 Europe/Brussels (= 19:00 US Eastern)** on the first night after now that has no story video yet
+Schedule on YouTube only, at **12:00 Europe/Brussels (= 06:00 US Eastern)** on the first day after now that has no story video yet
 (one story per night). Never touch Silent City posts.
 `createScheduledPost` info: `{"autoPublish": true, "draft": false, "providers": [{"network":"youtube"}], "text": youtube.description,
 "media": [<raw Full.mp4 URL>], "videoThumbnailUrl": <raw Thumb.jpg URL>, "publicationDate": {"dateTime": "...T12:00:00", "timezone": "Europe/Brussels"},
