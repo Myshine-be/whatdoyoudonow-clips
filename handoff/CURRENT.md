@@ -1,11 +1,10 @@
 # Current state (updated by every run — newest first)
 
 <!--story013-->
-## 2027-01-01 05:20 — nightly STORIES run (Claude): Story 013 "The Sweet Poison" (Reborn as Nobody, Rome AD 75) — IN PROGRESS
-- Queue had only 1 future story video (012 on 02/01 12:00; the draft of 011 on 03/01 is a duplicate of a published video and does not count) → building 013.
-- Done: script + new Rome assets (renderer.js, SCENES.md "Ancient Rome"), QC sheets checked, TTS done. Rendering clips/youtube/Story_013_The_Sweet_Poison_Full.mp4 (9:01).
-- Left: check frames + thumbnail, commit video, schedule YouTube 01/01 12:00 Europe/Brussels (brand 8832947), update stories/state.json.
-- Next commands: `python3 engine/build_youtube.py stories/013-the-sweet-poison/episode.json` (if the mp4 is missing), then schedule per stories/STORIES.md §4.
+## 2027-01-01 06:25 — nightly STORIES run (Claude): Story 013 "The Sweet Poison" (Reborn as Nobody, Rome AD 75) — DONE
+- Built, checked (QC sheets, frames at 0.5/1.5/3 s, 25/50/75 %, end card, thumbnail), pushed and SCHEDULED: YouTube 01/01 12:00 Europe/Brussels (Metricool post 497239898). 9:01, 67 MB.
+- New Rome assets in renderer.js (SCENES.md "Ancient Rome"). Next story: 014, series could-you-survive (real disaster, every fact WebSearch-checked).
+- Note: the draft of 011 on 03/01 01:00 (Metricool 495724329) is a duplicate of a video already online: leave it a draft.
 - Ready to post: —
 <!--/story013-->
 
