@@ -55,3 +55,4 @@ Write 3 hooks of different kinds, note why the winner wins in `script.md`. Look 
 
 ## Log
 - 31/12/2026: hook gate made. Marshal P3/P4 stay off (Mo). Option C got a cold open (the jump first). Next: true first-person shots and a choice card, one test episode.
+- 1/1/2027 (Mo): more COMEDY in the style of The Shower / Option C: one stand-alone video instead of four parts. The Shower stops after Option C (parts 2-4 are drafts in Metricool, do NOT un-draft or reschedule them). Mo finds the Apollo 13 series long and boring: no new four-part true story without his yes. Numbers so far (Instagram): Shower P1 2222 views / 21.8 % swipe, Trunk P3 176 / 49 %, Apollo P1 279 / 33.1 %.
