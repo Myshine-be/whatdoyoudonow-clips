@@ -1,0 +1,5935 @@
+{
+ "episode": 13,
+ "title": "The Sweet Poison",
+ "series": {
+  "name": "REBORN AS NOBODY",
+  "label": "ROME, AD 75",
+  "file": "Story_013_The_Sweet_Poison",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "REBORN AS NOBODY"
+ },
+ "youtube": {
+  "title": "I Woke Up as a Slave in Ancient Rome, and I Knew What Was Poisoning Them | Reborn as Nobody",
+  "description": "You die on a tour of the Roman Forum and wake up in AD 75, in chains, for sale at a slave market. Nobody wants you. Then a senator's steward buys you cheap, and won't say why. In the kitchen you find the secret that is slowly killing the senator's daughter: the sweet grape syrup the Romans loved, boiled in a pot made of lead. An animated reincarnation story in ancient Rome.\n\nWould YOU have poured out the syrup, knowing it could send you to the mines? 👇\n\nReborn as Nobody: you die today and wake up as a nobody in another age, with everything you know. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "reborn as nobody",
+   "ancient rome",
+   "roman slave",
+   "lead poisoning rome",
+   "time travel story",
+   "reincarnation story",
+   "animated story",
+   "storytime",
+   "pompeii",
+   "what would you do"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 24,
+   "t": 0.6,
+   "text": "DON'T DRINK IT",
+   "scene": {
+    "elements": [
+     {
+      "x0": -300,
+      "y0": -300,
+      "w": 2520,
+      "h": 1700,
+      "color": "#2a1d14",
+      "type": "rect"
+     },
+     {
+      "x": 620,
+      "y": 780,
+      "scale": 0.9,
+      "scratch": 1,
+      "steam": true,
+      "type": "lead_pot"
+     },
+     {
+      "x": 1450,
+      "y": 1560,
+      "scale": 2.7,
+      "dress": true,
+      "tunic": "#d9c4c8",
+      "longHair": true,
+      "hair": "#2a1d14",
+      "skin": "#e8e2d6",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.25
+   }
+  }
+ },
+ "summary": "Fiction. A tourist falls through an old step at the Roman Forum and wakes in Rome, AD 75, in chains at a slave market; nobody wants him; shouts 'Ow! Watch it!' in English; a hand in a curtained litter; steward Cassius buys him cheap for Senator Gaius Livius. Daughter Livia (11) pale, tired, belly pain; doctor Draco's sweet syrup. Kitchen: sapa (grape juice boiled down) made in a lead pot; he scratches it, it shines: lead. Pours it out, Draco calls him a poisoner. Ten days: honey, fountain water; she recovers; slaves call him a witch; day 9 she relapses. Night watch: Draco pours grey syrup from a flask into her honey jar; he swaps the jar; at sunrise he asks Draco to eat a spoon; Draco refuses; flask in his bag; motive: weekly fee. Draco banished. Freed with the rod before a magistrate: Gaius Livius Felix ('lucky'). Twist: Livia speaks English: she is Emma, a nurse from Ohio, reborn six years ago; nobody listened to a little girl; she heard him shout in English and told Cassius to buy him. He runs the house, senators ask for him. Ending: wax tablet, a smoking mountain, 'POMPEII' — four years before Vesuvius (AD 79).",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Iron chains snap shut on your *wrists*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "snap": 0,
+        "animProps": [
+         "snap"
+        ],
+        "anim": [
+         {
+          "prop": "snap",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.35,
+          "ease": "in"
+         }
+        ],
+        "type": "shackles"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "A man shouts a price. For *you*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 22,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "w": 760,
+        "h": 150,
+        "sign": "FOR SALE",
+        "type": "slave_block"
+       },
+       {
+        "count": 7,
+        "seed": 3,
+        "x0": 80,
+        "x1": 1840,
+        "y0": 1050,
+        "y1": 1100,
+        "size": 1.0,
+        "angry": false,
+        "type": "crowd"
+       },
+       {
+        "x": 900,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1180,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#6b3f5a",
+        "belt": "#3a2a20",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "pose": "point",
+        "facing": "left",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.18,
+        1.02
+       ],
+       "focus": [
+        1000,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "Rome. The year seventy-five. And you are for *sale*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "pins": [
+         {
+          "x": -110,
+          "y": -100,
+          "label": "ROME"
+         }
+        ],
+        "title": "ITALY · AD 75",
+        "type": "rome_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        900,
+        500
+       ]
+      },
+      "label": "AD 75"
+     }
+    },
+    {
+     "text": "Yesterday, you were a tourist at the Roman *Forum*. Phone in your hand. Sun on your *face*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#8a9a5a",
+        "type": "hills"
+       },
+       {
+        "x": 420,
+        "y": 880,
+        "w": 560,
+        "h": 520,
+        "ruin": true,
+        "seed": 3,
+        "type": "roman_temple"
+       },
+       {
+        "x": 1500,
+        "y": 860,
+        "w": 700,
+        "h": 600,
+        "ruin": true,
+        "seed": 7,
+        "cols": 8,
+        "type": "roman_temple"
+       },
+       {
+        "top": 860,
+        "ruin": true,
+        "seed": 5,
+        "type": "pavement"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#3f7aa0",
+        "belt": "#2f3a52",
+        "legs": "#2f3a52",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "hat": "cap",
+        "capColor": "#e8b23a",
+        "pose": "hold",
+        "item": "phone",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "YESTERDAY",
+      "tint": [
+       "#2a4a6a",
+       0.18
+      ]
+     }
+    },
+    {
+     "text": "An old stone step cracked under your foot, and you fell into the *dark*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#0c0a08",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 700,
+        "scale": 1.2,
+        "tunic": "#3f7aa0",
+        "belt": "#2f3a52",
+        "legs": "#2f3a52",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "hat": "cap",
+        "capColor": "#e8b23a",
+        "pose": "scared",
+        "rot": 20,
+        "anim": [
+         {
+          "prop": "y",
+          "from": 500,
+          "to": 1300,
+          "t0": 0,
+          "t1": 1,
+          "ease": "in"
+         },
+         {
+          "prop": "rot",
+          "from": 0,
+          "to": 50,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "You woke up in the same place. But the temples are *new*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#9aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 420,
+        "y": 880,
+        "w": 560,
+        "h": 520,
+        "ruin": false,
+        "seed": 3,
+        "type": "roman_temple"
+       },
+       {
+        "x": 1500,
+        "y": 860,
+        "w": 700,
+        "h": 600,
+        "ruin": false,
+        "seed": 7,
+        "cols": 8,
+        "type": "roman_temple"
+       },
+       {
+        "top": 860,
+        "ruin": false,
+        "seed": 5,
+        "type": "pavement"
+       },
+       {
+        "count": 10,
+        "seed": 8,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 930,
+        "y1": 980,
+        "size": 0.8,
+        "type": "crowd"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody has a phone. Nobody speaks English. And before dark, a slave trader finds you alone, in strange clothes, with no one to *protect* you.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 860,
+        "seed": 33,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 800,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#6b3f5a",
+        "belt": "#3a2a20",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "pose": "hold",
+        "item": "staff",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nobody at the market wants you. Soft hands. No *muscles*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 23,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "w": 760,
+        "h": 150,
+        "sign": "FOR SALE",
+        "type": "slave_block"
+       },
+       {
+        "count": 7,
+        "seed": 5,
+        "x0": 80,
+        "x1": 1840,
+        "y0": 1050,
+        "y1": 1100,
+        "size": 1.0,
+        "angry": false,
+        "type": "crowd"
+       },
+       {
+        "x": 960,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "type": "person"
+       },
+       {
+        "x": 500,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#6b7a4a",
+        "legs": "#d4a983",
+        "hair": "#2a1d14",
+        "beard": true,
+        "facing": "right",
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        900,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "A buyer pokes your arm and laughs. *Useless*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 23,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "w": 760,
+        "h": 150,
+        "sign": "FOR SALE",
+        "type": "slave_block"
+       },
+       {
+        "x": 820,
+        "y": 1120,
+        "scale": 2.0,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1120,
+        "scale": 2.0,
+        "tunic": "#6b7a4a",
+        "legs": "#d4a983",
+        "hair": "#2a1d14",
+        "beard": true,
+        "facing": "left",
+        "smile": true,
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "overlay": "USELESS.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "A guard shoves you, and you shout, in English, \"Ow! Watch *it*!\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 24,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "w": 760,
+        "h": 150,
+        "sign": "FOR SALE",
+        "type": "slave_block"
+       },
+       {
+        "count": 7,
+        "seed": 6,
+        "x0": 80,
+        "x1": 1840,
+        "y0": 1050,
+        "y1": 1100,
+        "size": 1.0,
+        "angry": false,
+        "type": "crowd"
+       },
+       {
+        "x": 900,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "shout": true,
+        "rot": -12,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1000,
+          "to": 820,
+          "t0": 0,
+          "t1": 0.3,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "pose": "point",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.05
+       ],
+       "focus": [
+        980,
+        560
+       ],
+       "shake": 4
+      }
+     }
+    },
+    {
+     "text": "The crowd stares. Nobody understands a single *word*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 25,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "count": 22,
+        "seed": 9,
+        "x0": 60,
+        "x1": 1860,
+        "y0": 940,
+        "y1": 1080,
+        "size": 1.35,
+        "facing": "right",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "But behind the crowd, in a curtained litter, a small hand pulls back the *curtain*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 26,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.25,
+        "hand": true,
+        "open": 0,
+        "animProps": [
+         "open"
+        ],
+        "anim": [
+         {
+          "prop": "open",
+          "from": 0,
+          "to": 0.45,
+          "t0": 0.3,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "litter"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.18
+       ],
+       "focus": [
+        900,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "A moment later, a thin man in a clean tunic pays for you. Cheap.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 27,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "w": 760,
+        "h": 150,
+        "sign": "FOR SALE",
+        "type": "slave_block"
+       },
+       {
+        "count": 3,
+        "seed": 7,
+        "x0": 80,
+        "x1": 1840,
+        "y0": 1050,
+        "y1": 1100,
+        "size": 1.0,
+        "angry": false,
+        "type": "crowd"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#c9b48a",
+        "belt": "#5b4433",
+        "legs": "#f1d9bf",
+        "hair": "#5a4030",
+        "pose": "hold",
+        "item": "coinbag",
+        "type": "person"
+       },
+       {
+        "x": 1050,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#6b3f5a",
+        "belt": "#3a2a20",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 880,
+        "y": 1000,
+        "n": 3,
+        "falling": true,
+        "type": "coins"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        880,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "His name is Cassius. He runs the house of a senator, Gaius *Livius*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "color": "#6f8a4a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": false,
+        "lit": false,
+        "door": null,
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": false,
+        "seed": 8,
+        "type": "pavement"
+       },
+       {
+        "x": 560,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#c9b48a",
+        "belt": "#5b4433",
+        "legs": "#f1d9bf",
+        "hair": "#5a4030",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 760,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "HOUSE OF LIVIUS"
+     }
+    },
+    {
+     "text": "He won't tell you why he picked *you*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 760,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#c9b48a",
+        "belt": "#5b4433",
+        "legs": "#f1d9bf",
+        "hair": "#5a4030",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "They put you in the kitchen. Scrubbing pots. Carrying *water*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "bucket",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1550,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#9a7a5a",
+        "belt": "#5b4433",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "hat": "coif",
+        "dress": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You scrub until your hands bleed. And at night, you sleep on the cold kitchen *floor*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "fire": false,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "And on your first day, you meet the senator's daughter. *Livia*. Eleven years old.",
+     "scene": {
+      "elements": [
+       {
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "She looks at you for a long moment. As if she *knows* you.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#c98a5a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "She's pale. Tired. Her belly hurts all the *time*.",
+     "scene": {
+      "elements": [
+       {
+        "couch": false,
+        "windowX": 1400,
+        "type": "roman_room"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.05,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "cough",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.3
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "The family doctor comes every week. Draco. Big rings. Big *fee*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "smile": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1500,
+          "to": 1150,
+          "t0": 0,
+          "t1": 0.6,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "DRACO"
+     }
+    },
+    {
+     "text": "He says it's bad air. And he gives her his special medicine. A sweet, dark *syrup*.",
+     "scene": {
+      "elements": [
+       {
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "hold",
+        "item": "cup",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Drink it all,\" he says. \"Every *drop*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#8a5a3a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "point",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "overlay": "EVERY DROP.",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "That night, you watch the cook make more of it. Grape juice, boiled for hours, until it's thick and *sweet*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#9a7a5a",
+        "belt": "#5b4433",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "hat": "coif",
+        "dress": true,
+        "pose": "hold",
+        "item": "staff",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 300,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1100,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "The Romans call it sapa. They put it in wine. In sauces. In *everything*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 360,
+        "y": 900,
+        "scale": 1.5,
+        "type": "amphora"
+       },
+       {
+        "x": 760,
+        "y": 900,
+        "scale": 1.5,
+        "type": "amphora"
+       },
+       {
+        "x": 1160,
+        "y": 900,
+        "scale": 1.5,
+        "type": "amphora"
+       },
+       {
+        "x": 1560,
+        "y": 900,
+        "scale": 1.5,
+        "type": "amphora"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "SAPA",
+      "overlayAt": 0.2
+     }
+    },
+    {
+     "text": "And they boil it in a big grey *pot*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 660,
+        "scale": 1.0,
+        "steam": true,
+        "type": "lead_pot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You scratch the pot with your thumbnail. Under the soot, it shines like *silver*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 660,
+        "scale": 1.0,
+        "scratch": 0,
+        "animProps": [
+         "scratch"
+        ],
+        "anim": [
+         {
+          "prop": "scratch",
+          "from": 0,
+          "to": 1,
+          "t0": 0.2,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "lead_pot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Soft. Heavy. *Lead*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 660,
+        "scale": 1.0,
+        "scratch": 1,
+        "type": "lead_pot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.3,
+        1.4
+       ],
+       "focus": [
+        960,
+        600
+       ]
+      },
+      "overlay": "LEAD.",
+      "overlayAt": 0.55
+     }
+    },
+    {
+     "text": "You remember a history class. Boiling grape juice in lead makes it sweeter. And slowly poisons whoever drinks *it*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "LEAD POISONING",
+         {
+          "t": "BELLY PAIN",
+          "red": true
+         },
+         {
+          "t": "TIREDNESS",
+          "red": true
+         },
+         {
+          "t": "PALE SKIN",
+          "red": true
+         }
+        ],
+        "size": 80,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#2a4a6a",
+       0.18
+      ]
+     }
+    },
+    {
+     "text": "Belly pain. Tiredness. Pale skin. *Livia*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1100,
+        720
+       ]
+      }
+     }
+    },
+    {
+     "text": "You grab the pot and pour every last drop down the *drain*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "pot": false,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 620,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 820,
+        "y": 900,
+        "scale": 0.45,
+        "pour": true,
+        "type": "lead_pot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        800,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Behind you, someone *gasps*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "pot": false,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 620,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.2
+       ],
+       "focus": [
+        620,
+        600
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Draco. In the doorway. Pointing at you. \"The new slave is poisoning the *house*!\"",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "pot": false,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "point",
+        "facing": "left",
+        "shout": true,
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1400,
+        600
+       ]
+      },
+      "overlay": "POISONER!",
+      "overlayAt": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Two guards drag you into the hall and throw you onto the *floor*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 600,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "kneel",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1320,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ],
+       "shake": 3
+      }
+     }
+    },
+    {
+     "text": "Senator Livius stares down at you. Behind him, Draco *smiles*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.35,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "x": 600,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "kneel",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.4,
+        1.45
+       ],
+       "focus": [
+        1250,
+        620
+       ]
+      },
+      "label": "SENATOR LIVIUS"
+     }
+    },
+    {
+     "text": "A slave who ruins the medicine? In Rome, that can mean the *mines*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.55,
+        "type": "passage_in"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#6b5a44",
+        "legs": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "crouch",
+        "chains": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "THE MINES",
+      "overlayAt": 0.5,
+      "tint": [
+       "#000",
+       0.25
+      ]
+     }
+    },
+    {
+     "text": "So you say the only thing you can. \"Give me ten *days*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#7a2a24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "raise",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"No more syrup. No more of Draco's medicine. If she isn't better in ten days, send me *anywhere*.\"",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 1550,
+        "y": 1000,
+        "scale": 0.9,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.35,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 650,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "kneel",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Draco laughs. But the senator looks at his daughter. And he *nods*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 760,
+        "y": 1000,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.35,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.5,
+        1.6
+       ],
+       "focus": [
+        960,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Ten days,\" he says. \"Then you *go*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1d1f24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "text": "10 DAYS",
+        "size": 260,
+        "color": "#f5c842",
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Draco leans close as he walks past. \"Ten days,\" he whispers. \"I'll be *counting*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1d1f24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "smile": true,
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "tint": [
+       "#3a0a0a",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "Day one. You empty every jar of syrup in the *house*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 960,
+        "scale": 0.9,
+        "rot": -60,
+        "type": "amphora"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 1"
+     }
+    },
+    {
+     "text": "You sweeten her food with honey *instead*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a3a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "scale": 2.6,
+        "glow": true,
+        "type": "honey_jar"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "You bring her water from the public fountain. Cold. Fresh. *Clean*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 28,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.2,
+        "street": true,
+        "type": "fountain"
+       },
+       {
+        "x": 650,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "bucket",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Livia watches you with big, dark eyes. She hardly says a *word*.",
+     "scene": {
+      "elements": [
+       {
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 600,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "bowl",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        620
+       ]
+      }
+     }
+    },
+    {
+     "text": "When you tell her the syrup was making her sick, she doesn't look surprised. Not at *all*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#c98a5a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "overlay": "NOT SURPRISED.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Day three. The color comes back to her cheeks. She sits up and asks for *bread*.",
+     "scene": {
+      "elements": [
+       {
+        "couch": false,
+        "type": "roman_room"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 0.95,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 650,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 3"
+     }
+    },
+    {
+     "text": "Day six. She runs through the garden, *laughing*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "peristyle"
+       },
+       {
+        "x": 700,
+        "y": 1060,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "pose": "run",
+        "smile": true,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 400,
+          "to": 1400,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      },
+      "label": "DAY 6"
+     }
+    },
+    {
+     "text": "She eats. She sleeps through the night. She even laughs at your terrible *Latin*.",
+     "scene": {
+      "elements": [
+       {
+        "couch": false,
+        "windowX": 1500,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 0.95,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "pose": "cheer",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "smile": true,
+        "pose": "point",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The senator watches from the columns. For the first time, he *smiles*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "peristyle"
+       },
+       {
+        "x": 1300,
+        "y": 1060,
+        "scale": 1.3,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1060,
+        "scale": 0.9,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "pose": "cheer",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.4,
+        1.5
+       ],
+       "focus": [
+        1150,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "But Draco is losing his weekly fee. And the slaves start to *whisper*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#9a7a5a",
+        "belt": "#5b4433",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "hat": "coif",
+        "dress": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#7a6a4a",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#3a2a20",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "The new one speaks a language nobody knows. He talks to himself at night. He's a *witch*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "top": 860,
+        "seed": 29,
+        "night": true,
+        "type": "roman_street"
+       },
+       {
+        "count": 14,
+        "seed": 12,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 960,
+        "y1": 1060,
+        "size": 1.2,
+        "angry": true,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "WITCH.",
+      "overlayAt": 0.75
+     }
+    },
+    {
+     "text": "Cassius pulls you aside. In Rome, a slave who scares the household does not last *long*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#c9b48a",
+        "belt": "#5b4433",
+        "legs": "#f1d9bf",
+        "hair": "#5a4030",
+        "facing": "left",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 750,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Day nine. One day *left*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "color": "#2a3a2e",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": true,
+        "lit": false,
+        "door": null,
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": true,
+        "seed": 8,
+        "type": "pavement"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 9"
+     }
+    },
+    {
+     "text": "In the middle of the night, a scream wakes the whole *house*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "color": "#2a3a2e",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": true,
+        "lit": true,
+        "door": "open",
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": true,
+        "seed": 8,
+        "type": "pavement"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.25
+       ],
+       "focus": [
+        960,
+        600
+       ],
+       "shake": 5
+      }
+     }
+    },
+    {
+     "text": "Livia is curled up on her bed. Pale again. Holding her *belly*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1100,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "It's worse than *before*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1a1a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "eyesClosed": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "overlay": "WORSE.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "Draco rushes in, as if he had been waiting right outside the *door*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "run",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1600,
+          "to": 1000,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"You see?\" he says. \"The slave's witchcraft is *killing* her.\"",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 650,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "point",
+        "facing": "right",
+        "angry": true,
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The senator turns to you. His face is *stone*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Tomorrow is day ten,\" he says. \"At sunrise, you go to the *mines*.\"",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.35,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 500,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "AT SUNRISE.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "But you know one thing for sure. You threw out every drop of *syrup*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "So someone in this house is putting the poison *back*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#120c0a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "scale": 2.6,
+        "type": "honey_jar"
+       },
+       {
+        "x": 960,
+        "y": -200,
+        "angle": 90,
+        "spread": 14,
+        "len": 1300,
+        "opacity": 0.18,
+        "type": "light_cone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ]
+      },
+      "overlay": "SOMEONE.",
+      "overlayAt": 0.55
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "One night. That's all you have *left*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "color": "#2a3a2e",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": true,
+        "lit": false,
+        "door": null,
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": true,
+        "seed": 8,
+        "type": "pavement"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ]
+      },
+      "overlay": "ONE NIGHT.",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "You don't sleep. You hide in the dark kitchen, behind the big wine *jars*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 420,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "crouch",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        500,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Hours pass. A little oil lamp *flickers*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#0e0a08",
+        "type": "rect"
+       },
+       {
+        "x": 900,
+        "y": 900,
+        "scale": 2.2,
+        "stand": false,
+        "type": "oil_lamp"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You keep your eyes on the doorway. You barely *breathe*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#0e0a08",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "tint": [
+       "#000",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "Then footsteps. Slow. *Careful*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 1500,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#1d1f24",
+        "legs": "#1d1f24",
+        "skin": "#1d1f24",
+        "hair": "#1d1f24",
+        "pose": "walk",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1800,
+          "to": 1450,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "A figure steps into the lamplight. Gold rings. *Draco*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a120c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "hold",
+        "item": "candle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "He takes Livia's honey jar from the shelf.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "hold",
+        "item": "honeyjar",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "He pulls a small flask from his robe and pours grey syrup into the *honey*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a120c",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 960,
+        "scale": 2.2,
+        "type": "honey_jar"
+       },
+       {
+        "x": 1240,
+        "y": 380,
+        "scale": 1.6,
+        "pour": true,
+        "type": "flask"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Sweet. Thick. Impossible to *taste*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a120c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 2.8,
+        "glow": true,
+        "type": "honey_jar"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ]
+      },
+      "overlay": "IMPOSSIBLE TO TASTE.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "You could shout. But who believes a slave against a *doctor*?",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 420,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "crouch",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you wait until he's gone. Then you swap her jar for a clean one that looks exactly the *same*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": true,
+        "fire": false,
+        "pot": "empty",
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "honeyjar",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1050,
+        "y": 900,
+        "scale": 0.7,
+        "type": "honey_jar"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "You scratch a tiny mark on the poisoned jar and hide it under your *tunic*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a120c",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 2.6,
+        "mark": true,
+        "type": "honey_jar"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "Sunrise. The whole household gathers in the *hall*.",
+     "scene": {
+      "elements": [
+       {
+        "dawn": true,
+        "type": "atrium_in"
+       },
+       {
+        "count": 12,
+        "seed": 14,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 960,
+        "y1": 1060,
+        "size": 1.1,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "DAY 10"
+     }
+    },
+    {
+     "text": "Guards hold your arms. Draco stands next to the senator, *smiling*.",
+     "scene": {
+      "elements": [
+       {
+        "dawn": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 420,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 640,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.3,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Before I go,\" you say, \"let the doctor eat one spoon of Livia's honey. He says it's safe. Let him *prove* it.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#7a2a24",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 1500,
+        "scale": 2.6,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 1350,
+        "y": 1000,
+        "scale": 1.6,
+        "type": "honey_jar"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Draco's smile disappears. The whole hall goes *silent*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"That's an insult,\" he says. \"I'm a *doctor*.\"",
+     "scene": {
+      "elements": [
+       {
+        "dawn": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "angry": true,
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.3,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Then it's just honey,\" says the senator. \"*Eat*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "pose": "point",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "overlay": "EAT.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Draco stares at the jar. He doesn't know it's the clean one. He thinks it's full of *poison*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 2.8,
+        "type": "honey_jar"
+       },
+       {
+        "x": 960,
+        "y": -200,
+        "angle": 90,
+        "spread": 14,
+        "len": 1300,
+        "opacity": 0.18,
+        "type": "light_cone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "His hand *shakes*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "hold",
+        "shock": true,
+        "loop": {
+         "shake": 4
+        },
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.3
+       ],
+       "focus": [
+        1100,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "And he *refuses*.",
+     "scene": {
+      "elements": [
+       {
+        "dawn": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 1200,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.3,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "right",
+        "angry": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "focus": [
+        1000,
+        600
+       ]
+      },
+      "overlay": "HE REFUSES.",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "The senator rips open Draco's bag. Inside, a small flask of grey *syrup*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 860,
+        "scale": 2.6,
+        "type": "flask"
+       },
+       {
+        "x": 960,
+        "y": -200,
+        "angle": 90,
+        "spread": 16,
+        "len": 1300,
+        "opacity": 0.2,
+        "type": "light_cone"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      }
+     }
+    },
+    {
+     "text": "You hand him the jar with the tiny mark. The one Draco filled last *night*.",
+     "scene": {
+      "elements": [
+       {
+        "dawn": true,
+        "type": "atrium_in"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "honeyjar",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.35,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "facing": "left",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every week Livia was sick, the senator paid Draco. Every week she got better, Draco lost his *fee*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "n": 18,
+        "gold": true,
+        "falling": true,
+        "scale": 2.2,
+        "type": "coins"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "So he made sure she never got *better*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1d1f24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "tint": [
+       "#3a0a0a",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "The guards drag Draco out into the street. He is banished from *Rome*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 30,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 700,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "pose": "walk",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "scared",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 1220,
+        "y": 1020,
+        "scale": 1.2,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "pose": "walk",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "A week later, in front of a magistrate, the senator touches your head with a small *rod*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#9aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 420,
+        "y": 880,
+        "w": 560,
+        "h": 520,
+        "ruin": false,
+        "seed": 3,
+        "type": "roman_temple"
+       },
+       {
+        "x": 1500,
+        "y": 860,
+        "w": 700,
+        "h": 600,
+        "ruin": false,
+        "seed": 7,
+        "cols": 8,
+        "type": "roman_temple"
+       },
+       {
+        "top": 860,
+        "ruin": false,
+        "seed": 5,
+        "type": "pavement"
+       },
+       {
+        "count": 8,
+        "seed": 16,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 930,
+        "y1": 970,
+        "size": 0.8,
+        "type": "crowd"
+       },
+       {
+        "x": 1100,
+        "y": 1030,
+        "scale": 1.3,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "pose": "raise",
+        "item": "rod",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 820,
+        "y": 1050,
+        "scale": 1.3,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "kneel",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        640
+       ]
+      },
+      "label": "A WEEK LATER"
+     }
+    },
+    {
+     "text": "The old words. You are *free*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#9aa35a",
+        "type": "hills"
+       },
+       {
+        "x": 420,
+        "y": 880,
+        "w": 560,
+        "h": 520,
+        "ruin": false,
+        "seed": 3,
+        "type": "roman_temple"
+       },
+       {
+        "x": 1500,
+        "y": 860,
+        "w": 700,
+        "h": 600,
+        "ruin": false,
+        "seed": 7,
+        "cols": 8,
+        "type": "roman_temple"
+       },
+       {
+        "top": 860,
+        "ruin": false,
+        "seed": 5,
+        "type": "pavement"
+       },
+       {
+        "x": 960,
+        "y": 1030,
+        "scale": 1.35,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "cheer",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "overlay": "FREE.",
+      "overlayAt": 0.35
+     }
+    },
+    {
+     "text": "You take his family name, the way freed slaves do. Gaius Livius *Felix*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "GAIUS",
+         "LIVIUS",
+         {
+          "t": "FELIX",
+          "red": true
+         }
+        ],
+        "size": 110,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Felix means *lucky*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         {
+          "t": "FELIX",
+          "red": true
+         },
+         "= LUCKY"
+        ],
+        "size": 130,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ]
+      }
+     }
+    },
+    {
+     "text": "For the first time since the Forum, you laugh out *loud*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 34,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.3,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "cheer",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, Livia finds you in the garden. She looks around, to make sure nobody is *listening*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "peristyle"
+       },
+       {
+        "x": 700,
+        "y": 1060,
+        "scale": 1.25,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1060,
+        "scale": 0.95,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "anim": [
+         {
+          "prop": "x",
+          "from": 1450,
+          "to": 1100,
+          "t0": 0,
+          "t1": 0.5,
+          "ease": "inout"
+         }
+        ],
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then she speaks. Not in Latin. In perfect *English*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "overlay": "IN ENGLISH.",
+      "overlayAt": 0.55
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "\"Finally,\" she whispers. \"Someone else from the *future*.\"",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "peristyle"
+       },
+       {
+        "x": 750,
+        "y": 1060,
+        "scale": 1.35,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1060,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.25
+       ],
+       "focus": [
+        960,
+        620
+       ]
+      },
+      "overlay": "FROM THE FUTURE.",
+      "overlayAt": 0.6
+     }
+    },
+    {
+     "text": "Before this life, her name was Emma. Twenty-nine. A nurse from Ohio who loved history *books*.",
+     "scene": {
+      "elements": [
+       {
+        "patient": null,
+        "type": "hospital_in"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#5a9ab0",
+        "belt": "#5a9ab0",
+        "legs": "#5a9ab0",
+        "hair": "#c9a04a",
+        "longHair": true,
+        "pose": "hold",
+        "item": "notepad",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "BEFORE",
+      "tint": [
+       "#2a4a6a",
+       0.18
+      ]
+     }
+    },
+    {
+     "text": "She fell asleep after a long night shift, and woke up as a five-year-old girl in *Rome*.",
+     "scene": {
+      "elements": [
+       {
+        "couch": false,
+        "type": "roman_room"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 0.75,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "That was six years *ago*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1d1f24",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 600,
+        "text": "6 YEARS",
+        "size": 260,
+        "color": "#f5c842",
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "She knew about the lead pots from the very first *day*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d14",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 660,
+        "scale": 1.0,
+        "steam": true,
+        "type": "lead_pot"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "She told the cook. She told her father. She told *Draco*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "pose": "point",
+        "facing": "right",
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#9a7a5a",
+        "belt": "#5b4433",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "hat": "coif",
+        "dress": true,
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "But nobody listens to a little girl. Draco called it fever *talk*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "And his cure for fever talk was more sweet *syrup*.",
+     "scene": {
+      "elements": [
+       {
+        "couchX": 1100,
+        "type": "roman_room"
+       },
+       {
+        "x": 1100,
+        "y": 772,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#d9c4c8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#e8e2d6",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#2f4a6a",
+        "belt": "#c9a03a",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#14100c",
+        "beard": true,
+        "beardColor": "#14100c",
+        "rings": true,
+        "cape": "#1f2f4a",
+        "pose": "hold",
+        "item": "cup",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "So she stopped talking. And she *waited*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "windowX": 960,
+        "couch": false,
+        "type": "roman_room"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 0.85,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.12,
+        1.0
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "She waited for someone the adults would listen to. Someone who knew what she *knew*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 31,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.2,
+        "open": 0.5,
+        "face": {
+         "dress": true,
+         "tunic": "#e3a9b8",
+         "longHair": true,
+         "hair": "#2a1d14",
+         "skin": "#f1d9bf"
+        },
+        "type": "litter"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        560
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "And at the slave market, she heard a stranger shout, \"Ow! Watch *it*!\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 24,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "x": 960,
+        "y": 940,
+        "w": 760,
+        "h": 150,
+        "sign": "FOR SALE",
+        "type": "slave_block"
+       },
+       {
+        "count": 7,
+        "seed": 6,
+        "x0": 80,
+        "x1": 1840,
+        "y0": 1050,
+        "y1": 1100,
+        "size": 1.0,
+        "angry": false,
+        "type": "crowd"
+       },
+       {
+        "x": 900,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#b8a888",
+        "belt": "#6b5a44",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "chains": true,
+        "shout": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 764,
+        "scale": 1.15,
+        "tunic": "#8a2f2f",
+        "belt": "#3a2a20",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#2a1d14",
+        "hat": "helmet",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ],
+       "focus": [
+        980,
+        560
+       ]
+      },
+      "overlay": "\"OW! WATCH IT!\"",
+      "overlayAt": 0.6,
+      "tint": [
+       "#704214",
+       0.38
+      ]
+     }
+    },
+    {
+     "text": "\"I told Cassius to buy you,\" she says. \"You're the reason I'm *alive*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Why didn't you just tell me?\" you ask. She smiles. \"I had to be sure you were really one of *us*.\"",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "peristyle"
+       },
+       {
+        "x": 760,
+        "y": 1060,
+        "scale": 1.3,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1060,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The cheap price. Cassius, who wouldn't say why. Now you *know*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#c9b48a",
+        "belt": "#5b4433",
+        "legs": "#f1d9bf",
+        "hair": "#5a4030",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Over the next months, the house of Livius *changes*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "color": "#6f8a4a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": false,
+        "lit": false,
+        "door": null,
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": false,
+        "seed": 8,
+        "type": "pavement"
+       },
+       {
+        "x": 1200,
+        "y": 260,
+        "w": 300,
+        "type": "cloud"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         60,
+         0
+        ]
+       ]
+      },
+      "label": "MONTHS LATER"
+     }
+    },
+    {
+     "text": "No lead pots. Clean water from the fountain. Boiled cloth for every *cut*.",
+     "scene": {
+      "elements": [
+       {
+        "pot": false,
+        "type": "kitchen_rm"
+       },
+       {
+        "x": 1250,
+        "y": 640,
+        "scale": 0.8,
+        "steam": true,
+        "fire": false,
+        "type": "cauldron"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.25,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "point",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1550,
+        "y": 1000,
+        "scale": 1.2,
+        "tunic": "#9a7a5a",
+        "belt": "#5b4433",
+        "legs": "#d4a983",
+        "skin": "#d4a983",
+        "hair": "#2a1d14",
+        "hat": "coif",
+        "dress": true,
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "The slaves stop getting sick. So does the *senator*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "peristyle"
+       },
+       {
+        "x": 900,
+        "y": 1060,
+        "scale": 1.3,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#9a9a9a",
+        "smile": true,
+        "pose": "cheer",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1060,
+        "scale": 0.9,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Soon, other senators send for the freedman who knows what makes people *sick*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "color": "#6f8a4a",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": false,
+        "lit": false,
+        "door": null,
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": false,
+        "seed": 8,
+        "type": "pavement"
+       },
+       {
+        "x": 500,
+        "y": 1010,
+        "scale": 1.15,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#3a2a20",
+        "type": "person"
+       },
+       {
+        "x": 720,
+        "y": 1010,
+        "scale": 1.15,
+        "toga": true,
+        "stripe": "#6a2a7a",
+        "tunic": "#f4f0e6",
+        "belt": "#f4f0e6",
+        "legs": "#e6c2a0",
+        "skin": "#e6c2a0",
+        "hair": "#5a4030",
+        "beard": true,
+        "type": "person"
+       },
+       {
+        "x": 1400,
+        "y": 1010,
+        "scale": 1.15,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "By the end of the year, you run the whole house. Your own room. Your own money. Your own *name*.",
+     "scene": {
+      "elements": [
+       {
+        "type": "atrium_in"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "hold",
+        "item": "coinbag",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1350,
+        "y": 1000,
+        "n": 10,
+        "gold": true,
+        "type": "coins"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      },
+      "label": "END OF THE YEAR"
+     }
+    },
+    {
+     "text": "And nobody calls you a witch *anymore*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 500,
+        "y": 180,
+        "w": 320,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 260,
+        "type": "cloud"
+       },
+       {
+        "top": 860,
+        "seed": 32,
+        "night": false,
+        "type": "roman_street"
+       },
+       {
+        "count": 14,
+        "seed": 18,
+        "x0": 200,
+        "x1": 1700,
+        "y0": 960,
+        "y1": 1060,
+        "size": 1.2,
+        "smile": true,
+        "type": "crowd"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 1.25,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Every night, the two of you talk in English in the garden. About pizza. About phones. About *home*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "peristyle"
+       },
+       {
+        "x": 800,
+        "y": 1060,
+        "scale": 1.2,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "pose": "sit",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1060,
+        "scale": 0.9,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "pose": "sit",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then one evening, Livia hands you a wax tablet. Her hands are *shaking*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "couch": false,
+        "type": "roman_room"
+       },
+       {
+        "x": 750,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 0.95,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "pose": "hold",
+        "item": "scroll",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        930,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "She has scratched a mountain into the wax. With smoke pouring out of the *top*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "drawing": 0,
+        "animProps": [
+         "drawing"
+        ],
+        "anim": [
+         {
+          "prop": "drawing",
+          "from": 0,
+          "to": 0.95,
+          "t0": 0.05,
+          "t1": 0.85,
+          "ease": "inout"
+         }
+        ],
+        "stylus": false,
+        "type": "wax_tablet"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Under it, one word. *Pompeii*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "drawing": 1,
+        "word": "POMPEII",
+        "type": "wax_tablet"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.25
+       ],
+       "focus": [
+        960,
+        760
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"My uncle lives there,\" she says.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#1a2430",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "You both know what happens to Pompeii. In four years, the mountain called Vesuvius *explodes*.",
+     "scene": {
+      "elements": [
+       {
+        "x": 960,
+        "y": 544,
+        "pins": [
+         {
+          "x": -110,
+          "y": -100,
+          "label": "ROME"
+         },
+         {
+          "x": 70,
+          "y": 110,
+          "label": "POMPEII"
+         }
+        ],
+        "smoke": true,
+        "title": "AD 79",
+        "type": "rome_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        1050,
+        580
+       ]
+      },
+      "overlay": "4 YEARS.",
+      "overlayAt": 0.75
+     }
+    },
+    {
+     "text": "\"Nobody listened to me last time,\" she says. \"Will they listen to *you*?\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#141c28",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1500,
+        "scale": 2.8,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look at the little girl who saved your life. And you make her a *promise*.",
+     "scene": {
+      "elements": [
+       {
+        "night": true,
+        "type": "peristyle"
+       },
+       {
+        "x": 800,
+        "y": 1060,
+        "scale": 1.3,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "facing": "right",
+        "smile": true,
+        "pose": "point",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1060,
+        "scale": 1.0,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 4,
+        "type": "stars"
+       },
+       {
+        "top": 760,
+        "color": "#2a3a2e",
+        "type": "hills"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "night": true,
+        "lit": true,
+        "door": null,
+        "type": "domus"
+       },
+       {
+        "top": 900,
+        "night": true,
+        "seed": 8,
+        "type": "pavement"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 1.1,
+        "tunic": "#d9c79a",
+        "belt": "#8a6a2a",
+        "legs": "#e6bf9a",
+        "skin": "#e6bf9a",
+        "hair": "#4a3324",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 0.85,
+        "dress": true,
+        "tunic": "#e3a9b8",
+        "longHair": true,
+        "hair": "#2a1d14",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

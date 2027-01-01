@@ -1,5 +1,14 @@
 # Current state (updated by every run — newest first)
 
+<!--story013-->
+## 2027-01-01 05:20 — nightly STORIES run (Claude): Story 013 "The Sweet Poison" (Reborn as Nobody, Rome AD 75) — IN PROGRESS
+- Queue had only 1 future story video (012 on 02/01 12:00; the draft of 011 on 03/01 is a duplicate of a published video and does not count) → building 013.
+- Done: script + new Rome assets (renderer.js, SCENES.md "Ancient Rome"), QC sheets checked, TTS done. Rendering clips/youtube/Story_013_The_Sweet_Poison_Full.mp4 (9:01).
+- Left: check frames + thumbnail, commit video, schedule YouTube 01/01 12:00 Europe/Brussels (brand 8832947), update stories/state.json.
+- Next commands: `python3 engine/build_youtube.py stories/013-the-sweet-poison/episode.json` (if the mp4 is missing), then schedule per stories/STORIES.md §4.
+- Ready to post: —
+<!--/story013-->
+
 <!--story-1231-->
 ## 2026-12-31 04:25 — nightly STORIES run (Claude): queue full, no build — Story 011 re-planned — DONE
 - Queue: 2 future story videos (010 on 01/01 01:00, 012 on 02/01 01:00) → no new story built (013 Reborn as Nobody waits).

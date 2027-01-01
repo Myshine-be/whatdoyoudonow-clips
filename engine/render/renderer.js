@@ -432,7 +432,7 @@
     if (pose === 'dig') { const k = Math.sin(S * 3.2); ra = 58 + k * 26; la = 34 + k * 26; lean = 12 - k * 6; bob = 4; }
     if (p.bound) { la = 25; ra = -25; }
     const leg = (a, x) => `<line x1="${x}" y1="0" x2="${x + Math.sin(a * Math.PI / 180) * 92}" y2="${Math.cos(a * Math.PI / 180) * 92}" stroke="${legc}" stroke-width="12" stroke-linecap="round"/><line x1="${x}" y1="0" x2="${x + Math.sin(a * Math.PI / 180) * 92}" y2="${Math.cos(a * Math.PI / 180) * 92}" stroke="${C.ink}" stroke-width="3" stroke-linecap="round" opacity=".0"/>`;
-    const arm = a => `<line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 72}" y2="${Math.cos(a * Math.PI / 180) * 72}" stroke="${C.ink}" stroke-width="15" stroke-linecap="round"/><line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 64}" y2="${Math.cos(a * Math.PI / 180) * 64}" stroke="${tun}" stroke-width="9" stroke-linecap="round"/><circle cx="${Math.sin(a * Math.PI / 180) * 72}" cy="${Math.cos(a * Math.PI / 180) * 72}" r="8" fill="${skin}" stroke="${C.ink}" stroke-width="3"/>`;
+    const arm = a => `<line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 72}" y2="${Math.cos(a * Math.PI / 180) * 72}" stroke="${C.ink}" stroke-width="15" stroke-linecap="round"/><line x1="0" y1="0" x2="${Math.sin(a * Math.PI / 180) * 64}" y2="${Math.cos(a * Math.PI / 180) * 64}" stroke="${tun}" stroke-width="9" stroke-linecap="round"/><circle cx="${Math.sin(a * Math.PI / 180) * 72}" cy="${Math.cos(a * Math.PI / 180) * 72}" r="8" fill="${skin}" stroke="${C.ink}" stroke-width="3"/>${p.chains ? `<circle cx="${Math.sin(a * Math.PI / 180) * 58}" cy="${Math.cos(a * Math.PI / 180) * 58}" r="10" fill="none" stroke="#4a4d54" stroke-width="8"/><path d="M${Math.sin(a * Math.PI / 180) * 58} ${Math.cos(a * Math.PI / 180) * 58 + 10} q8 20 0 40 q-8 20 0 40" stroke="#4a4d54" stroke-width="5" fill="none"/>` : ''}${p.rings ? `<circle cx="${Math.sin(a * Math.PI / 180) * 72}" cy="${Math.cos(a * Math.PI / 180) * 72}" r="5" fill="#e3b93a" stroke="${C.ink}" stroke-width="2"/>` : ''}`;
     let held = '';
     if (p.item) { const hx = Math.sin(ra * Math.PI / 180) * 72, hy = Math.cos(ra * Math.PI / 180) * 72; held = g(`translate(${hx} ${hy})`, handheld(p.item, S)); }
     let legs = '';
@@ -482,7 +482,7 @@
         ${p.cape ? `<path d="M-24 -158 L-70 -10 L-10 -20 Z" fill="${p.cape}" stroke="${C.ink}" stroke-width="4"/>` : ''}
         ${p.suit ? `<rect x="-62" y="-170" width="40" height="120" rx="10" fill="${p.packColor || '#d8dcde'}" stroke="${C.ink}" stroke-width="4"/>` : ''}
         ${Math.abs(la) > 100 ? '' : `<g transform="translate(-4 -140)">${arm(la)}</g>`}
-        ${torso}${p.kilt ? `<path d="M-35 -86 L35 -86 L46 -6 L-46 -6 Z" fill="${p.kiltColor || '#f1ece0'}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/><path d="M8 -84 L22 -8" stroke="#c9c2b0" stroke-width="4"/><rect x="-36" y="-90" width="72" height="9" fill="${p.belt || '#c9a03a'}"/>` : ''}${p.collar ? `<path d="M-30 -160 Q0 -112 30 -160 L22 -160 Q0 -126 -22 -160 Z" fill="#2f7aa0" stroke="${C.ink}" stroke-width="3"/><path d="M-34 -158 Q0 -96 34 -158" stroke="#d9b23a" stroke-width="7" fill="none"/>` : ''}${deco}${rope}${p.lifejacket ? `<rect x="-34" y="-158" width="68" height="96" rx="10" fill="#efe9dc" stroke="${C.ink}" stroke-width="4"/><line x1="-34" y1="-126" x2="34" y2="-126" stroke="#9a9488" stroke-width="3"/><line x1="-34" y1="-96" x2="34" y2="-96" stroke="#9a9488" stroke-width="3"/>` : ''}
+        ${torso}${p.kilt ? `<path d="M-35 -86 L35 -86 L46 -6 L-46 -6 Z" fill="${p.kiltColor || '#f1ece0'}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/><path d="M8 -84 L22 -8" stroke="#c9c2b0" stroke-width="4"/><rect x="-36" y="-90" width="72" height="9" fill="${p.belt || '#c9a03a'}"/>` : ''}${p.collar ? `<path d="M-30 -160 Q0 -112 30 -160 L22 -160 Q0 -126 -22 -160 Z" fill="#2f7aa0" stroke="${C.ink}" stroke-width="3"/><path d="M-34 -158 Q0 -96 34 -158" stroke="#d9b23a" stroke-width="7" fill="none"/>` : ''}${p.toga ? `<path d="M-26 -160 L6 -160 L40 4 L-4 4 Z" fill="${p.togaColor || '#f4f0e6'}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>${p.stripe ? `<path d="M6 -160 L40 4" stroke="${p.stripe}" stroke-width="9"/>` : ''}` : ''}${deco}${rope}${p.lifejacket ? `<rect x="-34" y="-158" width="68" height="96" rx="10" fill="#efe9dc" stroke="${C.ink}" stroke-width="4"/><line x1="-34" y1="-126" x2="34" y2="-126" stroke="#9a9488" stroke-width="3"/><line x1="-34" y1="-96" x2="34" y2="-96" stroke="#9a9488" stroke-width="3"/>` : ''}
         ${Math.abs(ra) > 100 ? '' : `<g transform="translate(4 -140)">${arm(ra)}${held}</g>`}
         <g transform="translate(0 -202)">${head}${eyes}${brow}${mouth}${spots}</g>
         ${Math.abs(la) > 100 ? `<g transform="translate(-4 -140)">${arm(la)}</g>` : ''}${Math.abs(ra) > 100 ? `<g transform="translate(4 -140)">${arm(ra)}${held}</g>` : ''}
@@ -535,6 +535,11 @@
       case 'spear': return `<line x1="0" y1="90" x2="0" y2="-200" stroke="#6b4f39" stroke-width="9" stroke-linecap="round"/><path d="M-12 -196 L0 -240 L12 -196 Z" fill="#b87333" stroke="${C.ink}" stroke-width="3"/>`;
       case 'knotrope': return `<ellipse cx="20" cy="10" rx="46" ry="30" fill="none" stroke="#c9a36a" stroke-width="10"/><ellipse cx="20" cy="10" rx="30" ry="18" fill="none" stroke="#a8844a" stroke-width="8"/>`;
       case 'copperknife': return `<path d="M0 -8 L70 -4 Q84 0 70 4 L0 8 Z" fill="#b87333" stroke="${C.ink}" stroke-width="3"/><rect x="-34" y="-9" width="36" height="18" rx="5" fill="#5b4433"/>`;
+      case 'rod': return `<line x1="-10" y1="30" x2="40" y2="-130" stroke="#8a6a45" stroke-width="8" stroke-linecap="round"/>`;
+      case 'flask': return g('translate(10 20) scale(.45)', flask({}));
+      case 'honeyjar': return g('translate(14 40) scale(.42)', honey_jar({}));
+      case 'coinbag': return `<path d="M-14 -20 Q-40 30 0 44 Q40 30 14 -20 Z" fill="#8a6a45" stroke="${C.ink}" stroke-width="3"/><path d="M-16 -22 L16 -22" stroke="${C.ink}" stroke-width="4"/>`;
+      case 'amphora': return g('translate(0 60) scale(.4)', amphora({}));
       default: return '';
     }
   }
@@ -2222,8 +2227,288 @@
     if (p.title !== false) o += `<text x="-720" y="-400" font-family="Anton" font-size="56" fill="#f2f6f9" letter-spacing="4">ANTARCTICA</text>`;
     return o;
   }
-  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins, home, lawn, suburb_road, plank_fence, dig_hole, camp_lamp, sandbags, beams, pickup, police_car, mailbox, note_paper, envelopes, binocs, peephole, fence_gap, bedroom_in, kitchen_in, tunnel_in, tunnel_wall, house_plan, phone_view, cutaway, sink_pit, dustcloud, van, yard_sign, living_in, armchair, tea_table, mars_ground, mars_sky, earth_dot, dome, solar_array, rover, capsule, lander, parachute, hab_in, greenhouse_in, airlock_in, dust_storm, gauge, console_screen, mars_map, oxy_machine, radio_set, helmet_view, fjord, knarr, deck, longhouse, longhouse_in, fog, compass_bowl, lodestone, raven, ice_coast, north_map, viking_gear, liner, iceberg, crows_nest, boat_deck, lifeboat, cabin_in, corridor_in, wireless_in, rocket, atlantic_map, debris, floater, deckchair, attic_glow, attic_in, hospital_in, bus_stop, ambulance, morse_strip, laptop, old_photo, table_set, newspapers, walker, desert, pyramid, palm, mud_houses, bread_beer, canopy, sledge, gang, pour_closeup, rope_triangle, star_trails, wall_mark, passage_in, egypt_map, ramp_slope, rope_fray, ocean_bg, sea_station, octopus, octo_eye, porthole, station_in, fish_school, ghost_net, minisub, support_ship, buoy, light_cone, hose, egg_den, rain, earth_dam, flood_wall, flood_water, stone_bridge, roof_raft, locomotive, telegraph_in, valley_map, parlor_in, barbed_wire, truck_cab, pond, door_in, floor_prints, cam_feed, ice_bg, aurora, blizzard, polar_station, refuge_hut, flag_line, penguin_chick, emperor, huddle, penguin_line, polar_egg, ski_plane, polar_in, gen_room, ant_map };
-  const FULLFRAME = new Set(['ice_bg', 'aurora', 'blizzard', 'polar_in', 'gen_room', 'truck_cab', 'pond', 'door_in', 'floor_prints', 'cam_feed', 'desert', 'star_trails', 'passage_in', 'ramp_slope', 'sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers', 'lawn', 'suburb_road', 'binocs', 'peephole', 'fence_gap', 'bedroom_in', 'kitchen_in', 'tunnel_in', 'tunnel_wall', 'phone_view', 'cutaway', 'living_in', 'mars_ground', 'mars_sky', 'hab_in', 'greenhouse_in', 'airlock_in', 'dust_storm', 'helmet_view', 'fjord', 'deck', 'longhouse_in', 'fog', 'ice_coast', 'boat_deck', 'cabin_in', 'corridor_in', 'wireless_in', 'debris', 'attic_in', 'hospital_in', 'ocean_bg', 'porthole', 'station_in', 'fish_school', 'rain', 'flood_wall', 'flood_water', 'telegraph_in', 'parlor_in', 'barbed_wire']);
+  // ===================== ANCIENT ROME (story 013, Reborn as Nobody) =====================
+  const RM = { wall: '#e3c48f', red: '#a8322c', tile: '#b5543a', marble: '#efe9dc', stone: '#cfc3a8', wood: '#8a6a45', lead: '#8e949a' };
+  // shackles: close-up (centre) of two wrists, iron cuffs close on them. snap 0..1 (animProps), bg, skin
+  function shackles(p, S) {
+    const k = clamp(p.snap ?? 1, 0, 1), sk = p.skin || '#e6bf9a', bgc = p.bg || '#4a3626';
+    let o = `<rect x="-1000" y="-600" width="2000" height="1200" fill="${bgc}"/>`;
+    for (let y = -560; y < 600; y += 110) o += `<line x1="-1000" y1="${y}" x2="1000" y2="${y + 14}" stroke="${shade(bgc, -.25)}" stroke-width="6"/>`;
+    const cuffs = [];
+    for (const s of [-1, 1]) {
+      const ax = s * 820, ay = 640, wx = s * 250, wy = 40, ang = Math.atan2(wy - ay, wx - ax) * 180 / Math.PI;
+      o += `<line x1="${ax}" y1="${ay}" x2="${wx}" y2="${wy}" stroke="${C.ink}" stroke-width="172" stroke-linecap="round"/><line x1="${ax}" y1="${ay}" x2="${wx}" y2="${wy}" stroke="${sk}" stroke-width="158" stroke-linecap="round"/>`;
+      const hx = wx - s * 120, hy = wy - 70;
+      o += `<ellipse cx="${hx}" cy="${hy}" rx="96" ry="84" fill="${sk}" stroke="${C.ink}" stroke-width="7"/>` + [0, 1, 2].map(i => `<path d="M${hx - s * 60} ${hy - 40 + i * 34} q${-s * 40} 6 ${-s * 52} 20" stroke="${C.ink}" stroke-width="5" fill="none"/>`).join('');
+      const cx = lerp(ax, wx, .86), cy = lerp(ay, wy, .86), off = (1 - k) * 190;
+      cuffs.push([cx, cy]);
+      o += g(`translate(${cx} ${cy}) rotate(${ang + 90}) translate(0 ${-off}) rotate(${(1 - k) * 35 * s})`, `<rect x="-118" y="-46" width="236" height="92" rx="20" fill="#4a4d54" stroke="${C.ink}" stroke-width="7"/><rect x="-100" y="-30" width="200" height="14" rx="6" fill="#6f737c"/>${[-80, 80].map(x => `<circle cx="${x}" cy="12" r="10" fill="#2a2c30"/>`).join('')}`);
+    }
+    if (k > .6) { const [a, b] = cuffs, n = 9; for (let i = 0; i <= n; i++) { const t = i / n, x = lerp(a[0], b[0], t), y = lerp(a[1], b[1], t) + Math.sin(t * Math.PI) * 170; o += `<ellipse cx="${x}" cy="${y}" rx="${i % 2 ? 34 : 22}" ry="${i % 2 ? 20 : 30}" fill="none" stroke="#2a2c30" stroke-width="13"/><ellipse cx="${x}" cy="${y}" rx="${i % 2 ? 34 : 22}" ry="${i % 2 ? 20 : 30}" fill="none" stroke="#6f737c" stroke-width="5"/>`; } }
+    if (k > .97) for (const [x, y] of cuffs) o += `<g transform="translate(${x} ${y - 40})" opacity="${.5 + .5 * Math.abs(Math.sin(S * 30))}">${[0, 45, 90, 135].map(a => `<line x1="0" y1="-70" x2="0" y2="70" stroke="#fff3b0" stroke-width="7" transform="rotate(${a})"/>`).join('')}</g>`;
+    return o;
+  }
+  // slave_block: wooden selling platform, feet at y. w, h (people on top stand at y − h), sign (text on a board), night
+  function slave_block(p) {
+    const w = p.w || 720, h = p.h || 150, n = p.night ? .5 : 0, wd = _nt('#8a6a45', n);
+    let o = `<rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" fill="${wd}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let x = -w / 2 + 90; x < w / 2; x += 90) o += `<line x1="${x}" y1="${-h}" x2="${x}" y2="0" stroke="${shade(wd, -.22)}" stroke-width="4"/>`;
+    o += `<rect x="${-w / 2 - 24}" y="${-h - 26}" width="${w + 48}" height="30" fill="${shade(wd, .15)}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let i = 0; i < 3; i++) o += `<rect x="${-w / 2 - 110 + i * 30}" y="${-h + 50 * i}" width="${110 - i * 30}" height="${h - 50 * i}" fill="${shade(wd, -.1)}" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.sign) { const sx = w / 2 - 50; o += `<rect x="${sx - 8}" y="${-h - 400}" width="16" height="380" fill="${shade(wd, -.2)}" stroke="${C.ink}" stroke-width="3"/><rect x="${sx - 130}" y="${-h - 420}" width="260" height="110" fill="${_nt('#efe2b8', n)}" stroke="${C.ink}" stroke-width="5"/><text x="${sx}" y="${-h - 348}" font-family="Anton" font-size="50" fill="${RM.red}" text-anchor="middle" letter-spacing="3">${esc(p.sign)}</text>`; }
+    return o;
+  }
+  // roman_temple: temple front, feet at y = base centre. w, h, cols, color, ruin (broken columns, no roof, fallen blocks, grass), night
+  function roman_temple(p) {
+    const w = p.w || 620, h = p.h || 560, n = p.night ? .5 : 0, c = _nt(p.color || RM.marble, n), d = shade(c, -.18), cols = p.cols || 6, ruin = !!p.ruin;
+    let o = '';
+    for (let i = 0; i < 3; i++) o += `<rect x="${-w / 2 - 40 + i * 16}" y="${-30 - i * 30}" width="${w + 80 - i * 32}" height="32" fill="${i % 2 ? d : c}" stroke="${C.ink}" stroke-width="4"/>`;
+    const top = -90, colH = h * .62, cw = w / (cols * 1.9), r = rng(p.seed || 13);
+    for (let i = 0; i < cols; i++) {
+      const x = -w / 2 + 40 + i * (w - 80) / (cols - 1); let ch = colH;
+      if (ruin) { if (i === 1 || i === 4) continue; ch = colH * (.35 + r() * .65); }
+      o += `<rect x="${x - cw / 2}" y="${top - ch}" width="${cw}" height="${ch}" fill="${c}" stroke="${C.ink}" stroke-width="4"/>` + [-.25, 0, .25].map(f => `<line x1="${x + f * cw}" y1="${top - ch + 14}" x2="${x + f * cw}" y2="${top - 4}" stroke="${d}" stroke-width="3"/>`).join('');
+      if (ruin && ch < colH) o += `<path d="M${x - cw / 2} ${top - ch} l${cw * .3} ${-18} l${cw * .3} 14 l${cw * .4} -10 v10 Z" fill="${c}" stroke="${C.ink}" stroke-width="3"/>`;
+      else o += `<rect x="${x - cw / 2 - 10}" y="${top - ch - 16}" width="${cw + 20}" height="18" fill="${d}" stroke="${C.ink}" stroke-width="3"/>`;
+    }
+    if (!ruin) {
+      const et = top - colH - 16;
+      o += `<rect x="${-w / 2 - 10}" y="${et - 60}" width="${w + 20}" height="60" fill="${c}" stroke="${C.ink}" stroke-width="4"/><line x1="${-w / 2}" y1="${et - 30}" x2="${w / 2}" y2="${et - 30}" stroke="${d}" stroke-width="3"/>`;
+      o += `<polygon points="${-w / 2 - 24},${et - 60} 0,${et - 60 - h * .22} ${w / 2 + 24},${et - 60}" fill="${c}" stroke="${C.ink}" stroke-width="5"/><polygon points="${-w / 2 + 30},${et - 70} 0,${et - 52 - h * .18} ${w / 2 - 30},${et - 70}" fill="${d}" opacity=".5"/>`;
+    } else {
+      o += `<rect x="${-w / 2 + 10}" y="${top - colH - 30}" width="${w * .45}" height="40" fill="${c}" stroke="${C.ink}" stroke-width="4" transform="rotate(-3 ${-w / 2} ${top - colH})"/>`;
+      for (let i = 0; i < 4; i++) { const x = -w / 2 - 80 + r() * (w + 160); o += `<rect x="${x}" y="-46" width="${60 + r() * 50}" height="46" fill="${c}" stroke="${C.ink}" stroke-width="3" transform="rotate(${(r() - .5) * 30} ${x} -20)"/>`; }
+      for (let i = 0; i < 9; i++) { const x = -w / 2 - 100 + r() * (w + 200); o += `<path d="M${x} 0 l6 -26 l6 20 l6 -30 l6 36 Z" fill="#6f8a4a"/>`; }
+    }
+    return o;
+  }
+  // pavement: full frame stone paving from y top (default 860) down. color, ruin (grass in the cracks), night, wet
+  function pavement(p) {
+    const top = p.top ?? 860, n = p.night ? .5 : 0, c = _nt(p.color || '#b8ab90', n), r = rng(p.seed || 17);
+    let o = `<rect x="-500" y="${top}" width="${W + 1000}" height="${H - top + 500}" fill="${c}"/><line x1="-500" y1="${top}" x2="${W + 500}" y2="${top}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let row = 0, y = top; y < H + 200; row++) { const hh = 26 + row * 18; for (let x = -500 + (row % 2) * 90; x < W + 500; x += 180 + row * 30) o += `<rect x="${x}" y="${y}" width="${170 + row * 30}" height="${hh}" fill="${shade(c, (r() - .5) * .12)}" stroke="${shade(c, -.25)}" stroke-width="3"/>`; y += hh; }
+    if (p.ruin) for (let i = 0; i < 26; i++) { const x = -200 + r() * (W + 400), y = top + 10 + r() * (H - top); o += `<path d="M${x} ${y} l5 -18 l5 14 l5 -22 l5 26 Z" fill="#6f8a4a"/>`; }
+    return o;
+  }
+  // roman_street: full frame row of Roman houses/apartment blocks with shops and red-tile roofs, street from y top. night, lit, seed, busy (awnings)
+  function roman_street(p, S) {
+    const top = p.top ?? 860, n = p.night ? .55 : 0, r = rng(p.seed || 21); let o = '';
+    const cols = ['#e3c48f', '#d9a86a', '#e8d6b0', '#c98a5a', '#ddb88a', '#eadcc0'];
+    for (let x = -300; x < W + 300;) {
+      const bw = 300 + r() * 160, bh = 340 + r() * 300, c = _nt(cols[Math.floor(r() * cols.length)], n);
+      o += `<rect x="${x}" y="${top - bh}" width="${bw}" height="${bh}" fill="${c}" stroke="${C.ink}" stroke-width="4"/><rect x="${x - 14}" y="${top - bh - 26}" width="${bw + 28}" height="30" fill="${_nt(RM.tile, n)}" stroke="${C.ink}" stroke-width="4"/>`;
+      for (let k = 14; k < bw + 14; k += 22) o += `<line x1="${x - 14 + k}" y1="${top - bh - 26}" x2="${x - 14 + k}" y2="${top - bh + 4}" stroke="${shade(_nt(RM.tile, n), -.2)}" stroke-width="3"/>`;
+      const fl = Math.floor((bh - 190) / 120);
+      for (let f = 0; f < fl; f++) for (let wx = x + 40; wx < x + bw - 60; wx += 90) { const lit = p.night && p.lit !== false && r() < .45; o += `<rect x="${wx}" y="${top - bh + 40 + f * 120}" width="46" height="60" fill="${lit ? '#f2b65a' : _nt('#3a2a20', n)}" stroke="${C.ink}" stroke-width="3"/>`; }
+      for (let k = 0; k < 2; k++) { const sx = x + 30 + k * (bw / 2); o += `<path d="M${sx} ${top} v-130 a${bw / 4 - 30} 40 0 0 1 ${bw / 2 - 60} 0 v130 Z" fill="${_nt('#3a2a20', n)}" stroke="${C.ink}" stroke-width="3"/>`; if (p.busy !== false && r() < .6) o += `<path d="M${sx - 10} ${top - 150} h${bw / 2 - 40} l20 50 h${-(bw / 2)} Z" fill="${_nt(['#a8322c', '#c9a03a', '#3f6f8a'][Math.floor(r() * 3)], n)}" stroke="${C.ink}" stroke-width="3"/>`; if (r() < .5) o += amphora({ x: 0 }).replace(/^/, `<g transform="translate(${sx + 50} ${top}) scale(.5)">`) + '</g>'; }
+      x += bw + 10;
+    }
+    o += pavement({ top, night: p.night, seed: p.seed });
+    return o;
+  }
+  // domus: rich Roman town house, feet at y. w, h, night, lit, door "open", color
+  function domus(p) {
+    const w = p.w || 900, h = p.h || 380, n = p.night ? .55 : 0, c = _nt(p.color || '#eadcc0', n), tl = _nt(RM.tile, n);
+    let o = `<rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" fill="${c}" stroke="${C.ink}" stroke-width="5"/><rect x="${-w / 2}" y="-60" width="${w}" height="60" fill="${_nt(RM.red, n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<polygon points="${-w / 2 - 40},${-h} 0,${-h - 130} ${w / 2 + 40},${-h}" fill="${tl}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let k = -w / 2; k < w / 2; k += 30) o += `<line x1="${k}" y1="${-h}" x2="${k * .9}" y2="${-h - 120 + Math.abs(k) / (w / 2) * 118}" stroke="${shade(tl, -.2)}" stroke-width="3"/>`;
+    for (const x of [-w * .36, -w * .22, w * .22, w * .36]) o += `<rect x="${x - 26}" y="${-h + 80}" width="52" height="70" fill="${p.lit ? '#f2b65a' : _nt('#3a2a20', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (const x of [-120, 120]) o += `<rect x="${x - 22}" y="${-h + 60}" width="44" height="${h - 60}" fill="${_nt(RM.marble, n)}" stroke="${C.ink}" stroke-width="4"/><rect x="${x - 32}" y="${-h + 50}" width="64" height="18" fill="${_nt(RM.stone, n)}" stroke="${C.ink}" stroke-width="3"/>`;
+    o += `<polygon points="-160,${-h + 50} 0,${-h - 20} 160,${-h + 50}" fill="${_nt(RM.marble, n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += p.door === 'open' ? `<rect x="-80" y="-240" width="160" height="240" fill="${p.lit ? '#f2b65a' : '#2a1d14'}" stroke="${C.ink}" stroke-width="5"/>` : `<rect x="-80" y="-240" width="160" height="240" fill="${_nt('#6b3f28', n)}" stroke="${C.ink}" stroke-width="5"/><line x1="0" y1="-240" x2="0" y2="0" stroke="${C.ink}" stroke-width="4"/><circle cx="-18" cy="-120" r="8" fill="#c9a03a"/><circle cx="18" cy="-120" r="8" fill="#c9a03a"/>`;
+    if (p.night && p.lit) o += `<circle cx="0" cy="-120" r="260" fill="#f2b65a" opacity=".08"/>`;
+    return o;
+  }
+  // atrium_in: full frame hall of a rich Roman house: red walls with painted panels, columns, pool under the open roof with a shaft of light, garden through the back. night, dawn, dark
+  function atrium_in(p, S) {
+    const n = p.dark ? .65 : (p.night ? .45 : 0), red = _nt(RM.red, n), ochre = _nt('#d9a86a', n), m = _nt(RM.marble, n);
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="1400" fill="${red}"/><rect x="-500" y="560" width="${W + 1000}" height="300" fill="${shade(red, -.2)}"/><rect x="-500" y="540" width="${W + 1000}" height="22" fill="${ochre}"/>`;
+    for (let x = -360; x < W + 400; x += 420) o += `<rect x="${x}" y="120" width="300" height="360" fill="none" stroke="${ochre}" stroke-width="8"/><rect x="${x + 110}" y="230" width="80" height="130" fill="${_nt('#2f5a4a', n)}" stroke="${ochre}" stroke-width="4"/><path d="M${x + 150} 250 q-24 40 0 90 q24 -50 0 -90" fill="${_nt('#c9a03a', n)}"/>`;
+    // garden doorway at the back
+    o += `<rect x="760" y="180" width="400" height="680" fill="${p.night || p.dark ? '#1a2a30' : (p.dawn ? '#e9c9a2' : '#a9c6d8')}" stroke="${C.ink}" stroke-width="6"/><rect x="760" y="600" width="400" height="260" fill="${_nt('#5f8a4a', n + .1)}"/><circle cx="880" cy="600" r="70" fill="${_nt('#4f7a3e', n + .1)}"/><circle cx="1050" cy="590" r="84" fill="${_nt('#4f7a3e', n + .1)}"/>`;
+    // floor (mosaic) + pool
+    o += `<rect x="-500" y="860" width="${W + 1000}" height="500" fill="${_nt('#cdbf9f', n)}"/><path d="M-500 860 H${W + 500}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let x = -480; x < W + 500; x += 60) o += `<rect x="${x}" y="872" width="30" height="30" fill="${_nt('#1d1f24', n)}" opacity=".5"/>`;
+    o += `<rect x="600" y="884" width="720" height="62" fill="${m}" stroke="${C.ink}" stroke-width="5"/><rect x="624" y="894" width="672" height="42" fill="${_nt('#4f86a6', n)}"/>` + [0, 1, 2].map(i => `<path d="M${660 + i * 220 + Math.sin(S * 2 + i) * 20} ${906 + i * 10} q40 -10 80 0" stroke="#fff" stroke-width="4" opacity=".35" fill="none"/>`).join('');
+    // light shaft from the roof opening
+    if (!p.night && !p.dark) o += `<polygon points="700,-100 1220,-100 1360,1040 560,1040" fill="${p.dawn ? '#ffd9a0' : '#fff6d8'}" opacity="${.13 + .03 * Math.sin(S)}"/>`;
+    // columns
+    for (const x of [420, 1500]) o += `<rect x="${x - 45}" y="60" width="90" height="800" fill="${m}" stroke="${C.ink}" stroke-width="5"/>` + [-20, 0, 20].map(f => `<line x1="${x + f}" y1="80" x2="${x + f}" y2="840" stroke="${shade(m, -.15)}" stroke-width="4"/>`).join('') + `<rect x="${x - 62}" y="40" width="124" height="30" fill="${shade(m, -.1)}" stroke="${C.ink}" stroke-width="4"/><rect x="${x - 62}" y="850" width="124" height="20" fill="${shade(m, -.1)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="-500" y="-500" width="${W + 1000}" height="540" fill="${_nt('#6b3f28', n)}"/><path d="M-500 40 H${W + 500}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let x = -480; x < W + 500; x += 110) o += `<rect x="${x}" y="-60" width="40" height="100" fill="${shade(_nt('#6b3f28', n), -.2)}"/>`;
+    if (p.night || p.dark) o += oil_lamp({ lit: true }, S).replace(/^/, '<g transform="translate(250 860)">') + '</g>';
+    return o;
+  }
+  // kitchen_rm: full frame Roman kitchen: brick hearth with fire and the big grey pot, shelves of jars, amphorae, a drain. fire:false, pot ("full"|"empty"|false), potX, steam, night, dark
+  function kitchen_rm(p, S) {
+    const n = p.dark ? .68 : (p.night ? .45 : 0), wall = _nt('#c9b48a', n), px = p.potX ?? 1250;
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="1400" fill="${wall}"/>`;
+    for (let y = -20; y < 860; y += 70) for (let x = -500 + ((y / 70) % 2) * 60; x < W + 500; x += 120) o += `<rect x="${x}" y="${y}" width="116" height="66" fill="none" stroke="${shade(wall, -.12)}" stroke-width="3"/>`;
+    o += `<rect x="-500" y="860" width="${W + 1000}" height="500" fill="${_nt('#6f5a44', n)}"/><path d="M-500 860 H${W + 500}" stroke="${C.ink}" stroke-width="5"/>`;
+    // shelf with jars
+    o += `<rect x="120" y="330" width="560" height="22" fill="${_nt('#6b4a34', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let i = 0; i < 6; i++) o += `<g transform="translate(${170 + i * 90} 330) scale(.7)">${handheld('jar', 0)}</g>`;
+    o += `<rect x="120" y="520" width="560" height="22" fill="${_nt('#6b4a34', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let i = 0; i < 4; i++) o += `<g transform="translate(${190 + i * 130} 520)">${honey_jar({ night: n }, S).replace(/^/, '<g transform="scale(.8)">')}</g></g>`;
+    // amphorae on the left floor
+    for (let i = 0; i < 3; i++) o += `<g transform="translate(${160 + i * 150} 900) scale(${.95 + (i % 2) * .1})">${amphora({ night: n })}</g>`;
+    // hearth
+    o += `<rect x="${px - 330}" y="640" width="660" height="220" fill="${_nt('#a0523a', n)}" stroke="${C.ink}" stroke-width="6"/>`;
+    for (let y = 660; y < 860; y += 40) o += `<line x1="${px - 330}" y1="${y}" x2="${px + 330}" y2="${y}" stroke="${shade(_nt('#a0523a', n), -.2)}" stroke-width="3"/>`;
+    o += `<rect x="${px - 350}" y="620" width="700" height="30" fill="${_nt('#8a8070', n)}" stroke="${C.ink}" stroke-width="5"/><rect x="${px - 200}" y="700" width="400" height="120" fill="#1a1208" stroke="${C.ink}" stroke-width="5"/>`;
+    if (p.fire !== false) o += g(`translate(${px} 820) scale(.75)`, fire({ size: 1, glow: true }, S));
+    if (p.pot !== false) o += g(`translate(${px} 620) scale(.55)`, lead_pot({ empty: p.pot === 'empty', steam: p.steam ?? p.fire !== false, side: true }, S));
+    // hood / chimney
+    o += `<polygon points="${px - 360},140 ${px + 360},140 ${px + 200},-60 ${px - 200},-60" fill="${_nt('#8a7a62', n)}" stroke="${C.ink}" stroke-width="5"/>`;
+    // drain
+    o += `<ellipse cx="820" cy="960" rx="80" ry="22" fill="#1a1208" stroke="${C.ink}" stroke-width="4"/>` + [-40, 0, 40].map(x => `<line x1="${820 + x}" y1="942" x2="${820 + x}" y2="978" stroke="#5a5048" stroke-width="5"/>`).join('');
+    if (p.night || p.dark) o += `<circle cx="${px}" cy="760" r="420" fill="#ff9a3a" opacity="${p.fire !== false ? .12 + .04 * Math.sin(S * 7) : 0}"/>`;
+    return o;
+  }
+  // lead_pot: the big grey cooking pot. As a close-up (centre) or small (side:true). empty, steam, scratch 0..1 (a shiny silver streak under the soot, animProps), pour (tipped, syrup runs out), syrup colour
+  function lead_pot(p, S) {
+    const sy = p.syrup || '#5a1e1a', k = clamp(p.scratch ?? 0, 0, 1);
+    let o = '';
+    const body = `<path d="M-300 -260 Q-340 60 -200 160 L200 160 Q340 60 300 -260 Z" fill="${RM.lead}" stroke="${C.ink}" stroke-width="10"/><path d="M-250 -200 Q-280 40 -170 120" stroke="#b9bec4" stroke-width="16" fill="none" opacity=".45"/>` +
+      `<path d="M-300 -60 Q0 0 300 -60 L300 30 Q0 90 -300 30 Z" fill="#3a3a3e" opacity=".55"/>` +
+      `<ellipse cy="-260" rx="320" ry="60" fill="#6f747a" stroke="${C.ink}" stroke-width="10"/>${p.empty ? `<ellipse cy="-252" rx="280" ry="44" fill="#3a3c40"/>` : `<ellipse cy="-250" rx="280" ry="44" fill="${sy}"/><ellipse cx="-80" cy="-258" rx="90" ry="12" fill="#fff" opacity=".12"/>`}` +
+      [-1, 1].map(s => `<path d="M${s * 310} -220 q${s * 90} 20 ${s * 70} 110" stroke="${C.ink}" stroke-width="26" fill="none"/><path d="M${s * 310} -220 q${s * 90} 20 ${s * 70} 110" stroke="#6f747a" stroke-width="14" fill="none"/>`).join('');
+    const scratch = k > 0 ? `<path d="M-120 -20 L${-120 + 260 * k} ${-20 + 30 * k}" stroke="#f4f7fa" stroke-width="22" stroke-linecap="round"/><path d="M-120 -20 L${-120 + 260 * k} ${-20 + 30 * k}" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>${k > .9 ? `<g transform="translate(${-120 + 260 * k} ${-20 + 30 * k})" opacity="${.5 + .5 * Math.abs(Math.sin(S * 8))}">${[0, 60, 120].map(a => `<line x1="0" y1="-40" x2="0" y2="40" stroke="#fff" stroke-width="6" transform="rotate(${a})"/>`).join('')}</g>` : ''}` : '';
+    if (p.pour) {
+      o += g('rotate(-38) translate(60 0)', body + scratch);
+      o += `<path d="M-260 -160 Q-380 -40 -330 400" stroke="${sy}" stroke-width="40" fill="none" stroke-linecap="round"/><path d="M-270 -150 Q-370 -40 -320 400" stroke="#fff" stroke-width="6" fill="none" opacity=".2"/>`;
+    } else o += body + scratch;
+    if (p.steam) for (let i = 0; i < 4; i++) { const t = (S * .5 + i / 4) % 1; o += `<path d="M${-150 + i * 100 + Math.sin(S * 2 + i) * 20} ${-320 - t * 300} q-30 -40 0 -80" stroke="#f2f2f0" stroke-width="${18 - t * 10}" fill="none" opacity="${(.5 * (1 - t)).toFixed(2)}" stroke-linecap="round"/>`; }
+    return o;
+  }
+  // amphora: tall clay wine jar, feet at y. color, night, lying
+  function amphora(p) {
+    const c = _nt(p.color || '#b5653a', p.night || 0);
+    const a = `<path d="M-14 0 L-30 -40 Q-70 -140 -46 -230 L-22 -260 L-22 -300 L22 -300 L22 -260 L46 -230 Q70 -140 30 -40 L14 0 Z" fill="${c}" stroke="${C.ink}" stroke-width="4"/><path d="M-22 -290 q-46 10 -40 50 M22 -290 q46 10 40 50" stroke="${C.ink}" stroke-width="7" fill="none"/><path d="M-40 -200 Q-50 -140 -30 -80" stroke="#fff" stroke-width="6" opacity=".18" fill="none"/>`;
+    return p.lying ? g('translate(0 -50) rotate(-90)', a) : a;
+  }
+  // oil_lamp: clay oil lamp with a flame, feet at y (on a bronze stand unless stand:false). lit
+  function oil_lamp(p, S) {
+    const st = p.stand !== false, y0 = st ? -300 : 0, fl = 1 + .15 * Math.sin(S * 19);
+    let o = st ? `<line x1="0" y1="0" x2="0" y2="-300" stroke="#8a6a2a" stroke-width="10"/><path d="M-50 0 L0 -40 L50 0" stroke="#8a6a2a" stroke-width="8" fill="none"/><rect x="-40" y="-306" width="80" height="10" fill="#8a6a2a"/>` : '';
+    o += `<path d="M-50 ${y0 - 6} Q-50 ${y0 - 40} 0 ${y0 - 40} Q40 ${y0 - 40} 70 ${y0 - 24} L70 ${y0 - 12} Q30 ${y0 - 4} -50 ${y0 - 6} Z" fill="#b5653a" stroke="${C.ink}" stroke-width="4"/>`;
+    if (p.lit !== false) o += `<circle cx="70" cy="${y0 - 40}" r="150" fill="#ffcf5a" opacity=".13"/><ellipse cx="70" cy="${y0 - 44}" rx="${9 * fl}" ry="${20 * fl}" fill="#ffcf5a"/><ellipse cx="70" cy="${y0 - 40}" rx="4" ry="9" fill="#fff6c8"/>`;
+    return o;
+  }
+  // honey_jar: small round clay jar with a cloth lid, feet at y. label (letter painted on it), mark (a white chalk mark), glow
+  function honey_jar(p) {
+    const c = _nt('#c98a4a', p.night || 0);
+    let o = `<path d="M-60 0 Q-100 -70 -60 -130 L-40 -150 L40 -150 L60 -130 Q100 -70 60 0 Z" fill="${c}" stroke="${C.ink}" stroke-width="4"/><path d="M-50 -150 Q0 -180 50 -150 L44 -134 L-44 -134 Z" fill="${_nt('#efe2b8', p.night || 0)}" stroke="${C.ink}" stroke-width="3"/><line x1="-46" y1="-140" x2="46" y2="-140" stroke="#a5423a" stroke-width="5"/>`;
+    o += `<path d="M-30 -20 Q0 -10 30 -20" stroke="#f5c842" stroke-width="6" fill="none" opacity=".7"/>`;
+    if (p.mark) o += `<path d="M-20 -90 l40 0 M0 -110 l0 40" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`;
+    if (p.glow) o += `<circle cy="-80" r="170" fill="#f5c842" opacity=".12"/>`;
+    return o;
+  }
+  // flask: small grey clay flask (close-up-able), feet at y. pour (tipped, grey syrup runs down), poisonColor
+  function flask(p) {
+    const f = `<path d="M-40 0 Q-70 -50 -40 -100 L-16 -120 L-16 -170 L16 -170 L16 -120 L40 -100 Q70 -50 40 0 Z" fill="#6f747a" stroke="${C.ink}" stroke-width="5"/><rect x="-22" y="-186" width="44" height="20" rx="6" fill="#5b4433" stroke="${C.ink}" stroke-width="3"/><path d="M-30 -80 Q-40 -50 -26 -20" stroke="#fff" stroke-width="5" opacity=".2" fill="none"/>`;
+    if (!p.pour) return f;
+    return g('rotate(-120) translate(0 60)', f.replace(/<rect x="-22"[^>]*\/>/, '')) + `<path d="M-130 -20 Q-150 60 -140 220" stroke="${p.poisonColor || '#7a7470'}" stroke-width="22" fill="none" stroke-linecap="round"/>`;
+  }
+  // couch: Roman bed-couch (lectus), feet at y. color (cushion), w, night
+  function couch(p) {
+    const w = p.w || 560, n = p.night ? .45 : 0, wd = _nt('#6b4a34', n), c = _nt(p.color || '#a8322c', n);
+    return `<rect x="${-w / 2}" y="-150" width="${w}" height="60" rx="14" fill="${c}" stroke="${C.ink}" stroke-width="5"/><rect x="${-w / 2}" y="-100" width="${w}" height="26" fill="${wd}" stroke="${C.ink}" stroke-width="4"/>` +
+      [-w / 2 + 20, w / 2 - 20].map(x => `<rect x="${x - 12}" y="-80" width="24" height="80" fill="${wd}" stroke="${C.ink}" stroke-width="4"/>`).join('') +
+      `<path d="M${-w / 2 - 10} -110 Q${-w / 2 - 50} -230 ${-w / 2 + 40} -240 L${-w / 2 + 50} -150 Z" fill="${wd}" stroke="${C.ink}" stroke-width="4"/><rect x="${-w / 2 + 20}" y="-196" width="130" height="56" rx="24" fill="${_nt('#efe9dc', n)}" stroke="${C.ink}" stroke-width="4"/>`;
+  }
+  // roman_room: full frame bedroom: painted wall, high small window, couch bed, oil lamp. night, dark, couch:false, couchX, lampX, windowSky
+  function roman_room(p, S) {
+    const n = p.dark ? .65 : (p.night ? .45 : 0), wall = _nt('#e8d6b0', n), cx = p.couchX ?? 1100;
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="1400" fill="${wall}"/><rect x="-500" y="560" width="${W + 1000}" height="300" fill="${_nt('#c98a5a', n)}"/><rect x="-500" y="546" width="${W + 1000}" height="16" fill="${_nt(RM.red, n)}"/>`;
+    for (let x = -300; x < W + 300; x += 520) o += `<path d="M${x} 360 q60 -70 120 0 t120 0 t120 0" stroke="${_nt('#5f8a4a', n)}" stroke-width="8" fill="none"/><circle cx="${x + 60}" cy="330" r="12" fill="${_nt(RM.red, n)}"/><circle cx="${x + 300}" cy="330" r="12" fill="${_nt(RM.red, n)}"/>`;
+    const wx = p.windowX ?? 520; o += `<rect x="${wx - 90}" y="120" width="180" height="140" fill="${p.night || p.dark ? '#0c1220' : '#a9c6d8'}" stroke="${C.ink}" stroke-width="6"/><line x1="${wx}" y1="120" x2="${wx}" y2="260" stroke="${C.ink}" stroke-width="6"/><line x1="${wx - 90}" y1="190" x2="${wx + 90}" y2="190" stroke="${C.ink}" stroke-width="6"/>`;
+    if (p.night || p.dark) o += `<circle cx="${wx + 40}" cy="160" r="16" fill="#e8ecf2"/>`;
+    o += `<rect x="-500" y="860" width="${W + 1000}" height="500" fill="${_nt('#a89a80', n)}"/><path d="M-500 860 H${W + 500}" stroke="${C.ink}" stroke-width="5"/>`;
+    if (p.couch !== false) o += g(`translate(${cx} 900)`, couch({ night: p.night || p.dark }));
+    o += g(`translate(${p.lampX ?? 400} 900)`, oil_lamp({ lit: true }, S));
+    if (p.night || p.dark) o += `<rect x="-500" y="-500" width="${W + 1000}" height="1600" fill="#000" opacity="${p.dark ? .25 : .1}"/>`;
+    return o;
+  }
+  // peristyle: full frame inner garden with a colonnade, bushes, a fountain. night, moon
+  function peristyle(p, S) {
+    const n = p.night ? .55 : 0, m = _nt(RM.marble, n);
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="1100" fill="${p.night ? '#0c1220' : '#a9c6d8'}"/>`;
+    if (p.night) o += stars({ seed: 11, count: 80 }, S) + g('translate(1500 140)', moon({ r: 40 }));
+    o += `<rect x="-500" y="430" width="${W + 1000}" height="300" fill="${_nt(RM.red, n)}"/><rect x="-500" y="400" width="${W + 1000}" height="36" fill="${_nt(RM.tile, n)}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let x = -200; x < W + 200; x += 260) o += `<rect x="${x - 24}" y="436" width="48" height="300" fill="${shade(m, -.05)}" stroke="${C.ink}" stroke-width="4"/>`;
+    o += `<rect x="-500" y="720" width="${W + 1000}" height="800" fill="${_nt('#6f9a4a', n)}"/><path d="M-500 720 H${W + 500}" stroke="${C.ink}" stroke-width="4"/>`;
+    for (let i = 0; i < 7; i++) { const x = -100 + i * 340; o += `<ellipse cx="${x}" cy="760" rx="120" ry="60" fill="${_nt('#4f7a3e', n)}" stroke="${C.ink}" stroke-width="4"/>`; }
+    o += `<path d="M-500 1000 Q960 900 ${W + 500} 1000" stroke="${_nt('#cdbf9f', n)}" stroke-width="90" fill="none"/>`;
+    o += g(`translate(${p.fountainX ?? 1560} 880) scale(.8)`, fountain({ night: p.night }, S));
+    for (const x of [120, 1800]) o += `<rect x="${x - 50}" y="-100" width="100" height="1200" fill="${m}" stroke="${C.ink}" stroke-width="5"/>` + [-22, 0, 22].map(f => `<line x1="${x + f}" y1="-80" x2="${x + f}" y2="1100" stroke="${shade(m, -.15)}" stroke-width="4"/>`).join('');
+    return o;
+  }
+  // fountain: stone basin with a spout and running water, feet at y. night, street (a street fountain with a carved face)
+  function fountain(p, S) {
+    const n = p.night ? .5 : 0, c = _nt(RM.stone, n);
+    let o = '';
+    if (p.street) o += `<rect x="-70" y="-300" width="140" height="200" fill="${c}" stroke="${C.ink}" stroke-width="5"/><circle cx="0" cy="-230" r="40" fill="${shade(c, -.1)}" stroke="${C.ink}" stroke-width="4"/><circle cx="-14" cy="-240" r="6" fill="${C.ink}"/><circle cx="14" cy="-240" r="6" fill="${C.ink}"/><ellipse cx="0" cy="-206" rx="10" ry="8" fill="${C.ink}"/>`;
+    else o += `<rect x="-14" y="-240" width="28" height="140" fill="${c}" stroke="${C.ink}" stroke-width="4"/><ellipse cx="0" cy="-240" rx="50" ry="14" fill="${c}" stroke="${C.ink}" stroke-width="4"/>`;
+    const sx = 0, sy = p.street ? -206 : -250;
+    o += `<path d="M${sx} ${sy} Q${p.street ? 40 : 0} ${sy + 40} ${p.street ? 50 : 0} -80" stroke="#bfe0f5" stroke-width="16" fill="none" opacity=".85"/>`;
+    o += `<path d="M-200 -100 L200 -100 L170 0 L-170 0 Z" fill="${c}" stroke="${C.ink}" stroke-width="5"/><ellipse cx="0" cy="-100" rx="200" ry="26" fill="${_nt('#4f86a6', n)}" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let i = 0; i < 3; i++) { const k = (S * .8 + i / 3) % 1; o += `<ellipse cx="${p.street ? 50 : 0}" cy="-100" rx="${20 + k * 120}" ry="${4 + k * 14}" fill="none" stroke="#fff" stroke-width="3" opacity="${(.6 * (1 - k)).toFixed(2)}"/>`; }
+    return o;
+  }
+  // litter: curtained Roman litter carried on poles, feet at y. color, open 0..1 (curtain pulled back), hand (a small hand holds the curtain), face (person props of who sits inside), bearers:false
+  function litter(p, S) {
+    const c = p.color || '#7a2f5a', op = clamp(p.open ?? 0, 0, 1);
+    let o = `<line x1="-420" y1="-260" x2="420" y2="-260" stroke="#5b4433" stroke-width="20" stroke-linecap="round"/>`;
+    if (p.bearers !== false) for (const x of [-340, 340]) o += g(`translate(${x} 0) scale(1.05)`, person({ tunic: '#8a7a5a', legs: '#6b5a44', hair: '#2a1d14', pose: 'walk', facing: 'right' }, S + x));
+    o += `<rect x="-240" y="-470" width="480" height="230" fill="#5b4433" stroke="${C.ink}" stroke-width="5"/><path d="M-270 -470 L0 -560 L270 -470 Z" fill="${c}" stroke="${C.ink}" stroke-width="5"/>`;
+    o += `<rect x="-210" y="-450" width="420" height="190" fill="#1a1012"/>`;
+    if (p.face) o += g('translate(0 -180) scale(.62)', person(Object.assign({}, p.face, { pose: 'sit' }), S));
+    const cw = 210 * (1 - op * .75);
+    o += `<rect x="-210" y="-450" width="${cw}" height="190" fill="${c}" stroke="${C.ink}" stroke-width="4"/>` + [0, 1, 2, 3].map(i => `<line x1="${-210 + (i + .5) * cw / 4}" y1="-446" x2="${-210 + (i + .5) * cw / 4}" y2="-264" stroke="${shade(c, -.25)}" stroke-width="5"/>`).join('');
+    o += `<rect x="0" y="-450" width="210" height="190" fill="${c}" stroke="${C.ink}" stroke-width="4"/>` + [0, 1, 2, 3].map(i => `<line x1="${(i + .5) * 52}" y1="-446" x2="${(i + .5) * 52}" y2="-264" stroke="${shade(c, -.25)}" stroke-width="5"/>`).join('');
+    if (p.hand) o += `<g transform="translate(${-210 + cw} -360)"><ellipse rx="20" ry="26" fill="#f1d9bf" stroke="${C.ink}" stroke-width="3"/><path d="M8 -20 l18 -6 M10 -6 l20 -2 M10 8 l18 2" stroke="${C.ink}" stroke-width="3"/></g>`;
+    return o;
+  }
+  // wax_tablet: close-up (centre) of a wooden writing tablet with wax. lines [text], drawing 0..1 (a mountain with smoke scratched into the wax, animProps), word (big word under the drawing), wordAt 0..1
+  function wax_tablet(p, S) {
+    const dr = clamp(p.drawing ?? 0, 0, 1);
+    let o = `<rect x="-1000" y="-600" width="2000" height="1200" fill="${p.bg || '#3a2a20'}"/>`;
+    o += `<rect x="-620" y="-400" width="1240" height="800" rx="26" fill="#a0764a" stroke="${C.ink}" stroke-width="10"/><rect x="-560" y="-340" width="1120" height="680" rx="10" fill="#2f2620" stroke="${C.ink}" stroke-width="6"/>`;
+    for (let i = 0; i < 6; i++) o += `<line x1="-600" y1="${-360 + i * 150}" x2="-580" y2="${-360 + i * 150}" stroke="#5b4433" stroke-width="8"/>`;
+    const sc = '#e8d8b0';
+    (p.lines || []).forEach((t, i) => { o += `<text x="-500" y="${-230 + i * 90}" font-family="Anton" font-size="70" fill="${sc}" letter-spacing="4">${esc(t)}</text>`; });
+    if (dr > 0) {
+      const L = 1400;
+      o += `<path d="M-400 160 L-120 -200 L-40 -120 L60 -230 L420 160" stroke="${sc}" stroke-width="12" fill="none" stroke-linejoin="round" stroke-dasharray="${L}" stroke-dashoffset="${L * (1 - Math.min(1, dr * 1.6))}"/>`;
+      if (dr > .6) { const k = (dr - .6) / .4; for (let i = 0; i < 4; i++) o += `<circle cx="${-30 + Math.sin(i * 2) * 40 + i * 24}" cy="${-262 - i * 34}" r="${(22 + i * 10) * k}" fill="none" stroke="${sc}" stroke-width="9"/>`; }
+    }
+    if (p.word && (p.wordAt ?? 0) <= dr) o += `<text x="0" y="290" font-family="Anton" font-size="120" fill="${sc}" text-anchor="middle" letter-spacing="10">${esc(p.word)}</text>`;
+    if (p.stylus) o += `<line x1="520" y1="420" x2="${-40 + 460 * (1 - dr)}" y2="${-120 + 200 * (1 - dr)}" stroke="#c9a03a" stroke-width="18" stroke-linecap="round"/>`;
+    return o;
+  }
+  // rome_map: close-up (centre) map of Italy: pins [{x,y,label,color}] (map units, Rome ≈ [-40,-40], Pompeii ≈ [120,80]), smoke (little volcano puff at Vesuvius), title
+  function rome_map(p, S) {
+    let o = `<rect x="-1000" y="-600" width="2000" height="1200" fill="#4f86a6"/>`;
+    for (let i = 0; i < 12; i++) o += `<path d="M${-900 + (i * 173) % 1800} ${-500 + (i * 211) % 1000} q20 -10 40 0 q20 10 40 0" stroke="#6fa0bc" stroke-width="5" fill="none"/>`;
+    const it = [[-420, -560], [-260, -520], [-120, -470], [-60, -380], [-80, -300], [-30, -200], [60, -110], [180, -20], [260, 60], [330, 150], [420, 190], [470, 250], [430, 300], [360, 280], [380, 380], [330, 470], [270, 460], [260, 380], [200, 300], [150, 200], [60, 130], [-30, 40], [-120, -60], [-200, -170], [-300, -260], [-400, -330], [-480, -420], [-560, -480], [-620, -560]];
+    o += `<path d="M-1000 -600 L-1000 -560 L${it.map(q => q.join(' ')).join(' L')} L-1000 -560 Z M-1000 -600 H1000 V-560 H-620 Z" fill="#d9c79a" stroke="${C.ink}" stroke-width="7" stroke-linejoin="round"/>`;
+    o += `<path d="M-1000 -600 H1000 V-520 Q400 -560 -100 -520 Q-500 -540 -1000 -520 Z" fill="#d9c79a" stroke="${C.ink}" stroke-width="6"/>`;
+    o += `<path d="M300 520 L520 480 L560 560 L360 600 Z" fill="#d9c79a" stroke="${C.ink}" stroke-width="6"/>`;
+    if (p.smoke) { o += `<path d="M96 96 l24 -40 l24 40 Z" fill="#6b5a4a" stroke="${C.ink}" stroke-width="4"/>`; for (let i = 0; i < 4; i++) { const k = (S * .4 + i / 4) % 1; o += `<circle cx="${120 + k * 40}" cy="${52 - k * 160}" r="${12 + k * 40}" fill="#4a4a50" opacity="${(.7 * (1 - k)).toFixed(2)}"/>`; } }
+    (p.pins || []).forEach(q => { const b = Math.abs(Math.sin(S * 4)) * 10, col = q.color || '#c9262d'; o += `<circle cx="${q.x}" cy="${q.y}" r="${22 + b}" fill="${col}" opacity=".25"/><path d="M${q.x} ${q.y} l-20 -42 a24 24 0 1 1 40 0 Z" fill="${col}" stroke="${C.ink}" stroke-width="5"/>`; if (q.label) o += `<rect x="${q.x + 40}" y="${q.y - 60}" width="${q.label.length * 30 + 40}" height="64" rx="10" fill="#1d1f24"/><text x="${q.x + 60}" y="${q.y - 14}" font-family="Anton" font-size="44" fill="#f5c842" letter-spacing="3">${esc(q.label)}</text>`; });
+    if (p.title) o += `<text x="-560" y="420" font-family="Anton" font-size="64" fill="#f2f6f9" letter-spacing="4">${esc(p.title)}</text>`;
+    return o;
+  }
+  // coins: a pile of coins / falling coins, feet at y. n, falling (coins drop from above), gold
+  function coins(p, S) {
+    const r = rng(p.seed || 9), col = p.gold ? '#e3b93a' : '#c9ced2', n = p.n || 14; let o = '';
+    for (let i = 0; i < n; i++) { const x = (r() - .5) * 180, y = -i * 9 - r() * 10; o += `<ellipse cx="${x * (1 - i / n)}" cy="${y}" rx="40" ry="12" fill="${col}" stroke="${C.ink}" stroke-width="3"/>`; }
+    if (p.falling) for (let i = 0; i < 5; i++) { const k = (S * 1.5 + i / 5) % 1; o += `<ellipse cx="${(i - 2) * 50}" cy="${-500 + k * 420}" rx="${36 * Math.abs(Math.cos(S * 6 + i))}" ry="36" fill="${col}" stroke="${C.ink}" stroke-width="3"/>`; }
+    return o;
+  }
+  const ASSETS = { rope_ladder, silo, barn, bridge, silo_top, silo_inside, sac_closeup, talker, knife, rope_closeup, photo, photo_row, handprints, coal_map, bed, nightstand, curtains, house_stairs, doorway, daywalker, block, garage, river, field, mud_drawing, notebook, window_closeup, barrel, lid, beacon, radio_glow, sky, stars, sun, moon, cloud, skyline, ground, house, tower, tree, fence, barricade, room, stairwell, rooftop, hero, creature, horde, car, item, fire, smoke, nest, arm_closeup, footprints, puddle, bigtext, clockface, rect, person, cottage, church, manor, well, cauldron, rat, rats, fleas, cart, ship, sea, palisade, hut_in, hall_in, wound_closeup, hands_wash, hill_barn, crowd, crosses, hills, parchment, storefronts, plank_street, firestorm, embers, courthouse, water_tower, waterworks, horse, steamer, lamppost, lantern, cow, headstone, open_grave, fire_map, ruins, home, lawn, suburb_road, plank_fence, dig_hole, camp_lamp, sandbags, beams, pickup, police_car, mailbox, note_paper, envelopes, binocs, peephole, fence_gap, bedroom_in, kitchen_in, tunnel_in, tunnel_wall, house_plan, phone_view, cutaway, sink_pit, dustcloud, van, yard_sign, living_in, armchair, tea_table, mars_ground, mars_sky, earth_dot, dome, solar_array, rover, capsule, lander, parachute, hab_in, greenhouse_in, airlock_in, dust_storm, gauge, console_screen, mars_map, oxy_machine, radio_set, helmet_view, fjord, knarr, deck, longhouse, longhouse_in, fog, compass_bowl, lodestone, raven, ice_coast, north_map, viking_gear, liner, iceberg, crows_nest, boat_deck, lifeboat, cabin_in, corridor_in, wireless_in, rocket, atlantic_map, debris, floater, deckchair, attic_glow, attic_in, hospital_in, bus_stop, ambulance, morse_strip, laptop, old_photo, table_set, newspapers, walker, desert, pyramid, palm, mud_houses, bread_beer, canopy, sledge, gang, pour_closeup, rope_triangle, star_trails, wall_mark, passage_in, egypt_map, ramp_slope, rope_fray, ocean_bg, sea_station, octopus, octo_eye, porthole, station_in, fish_school, ghost_net, minisub, support_ship, buoy, light_cone, hose, egg_den, rain, earth_dam, flood_wall, flood_water, stone_bridge, roof_raft, locomotive, telegraph_in, valley_map, parlor_in, barbed_wire, truck_cab, pond, door_in, floor_prints, cam_feed, ice_bg, aurora, blizzard, polar_station, refuge_hut, flag_line, penguin_chick, emperor, huddle, penguin_line, polar_egg, ski_plane, polar_in, gen_room, ant_map, shackles, slave_block, roman_temple, pavement, roman_street, domus, atrium_in, kitchen_rm, lead_pot, amphora, oil_lamp, honey_jar, flask, couch, roman_room, peristyle, fountain, litter, wax_tablet, rome_map, coins };
+  const FULLFRAME = new Set(['pavement', 'roman_street', 'atrium_in', 'kitchen_rm', 'roman_room', 'peristyle', 'ice_bg', 'aurora', 'blizzard', 'polar_in', 'gen_room', 'truck_cab', 'pond', 'door_in', 'floor_prints', 'cam_feed', 'desert', 'star_trails', 'passage_in', 'ramp_slope', 'sky', 'stars', 'skyline', 'ground', 'room', 'stairwell', 'rooftop', 'horde', 'rect', 'river', 'field', 'silo_top', 'silo_inside', 'sea', 'hut_in', 'hall_in', 'crowd', 'hills', 'plank_street', 'firestorm', 'embers', 'lawn', 'suburb_road', 'binocs', 'peephole', 'fence_gap', 'bedroom_in', 'kitchen_in', 'tunnel_in', 'tunnel_wall', 'phone_view', 'cutaway', 'living_in', 'mars_ground', 'mars_sky', 'hab_in', 'greenhouse_in', 'airlock_in', 'dust_storm', 'helmet_view', 'fjord', 'deck', 'longhouse_in', 'fog', 'ice_coast', 'boat_deck', 'cabin_in', 'corridor_in', 'wireless_in', 'debris', 'attic_in', 'hospital_in', 'ocean_bg', 'porthole', 'station_in', 'fish_school', 'rain', 'flood_wall', 'flood_water', 'telegraph_in', 'parlor_in', 'barbed_wire']);
 
   // ---------- animation ----------
   // element: {type, x, y, scale, rot, opacity, ...props, anim:[{prop,from,to,t0,t1,ease}], loop:{bob,shake,flicker,pulse}}
