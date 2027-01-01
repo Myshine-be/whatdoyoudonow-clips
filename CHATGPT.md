@@ -11,7 +11,8 @@ next to the task, Claude's agents pick the results up on their next run.
    report wrong, weak or missing facts with URLs; suggest strong true details that are missing. Never invent facts.
 3. **Hooks** — task type `hooks`: for each part of the next episode, write 3 alternative hooks (first 2 seconds, max 12 words,
    US English, no clickbait lies) and 1 alternative TikTok title. Claude's Studio picks the best one or keeps its own.
-4. **Other tasks** a Claude agent writes for you (task file says what).
+4. **Scripts** — task type `script` (Mo, 1/1/2027): you invent the WHAT WOULD YOU DO? comedy stories, Mo picks, Claude builds and checks them.
+5. **Other tasks** a Claude agent writes for you (task file says what).
 
 ## What ChatGPT never does
 - Never post, schedule, edit or delete anything in Metricool or on the social accounts (only Claude's agents post).
@@ -37,7 +38,7 @@ Claude's agents copy this file to the dashboard on their runs (DASHBOARD.md), so
 ## Task file format (written by Claude's agents)
 ```
 status: open
-type: review | hooks | other
+type: review | hooks | script | other
 for: chatgpt
 created: <ISO> by <agent id>
 deadline: <ISO, optional>
