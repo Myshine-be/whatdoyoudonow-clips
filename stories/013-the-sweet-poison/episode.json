@@ -36,26 +36,36 @@
       "y0": -300,
       "w": 2520,
       "h": 1700,
-      "color": "#2a1d14",
+      "color": "#d9a86a",
       "type": "rect"
      },
      {
-      "x": 620,
-      "y": 780,
-      "scale": 0.9,
+      "x0": -300,
+      "y0": 900,
+      "w": 2520,
+      "h": 600,
+      "color": "#a0523a",
+      "type": "rect"
+     },
+     {
+      "x": 1250,
+      "y": 700,
+      "scale": 0.85,
       "scratch": 1,
       "steam": true,
       "type": "lead_pot"
      },
      {
-      "x": 1450,
+      "x": 1760,
       "y": 1560,
-      "scale": 2.7,
+      "scale": 2.5,
       "dress": true,
       "tunic": "#d9c4c8",
       "longHair": true,
       "hair": "#2a1d14",
       "skin": "#e8e2d6",
+      "shock": true,
+      "facing": "left",
       "type": "person"
      }
     ],
@@ -65,7 +75,7 @@
       1.0
      ]
     },
-    "vignette": 0.25
+    "vignette": 0.3
    }
   }
  },

@@ -328,7 +328,7 @@ youtube = {
     "tags": ["reborn as nobody", "ancient rome", "roman slave", "lead poisoning rome", "time travel story", "reincarnation story",
              "animated story", "storytime", "pompeii", "what would you do"],
     "thumb": {"part": 1, "beat": 24, "t": 0.6, "text": "DON'T DRINK IT",
-              "scene": S(bg("#2a1d14"), E("lead_pot", x=620, y=780, scale=.9, scratch=1, steam=True), pale(1450, 1560, sc=2.7), zoom=(1.0, 1.0), vignette=.25)},
+              "scene": S(bg("#d9a86a"), E("rect", x0=-300, y0=900, w=2520, h=600, color="#a0523a"), E("lead_pot", x=1250, y=700, scale=.85, scratch=1, steam=True), pale(1760, 1560, sc=2.5, shock=True, facing="left"), zoom=(1.0, 1.0), vignette=.3)},
 }
 
 ep = {"episode": 13, "title": "The Sweet Poison",
