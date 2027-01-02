@@ -3,6 +3,7 @@
 > **HOOK GATE (Mo, 31/12/2026): read `GROWTH.md` before writing or rendering anything. Every part must pass the hook gate; choose stories from our own numbers, never ask Mo for examples.**
 
 > **POSTING TIMES (Mo, 31/12/2026, replaces every older time in this repo): only 07:00-08:00 (use 07:30), 11:00-12:00 (12:00), 17:00-18:00 (17:30) and 21:00-22:00 (21:30), Europe/Brussels. Same part on all networks at the same time. NEVER between 22:00 and 07:00.** Long YouTube video: 12:00 (the shared YouTube upload quota is often used up before 09:00).
+> **FACEBOOK REELS (Mo, 02/01/2027, replaces the times above for Facebook only, from Meta's Creator assistant): schedule every Facebook reel in Metricool with timezone `America/Los_Angeles` (Pacific Time). Mon-Fri: 07:30 and 18:00 PT. Sat-Sun: 09:30 and 19:00 PT. Max 2 Facebook reels a day, one per slot. In Brussels time that is weekdays 16:30 and 03:00 (next day), weekend 18:30 and 04:00 (next day); it shifts one hour around the DST switches (US 14/3, EU 28/3/2027), so always enter the Pacific time. The 'never 22:00-07:00' rule and the 'same time on all networks' sync rule do NOT apply to Facebook; TikTok, Instagram and YouTube Shorts keep the times above.**
 
 **⛔ FIRST CHECK: if `handoff/FIGURES_HOLD.md` exists, obey it before anything else (no new True Story episode, no empty-queue alert).**
 **Every video (Mo, 25/12/2026): movie look with all 15 keywords (engine/LOOK.md) and "SHOW WHAT YOU TALK ABOUT" (bible/style.md): maps, mini flashbacks, close-ups.**
@@ -87,7 +88,7 @@ Verify one URL answers (curl -sI → 200) before scheduling.
 
 ## 5. Schedule (createScheduledPost, never edit/delete existing posts)
 - (Old rule "Facebook runs ahead" is cancelled. Facebook Ep 8 Part 2–4 were set to draft on purpose: never publish them.)
-- **SYNC RULE:** the same part goes to TikTok, Instagram, Facebook and YouTube Shorts at the same time, **times: see POSTING TIMES at the top** Europe/Brussels (box at the top of this file). The long YouTube video goes out at 21:00 on the day of the last part.
+- **SYNC RULE:** the same part goes to TikTok, Instagram and YouTube Shorts at the same time (Facebook: own Pacific-Time slots, see FACEBOOK REELS at the top; same part, its next free slot), **times: see POSTING TIMES at the top** Europe/Brussels (box at the top of this file). The long YouTube video goes out at 21:00 on the day of the last part.
 - **TikTok has its own hours since 25/12/2026 (Mo): 12:00 and 18:00 Europe/Brussels, same part, same day as the other channels. This overrides every "same time" rule for TikTok. From 27/12 Instagram, Facebook and YouTube Shorts share one hour, following the rotation in `bible/posting-time-test.md`.**
 - Slots: `python3 engine/next_slots.py tiktok "<last tiktok post local 'YYYY-MM-DD HH:MM'>" 4` (and instagram).
 - Parts in order per network, continuing after the last scheduled part on that network.

@@ -3,6 +3,7 @@
 > **HOOK GATE (Mo, 31/12/2026): read `../GROWTH.md` before writing or rendering anything. Every part must pass the hook gate; choose stories from our own numbers, never ask Mo for examples.**
 
 > **POSTING TIMES (Mo, 31/12/2026, replaces every older time in this repo): only 07:00-08:00 (use 07:30), 11:00-12:00 (12:00), 17:00-18:00 (17:30) and 21:00-22:00 (21:30), Europe/Brussels. Same part on all networks at the same time. NEVER between 22:00 and 07:00.** Long YouTube video: 12:00 (the shared YouTube upload quota is often used up before 09:00).
+> **FACEBOOK REELS (Mo, 02/01/2027, replaces the times above for Facebook only, from Meta's Creator assistant): schedule every Facebook reel in Metricool with timezone `America/Los_Angeles` (Pacific Time). Mon-Fri: 07:30 and 18:00 PT. Sat-Sun: 09:30 and 19:00 PT. Max 2 Facebook reels a day, one per slot. In Brussels time that is weekdays 16:30 and 03:00 (next day), weekend 18:30 and 04:00 (next day); it shifts one hour around the DST switches (US 14/3, EU 28/3/2027), so always enter the Pacific time. The 'never 22:00-07:00' rule and the 'same time on all networks' sync rule do NOT apply to Facebook; TikTok, Instagram and YouTube Shorts keep the times above.**
 
 Separate from the Silent City run (NIGHTLY.md). This run ONLY makes one standalone long-form story video per night
 for YouTube (channel WhatDoYouDoNow, Metricool brand **8832947**, youtube network only). No Shorts, no TikTok/Instagram/Facebook.
