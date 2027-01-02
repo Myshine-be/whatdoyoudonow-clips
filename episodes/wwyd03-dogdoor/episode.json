@@ -841,7 +841,8 @@
       "look": {
        "dof": 0.3,
        "particles": "none",
-       "clouds": false
+       "clouds": false,
+       "shutter": 0.003
       },
       "cast": [
        {
@@ -1034,7 +1035,8 @@
       "look": {
        "dof": 0.3,
        "particles": "none",
-       "clouds": false
+       "clouds": false,
+       "shutter": 0.006
       },
       "cast": [
        {
