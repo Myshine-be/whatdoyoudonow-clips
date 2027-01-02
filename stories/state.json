@@ -5,8 +5,8 @@
     "the-neighbor",
     "100-days-on-mars"
   ],
-  "next_series": "could-you-survive",
-  "next_n": 14,
+  "next_series": "the-neighbor",
+  "next_n": 15,
   "publish_time": "12:00 Europe/Brussels (06:00 US Eastern), YouTube only, brand 8832947 (Mo 31/12/2026: never at night)",
   "done": [
     {
@@ -139,6 +139,16 @@
       "file": "Story_013_The_Sweet_Poison",
       "scheduled": "2027-01-01 12:00 Europe/Brussels",
       "post_id": 497239898
+    },
+    {
+      "n": 14,
+      "series": "could-you-survive",
+      "slug": "014-the-city-with-no-water",
+      "title": "The City With No Water",
+      "premise": "Fictional 16-year-old milk-wagon driver in the 1906 San Francisco earthquake and fire (18-21 Apr): 5:12 foreshock, 45-60 s shaking, fire chief Sullivan hurt, water mains broken; ham and eggs fire burns City Hall + Mechanics' Pavilion; Funston's troops, looters proclamation, no indoor cooking; dynamite from 2:30 PM (black powder); free ferries, sister Nell to Oakland; last stand on Van Ness, fire jumps at midnight; you and neighbour Rossi save the house with wine-soaked sacks, then sour milk from the wagon; stops at Franklin St 5 AM; facts: 74 h, 5 sq mi, 225,000 homeless, 3,000+ dead, Telegraph Hill wine sacks real, Giannini's plank bank -> Bank of America.",
+      "file": "Story_014_The_City_With_No_Water",
+      "scheduled": "2027-01-03 12:00 Europe/Brussels",
+      "post_id": 498856860
     }
   ]
 }

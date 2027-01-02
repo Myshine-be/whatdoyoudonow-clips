@@ -1,5 +1,12 @@
 # Current state (updated by every run — newest first)
 
+<!--story014-->
+## 2027-01-02 05:15 — nightly STORIES run (Claude): Story 014 "The City With No Water" (Could You Survive, San Francisco 1906) — DONE
+- Built, checked (QC sheets, frames, end card, thumbnail), pushed and SCHEDULED: YouTube 03/01 12:00 Europe/Brussels (Metricool post 498856860). 9:05, 84.9 MB.
+- New 1906 San Francisco assets in renderer.js (SCENES.md "1906 San Francisco"). Next story: 015, series the-neighbor (new premise, never repeat 003/007/011).
+- Ready to post: —
+<!--/story014-->
+
 <!--story013-->
 ## 2027-01-01 06:25 — nightly STORIES run (Claude): Story 013 "The Sweet Poison" (Reborn as Nobody, Rome AD 75) — DONE
 - Built, checked (QC sheets, frames at 0.5/1.5/3 s, 25/50/75 %, end card, thumbnail), pushed and SCHEDULED: YouTube 01/01 12:00 Europe/Brussels (Metricool post 497239898). 9:01, 67 MB.
