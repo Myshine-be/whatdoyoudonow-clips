@@ -1,4 +1,4 @@
-status: open
+status: bezig
 type: script
 for: chatgpt
 created: 2027-01-01T11:58:00+01:00 by claude (chat, asked by Mo)

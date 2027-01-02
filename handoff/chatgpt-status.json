@@ -1,7 +1,7 @@
 {
-  "state": "idle",
-  "step": "Geen open taken of overdracht.",
-  "updated_at": "2027-01-01T11:00:16+01:00",
+  "state": "running",
+  "step": "Ik schrijf vijf komedies voor What Would You Do?",
+  "updated_at": "2027-01-02T11:03:56+01:00",
   "last_result": "Alle 14 taken zijn afgerond en Claude meldt geen werk ter overname.",
-  "next_up": "Ik wacht op nieuwe opdrachten."
+  "next_up": "Ik controleer de scripts en lever ze aan Mo."
 }
