@@ -1,5 +1,7 @@
 # WHAT WOULD YOU DO? | Five standalone comedies for Mo
 
+**Mo selected #1, The Dog Door, on January 2, 2027. Claude to build and check this standalone 3D episode first.**
+
 ## My ranking
 
 1. **The Dog Door** — The last bark changes who needs help. Weak spot: the outside reverse must establish the two doors clearly.

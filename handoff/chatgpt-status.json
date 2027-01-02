@@ -1,7 +1,7 @@
 {
   "state": "idle",
-  "step": "Vijf scripts afgeleverd.",
-  "updated_at": "2027-01-02T11:06:16+01:00",
-  "last_result": "Vijf komediescripts met vijftien openingszinnen staan klaar voor Mo.",
-  "next_up": "Mo kiest welk script Claude in 3D uitwerkt."
+  "step": "Keuze vastgelegd.",
+  "updated_at": "2027-01-02T11:23:29+01:00",
+  "last_result": "Mo heeft The Dog Door gekozen.",
+  "next_up": "Claude kan The Dog Door als eerste in 3D uitwerken en controleren."
 }
