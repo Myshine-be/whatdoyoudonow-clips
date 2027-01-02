@@ -1,0 +1,2470 @@
+{
+ "episode": 3,
+ "title": "The Dog Door",
+ "series": {
+  "name": "WHAT WOULD YOU DO?",
+  "label": "THE DOG DOOR",
+  "file": "WWYD_03_DogDoor"
+ },
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+9%",
+ "parts": [
+  {
+   "tt_hook": "HOME ALONE.",
+   "part_label": false,
+   "tt2": {
+    "hook": "HOME ALONE.",
+    "tag": "WHAT WOULD YOU DO?",
+    "beats": []
+   },
+   "beats": [
+    {
+     "text": "You see *fingers* coming through your *dog door*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "haise",
+        "id": "nb",
+        "at": [
+         -0.05,
+         0,
+         -4.93
+        ],
+        "face": 0,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f0dccb",
+         "flush": 0.25,
+         "cloth": {
+          "color": "#c8963a"
+         },
+         "trim": "#8a6424",
+         "look": {
+          "art": null,
+          "trousers": "#3a4658"
+         }
+        },
+        "mood": "neutral",
+        "dog": {
+         "low": 0.5
+        },
+        "reach": {
+         "r": [
+          -0.030000000000000002,
+          0.42,
+          -3.8
+         ],
+         "pose": "claw",
+         "to": {
+          "r": [
+           -0.020000000000000004,
+           0.24,
+           -3.6
+          ],
+          "at": 0.0,
+          "dur": 0.45
+         }
+        },
+        "blinkAt": 1.92
+       }
+      ],
+      "props": [
+       {
+        "type": "slipper",
+        "at": [
+         -0.010000000000000002,
+         0,
+         -3.36
+        ],
+        "rot": [
+         0,
+         165,
+         0
+        ],
+        "solid": false,
+        "color": "#e2557d"
+       }
+      ],
+      "cam": {
+       "from": [
+        0.4,
+        0.46,
+        -2.86
+       ],
+       "look": [
+        -0.030000000000000002,
+        0.27,
+        -3.68
+       ],
+       "to": [
+        0.32,
+        0.4,
+        -3.0
+       ],
+       "fov": 48,
+       "shake": 0.2
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": [
+        [
+         0,
+         48
+        ],
+        [
+         0.4,
+         66
+        ]
+       ]
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.05,
+     "cuts": [
+      {
+       "at": "through",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "sam",
+          "at": [
+           -0.05,
+           0,
+           -2.2
+          ],
+          "face": 180,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "wet": 0.75,
+           "cut": 0,
+           "brow": 0.42,
+           "cloth": {
+            "color": "#dfe2df",
+            "wet": 0.1
+           },
+           "trim": "#d4d8d5",
+           "look": {
+            "art": "robe",
+            "trousers": "#cfd3d0"
+           }
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "surprise"
+           ]
+          ],
+          "blinkAt": 0.84
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.24,
+          2.08,
+          -3.01
+         ],
+         "look": [
+          -0.08,
+          2.13,
+          -2.31
+         ],
+         "to": [
+          -0.221,
+          2.086,
+          -2.926
+         ],
+         "fov": 46,
+         "shake": 0.3
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": 0
+        },
+        "quality": "cinematic"
+       }
+      },
+      {
+       "at": "dog",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "slipper",
+          "at": [
+           -0.010000000000000002,
+           0,
+           -3.36
+          ],
+          "rot": [
+           0,
+           165,
+           0
+          ],
+          "solid": false,
+          "color": "#e2557d"
+         }
+        ],
+        "cam": {
+         "from": [
+          0.55,
+          0.62,
+          -2.55
+         ],
+         "look": [
+          -0.05,
+          0.5,
+          -3.9
+         ],
+         "to": [
+          0.46,
+          0.58,
+          -2.72
+         ],
+         "fov": 50
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": [
+          [
+           0,
+           62
+          ],
+          [
+           0.16,
+           -8
+          ],
+          [
+           0.3,
+           14
+          ],
+          [
+           0.44,
+           -4
+          ],
+          [
+           0.56,
+           0
+          ]
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You live *alone*. You don't own a *dog*.",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "haise",
+        "id": "nb",
+        "at": [
+         -0.78,
+         0,
+         0.78
+        ],
+        "face": 180,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#f0dccb",
+         "flush": 0.25,
+         "cloth": {
+          "color": "#c8963a"
+         },
+         "trim": "#8a6424",
+         "look": {
+          "art": null,
+          "trousers": "#3a4658"
+         }
+        },
+        "mood": "neutral",
+        "blinkAt": 1.37
+       }
+      ],
+      "props": [
+       {
+        "type": "groceries",
+        "at": [
+         0.0,
+         0,
+         0.62
+        ],
+        "rot": [
+         0,
+         20,
+         0
+        ],
+        "solid": false,
+        "scale": 1.25
+       }
+      ],
+      "cam": {
+       "from": [
+        0.1,
+        1.75,
+        5.9
+       ],
+       "look": [
+        0,
+        1.25,
+        0
+       ],
+       "to": [
+        0.06,
+        1.7,
+        5.2
+       ],
+       "fov": 46
+      },
+      "porch": {
+       "a": 0,
+       "b": 0,
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.25,
+     "cuts": [
+      {
+       "at": "don't",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "sam",
+          "at": [
+           -0.05,
+           0,
+           -2.1
+          ],
+          "face": 180,
+          "act": "idle",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "wet": 0.75,
+           "cut": 0,
+           "brow": 0.42,
+           "cloth": {
+            "color": "#dfe2df",
+            "wet": 0.1
+           },
+           "trim": "#d4d8d5",
+           "look": {
+            "art": "robe",
+            "trousers": "#cfd3d0"
+           }
+          },
+          "mood": "fear",
+          "moods": [
+           [
+            0,
+            "confused"
+           ]
+          ],
+          "blinkAt": 2.99
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          0.66,
+          0.78,
+          -3.62
+         ],
+         "look": [
+          -0.05,
+          1.42,
+          -2.1
+         ],
+         "to": [
+          0.58,
+          0.8,
+          -3.45
+         ],
+         "fov": 60
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": 0
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "*A*, call out through the door. *B*, run upstairs for your *phone*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -3.25
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "talk": true,
+        "reach": {
+         "r": [
+          0.14,
+          1.9,
+          -3.72
+         ],
+         "l": [
+          -0.24,
+          1.9,
+          -3.72
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 1.91
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.86,
+        1.98,
+        -3.74
+       ],
+       "look": [
+        -0.05,
+        1.94,
+        -3.36
+       ],
+       "to": [
+        0.78,
+        1.98,
+        -3.72
+       ],
+       "fov": 58
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 0
+      },
+      "quality": "cinematic"
+     },
+     "cuts": [
+      {
+       "at": "B",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [],
+        "cam": {
+         "from": [
+          0.98,
+          1.55,
+          5.1
+         ],
+         "look": [
+          0.95,
+          0.92,
+          5.74
+         ],
+         "to": [
+          0.97,
+          1.42,
+          5.25
+         ],
+         "fov": 38
+        },
+        "home": {
+         "bedlamp": 2.4,
+         "ring": 99,
+         "fill": 0.3
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You pick *C*. Pretend you're a *guard dog*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -2.5
+        ],
+        "face": 180,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "fear"
+         ],
+         [
+          0.5,
+          "determined"
+         ]
+        ],
+        "blinkAt": 2.44
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.23,
+        2.1,
+        -3.17
+       ],
+       "look": [
+        -0.08,
+        2.13,
+        -2.61
+       ],
+       "to": [
+        -0.212,
+        2.104,
+        -3.103
+       ],
+       "fov": 42,
+       "shake": 0.15
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 0
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.15,
+     "cuts": [
+      {
+       "at": "Pretend",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "sam",
+          "at": [
+           -0.05,
+           0,
+           -2.15
+          ],
+          "face": 180,
+          "act": "crawl",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "wet": 0.75,
+           "cut": 0,
+           "brow": 0.42,
+           "cloth": {
+            "color": "#dfe2df",
+            "wet": 0.1
+           },
+           "trim": "#d4d8d5",
+           "look": {
+            "art": "robe",
+            "trousers": "#cfd3d0"
+           }
+          },
+          "mood": "determined",
+          "dog": {
+           "wag": 1
+          },
+          "blinkAt": 1.36
+         }
+        ],
+        "props": [],
+        "cam": {
+         "from": [
+          -0.84,
+          1.3,
+          -3.78
+         ],
+         "look": [
+          0.16999999999999998,
+          0.66,
+          -2.6
+         ],
+         "to": [
+          -0.756,
+          1.2349999999999999,
+          -3.72
+         ],
+         "fov": 60
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": 0
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "*Woof*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -2.15
+        ],
+        "face": 180,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "scream",
+        "dog": {
+         "bark": [
+          0.05,
+          0.4,
+          0.7
+         ]
+        },
+        "blinkAt": 2.98
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.11,
+        0.98,
+        -3.7
+       ],
+       "look": [
+        -0.05,
+        0.97,
+        -3.06
+       ],
+       "to": [
+        0.09400000000000001,
+        0.98,
+        -3.636
+       ],
+       "fov": 48,
+       "shake": 0.6
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 0
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.6
+    },
+    {
+     "text": "\"*Easy*, buddy!\"",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "haise",
+        "id": "nb",
+        "at": [
+         -0.78,
+         0,
+         1.05
+        ],
+        "face": 180,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#f0dccb",
+         "flush": 0.25,
+         "cloth": {
+          "color": "#c8963a"
+         },
+         "trim": "#8a6424",
+         "look": {
+          "art": null,
+          "trousers": "#3a4658"
+         }
+        },
+        "mood": "surprise",
+        "talk": true,
+        "blinkAt": 1.9
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.48000000000000004,
+        1.16,
+        0.07
+       ],
+       "look": [
+        -0.78,
+        1.36,
+        0.78
+       ],
+       "to": [
+        -0.52,
+        1.18,
+        0.12
+       ],
+       "fov": 58,
+       "shake": 0.3
+      },
+      "porch": {
+       "a": 0,
+       "b": 0,
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "voice": "en-US-BrianNeural",
+     "rate": "+6%",
+     "hold": 0.1
+    },
+    {
+     "text": "You *growl*. He slides in a *cookie*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -2.15
+        ],
+        "face": 180,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "angry",
+        "dog": {
+         "low": 0.1,
+         "up": 0.34
+        },
+        "talk": true,
+        "blinkAt": 0.82
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.06999999999999999,
+        0.82,
+        -3.64
+       ],
+       "look": [
+        -0.05,
+        0.97,
+        -3.06
+       ],
+       "to": [
+        0.057999999999999996,
+        0.82,
+        -3.582
+       ],
+       "fov": 46,
+       "shake": 0.4
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 0
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.4,
+     "cuts": [
+      {
+       "at": "slides",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "sam",
+          "at": [
+           -0.05,
+           0,
+           -2.15
+          ],
+          "face": 180,
+          "act": "crawl",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "wet": 0.75,
+           "cut": 0,
+           "brow": 0.42,
+           "cloth": {
+            "color": "#dfe2df",
+            "wet": 0.1
+           },
+           "trim": "#d4d8d5",
+           "look": {
+            "art": "robe",
+            "trousers": "#cfd3d0"
+           }
+          },
+          "mood": "confused",
+          "dog": {
+           "up": -0.9,
+           "low": 0.3
+          },
+          "blinkAt": 2.43
+         }
+        ],
+        "props": [
+         {
+          "type": "biscuit",
+          "at": [
+           -0.05,
+           0.01,
+           -3.9
+          ],
+          "rot": [
+           0,
+           20,
+           0
+          ],
+          "solid": false,
+          "scale": 1.5,
+          "run": {
+           "to": [
+            0.04,
+            0,
+            0.46
+           ],
+           "t": 0.1,
+           "d": 0.6,
+           "spin": 3.5
+          }
+         }
+        ],
+        "cam": {
+         "from": [
+          0.8,
+          0.62,
+          -3.55
+         ],
+         "look": [
+          -0.05,
+          0.48,
+          -3.02
+         ],
+         "to": [
+          0.74,
+          0.58,
+          -3.55
+         ],
+         "fov": 66
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": [
+          [
+           0,
+           26
+          ],
+          [
+           0.5,
+           30
+          ],
+          [
+           0.8,
+           0
+          ]
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You *eat* it. He slides in *another*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -2.15
+        ],
+        "face": 180,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "dog": {
+         "up": 0.34
+        },
+        "talk": true,
+        "moods": [
+         [
+          0,
+          "confused"
+         ],
+         [
+          0.5,
+          "smile"
+         ]
+        ],
+        "blinkAt": 1.35
+       }
+      ],
+      "props": [
+       {
+        "type": "biscuit",
+        "at": [
+         -0.020000000000000004,
+         0.8,
+         -3.27
+        ],
+        "rot": [
+         80,
+         0,
+         14
+        ],
+        "solid": false,
+        "scale": 0.55,
+        "bite": 1
+       }
+      ],
+      "cam": {
+       "from": [
+        0.09000000000000001,
+        0.82,
+        -3.66
+       ],
+       "look": [
+        -0.05,
+        0.97,
+        -3.06
+       ],
+       "to": [
+        0.07600000000000003,
+        0.82,
+        -3.6
+       ],
+       "fov": 46
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 0
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.4,
+     "cuts": [
+      {
+       "at": "another",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [],
+        "props": [
+         {
+          "type": "biscuit",
+          "at": [
+           -0.05,
+           0.01,
+           -3.9
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false,
+          "scale": 1.5,
+          "run": {
+           "to": [
+            0.0,
+            0,
+            0.56
+           ],
+           "t": 0.06,
+           "d": 0.5,
+           "spin": -3.0
+          }
+         }
+        ],
+        "cam": {
+         "from": [
+          0.0,
+          1.2,
+          -2.45
+         ],
+         "look": [
+          -0.05,
+          0.08,
+          -3.55
+         ],
+         "to": [
+          0.0,
+          1.1,
+          -2.55
+         ],
+         "fov": 54
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": [
+          [
+           0,
+           26
+          ],
+          [
+           0.4,
+           30
+          ],
+          [
+           0.7,
+           0
+          ]
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "\"*Sit*!\"",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "haise",
+        "id": "nb",
+        "at": [
+         -0.78,
+         0,
+         1.05
+        ],
+        "face": 180,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#f0dccb",
+         "flush": 0.25,
+         "cloth": {
+          "color": "#c8963a"
+         },
+         "trim": "#8a6424",
+         "look": {
+          "art": null,
+          "trousers": "#3a4658"
+         }
+        },
+        "mood": "focus",
+        "talk": true,
+        "reach": {
+         "l": [
+          -1.02,
+          1.4,
+          0.36
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 1.89
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.44,
+        1.16,
+        0.07
+       ],
+       "look": [
+        -0.8200000000000001,
+        1.34,
+        0.78
+       ],
+       "to": [
+        -0.48000000000000004,
+        1.18,
+        0.12
+       ],
+       "fov": 62
+      },
+      "porch": {
+       "a": 0,
+       "b": 0,
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "voice": "en-US-BrianNeural",
+     "rate": "+6%",
+     "hold": 0.1
+    },
+    {
+     "text": "You *sit*. He pulls your *slipper* outside.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -2.45
+        ],
+        "face": 180,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "smile"
+         ]
+        ],
+        "reach": {
+         "r": [
+          0.06999999999999999,
+          0.1,
+          -2.95
+         ],
+         "l": [
+          -0.16999999999999998,
+          0.1,
+          -2.95
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 0.81
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        0.3,
+        0.92,
+        -3.72
+       ],
+       "look": [
+        -0.05,
+        0.92,
+        -2.45
+       ],
+       "to": [
+        0.26,
+        0.92,
+        -3.6
+       ],
+       "fov": 58
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 0
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.4,
+     "cuts": [
+      {
+       "at": "pulls",
+       "s3d": {
+        "set": "home",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "haise",
+          "id": "nb",
+          "at": [
+           -0.05,
+           0,
+           -4.93
+          ],
+          "face": 0,
+          "act": "crawl",
+          "show": "n",
+          "state": {
+           "tone": "#f0dccb",
+           "flush": 0.25,
+           "cloth": {
+            "color": "#c8963a"
+           },
+           "trim": "#8a6424",
+           "look": {
+            "art": null,
+            "trousers": "#3a4658"
+           }
+          },
+          "mood": "neutral",
+          "dog": {
+           "low": 0.5
+          },
+          "reach": {
+           "r": [
+            -0.030000000000000002,
+            0.13,
+            -3.62
+           ],
+           "pose": "grip",
+           "to": {
+            "r": [
+             -0.030000000000000002,
+             0.28,
+             -4.05
+            ],
+            "at": 0.35,
+            "dur": 0.6
+           }
+          },
+          "blinkAt": 2.42
+         }
+        ],
+        "props": [
+         {
+          "type": "slipper",
+          "at": [
+           -0.030000000000000002,
+           0,
+           -3.44
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false,
+          "color": "#e2557d",
+          "run": {
+           "to": [
+            0,
+            0.17,
+            -0.44
+           ],
+           "t": 0.35,
+           "d": 0.6
+          }
+         }
+        ],
+        "cam": {
+         "from": [
+          0.5,
+          0.42,
+          -2.9
+         ],
+         "look": [
+          -0.05,
+          0.32,
+          -3.85
+         ],
+         "to": [
+          0.42,
+          0.4,
+          -3.0
+         ],
+         "fov": 50
+        },
+        "home": {
+         "hall": 3.2,
+         "fill": 0.9,
+         "chain": false,
+         "flap": [
+          [
+           0,
+           50
+          ],
+          [
+           0.9,
+           58
+          ]
+         ]
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You grab the *toe*. You start a game of *tug-of-war*.",
+     "s3d": {
+      "set": "home",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.05,
+         0,
+         -2.2
+        ],
+        "face": 180,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "determined",
+        "dog": {
+         "low": 0.1
+        },
+        "reach": {
+         "r": [
+          0.03,
+          0.36,
+          -3.46
+         ],
+         "l": [
+          -0.13,
+          0.36,
+          -3.46
+         ],
+         "pose": "grip"
+        },
+        "blinkAt": 1.34
+       }
+      ],
+      "props": [
+       {
+        "type": "slipper",
+        "at": [
+         -0.05,
+         0.3,
+         -3.66
+        ],
+        "rot": [
+         0,
+         180,
+         0
+        ],
+        "solid": false,
+        "color": "#e2557d",
+        "tug": [
+         0,
+         0.01,
+         0.035,
+         9
+        ]
+       }
+      ],
+      "cam": {
+       "from": [
+        0.96,
+        1.08,
+        -2.95
+       ],
+       "look": [
+        -0.05,
+        0.56,
+        -3.42
+       ],
+       "to": [
+        0.9,
+        1.04,
+        -3.0
+       ],
+       "fov": 68,
+       "shake": 0.6
+      },
+      "home": {
+       "hall": 3.2,
+       "fill": 0.9,
+       "chain": false,
+       "flap": 84
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.6,
+     "cuts": [
+      {
+       "at": "tug-of-war",
+       "s3d": {
+        "set": "porch",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "haise",
+          "id": "nb",
+          "at": [
+           -0.78,
+           0,
+           1.1
+          ],
+          "face": 180,
+          "act": "crouch",
+          "show": "n",
+          "state": {
+           "tone": "#f0dccb",
+           "flush": 0.25,
+           "cloth": {
+            "color": "#c8963a"
+           },
+           "trim": "#8a6424",
+           "look": {
+            "art": null,
+            "trousers": "#3a4658"
+           }
+          },
+          "mood": "scream",
+          "reach": {
+           "r": [
+            -0.7000000000000001,
+            0.44,
+            0.5
+           ],
+           "l": [
+            -0.86,
+            0.44,
+            0.5
+           ],
+           "pose": "grip"
+          },
+          "blinkAt": 2.96
+         }
+        ],
+        "props": [
+         {
+          "type": "slipper",
+          "at": [
+           -0.78,
+           0.38,
+           0.28
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false,
+          "color": "#e2557d",
+          "tug": [
+           0,
+           0.01,
+           0.04,
+           9
+          ]
+         }
+        ],
+        "cam": {
+         "from": [
+          0.5700000000000001,
+          0.95,
+          1.55
+         ],
+         "look": [
+          -0.78,
+          0.78,
+          0.7
+         ],
+         "to": [
+          0.47,
+          0.92,
+          1.5
+         ],
+         "fov": 54,
+         "shake": 0.7
+        },
+        "porch": {
+         "a": -60,
+         "b": 0,
+         "fill": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "You stick your *head* through.",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.78,
+         -0.34,
+         -0.5
+        ],
+        "face": 0,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "dog": {
+         "up": 0
+        },
+        "reach": {
+         "r": [
+          -0.98,
+          0.0,
+          -0.4
+         ],
+         "l": [
+          -0.5800000000000001,
+          0.0,
+          -0.4
+         ],
+         "pose": "flat"
+        },
+        "moods": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          0.6,
+          "surprise"
+         ]
+        ],
+        "blinkAt": 1.88
+       }
+      ],
+      "props": [],
+      "cam": {
+       "from": [
+        -0.38,
+        0.7,
+        1.45
+       ],
+       "look": [
+        -0.78,
+        0.62,
+        0.2
+       ],
+       "to": [
+        -0.44,
+        0.7,
+        1.3
+       ],
+       "fov": 46
+      },
+      "porch": {
+       "a": [
+        [
+         0,
+         40
+        ],
+        [
+         0.3,
+         86
+        ]
+       ],
+       "b": 0,
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.45
+    },
+    {
+     "text": "\"*Wrong house*!\"",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.78,
+         -0.34,
+         -0.5
+        ],
+        "face": 0,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "surprise",
+        "dog": {
+         "up": 0,
+         "turn": -0.3
+        },
+        "reach": {
+         "r": [
+          -0.98,
+          0.0,
+          -0.4
+         ],
+         "l": [
+          -0.5800000000000001,
+          0.0,
+          -0.4
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 0.8
+       },
+       {
+        "kind": "lord_z",
+        "person": "haise",
+        "id": "nb",
+        "at": [
+         0.24,
+         0,
+         1.3
+        ],
+        "face": 218,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#f0dccb",
+         "flush": 0.25,
+         "cloth": {
+          "color": "#c8963a"
+         },
+         "trim": "#8a6424",
+         "look": {
+          "art": null,
+          "trousers": "#3a4658"
+         }
+        },
+        "mood": "surprise",
+        "talk": true,
+        "blinkAt": 0.8
+       }
+      ],
+      "props": [
+       {
+        "type": "groceries",
+        "at": [
+         0.0,
+         0,
+         0.62
+        ],
+        "rot": [
+         0,
+         20,
+         0
+        ],
+        "solid": false,
+        "scale": 1.25
+       },
+       {
+        "type": "slipper",
+        "at": [
+         -0.35,
+         0.5,
+         1.25
+        ],
+        "rot": [
+         0,
+         60,
+         0
+        ],
+        "solid": false,
+        "color": "#e2557d",
+        "drop": {
+         "t": 0.15
+        }
+       }
+      ],
+      "cam": {
+       "from": [
+        -0.15,
+        1.05,
+        3.9
+       ],
+       "look": [
+        -0.25,
+        0.9,
+        0.2
+       ],
+       "to": [
+        -0.15,
+        1.02,
+        3.6
+       ],
+       "fov": 52,
+       "shake": 0.3
+      },
+      "porch": {
+       "a": 86,
+       "b": 0,
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "voice": "en-US-BrianNeural",
+     "rate": "+10%",
+     "hold": 0.55
+    },
+    {
+     "text": "*His* dog sticks its head through the *other* door.",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [],
+      "props": [
+       {
+        "type": "dog",
+        "at": [
+         0.78,
+         -0.4,
+         -0.28
+        ],
+        "rot": [
+         0,
+         0,
+         0
+        ],
+        "solid": false
+       }
+      ],
+      "cam": {
+       "from": [
+        0.36000000000000004,
+        0.72,
+        1.6
+       ],
+       "look": [
+        0.78,
+        0.62,
+        0.25
+       ],
+       "to": [
+        0.42000000000000004,
+        0.72,
+        1.45
+       ],
+       "fov": 44
+      },
+      "porch": {
+       "a": 0,
+       "b": [
+        [
+         0,
+         0
+        ],
+        [
+         0.12,
+         86
+        ]
+       ],
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "hold": 0.7,
+     "cuts": [
+      {
+       "at": "other",
+       "s3d": {
+        "set": "porch",
+        "time": "moonlit",
+        "look": {
+         "dof": 0.3,
+         "particles": "none",
+         "clouds": false
+        },
+        "cast": [
+         {
+          "kind": "lord_z",
+          "person": "you",
+          "id": "sam",
+          "at": [
+           -0.78,
+           -0.34,
+           -0.5
+          ],
+          "face": 0,
+          "act": "crawl",
+          "show": "n",
+          "state": {
+           "tone": "#f4e8e0",
+           "flush": 0.25,
+           "wet": 0.75,
+           "cut": 0,
+           "brow": 0.42,
+           "cloth": {
+            "color": "#dfe2df",
+            "wet": 0.1
+           },
+           "trim": "#d4d8d5",
+           "look": {
+            "art": "robe",
+            "trousers": "#cfd3d0"
+           }
+          },
+          "mood": "surprise",
+          "dog": {
+           "turn": 0.5
+          },
+          "reach": {
+           "r": [
+            -0.98,
+            0.0,
+            -0.4
+           ],
+           "l": [
+            -0.5800000000000001,
+            0.0,
+            -0.4
+           ],
+           "pose": "flat"
+          },
+          "blinkAt": 1.33
+         }
+        ],
+        "props": [
+         {
+          "type": "dog",
+          "at": [
+           0.78,
+           -0.4,
+           -0.28
+          ],
+          "rot": [
+           0,
+           0,
+           0
+          ],
+          "solid": false
+         }
+        ],
+        "cam": {
+         "from": [
+          0,
+          0.95,
+          4.1
+         ],
+         "look": [
+          0,
+          0.76,
+          0
+         ],
+         "to": [
+          0,
+          0.92,
+          3.8
+         ],
+         "fov": 50
+        },
+        "porch": {
+         "a": 86,
+         "b": 86,
+         "fill": 0.8
+        },
+        "quality": "cinematic"
+       }
+      }
+     ]
+    },
+    {
+     "text": "\"*Stay*!\"",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.78,
+         -0.34,
+         -0.5
+        ],
+        "face": 0,
+        "act": "crawl",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "dog": {
+         "up": 0
+        },
+        "reach": {
+         "r": [
+          -0.98,
+          0.0,
+          -0.4
+         ],
+         "l": [
+          -0.5800000000000001,
+          0.0,
+          -0.4
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 2.95
+       },
+       {
+        "kind": "lord_z",
+        "person": "haise",
+        "id": "nb",
+        "at": [
+         0,
+         0,
+         1.15
+        ],
+        "face": 0,
+        "act": "idle",
+        "show": "n",
+        "state": {
+         "tone": "#f0dccb",
+         "flush": 0.25,
+         "cloth": {
+          "color": "#c8963a"
+         },
+         "trim": "#8a6424",
+         "look": {
+          "art": null,
+          "trousers": "#3a4658"
+         }
+        },
+        "mood": "surprise",
+        "talk": true,
+        "reach": {
+         "r": [
+          -0.72,
+          1.45,
+          1.35
+         ],
+         "l": [
+          0.72,
+          1.45,
+          1.35
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 2.95
+       }
+      ],
+      "props": [
+       {
+        "type": "dog",
+        "at": [
+         0.78,
+         -0.4,
+         -0.28
+        ],
+        "rot": [
+         0,
+         0,
+         0
+        ],
+        "solid": false
+       }
+      ],
+      "cam": {
+       "from": [
+        0,
+        0.95,
+        4.3
+       ],
+       "look": [
+        0,
+        1.15,
+        0
+       ],
+       "to": [
+        0,
+        0.95,
+        4.0
+       ],
+       "fov": 54
+      },
+      "porch": {
+       "a": 86,
+       "b": 86,
+       "fill": 0.8
+      },
+      "quality": "cinematic"
+     },
+     "voice": "en-US-BrianNeural",
+     "rate": "+6%",
+     "hold": 0.95
+    },
+    {
+     "text": "What would *you* pick? *A*, *B*, or *C*?",
+     "s3d": {
+      "set": "porch",
+      "time": "moonlit",
+      "look": {
+       "dof": 0.3,
+       "particles": "none",
+       "clouds": false
+      },
+      "cast": [
+       {
+        "kind": "lord_z",
+        "person": "you",
+        "id": "sam",
+        "at": [
+         -0.4,
+         0,
+         0.62
+        ],
+        "face": 6,
+        "act": "crouch",
+        "show": "n",
+        "state": {
+         "tone": "#f4e8e0",
+         "flush": 0.25,
+         "wet": 0.75,
+         "cut": 0,
+         "brow": 0.42,
+         "cloth": {
+          "color": "#dfe2df",
+          "wet": 0.1
+         },
+         "trim": "#d4d8d5",
+         "look": {
+          "art": "robe",
+          "trousers": "#cfd3d0"
+         }
+        },
+        "mood": "fear",
+        "moods": [
+         [
+          0,
+          "neutral"
+         ],
+         [
+          1.0,
+          "smile"
+         ]
+        ],
+        "reach": {
+         "r": [
+          -0.5,
+          0.1,
+          1.16
+         ],
+         "l": [
+          -0.24,
+          0.1,
+          1.16
+         ],
+         "pose": "flat"
+        },
+        "blinkAt": 1.87
+       }
+      ],
+      "props": [
+       {
+        "type": "dog",
+        "at": [
+         0.42,
+         0,
+         0.55
+        ],
+        "rot": [
+         0,
+         -8,
+         0
+        ],
+        "solid": false
+       },
+       {
+        "type": "biscuit",
+        "at": [
+         0.0,
+         0.01,
+         1.45
+        ],
+        "rot": [
+         0,
+         30,
+         0
+        ],
+        "solid": false,
+        "scale": 1.6
+       }
+      ],
+      "cam": {
+       "from": [
+        0.0,
+        1.0,
+        3.7
+       ],
+       "look": [
+        0.0,
+        0.86,
+        0.6
+       ],
+       "to": [
+        0.0,
+        0.98,
+        3.3
+       ],
+       "fov": 52
+      },
+      "porch": {
+       "a": 0,
+       "b": 0,
+       "fill": 1.3
+      },
+      "quality": "cinematic"
+     }
+    }
+   ],
+   "end_y": 330,
+   "end_card": "A, B...\\NOR C?"
+  }
+ ]
+}

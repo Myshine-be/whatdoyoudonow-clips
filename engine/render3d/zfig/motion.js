@@ -76,6 +76,14 @@ function crawlPose(h, T, br, X) {
   for (const [k, off, s] of [['r', 0, -1], ['l', .5, 1]]) { const q = ((ph + off) % 1 + 1) % 1, z0 = .92, z1 = z0 - stride * st; let z, y = .026, x = .24; if (q < st) z = mix(z0, z1, q / st); else { const v = (q - st) / (1 - st); z = mix(z1, z0, sm(v)); y += .1 * Math.sin(Math.PI * v); x += .07 * Math.sin(Math.PI * v); }
     flat(j, k, W(s * x, y, z), V(-s * .18, q > st ? -.25 : 0, 1), DOWN, V(s * 1, -.25, -.35), 'claw'); }
 }
+// on hands and knees like a dog (comedy, 2/1/2027): act 'crawl' with c.dog = { up: look up more (rad), turn, low: 0..1 chest down, bark: [t, t, ...], wag: 1, walk: 1, sit: 1 }
+function dogPose(h, T, br, X) {
+  const j = h.j, D = X.c.dog === true ? {} : X.c.dog, lo = D.low || 0, t = X.t; let b = 0; for (const q of D.bark || []) { const u = (t - q) / .22; if (u > 0 && u < 1) b = Math.max(b, Math.sin(Math.PI * u)); }
+  const wg = D.wag ? .16 * Math.sin(t * 13) : 0, w = (D.walk || 0) * t * 6.5, P = Math.PI / 2 - .10 + .16 * lo; j.pelvis.position.set(.25 * wg, .505, -.02 * b); j.pelvis.rotation.set(P, wg * .6, wg, 'XYZ');
+  j.chest.rotation.set(-.10 + .14 * lo + .02 * br - .10 * b, -wg * .5, -wg * .6, 'YXZ'); j.neck.rotation.set(-.62 - .5 * (D.up || 0) - .22 * b, .5 * (D.turn || 0), D.tilt ? .5 * D.tilt : 0, 'YXZ'); j.head.rotation.set(-.55 - .5 * (D.up || 0) - .16 * b, .5 * (D.turn || 0), D.tilt ? .5 * D.tilt : 0, 'YXZ');
+  for (const [k, s] of [['r', -1], ['l', 1]]) { const q = .16 * Math.sin(w + (s > 0 ? Math.PI : 0)) * (D.walk ? 1 : 0); j[k + 'Hip'].rotation.set(-P + q, 0, s * .07 - wg); j[k + 'Kn'].rotation.set(1.50, 0, 0); j[k + 'An'].rotation.set(1.05, 0, 0); }
+  h.root.updateWorldMatrix(true, true); for (const [k, s] of [['r', -1], ['l', 1]]) { const q = D.walk ? Math.sin(w + (s > 0 ? 0 : Math.PI)) : 0; flat(j, k, h.root.localToWorld(V(s * (.17 + .05 * lo), .028 + .05 * Math.max(0, q), .53 + .06 * q + .10 * lo)), V(-s * .12, 0, 1), DOWN, V(s * .7, -.1, -.7), 'flat'); }
+}
 function crouchPose(h, T, br) {
   const j = h.j; j.pelvis.position.set(.012 * Math.sin(T * .6), .44 + .004 * br, -.1); j.pelvis.rotation.set(.25, 0, 0, 'YXZ'); j.chest.rotation.set(.3 + .012 * br, .06 * Math.sin(T * .4), 0, 'YXZ'); j.neck.rotation.set(-.12 + .03 * Math.sin(T * .9), .1 * Math.sin(T * .5), 0, 'YXZ');
   leg(j, 'l', .15, ANK, .2, 0, .25); leg(j, 'r', -.14, ANK + .05, -.32, .85, .1, .15); h.root.updateWorldMatrix(true, true);
@@ -158,7 +166,7 @@ export function moveZ(h, c, X) {
   const FLOOR = !X.ride && { kneel: 1, lie: 1, lie_face: 1, crawl: 1, fall: 1, crouch: 1, carried: 1 }[act]; if (FLOOR && X.g) { X.g.rotation.x = 0; X.g.position.y = X.y0; }
   const bearer = act === 'bearer_front' ? -1 : act === 'bearer_back' ? 1 : 0;
   if (X.ride) ridePose(h, T, br, X); else if (FLOOR) { const pant = Math.sin(T * 2.6) + .25 * Math.sin(T * 5.2);
-    if (act === 'crawl') crawlPose(h, T, pant, X); else if (act === 'kneel') kneelPose(h, T, br, X.c || {}); else if (act === 'crouch') crouchPose(h, T, br); else if (act === 'lie_face') prone(h, T, pant);
+    if (act === 'crawl') (X.c && X.c.dog ? dogPose : crawlPose)(h, T, pant, X); else if (act === 'kneel') kneelPose(h, T, br, X.c || {}); else if (act === 'crouch') crouchPose(h, T, br); else if (act === 'lie_face') prone(h, T, pant);
     else if (act === 'fall') {   // knocked over: arms fly up, the hips drop, the back hits the ground and the body settles
       const k = cl(t / .72, 0, 1), st = Math.sin(Math.PI * k); j.pelvis.position.set(0, .95, 0); j.pelvis.rotation.set(0, 0, 0); leg(j, 'l', .12, ANK, .06); leg(j, 'r', -.12, ANK, -.04); const a = grab(j); liePose(h, T, pant, X); const b = grab(j);
       blend(j, a, b, k * k * (1.6 - .6 * k)); j.pelvis.position.y += .1 * st * (1 - k) + .035 * Math.max(0, Math.sin((t - .72) * 13)) * Math.exp(-Math.max(0, t - .72) * 7) * (t > .72);

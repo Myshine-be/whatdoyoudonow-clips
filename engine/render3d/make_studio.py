@@ -6,7 +6,7 @@ Result = db docs out/<job>-<item>: {"asset": id, "bytes": n, "sha": sha256}. Fin
 import os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]
 os.makedirs(os.path.join(out, "zfig"), exist_ok=True)
-for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "apollo.js", "alcatraz.js", "kidnap.js", "cellar.js", "shop.js", "house.js", "boot.js", "world.js", "map.js", "geo.js", "people.js", "anime.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js", "wild.js"): shutil.copy(os.path.join(HERE, f), out)
+for f in ("three.module.js", "look.js", "movie.js", "nature.js", "medieval.js", "jungle.js", "space.js", "apollo.js", "alcatraz.js", "kidnap.js", "cellar.js", "shop.js", "house.js", "dogdoor.js", "boot.js", "world.js", "map.js", "geo.js", "people.js", "anime.js", "director.js", "face.js", "materials.js", "environment.js", "motionplus.js", "wild.js"): shutil.copy(os.path.join(HERE, f), out)
 shutil.copytree(os.path.join(HERE, "people"), os.path.join(out, "people"), dirs_exist_ok=True, copy_function=lambda a, b: (os.path.exists(b) and os.remove(b), os.link(a, b)))   # anatomical persons + skin textures
 for f in ("human.js", "materials.js", "textures.js", "sculpt.js", "motion.js", "bear.js"): shutil.copy(os.path.join(HERE, "zfig", f), os.path.join(out, "zfig"))
 h = open(os.path.join(HERE, "scene3d.html")).read()
@@ -28,7 +28,7 @@ rep("const Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), 
 rep("  return renderer.domElement.toDataURL('image/jpeg', 0.92);\n", "  return true;\n")
 rep("window.ready = true;\n", r"""window.ready = true;
 // ---- job runner ----
-const HB = {at: '', t: performance.now()}, BUILD = '1231c';   // a job with state 'todo:<BUILD>' waits for a page that has this version (28/12/2026: an open page keeps its old files)
+const HB = {at: '', t: performance.now()}, BUILD = '0102a';   // a job with state 'todo:<BUILD>' waits for a page that has this version (28/12/2026: an open page keeps its old files)
 const GPU = (() => { try { const g = renderer.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); return String(g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER)); } catch (e) { return '?'; } })();   // which graphics card draws (shown in state/now)
 const $ = i => document.getElementById(i), say = (s, l) => { $('st').textContent = s; if (l !== undefined) $('log').textContent = l; };
 const tick = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); });   // not slowed down in a hidden tab

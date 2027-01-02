@@ -23,6 +23,7 @@ import * as JUN from './jungle.js';
 import * as ALC from './alcatraz.js';   // Alcatraz 1962
 import * as KID from './kidnap.js';   // the trunk (WHAT WOULD YOU DO #1)
 import * as SHP from './shop.js';   // the coat shop and the gas station (WHAT WOULD YOU DO #1)
+import * as DGD from './dogdoor.js';   // The Dog Door (comedy, 2/1/2027)
 import * as HSE from './house.js';   // the house with the shower (WHAT WOULD YOU DO #2)
 import * as CEL from './cellar.js';   // the house and the cellar (WHAT WOULD YOU DO #1)
 import * as APO from './apollo.js';   // Apollo 13 at film level
@@ -1319,6 +1320,7 @@ for (const [k, f] of Object.entries(ALC.PART)) PROPS[k] = p => f(p, updaters);
 for (const [k, f] of Object.entries(KID.SETS)) SETS[k] = () => f(scene, spec, updaters); for (const [k, f] of Object.entries(KID.PART)) PROPS[k] = p => f(p, updaters);
 for (const [k, f] of Object.entries(SHP.SETS)) SETS[k] = () => f(scene, spec, updaters); for (const [k, f] of Object.entries(SHP.PART)) PROPS[k] = p => f(p, updaters);
 for (const [k, f] of Object.entries(HSE.SETS)) SETS[k] = () => f(scene, spec, updaters); for (const [k, f] of Object.entries(HSE.PART)) PROPS[k] = p => f(p, updaters);
+HSE.useFlap(DGD.flap); for (const [k, f] of Object.entries(DGD.SETS)) SETS[k] = () => f(scene, spec, updaters); for (const [k, f] of Object.entries(DGD.PART)) PROPS[k] = p => f(p, updaters);
 for (const [k, f] of Object.entries(CEL.SETS)) SETS[k] = () => f(scene, spec, updaters); for (const [k, f] of Object.entries(CEL.PART)) PROPS[k] = p => f(p, updaters);
 for (const k of ['jungle', 'cabin', 'storm', 'freefall']) SETS[k] = () => JUN[k](scene, spec, updaters);
 for (const [k, f] of Object.entries({seat_row: p => JUN.seatRow(p), candy: p => JUN.candy(p), glasses: () => JUN.glasses(), hut: () => JUN.hut(), outboard: () => JUN.outboard(), fuelcan: () => JUN.fuelcan(), boat_z: () => JUN.boat(), search_plane: () => JUN.searchPlane()})) PROPS[k] = f;

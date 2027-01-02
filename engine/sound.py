@@ -422,6 +422,23 @@ def fx_paper(rng):   # an envelope torn open
     x = _t(.7); n = len(x); return _norm(_f(rng.standard_normal(n), 1800, 9000) * (.2 + (_slow(rng, n, 90) > .5)) * np.sin(np.pi * x / .7) ** .7)
 
 
+def fx_flapdoor(rng):   # a plastic dog flap: push, then it swings out, tap by tap
+    y = _hits(1.1, [(.0, 420, .7, .018), (.0, 1900, .35, .006), (.20, 380, .55, .016), (.205, 1700, .25, .006), (.37, 400, .36, .015), (.50, 390, .22, .014), (.60, 410, .12, .012)], rng); return _norm(y + .05 * _f(rng.standard_normal(len(y)), 900, 4200) * np.exp(-_t(1.1) * 7))
+def fx_growl(rng):   # a man who tries to growl
+    x = _t(1.1); f0 = 74 + 9 * np.sin(2 * np.pi * 2.1 * x) - 10 * x; ph = 2 * np.pi * np.cumsum(f0) / SR; v = sum(np.sin(k * ph) / k ** .8 for k in range(1, 26)); v = _f(v, 120, 1500) * (1 + .7 * np.sin(2 * np.pi * 27 * x)); return _norm((v + .25 * _f(rng.standard_normal(len(x)), 300, 2400)) * np.minimum(1, x / .12) * np.minimum(1, (1.1 - x) / .25))
+def fx_bark(rng):   # one dog, two barks
+    y = np.zeros(_n(.8))
+    for t0, g in ((.0, 1), (.30, .8)):
+        d = .17; x = _t(d); f = 420 * np.exp(-x * 5) + 190; ph = 2 * np.pi * np.cumsum(f) / SR; v = sum(np.sin(k * ph + .3 * k) / k ** .7 for k in range(1, 18)); v = _f(v, 350, 2600) + .9 * _f(rng.standard_normal(len(x)), 500, 3000); e = np.minimum(1, x / .008) * np.exp(-x * 17); i = _n(t0); y[i:i + len(x)] += g * v * e
+    return _norm(y)
+def fx_crunch(rng):   # teeth in a hard biscuit
+    y = np.zeros(_n(.9))
+    for b in (.0, .30, .58):
+        for _ in range(26):
+            i = _n(b + rng.random() * .13); d = .004 + .012 * rng.random(); n = _n(d); q = _f(rng.standard_normal(n + 400), 900, 6500)[200:200 + n] * np.exp(-np.arange(n) / n * 4); y[i:i + n] += q[:max(0, len(y) - i)] * (.4 + rng.random())
+    return _norm(y)
+def fx_skitter(rng):   # a biscuit slides over planks
+    x = _t(.62); y = _f(rng.standard_normal(len(x)), 700, 3800) * np.exp(-x * 4.5) * (1 + .8 * np.sin(2 * np.pi * 21 * x)) * .5; k = _hits(.62, [(.0, 900, .8, .01), (.17, 820, .5, .01), (.33, 860, .35, .01), (.50, 700, .6, .014)], rng); return _norm(y + k)
 def fx_squeeze(rng):   # a small bellows blows air into rubber
     x = _t(1.3); n = len(x); return _norm(_f(rng.standard_normal(n), 350, 2600) * np.sin(np.pi * x / 1.3) ** .8 + .25 * _norm(sum(np.sin(2 * np.pi * f * x) for f in (466, 587))) * np.sin(np.pi * x / 1.3) ** 3)
 
@@ -433,7 +450,7 @@ def jail(rng, d):   # a big stone hall at night: air, far doors, a cough of the 
     return o
 
 
-FX.update({"breath": fx_breath, "keys": fx_keys, "clang": fx_clang, "scrape": fx_scrape, "drill": fx_drill, "accordion": fx_accordion, "siren": fx_siren, "chopper": fx_chopper, "foghorn": fx_foghorn, "paper": fx_paper, "squeeze": fx_squeeze})
+FX.update({"breath": fx_breath, "keys": fx_keys, "clang": fx_clang, "scrape": fx_scrape, "drill": fx_drill, "accordion": fx_accordion, "siren": fx_siren, "chopper": fx_chopper, "foghorn": fx_foghorn, "paper": fx_paper, "squeeze": fx_squeeze, "flapdoor": fx_flapdoor, "growl": fx_growl, "bark": fx_bark, "crunch": fx_crunch, "skitter": fx_skitter})
 GAIN = {"caroff": .5, "cardoor": .6, "keylock": .55, "nails": .30, "tick": .35, "gravelstep": .55, "whistle6": .16, "thump": .55, "railbump": .75, "crossing": .16, "churchbell": .30, "gravelroad": .34, "caraway": .45, "glowring": .13, "breath": .5, "keys": .42, "clang": .95, "scrape": .4, "drill": .3, "accordion": .3, "siren": .34, "chopper": .45, "foghorn": .3, "paper": .5, "squeeze": .45, "bang": 1.0, "alarm": .17, "switch": .4, "powerdown": .4, "powerup": .4, "static": .22, "tape": .4, "engine": .75, "thunder": .75, "drip": .5, "splash": .45, "wings": .55, "plane": .5, "rip": .8, "leaves": .4, "burn": .4, "pour": .35, "bags": .6, "anvil": .4, "coins": .3, "clash": .5, "hoof": .42, "creak": .5, "arrow": .95, "impact": .9, "bodyfall": .8, "boom": .7, "whoosh": .35, "heartbeat": .6, "step": .13}
 
 
