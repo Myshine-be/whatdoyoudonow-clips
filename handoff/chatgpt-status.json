@@ -1,7 +1,7 @@
 {
-  "state": "running",
-  "step": "Ik schrijf vijf komedies voor What Would You Do?",
-  "updated_at": "2027-01-02T11:03:56+01:00",
-  "last_result": "Alle 14 taken zijn afgerond en Claude meldt geen werk ter overname.",
-  "next_up": "Ik controleer de scripts en lever ze aan Mo."
+  "state": "idle",
+  "step": "Vijf scripts afgeleverd.",
+  "updated_at": "2027-01-02T11:06:16+01:00",
+  "last_result": "Vijf komediescripts met vijftien openingszinnen staan klaar voor Mo.",
+  "next_up": "Mo kiest welk script Claude in 3D uitwerkt."
 }
