@@ -1,0 +1,9691 @@
+{
+ "episode": 14,
+ "title": "The City With No Water",
+ "series": {
+  "name": "COULD YOU SURVIVE",
+  "label": "SAN FRANCISCO · 1906",
+  "file": "Story_014_The_City_With_No_Water",
+  "end": "A NEW STORY EVERY DAY",
+  "end2": "SUBSCRIBE FOR THE NEXT ONE",
+  "badge": "COULD YOU SURVIVE"
+ },
+ "youtube": {
+  "title": "The Earthquake Broke Every Water Pipe. Then the City Caught Fire | Could You Survive?",
+  "description": "It's 5:12 AM on April 18, 1906. You're sixteen, driving a milk wagon through San Francisco, when the street under you starts to roll. The earthquake smashes the water pipes, and then the fires start. For three days the city burns, and the only thing standing between the flames and your family's house is what you can carry. A fictional survivor in a real disaster: the 1906 San Francisco earthquake and fire, the ham and eggs fire, the dynamite, the last stand on Van Ness Avenue, and the true trick with wine that saved Telegraph Hill.\n\nWould YOU have stayed to save the house, or taken the ferry? 👇\n\nCould You Survive: you, inside a real historical disaster, minute by minute. A new animated story every day. Subscribe so you don't miss the next one.\n\n#animation #storytime #whatwouldyoudo",
+  "tags": [
+   "could you survive",
+   "1906 san francisco earthquake",
+   "san francisco earthquake",
+   "san francisco fire",
+   "earthquake story",
+   "animated history",
+   "survival story",
+   "storytime",
+   "history animation",
+   "what would you do"
+  ],
+  "thumb": {
+   "part": 1,
+   "beat": 18,
+   "t": 0.6,
+   "text": "NO WATER LEFT",
+   "scene": {
+    "elements": [
+     {
+      "sky": "red",
+      "type": "sky"
+     },
+     {
+      "top": 460.0,
+      "h": 180,
+      "ground": "#1d1f24",
+      "type": "firestorm"
+     },
+     {
+      "top": 900,
+      "dark": true,
+      "crack": 0,
+      "type": "cobble_street"
+     },
+     {
+      "x": 960,
+      "y": 880,
+      "seed": 31,
+      "count": 5,
+      "tilt": 0,
+      "crack": 0,
+      "burning": 0.9,
+      "night": true,
+      "lit": false,
+      "scale": 1.0,
+      "bw": 416,
+      "type": "victorian_row"
+     },
+     {
+      "count": 60,
+      "seed": 31,
+      "type": "embers"
+     },
+     {
+      "x": 1060,
+      "y": 1120,
+      "scale": 2.2,
+      "open": true,
+      "type": "hydrant"
+     },
+     {
+      "x": 1560,
+      "y": 1560,
+      "scale": 2.6,
+      "tunic": "#4a5a6e",
+      "hat": "cap",
+      "capColor": "#3a3a44",
+      "hair": "#6b4226",
+      "legs": "#2f3038",
+      "belt": "#2a2a30",
+      "skin": "#f1d9bf",
+      "shock": true,
+      "facing": "left",
+      "type": "person"
+     }
+    ],
+    "camera": {
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    },
+    "vignette": 0.3
+   }
+  }
+ },
+ "summary": "A fictional 16-year-old milk-wagon driver in the real 1906 San Francisco earthquake and fire (18-21 April 1906): foreshock at 5:12 AM, main shock 20-25 s later, 45-60 s of strong shaking; a cornice kills a man ahead; theater dome crushes the fire station, Chief Dennis Sullivan mortally hurt; water mains broken, hydrants dry. Home west of Van Ness: mother wants coffee, cracked chimney, no fire. Ham and eggs fire (Hayes & Gough, ~9:30 AM) burns City Hall; Funston's troops; mayor's shoot-looters proclamation; indoor cooking banned; wagon carries the hurt to Golden Gate Park; dynamite from 2:30 PM, black powder starts new fires. Day 2: free railroad ferries to Oakland, sister Nell leaves with the neighbour's wife; last stand on Van Ness, mansions dynamited, 11:30 PM soldiers' line, midnight the fire jumps Van Ness. You and Mr. Rossi save the house with wine-soaked sacks, then with the sour milk from your wagon; fire stops at Franklin St by 5 AM 20 April; out on Saturday 21 April after ~74 hours; ~5 sq mi, 500+ blocks, 225,000 homeless, 3,000+ dead (official count a few hundred). Nell: 'Why does the house smell like cheese?' True facts: Telegraph Hill Italians used wine-soaked sacks; A.P. Giannini lent money from a plank across two barrels, on a handshake; Bank of Italy became Bank of America.",
+ "parts": [
+  {
+   "beats": [
+    {
+     "text": "Five twelve AM.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0.5,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 8,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "count": 26,
+        "seed": 8,
+        "ground": 900,
+        "type": "falling_bricks"
+       },
+       {
+        "x": 1250,
+        "y": 1010,
+        "scale": 0.9,
+        "rear": true,
+        "cans": 3,
+        "type": "milk_wagon"
+       },
+       {
+        "x": 640,
+        "y": 1240,
+        "scale": 1.9,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.0
+       ],
+       "focus": [
+        900,
+        620
+       ],
+       "shake": 16
+      },
+      "label": "5:12 AM"
+     }
+    },
+    {
+     "text": "The street under your wagon starts to *roll*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street",
+        "anim": [
+         {
+          "prop": "crack",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.45,
+          "ease": "out"
+         }
+        ],
+        "animProps": [
+         "crack"
+        ]
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 11,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 760,
+        "y": 1010,
+        "scale": 0.85,
+        "moving": true,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf",
+         "shock": true
+        },
+        "cans": 3,
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 12
+      }
+     }
+    },
+    {
+     "text": "Your milk cans smash onto the *stones*. Milk runs between the cobbles.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#8a8478",
+        "type": "rect"
+       },
+       {
+        "top": 640,
+        "rails": false,
+        "crack": 0.6,
+        "type": "cobble_street"
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "scale": 1.6,
+        "tipped": true,
+        "spill": 0.9,
+        "type": "milk_can"
+       },
+       {
+        "x": 1180,
+        "y": 880,
+        "scale": 1.4,
+        "tipped": true,
+        "spill": 0.6,
+        "type": "milk_can"
+       },
+       {
+        "x": 1500,
+        "y": 900,
+        "scale": 1.5,
+        "type": "milk_can"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.0
+       ],
+       "shake": 10
+      }
+     }
+    },
+    {
+     "text": "San Francisco. April eighteenth, nineteen oh *six*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 0,
+        "title": "APRIL 18, 1906",
+        "pins": [
+         {
+          "x": 320,
+          "y": -80,
+          "label": "SAN FRANCISCO"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1100,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Along the coast, the ground is splitting open for almost three hundred *miles*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 0,
+        "epicenter": true,
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      },
+      "overlay": "296 MILES",
+      "overlayAt": 0.5
+     }
+    },
+    {
+     "text": "You're sixteen. You drive a milk wagon, every morning, before the city wakes *up*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 5,
+        "count": 6,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 960,
+        "y": 1010,
+        "scale": 0.85,
+        "moving": true,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf",
+         "smile": true
+        },
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      },
+      "label": "YOU, 16"
+     }
+    },
+    {
+     "text": "The shaking stops. Daisy, your horse, is *trembling*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 12,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 900,
+        "y": 1010,
+        "scale": 0.95,
+        "cans": 1,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf"
+        },
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1340,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "You count. Ten seconds. Fifteen. *Twenty*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 12,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 900,
+        "y": 1040,
+        "scale": 1.5,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 1040,
+        "scale": 0.9,
+        "color": "#8a5a3a",
+        "type": "horse"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        1000,
+        600
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then the real earthquake *hits*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street",
+        "anim": [
+         {
+          "prop": "crack",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.45,
+          "ease": "out"
+         }
+        ],
+        "animProps": [
+         "crack"
+        ]
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 14,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "count": 26,
+        "seed": 14,
+        "ground": 900,
+        "type": "falling_bricks"
+       },
+       {
+        "x": 900,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.0
+       ],
+       "shake": 22
+      },
+      "overlay": "THE REAL ONE"
+     }
+    },
+    {
+     "text": "The whole street rises and falls like a *wave*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street",
+        "anim": [
+         {
+          "prop": "crack",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.45,
+          "ease": "out"
+         }
+        ],
+        "animProps": [
+         "crack"
+        ]
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 9,
+        "count": 6,
+        "tilt": 6,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 960,
+        "y": 1030,
+        "scale": 0.8,
+        "rear": true,
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ],
+       "shake": 18
+      }
+     }
+    },
+    {
+     "text": "Chimneys snap off the roofs. Bricks pour down like *rain*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 6,
+        "count": 6,
+        "tilt": 4,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row",
+        "broken": 2
+       },
+       {
+        "count": 30,
+        "seed": 6,
+        "ground": 900,
+        "type": "falling_bricks"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 14
+      }
+     }
+    },
+    {
+     "text": "A stone ledge falls from a hotel. The man walking ahead of you is *gone*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 15,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts",
+        "signs": [
+         "HOTEL",
+         "HOTEL"
+        ]
+       },
+       {
+        "count": 26,
+        "seed": 15,
+        "ground": 900,
+        "type": "falling_bricks"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.4,
+        "type": "dustcloud"
+       },
+       {
+        "x": 600,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "shake": 12
+      }
+     }
+    },
+    {
+     "text": "You can't stand. You can't even *crawl*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street",
+        "anim": [
+         {
+          "prop": "crack",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.45,
+          "ease": "out"
+         }
+        ],
+        "animProps": [
+         "crack"
+        ]
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 15,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 900,
+        "y": 1060,
+        "scale": 1.5,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "crawl",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.15,
+        1.25
+       ],
+       "focus": [
+        900,
+        800
+       ],
+       "shake": 16
+      }
+     }
+    },
+    {
+     "text": "Across the street, the front wall peels off a boarding house. You can see right inside. Beds. A table. A lamp, still *burning*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 17,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "seed": 5,
+        "count": 3,
+        "scale": 0.8,
+        "type": "ruins"
+       },
+       {
+        "x": 1250,
+        "y": 640,
+        "scale": 1.2,
+        "lit": true,
+        "type": "lantern"
+       },
+       {
+        "count": 26,
+        "seed": 17,
+        "ground": 900,
+        "type": "falling_bricks"
+       },
+       {
+        "x": 600,
+        "y": 1050,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1150,
+        620
+       ],
+       "shake": 8
+      }
+     }
+    },
+    {
+     "text": "Forty-five seconds. Maybe a full *minute*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "45–60",
+         "SECONDS"
+        ],
+        "size": 150,
+        "lh": 190,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 8
+      }
+     }
+    },
+    {
+     "text": "Then, *silence*. Just dust, and dogs barking.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 16,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 600,
+        "y": 960,
+        "scale": 1.6,
+        "type": "dustcloud"
+       },
+       {
+        "x": 1500,
+        "y": 980,
+        "scale": 1.3,
+        "type": "dustcloud"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ]
+      }
+     }
+    },
+    {
+     "text": "First rule after an earthquake: get away from brick *walls*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 16,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 1060,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "pull",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 600,
+        "y": 1060,
+        "scale": 0.85,
+        "color": "#8a5a3a",
+        "flip": true,
+        "type": "horse"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "AWAY FROM WALLS"
+     }
+    },
+    {
+     "text": "Down the street, a theater dome has crashed into the fire *station*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 18,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts",
+        "signs": [
+         "FIRE DEPT",
+         "THEATER"
+        ]
+       },
+       {
+        "x": 1100,
+        "y": 900,
+        "seed": 4,
+        "count": 5,
+        "smoke": true,
+        "scale": 0.7,
+        "type": "ruins"
+       },
+       {
+        "x": 500,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "fireman",
+        "tunic": "#2a3a6a",
+        "legs": "#22222a",
+        "capColor": "#1d1f24",
+        "hair": "#3a2a20",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 760,
+        "y": 1050,
+        "scale": 1.15,
+        "hat": "fireman",
+        "tunic": "#2a3a6a",
+        "legs": "#22222a",
+        "capColor": "#1d1f24",
+        "hair": "#3a2a20",
+        "pose": "point",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Inside, the city's fire chief lies badly hurt under the *rubble*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 18,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 6,
+        "count": 6,
+        "scale": 0.8,
+        "type": "ruins"
+       },
+       {
+        "x": 960,
+        "y": 1060,
+        "scale": 1.15,
+        "hat": "fireman",
+        "tunic": "#2a3a6a",
+        "legs": "#22222a",
+        "capColor": "#1d1f24",
+        "hair": "#3a2a20",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "fireman",
+        "tunic": "#2a3a6a",
+        "legs": "#22222a",
+        "capColor": "#1d1f24",
+        "hair": "#3a2a20",
+        "pose": "kneel",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.18
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "A fireman opens a *hydrant*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 21,
+        "count": 6,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "fireman",
+        "tunic": "#2a3a6a",
+        "legs": "#22222a",
+        "capColor": "#1d1f24",
+        "hair": "#3a2a20",
+        "pose": "hold",
+        "item": "wrench",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1040,
+        "scale": 1.5,
+        "open": true,
+        "type": "hydrant"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1000,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nothing. Not one *drop*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a4640",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1080,
+        "scale": 3.0,
+        "open": true,
+        "type": "hydrant"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1150,
+        560
+       ]
+      },
+      "overlay": "NO WATER",
+      "overlayAt": 0.3
+     }
+    },
+    {
+     "text": "The quake has smashed the big water pipes under the *city*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#5a4030",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 480,
+        "color": "#8a8478",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 170,
+        "w": 2520,
+        "h": 14,
+        "color": "#3a3834",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 520,
+        "w": 1130,
+        "h": 110,
+        "color": "#3a4650",
+        "type": "rect"
+       },
+       {
+        "x0": 1010,
+        "y0": 560,
+        "w": 1300,
+        "h": 110,
+        "color": "#3a4650",
+        "type": "rect"
+       },
+       {
+        "x0": 800,
+        "y0": 500,
+        "w": 40,
+        "h": 150,
+        "color": "#2a323a",
+        "type": "rect"
+       },
+       {
+        "x0": 1000,
+        "y0": 540,
+        "w": 40,
+        "h": 150,
+        "color": "#2a323a",
+        "type": "rect"
+       },
+       {
+        "x": 920,
+        "y": 780,
+        "scale": 1.6,
+        "color": "#5a7a90",
+        "type": "puddle"
+       },
+       {
+        "x": 920,
+        "y": 640,
+        "scale": 0.5,
+        "opacity": 0.5,
+        "type": "smoke"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      },
+      "label": "UNDER THE STREET",
+      "overlay": "BROKEN PIPES",
+      "overlayAt": 0.4
+     }
+    },
+    {
+     "text": "And over the rooftops, the first columns of smoke start to *rise*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 7,
+        "count": 6,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row",
+        "smoke": 1,
+        "chimneyFire": 4
+       },
+       {
+        "x": 400,
+        "y": 500,
+        "scale": 1.4,
+        "type": "smoke"
+       },
+       {
+        "x": 1600,
+        "y": 460,
+        "scale": 1.6,
+        "type": "smoke"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Home. Mom. Your little sister, *Nell*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0,
+        "rain": false,
+        "type": "parlor_in"
+       },
+       {
+        "x": 800,
+        "y": 1000,
+        "scale": 1.3,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1000,
+        "scale": 0.85,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "HOME",
+      "tint": [
+       "#704214",
+       0.3
+      ]
+     }
+    },
+    {
+     "text": "You whip Daisy into a gallop, west, toward Van Ness *Avenue*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 1,
+        "vanness": true,
+        "you": [
+         300,
+         -120
+        ],
+        "pins": [
+         {
+          "x": -20,
+          "y": -40,
+          "label": "HOME"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "People stand in the street in their nightclothes. Nobody *speaks*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 22,
+        "count": 6,
+        "tilt": 2,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "count": 10,
+        "y0": 960,
+        "y1": 1060,
+        "size": 0.95,
+        "seed": 7,
+        "type": "crowd"
+       },
+       {
+        "x": 1500,
+        "y": 1040,
+        "scale": 0.7,
+        "moving": true,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf"
+        },
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         40,
+         0
+        ],
+        [
+         -40,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "In the Mission, a hotel on Valencia Street sinks into the soft *ground*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 27,
+        "count": 4,
+        "tilt": 9,
+        "crack": 1,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 420,
+        "type": "victorian_row"
+       },
+       {
+        "x": 960,
+        "y": 960,
+        "scale": 1.5,
+        "type": "dustcloud"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 6
+      },
+      "label": "VALENCIA STREET"
+     }
+    },
+    {
+     "text": "The people on the fourth floor just step out, onto the *street*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 1260,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 1240,
+        "seed": 27,
+        "count": 4,
+        "tilt": 7,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 520,
+        "type": "victorian_row"
+       },
+       {
+        "top": 1000,
+        "type": "cobble_street"
+       },
+       {
+        "count": 6,
+        "y0": 1010,
+        "y1": 1070,
+        "size": 0.95,
+        "seed": 13,
+        "pose": "scared",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Your wooden house is still standing. Crooked, but *standing*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 520,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1500,
+        "y": 1030,
+        "scale": 0.7,
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "YOUR HOUSE"
+     }
+    },
+    {
+     "text": "Mom is on the steps with Nell in her arms. Both *alive*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 900,
+        "y": 1020,
+        "scale": 1.3,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1050,
+        "y": 1020,
+        "scale": 0.85,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1350,
+        "y": 1030,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nell won't stop shaking. You put your cap on her head. It covers her whole *face*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 2.4,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Inside, every picture is on the floor. The piano has walked halfway across the *room*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.1,
+        "rain": false,
+        "type": "parlor_in"
+       },
+       {
+        "top": 900,
+        "count": 6,
+        "seed": 5,
+        "type": "debris"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.3,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "tint": [
+       "#704214",
+       0.2
+      ]
+     }
+    },
+    {
+     "text": "\"I'll make coffee,\" Mom says. \"We all need *coffee*.\"",
+     "scene": {
+      "elements": [
+       {
+        "kettle": true,
+        "pan": true,
+        "crack": 0.6,
+        "type": "stove_in"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.35,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "mug",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You look at the chimney. It's cracked right *through*.",
+     "scene": {
+      "elements": [
+       {
+        "kettle": true,
+        "crack": 1,
+        "window": false,
+        "type": "stove_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.35
+       ],
+       "focus": [
+        790,
+        300
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"No fire,\" you say. \"Not *today*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2026",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "But a few blocks away, on Hayes Street, a woman is making *breakfast*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": true,
+        "pan": "eggs",
+        "crack": 0.7,
+        "view": "day",
+        "type": "stove_in"
+       },
+       {
+        "x": 1150,
+        "y": 1000,
+        "scale": 1.35,
+        "dress": true,
+        "tunic": "#7a8a6a",
+        "hair": "#4a3324",
+        "hat": "coif",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        800,
+        560
+       ]
+      },
+      "label": "HAYES STREET"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Nine thirty AM. Her stove heats the broken *chimney*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": true,
+        "pan": "eggs",
+        "crack": 1,
+        "wallFire": 0.2,
+        "type": "stove_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        790,
+        420
+       ]
+      },
+      "label": "9:30 AM"
+     }
+    },
+    {
+     "text": "The wall behind it catches *fire*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": true,
+        "pan": "eggs",
+        "crack": 1,
+        "wallFire": 0,
+        "animProps": [
+         "wallFire"
+        ],
+        "anim": [
+         {
+          "prop": "wallFire",
+          "from": 0.1,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "inout"
+         }
+        ],
+        "type": "stove_in"
+       },
+       {
+        "x": 1300,
+        "y": 1000,
+        "scale": 1.35,
+        "dress": true,
+        "tunic": "#7a8a6a",
+        "hair": "#4a3324",
+        "hat": "coif",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then the *roof*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 31,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0.9,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 520,
+        "type": "victorian_row",
+        "burnSet": [
+         1
+        ]
+       },
+       {
+        "count": 60,
+        "seed": 31,
+        "type": "embers"
+       },
+       {
+        "count": 6,
+        "y0": 960,
+        "y1": 1060,
+        "size": 0.95,
+        "seed": 4,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        760,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "There's no water to stop it. So it *spreads*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 31,
+        "count": 6,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0.8,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row",
+        "burnSet": [
+         0,
+         1,
+         2
+        ]
+       },
+       {
+        "x": 1500,
+        "y": 1010,
+        "scale": 1.2,
+        "open": true,
+        "type": "hydrant"
+       },
+       {
+        "count": 60,
+        "seed": 31,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "People will call it the *ham* and eggs fire.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "THE",
+         "\"HAM AND EGGS\"",
+         "FIRE"
+        ],
+        "size": 110,
+        "lh": 160,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "It races east, straight toward City *Hall*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.95,
+        "type": "city_hall"
+       },
+       {
+        "top": 980,
+        "h": 160,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "CITY HALL"
+     }
+    },
+    {
+     "text": "On the way, it reaches the Mechanics' Pavilion, a giant hall turned into a *hospital*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 42,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts",
+        "signs": [
+         "PAVILION",
+         "HOSPITAL"
+        ]
+       },
+       {
+        "x": 1300,
+        "y": 420,
+        "scale": 1.5,
+        "type": "smoke"
+       },
+       {
+        "count": 8,
+        "y0": 960,
+        "y1": 1060,
+        "size": 0.95,
+        "seed": 14,
+        "pose": "run",
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "MECHANICS' PAVILION"
+     }
+    },
+    {
+     "text": "Doctors and nurses rush out more than three hundred patients as the fire *arrives*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 42,
+        "count": 6,
+        "dark": false,
+        "burning": 0.6,
+        "scale": 1.05,
+        "type": "storefronts",
+        "signs": [
+         "PAVILION",
+         "HOSPITAL"
+        ]
+       },
+       {
+        "count": 60,
+        "seed": 42,
+        "type": "embers"
+       },
+       {
+        "x": 700,
+        "y": 1060,
+        "scale": 1.0,
+        "hat": "none",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 900,
+        "y": 1040,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#f4f0e6",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "hat": "coif",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "none",
+        "tunic": "#f4f0e6",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "pull",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Soldiers march down Market Street with rifles on their *shoulders*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 33,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 500,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "walk",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 760,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "walk",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 1020,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "walk",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 1280,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "walk",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 1540,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "walk",
+        "item": "rifle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "General Frederick Funston has sent in the *army*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2620",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "label": "GEN. FUNSTON"
+     }
+    },
+    {
+     "text": "Then the mayor gives an order. Soldiers may shoot anyone caught *looting*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "PROCLAMATION",
+         "LOOTERS",
+         "WILL BE SHOT"
+        ],
+        "size": 100,
+        "lh": 150,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "And nobody may light a stove indoors. Not one, in the whole *city*.",
+     "scene": {
+      "elements": [
+       {
+        "fire": false,
+        "pan": true,
+        "crack": 1,
+        "dark": true,
+        "window": false,
+        "type": "stove_in"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "overlay": "NO FIRES INSIDE"
+     }
+    },
+    {
+     "text": "So families cook in the street, on stoves dragged onto the *sidewalk*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 34,
+        "count": 6,
+        "tilt": 2,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 700,
+        "y": 1010,
+        "scale": 0.6,
+        "fire": true,
+        "type": "cauldron"
+       },
+       {
+        "x": 950,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "bowl",
+        "type": "person"
+       },
+       {
+        "x": 1120,
+        "y": 1020,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You have a wagon. And the city is full of hurt *people*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 35,
+        "count": 6,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1250,
+        "y": 1030,
+        "scale": 0.85,
+        "type": "milk_wagon"
+       },
+       {
+        "x": 600,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "point",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "You stack the milk cans behind the house. You're going to need the *space*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1380,
+        "y": 1020,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1460,
+        "y": 1010,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1540,
+        "y": 1025,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1000,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "milkcan",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1250,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "A girl with a broken arm. An old man who can't *walk*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 36,
+        "count": 6,
+        "tilt": 3,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 760,
+        "y": 1030,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#7fa0c0",
+        "hair": "#2a1d14",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "pose": "cough",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "none",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#d8d8d8",
+        "skin": "#e6c2a0",
+        "pose": "kneel",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You drive them to Golden Gate Park. It's turning into a city of *tents*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "color": "#5f7a3e",
+        "type": "hills"
+       },
+       {
+        "color": "#6a8a44",
+        "seed": 9,
+        "y": 860,
+        "type": "field"
+       },
+       {
+        "x": 140,
+        "y": 900,
+        "seed": 20,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 1790,
+        "y": 900,
+        "seed": 21,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "count": 7,
+        "seed": 3,
+        "night": false,
+        "type": "tents"
+       },
+       {
+        "x": 760,
+        "y": 1040,
+        "scale": 0.8,
+        "moving": true,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf"
+        },
+        "type": "milk_wagon"
+       },
+       {
+        "count": 8,
+        "y0": 960,
+        "y1": 1060,
+        "size": 0.95,
+        "seed": 11,
+        "x0": 1100,
+        "x1": 1800,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "GOLDEN GATE PARK"
+     }
+    },
+    {
+     "text": "A nurse waves you in and points at the grass. \"Put them there. Then go get *more*.\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 760,
+        "color": "#5f7a3e",
+        "type": "hills"
+       },
+       {
+        "color": "#6a8a44",
+        "seed": 9,
+        "y": 860,
+        "type": "field"
+       },
+       {
+        "x": 140,
+        "y": 900,
+        "seed": 20,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 1790,
+        "y": 900,
+        "seed": 21,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "count": 7,
+        "seed": 3,
+        "night": false,
+        "type": "tents"
+       },
+       {
+        "x": 760,
+        "y": 1040,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#f4f0e6",
+        "hair": "#5a3a24",
+        "skin": "#e6c2a0",
+        "hat": "coif",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1060,
+        "scale": 1.0,
+        "hat": "none",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#d8d8d8",
+        "skin": "#e6c2a0",
+        "pose": "lie",
+        "type": "person"
+       },
+       {
+        "x": 1450,
+        "y": 1040,
+        "scale": 1.2,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Trip after trip. All *day*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 1,
+        "you": [
+         -300,
+         60
+        ],
+        "pins": [
+         {
+          "x": -20,
+          "y": -40,
+          "label": "HOME"
+         }
+        ],
+        "ferry": false,
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.05,
+        1.15
+       ],
+       "focus": [
+        760,
+        560
+       ]
+      }
+     }
+    },
+    {
+     "text": "On your fifth trip, a soldier grabs Daisy's bridle. \"That wagon belongs to the army *now*.\"",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 36,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 900,
+        "y": 1030,
+        "scale": 0.85,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf",
+         "shock": true
+        },
+        "type": "milk_wagon"
+       },
+       {
+        "x": 1500,
+        "y": 1040,
+        "scale": 1.2,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "point",
+        "facing": "left",
+        "item": "rifle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1250,
+        640
+       ]
+      }
+     }
+    },
+    {
+     "text": "You point at the old man moaning in the back. The soldier looks. And lets you *go*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2620",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "At two thirty, near the Mint, the army starts setting off *dynamite*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 37,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 1000,
+        "y": 900,
+        "size": 1.1,
+        "k": 0,
+        "animProps": [
+         "k"
+        ],
+        "anim": [
+         {
+          "prop": "k",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.9,
+          "ease": "out"
+         }
+        ],
+        "type": "blast"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "shake": 16
+      },
+      "label": "2:30 PM"
+     }
+    },
+    {
+     "text": "The plan: blow up buildings, so the fire has nothing left to *eat*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 38,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 760,
+        "y": 900,
+        "seed": 9,
+        "count": 4,
+        "scale": 0.7,
+        "type": "ruins"
+       },
+       {
+        "x": 1300,
+        "y": 1040,
+        "scale": 1.2,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "But some crews use the wrong explosive. Black *powder*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2620",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.6,
+        "color": "#2a2a2e",
+        "type": "barrel"
+       },
+       {
+        "x": 960,
+        "y": 420,
+        "text": "BLACK POWDER",
+        "size": 110,
+        "color": "#f5c842",
+        "type": "bigtext"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "It throws burning wood into streets that weren't on fire *yet*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 39,
+        "count": 6,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0.6,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row",
+        "burnSet": [
+         3,
+         4
+        ]
+       },
+       {
+        "x": 1500,
+        "y": 880,
+        "size": 0.8,
+        "k": 0.3,
+        "animProps": [
+         "k"
+        ],
+        "anim": [
+         {
+          "prop": "k",
+          "from": 0.2,
+          "to": 1,
+          "t0": 0,
+          "t1": 1,
+          "ease": "out"
+         }
+        ],
+        "type": "blast"
+       },
+       {
+        "count": 60,
+        "seed": 39,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ],
+       "shake": 10
+      }
+     }
+    },
+    {
+     "text": "City Hall, already wrecked by the quake, burns. Its tower stands over the ruins like a *skeleton*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 0.95,
+        "ruin": true,
+        "smoke": true,
+        "type": "city_hall"
+       },
+       {
+        "count": 50,
+        "seed": 4,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        380
+       ]
+      }
+     }
+    },
+    {
+     "text": "That night, nobody needs a lamp. The whole sky is *orange*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 40,
+        "count": 6,
+        "tilt": 3,
+        "crack": 0,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 360,
+        "type": "victorian_row"
+       },
+       {
+        "x": 800,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1030,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1020,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mom counts what's left. A loaf of bread. Four eggs. And twelve cans of milk you never *delivered*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 800,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "bowl",
+        "type": "person"
+       },
+       {
+        "x": 1100,
+        "y": 1010,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1180,
+        "y": 1020,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1260,
+        "y": 1010,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1340,
+        "y": 1025,
+        "scale": 1.0,
+        "type": "milk_can"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        1050,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "All night, the dynamite keeps going off. Boom. Then quiet. Then *boom*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 41,
+        "type": "stars"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 41,
+        "count": 5,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 416,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1500,
+        "y": 700,
+        "size": 0.6,
+        "k": 0.2,
+        "animProps": [
+         "k"
+        ],
+        "anim": [
+         {
+          "prop": "k",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 0.8,
+          "ease": "out"
+         }
+        ],
+        "type": "blast"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.06
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "You sleep sitting up in the wagon, in front of your *house*, with the reins in your hands in case Daisy bolts.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 23,
+        "type": "stars"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1100,
+        "y": 1030,
+        "scale": 0.9,
+        "driver": {
+         "tunic": "#4a5a6e",
+         "hat": "cap",
+         "capColor": "#3a3a44",
+         "hair": "#6b4226",
+         "legs": "#2f3038",
+         "belt": "#2a2a30",
+         "skin": "#f1d9bf",
+         "eyesClosed": true
+        },
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "At sunrise, a soldier rides down your *street*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1300,
+        "y": 1040,
+        "scale": 0.9,
+        "color": "#3a2a20",
+        "run": true,
+        "flip": true,
+        "type": "horse"
+       },
+       {
+        "x": 1300,
+        "y": 840,
+        "scale": 1.0,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "DAY 2"
+     }
+    },
+    {
+     "text": "\"Get ready to leave,\" he shouts. \"The fire is coming *this* way.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2a26",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "shout": true,
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.2
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      },
+      "overlay": "GET OUT"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "Day two. Thursday, April nineteenth. The fire has burned for a whole day, and it is still *growing*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 2,
+        "vanness": true,
+        "pins": [
+         {
+          "x": -20,
+          "y": -40,
+          "label": "HOME"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "APRIL 19"
+     }
+    },
+    {
+     "text": "Half the city is walking to the water, dragging trunks over the *stones*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 480,
+        "h": 200,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 41,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "count": 14,
+        "y0": 960,
+        "y1": 1060,
+        "size": 0.95,
+        "seed": 21,
+        "item": "bundle",
+        "itemShare": 0.7,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "The railroad's ferries carry people across the bay to Oakland. For *free*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "h": 160,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 700,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 1100,
+        "y": 800,
+        "scale": 0.9,
+        "crowd": true,
+        "moving": true,
+        "type": "ferry"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 600,
+        "color": "#6a5440",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 16,
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "count": 12,
+        "y0": 960,
+        "y1": 1070,
+        "size": 0.95,
+        "item": "bundle",
+        "itemShare": 0.5,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "THE FERRIES"
+     }
+    },
+    {
+     "text": "The crowd at the docks is so thick, you can't even see the *water*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 560,
+        "h": 160,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 700,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 1100,
+        "y": 800,
+        "scale": 0.9,
+        "crowd": true,
+        "moving": true,
+        "type": "ferry"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 600,
+        "color": "#6a5440",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 16,
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "count": 26,
+        "y0": 960,
+        "y1": 1070,
+        "size": 0.95,
+        "item": "bundle",
+        "itemShare": 0.5,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "People carry the strangest things. A birdcage. A sewing machine. A clock with no *hands*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 700,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 1100,
+        "y": 800,
+        "scale": 0.9,
+        "crowd": true,
+        "moving": true,
+        "type": "ferry"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 600,
+        "color": "#6a5440",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 16,
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "count": 10,
+        "y0": 960,
+        "y1": 1070,
+        "size": 0.95,
+        "item": "bundle",
+        "itemShare": 0.5,
+        "type": "crowd"
+       },
+       {
+        "x": 800,
+        "y": 1050,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#7a6a4a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "item": "bundle",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1050,
+        "scale": 1.2,
+        "hat": "bowler",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "skin": "#e6c2a0",
+        "item": "chest",
+        "pose": "hold",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ],
+       "focus": [
+        960,
+        700
+       ]
+      }
+     }
+    },
+    {
+     "text": "But Mom won't go. \"Your father built this house with his own hands,\" she says. \"I'm not leaving it to *burn*.\"",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0,
+        "rain": false,
+        "type": "parlor_in"
+       },
+       {
+        "x": 900,
+        "y": 1000,
+        "scale": 1.4,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "facing": "right",
+        "angry": true,
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "So you make a deal. Nell goes across the bay with Mrs. Rossi from next *door*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 760,
+        "y": 1020,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#3a5a4a",
+        "hair": "#1d1410",
+        "skin": "#f1d9bf",
+        "hat": "bonnet",
+        "type": "person"
+       },
+       {
+        "x": 950,
+        "y": 1020,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "item": "bundle",
+        "pose": "hold",
+        "type": "person"
+       },
+       {
+        "x": 1400,
+        "y": 1030,
+        "scale": 1.15,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Nell hands your cap back. You put it back on her head. \"Give it to me when you come *home*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 760,
+        "y": 1300,
+        "scale": 2.2,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#4a5a6e",
+        "hat": "none",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mom stays. You stay. And so does Mr. Rossi, with his wife's *orders*: save the house.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 24,
+        "count": 3,
+        "tilt": 2,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 700,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "type": "person"
+       },
+       {
+        "x": 950,
+        "y": 1030,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1030,
+        "scale": 1.2,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "At the dock, Nell waves from the rail until you can't see her *anymore*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "day",
+        "type": "sky"
+       },
+       {
+        "x": 420,
+        "y": 170,
+        "w": 300,
+        "type": "cloud"
+       },
+       {
+        "x": 1500,
+        "y": 120,
+        "w": 240,
+        "type": "cloud"
+       },
+       {
+        "top": 700,
+        "color": "#3f6b86",
+        "type": "sea"
+       },
+       {
+        "x": 1250,
+        "y": 800,
+        "scale": 0.9,
+        "crowd": true,
+        "moving": true,
+        "type": "ferry"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 600,
+        "color": "#6a5440",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 880,
+        "w": 2520,
+        "h": 16,
+        "color": "#4a3a2a",
+        "type": "rect"
+       },
+       {
+        "x": 500,
+        "y": 1040,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "raise",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.08,
+        1.0
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         -80,
+         0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "text": "By evening, the fire is at Van Ness Avenue. This is where the army makes its last *stand*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 2,
+        "vanness": true,
+        "pins": [
+         {
+          "x": -20,
+          "y": -40,
+          "label": "HOME"
+         }
+        ],
+        "labels": [
+         {
+          "t": "LAST STAND",
+          "x": 250,
+          "y": -200,
+          "size": 44,
+          "color": "#1d1f24"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        980,
+        420
+       ]
+      }
+     }
+    },
+    {
+     "text": "A wide avenue, lined with the finest mansions in *town*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 44,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": true,
+        "scale": 1.0,
+        "bw": 460,
+        "type": "victorian_row"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         0,
+         0
+        ],
+        [
+         80,
+         0
+        ]
+       ]
+      },
+      "label": "VAN NESS AVE"
+     }
+    },
+    {
+     "text": "The plan: blow them up, so the fire can't *cross*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 44,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 460,
+        "type": "victorian_row"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Their owners stand on the sidewalk in fine coats, and *watch*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 44,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 460,
+        "type": "victorian_row"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.15,
+        "hat": "bowler",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "skin": "#e6c2a0",
+        "type": "person"
+       },
+       {
+        "x": 920,
+        "y": 1040,
+        "scale": 1.1,
+        "dress": true,
+        "tunic": "#5a2a4a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "hat": "bonnet",
+        "capColor": "#2a1d14",
+        "type": "person"
+       },
+       {
+        "x": 1500,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "bowler",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "skin": "#e6c2a0",
+        "beard": true,
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "*Boom*. A wall of dust.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 44,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 460,
+        "type": "victorian_row"
+       },
+       {
+        "x": 760,
+        "y": 880,
+        "size": 1.3,
+        "k": 0,
+        "animProps": [
+         "k"
+        ],
+        "anim": [
+         {
+          "prop": "k",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 1,
+          "ease": "out"
+         }
+        ],
+        "type": "blast"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.05
+       ],
+       "shake": 22
+      }
+     }
+    },
+    {
+     "text": "*Boom*. Another one.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dusk",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 45,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 460,
+        "type": "victorian_row"
+       },
+       {
+        "x": 500,
+        "y": 900,
+        "seed": 3,
+        "count": 3,
+        "scale": 0.6,
+        "type": "ruins"
+       },
+       {
+        "x": 1300,
+        "y": 880,
+        "size": 1.3,
+        "k": 0,
+        "animProps": [
+         "k"
+        ],
+        "anim": [
+         {
+          "prop": "k",
+          "from": 0,
+          "to": 1,
+          "t0": 0,
+          "t1": 1,
+          "ease": "out"
+         }
+        ],
+        "type": "blast"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.2,
+        1.05
+       ],
+       "shake": 22
+      }
+     }
+    },
+    {
+     "text": "Blocks away, your own front window *cracks*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.3,
+        "rain": false,
+        "type": "parlor_in"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "type": "person"
+       },
+       {
+        "x": 1020,
+        "y": 560,
+        "scale": 0.8,
+        "type": "dustcloud"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1020,
+        400
+       ],
+       "shake": 10
+      }
+     }
+    },
+    {
+     "text": "Mom sweeps up the glass, like it's a normal *Thursday*.",
+     "scene": {
+      "elements": [
+       {
+        "dark": 0.3,
+        "rain": false,
+        "type": "parlor_in"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.35,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "pose": "dig",
+        "item": "broom",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Eleven thirty PM. A line of soldiers stands along the *avenue*. Their faces are black with smoke.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "night",
+        "type": "sky"
+       },
+       {
+        "seed": 46,
+        "type": "stars"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 46,
+        "count": 5,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 416,
+        "type": "victorian_row"
+       },
+       {
+        "x": 300,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 630,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 1290,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "item": "rifle",
+        "type": "person"
+       },
+       {
+        "x": 1620,
+        "y": 1040,
+        "scale": 1.1,
+        "hat": "campaign",
+        "capColor": "#8a7a4a",
+        "tunic": "#3f4a6a",
+        "legs": "#6b6245",
+        "belt": "#5b4433",
+        "hair": "#3a2a20",
+        "skin": "#e6c2a0",
+        "item": "rifle",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "pan": [
+        [
+         60,
+         0
+        ],
+        [
+         -60,
+         0
+        ]
+       ]
+      },
+      "label": "11:30 PM"
+     }
+    },
+    {
+     "text": "You climb onto your roof to *watch*. If the fire comes, you want to see it first.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 90,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       },
+       {
+        "x": 900,
+        "y": 900,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "crouch",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The heat hits your face from four blocks *away*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a1a12",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#ff7a2a",
+        "opacity": 0.18,
+        "type": "rect"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Across the avenue, the paint on the houses starts to *bubble*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 47,
+        "count": 4,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0.3,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 460,
+        "type": "victorian_row"
+       },
+       {
+        "count": 60,
+        "seed": 47,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Down on the street, Mom holds the ladder. \"Come down,\" she says. You don't.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 900,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "pose": "raise",
+        "facing": "right",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Midnight. A burning board sails over Van Ness like a *bird*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 300,
+        "size": 0.5,
+        "anim": [
+         {
+          "prop": "x",
+          "from": 300,
+          "to": 1500,
+          "t0": 0,
+          "t1": 1,
+          "ease": "linear"
+         },
+         {
+          "prop": "y",
+          "from": 380,
+          "to": 250,
+          "t0": 0,
+          "t1": 1,
+          "ease": "inout"
+         }
+        ],
+        "type": "fire"
+       },
+       {
+        "count": 90,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       },
+       {
+        "x": 1000,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "point",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "MIDNIGHT"
+     }
+    },
+    {
+     "text": "Then another. Then *hundreds*, spinning through the dark like fireflies.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 200,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "The soldiers fall back. The fire jumps Van *Ness*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 3,
+        "vanness": true,
+        "pins": [
+         {
+          "x": -20,
+          "y": -40,
+          "label": "HOME"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.2
+       ],
+       "focus": [
+        920,
+        420
+       ]
+      },
+      "overlay": "IT JUMPED"
+     }
+    },
+    {
+     "text": "A glowing ember lands on your roof, right next to your *hand*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x": 1000,
+        "y": 760,
+        "size": 0.4,
+        "type": "fire"
+       },
+       {
+        "count": 40,
+        "seed": 4,
+        "type": "embers"
+       },
+       {
+        "x": 650,
+        "y": 1500,
+        "scale": 2.6,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "scared",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.3
+       ],
+       "focus": [
+        980,
+        700
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "You slap it with your jacket. It *hisses*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 60,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       },
+       {
+        "x": 900,
+        "y": 900,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "pull",
+        "item": "blanket",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.1,
+        1.2
+       ],
+       "focus": [
+        900,
+        700
+       ],
+       "shake": 6
+      }
+     }
+    },
+    {
+     "text": "More are coming. Sparks fall like orange *snow*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 240,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You need water. But the pipes are *dry*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1500,
+        "y": 1010,
+        "scale": 1.3,
+        "open": true,
+        "type": "hydrant"
+       },
+       {
+        "x": 1100,
+        "y": 1030,
+        "scale": 1.2,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mr. Rossi runs out of his house. \"I have *wine*!\" he yells.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 24,
+        "count": 3,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1000,
+        "y": 1030,
+        "scale": 1.3,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "run",
+        "shout": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Barrels of homemade red wine, in his *basement*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d18",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 600,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 600,
+        "y": 900,
+        "scale": 1.1,
+        "type": "cask"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "scale": 1.1,
+        "type": "cask"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.2,
+        "lit": true,
+        "type": "lantern"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      },
+      "label": "THE BASEMENT"
+     }
+    },
+    {
+     "text": "\"My grandfather's recipe,\" he says, and grabs an axe. \"Forgive me, *Nonno*.\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d18",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 600,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "scale": 1.1,
+        "type": "cask"
+       },
+       {
+        "x": 700,
+        "y": 1000,
+        "scale": 1.35,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "raise",
+        "item": "axe",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "You smash one open. You soak burlap sacks in the *wine*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d18",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 600,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "scale": 1.2,
+        "open": true,
+        "spill": 1,
+        "type": "cask"
+       },
+       {
+        "x": 1250,
+        "y": 1000,
+        "scale": 1.3,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "wetsack",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "You throw them over the roof, one after *another*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 80,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       },
+       {
+        "x": 800,
+        "y": 900,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "raise",
+        "item": "wetsack",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "hold",
+        "item": "wetsack",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "The sacks hiss and steam. The roof doesn't *burn*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 500,
+        "y0": 820,
+        "w": 200,
+        "h": 50,
+        "color": "#7a2a36",
+        "type": "rect"
+       },
+       {
+        "x0": 900,
+        "y0": 830,
+        "w": 220,
+        "h": 50,
+        "color": "#7a2a36",
+        "type": "rect"
+       },
+       {
+        "x": 600,
+        "y": 820,
+        "scale": 0.6,
+        "type": "smoke"
+       },
+       {
+        "x": 1010,
+        "y": 830,
+        "scale": 0.6,
+        "type": "smoke"
+       },
+       {
+        "count": 60,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "Just before three in the morning, the wine runs *out*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a1d18",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 860,
+        "w": 2520,
+        "h": 600,
+        "color": "#3a2a20",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "scale": 1.3,
+        "open": true,
+        "type": "cask"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ]
+      },
+      "overlay": "EMPTY"
+     }
+    },
+    {
+     "text": "Rossi looks at you. \"What else have we *got*?\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#3a2220",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1480,
+        "scale": 2.8,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        480
+       ]
+      }
+     }
+    },
+    {
+     "text": "Behind the house, the milk cans you stacked there *yesterday*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1100,
+        "y": 1010,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1180,
+        "y": 1020,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1260,
+        "y": 1010,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 1340,
+        "y": 1025,
+        "scale": 1.0,
+        "type": "milk_can"
+       },
+       {
+        "x": 800,
+        "y": 1040,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "point",
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        1150,
+        720
+       ]
+      }
+     }
+    },
+    {
+     "text": "Sour milk. It stinks. It doesn't *matter*. It's wet.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a2026",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1000,
+        "scale": 2.2,
+        "pour": true,
+        "type": "milk_can"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.12
+       ]
+      }
+     }
+    },
+    {
+     "text": "All night, you pour sour milk on every spark that *lands*. Your arms shake. Your eyes burn.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 120,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       },
+       {
+        "x": 900,
+        "y": 900,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "milkcan",
+        "type": "person"
+       },
+       {
+        "x": 1200,
+        "y": 900,
+        "scale": 0.7,
+        "pour": true,
+        "type": "milk_can"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mom passes up the cans. Rossi beats the flames with a *broom*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "h": 260,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "seed": 7,
+        "color": "#241c1a",
+        "minH": 80,
+        "maxH": 240,
+        "base": 780,
+        "type": "skyline"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 700,
+        "color": "#4a3a34",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 800,
+        "w": 2520,
+        "h": 14,
+        "color": "#2a201c",
+        "type": "rect"
+       },
+       {
+        "x0": 1380,
+        "y0": 560,
+        "w": 60,
+        "h": 250,
+        "color": "#7a3a2e",
+        "type": "rect"
+       },
+       {
+        "x0": -300,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -210,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -120,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": -30,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 60,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 150,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 240,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 330,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 420,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 510,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 600,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 690,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 780,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 870,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 960,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1050,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1140,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1230,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1320,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1410,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1500,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1590,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1680,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1770,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1860,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 1950,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2040,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2130,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "x0": 2220,
+        "y0": 814,
+        "w": 4,
+        "h": 700,
+        "color": "#3a2c28",
+        "type": "rect"
+       },
+       {
+        "count": 90,
+        "seed": 17,
+        "y0": 0,
+        "y1": 1000,
+        "type": "embers"
+       },
+       {
+        "x": 600,
+        "y": 900,
+        "scale": 1.15,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "pose": "hold",
+        "item": "milkcan",
+        "facing": "right",
+        "type": "person"
+       },
+       {
+        "x": 950,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "scale": 1.2,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "hold",
+        "item": "broom",
+        "facing": "left",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Around five in the morning, the fire stops at Franklin Street. One block past Van *Ness*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 3,
+        "vanness": true,
+        "pins": [
+         {
+          "x": -20,
+          "y": -40,
+          "label": "HOME"
+         }
+        ],
+        "labels": [
+         {
+          "t": "FRANKLIN ST",
+          "x": -40,
+          "y": 200,
+          "size": 36,
+          "color": "#1d1f24"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.15
+       ],
+       "focus": [
+        900,
+        480
+       ]
+      },
+      "label": "5:00 AM"
+     }
+    },
+    {
+     "text": "Your street is still *there*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 800,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1030,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "pose": "cheer",
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1030,
+        "scale": 1.2,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "smile": true,
+        "pose": "cheer",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Mom cries. Then she laughs. Then she makes coffee, outside, on the *sidewalk*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 1300,
+        "y": 1010,
+        "scale": 0.55,
+        "fire": true,
+        "type": "cauldron"
+       },
+       {
+        "x": 1000,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "pose": "hold",
+        "item": "mug",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1030,
+        "scale": 1.2,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "In other parts of the city, the fire burns for one more day. On Saturday morning, it's finally *out*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 50,
+        "count": 1,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 1,
+        "type": "victorian_row"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 8,
+        "count": 9,
+        "smoke": true,
+        "type": "ruins"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "APRIL 21"
+     }
+    },
+    {
+     "text": "About seventy-four hours. Nearly five square miles. More than five hundred city *blocks*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#24303a",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "step": 3,
+        "labels": [
+         {
+          "t": "74 HOURS",
+          "x": 250,
+          "y": -40,
+          "size": 60,
+          "color": "#1d1f24"
+         }
+        ],
+        "type": "sf_map"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Two hundred twenty-five thousand people have lost their *homes*. More than half the city.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 760,
+        "color": "#5f7a3e",
+        "type": "hills"
+       },
+       {
+        "color": "#6a8a44",
+        "seed": 9,
+        "y": 860,
+        "type": "field"
+       },
+       {
+        "x": 140,
+        "y": 900,
+        "seed": 20,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 1790,
+        "y": 900,
+        "seed": 21,
+        "size": 1.6,
+        "type": "tree"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "count": 7,
+        "seed": 3,
+        "night": false,
+        "type": "tents"
+       },
+       {
+        "count": 14,
+        "y0": 960,
+        "y1": 1060,
+        "size": 0.95,
+        "seed": 31,
+        "x0": 100,
+        "x1": 1800,
+        "type": "crowd"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "overlay": "225,000"
+     }
+    },
+    {
+     "text": "The city counted a few hundred dead. Today, historians think it was more than three *thousand*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "MORE THAN",
+         "3,000",
+         "DEAD"
+        ],
+        "size": 130,
+        "lh": 180,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Fire Chief Dennis Sullivan never recovered from his injuries. He died on April twenty-*second*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "FIRE CHIEF",
+         "DENNIS SULLIVAN",
+         "DIED APRIL 22"
+        ],
+        "size": 96,
+        "lh": 145,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "Two days later, Nell comes home on the ferry. She walks into the kitchen and wrinkles her *nose*.",
+     "scene": {
+      "elements": [
+       {
+        "view": "day",
+        "pan": false,
+        "type": "stove_in"
+       },
+       {
+        "x": 1250,
+        "y": 1000,
+        "scale": 0.9,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 330,
+        "y": 1000,
+        "scale": 1.3,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "facing": "right",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "\"Why does the whole house smell like *cheese*?\"",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 1300,
+        "scale": 2.4,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "shock": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ],
+       "focus": [
+        960,
+        520
+       ]
+      }
+     }
+    },
+    {
+     "text": "Then she takes off your cap and puts it on your head. \"I came *home*,\" she says.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#2a3040",
+        "type": "rect"
+       },
+       {
+        "x": 760,
+        "y": 1300,
+        "scale": 2.2,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "facing": "right",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1250,
+        "y": 1480,
+        "scale": 2.6,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "facing": "left",
+        "smile": true,
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ],
+       "focus": [
+        960,
+        500
+       ]
+      }
+     }
+    },
+    {
+     "text": "Here's the *strangest* part. The wine trick really happened. You didn't invent it.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "TRUE",
+         "STORY"
+        ],
+        "size": 150,
+        "lh": 190,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "On Telegraph Hill, Italian families saved their homes with sacks soaked in wine from their *basements*.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "red",
+        "type": "sky"
+       },
+       {
+        "top": 460.0,
+        "h": 180,
+        "ground": "#1d1f24",
+        "type": "firestorm"
+       },
+       {
+        "top": 900,
+        "dark": true,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 52,
+        "count": 5,
+        "tilt": 0,
+        "crack": 0,
+        "burning": 0,
+        "night": true,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 416,
+        "type": "victorian_row"
+       },
+       {
+        "x": 700,
+        "y": 1030,
+        "scale": 1.1,
+        "tunic": "#f1ece0",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#2a1d14",
+        "beard": true,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "pose": "raise",
+        "item": "wetsack",
+        "type": "person"
+       },
+       {
+        "x": 1000,
+        "y": 1030,
+        "scale": 1.1,
+        "tunic": "#8a6a45",
+        "belt": "#5b4433",
+        "legs": "#3a3a42",
+        "hair": "#4a3324",
+        "beard": false,
+        "beardColor": "#2a1d14",
+        "skin": "#e6c2a0",
+        "type": "person"
+       },
+       {
+        "x": 1300,
+        "y": 1030,
+        "scale": 1.05,
+        "dress": true,
+        "tunic": "#7a8a6a",
+        "hair": "#4a3324",
+        "hat": "none",
+        "skin": "#f1d9bf",
+        "item": "wetsack",
+        "pose": "hold",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      },
+      "label": "TELEGRAPH HILL"
+     }
+    },
+    {
+     "text": "And a young banker named Amadeo Giannini hid his bank's money under the load of a wagon. Days later, he lent it to people from a plank across two *barrels*. On a handshake.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "overcast",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 55,
+        "count": 6,
+        "dark": false,
+        "burning": 0,
+        "scale": 1.05,
+        "type": "storefronts"
+       },
+       {
+        "x": 960,
+        "y": 900,
+        "seed": 11,
+        "count": 8,
+        "scale": 0.6,
+        "type": "ruins"
+       },
+       {
+        "x": 960,
+        "y": 1040,
+        "scale": 0.9,
+        "type": "plank_desk"
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "scale": 1.05,
+        "hat": "bowler",
+        "tunic": "#2f3038",
+        "legs": "#2a2a30",
+        "hair": "#2a1d14",
+        "skin": "#e6c2a0",
+        "facing": "left",
+        "type": "person"
+       },
+       {
+        "x": 700,
+        "y": 1040,
+        "scale": 1.1,
+        "tunic": "#6a5a4a",
+        "hat": "none",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "type": "person"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.08
+       ]
+      }
+     }
+    },
+    {
+     "text": "His little bank grew into Bank of *America*.",
+     "scene": {
+      "elements": [
+       {
+        "x0": -300,
+        "y0": -300,
+        "w": 2520,
+        "h": 1700,
+        "color": "#14110e",
+        "type": "rect"
+       },
+       {
+        "x": 960,
+        "y": 544,
+        "lines": [
+         "BANK OF ITALY",
+         "→",
+         "BANK OF AMERICA"
+        ],
+        "size": 100,
+        "lh": 150,
+        "type": "parchment"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.1
+       ]
+      }
+     }
+    },
+    {
+     "text": "If you want another story like this, subscribe. A new one comes out every day.",
+     "scene": {
+      "elements": [
+       {
+        "sky": "dawn",
+        "type": "sky"
+       },
+       {
+        "top": 900,
+        "dark": false,
+        "crack": 0,
+        "type": "cobble_street"
+       },
+       {
+        "x": 960,
+        "y": 880,
+        "seed": 23,
+        "count": 3,
+        "tilt": 4,
+        "crack": 0.8,
+        "burning": 0,
+        "night": false,
+        "lit": false,
+        "scale": 1.0,
+        "bw": 693,
+        "type": "victorian_row"
+       },
+       {
+        "x": 800,
+        "y": 1020,
+        "scale": 1.2,
+        "dress": true,
+        "tunic": "#6a4a5a",
+        "hair": "#5a3a24",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 960,
+        "y": 1020,
+        "scale": 0.8,
+        "dress": true,
+        "tunic": "#d98aa0",
+        "hair": "#8a5a2a",
+        "longHair": true,
+        "skin": "#f4e1cc",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1150,
+        "y": 1030,
+        "scale": 1.25,
+        "tunic": "#4a5a6e",
+        "hat": "cap",
+        "capColor": "#3a3a44",
+        "hair": "#6b4226",
+        "legs": "#2f3038",
+        "belt": "#2a2a30",
+        "skin": "#f1d9bf",
+        "smile": true,
+        "type": "person"
+       },
+       {
+        "x": 1600,
+        "y": 1030,
+        "scale": 0.6,
+        "type": "milk_wagon"
+       }
+      ],
+      "camera": {
+       "zoom": [
+        1.0,
+        1.05
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
